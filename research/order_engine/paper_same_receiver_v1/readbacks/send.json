@@ -1,0 +1,18 @@
+{
+  "caller_capture": "new_anchor_committed",
+  "caller_store_incarnation": "889be66460764adea3045c8321ddd2c2",
+  "intent_instance": "ed8a93d7c2b34ba383aee595cb231ebf",
+  "may_resend": false,
+  "mock_transport_handoffs": 1,
+  "native_fault_observed": [
+    "native_after_commit_before_reply"
+  ],
+  "original_client_order_id": "paper-original",
+  "real_network_calls": 0,
+  "receiver_epoch": "local:demo-same-104d6ffab12b424cb250932e83152f3f",
+  "returned_order_receipt": null,
+  "schema": "og.stitched-paper-send/1",
+  "sdk_outcome_type": "OutcomeUnconfirmed",
+  "sdk_request_fingerprint": "7179dd1e15643ff3259dea6466327f557a8d133d2793e2dbfa393c2f3d4cdcce",
+  "transport_kind": "injected_HTTPX_MockTransport_to_local_native_ReceiverCore_stdin"
+}

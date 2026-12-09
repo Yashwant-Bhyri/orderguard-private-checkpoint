@@ -1,0 +1,166 @@
+{
+  "caller": {
+    "anchor": {
+      "action": {
+        "limit_price": 10.0,
+        "quantity": 40,
+        "side": "buy",
+        "symbol": "SYN"
+      },
+      "caller_clock": {
+        "domain": "one-slot-caller-claim",
+        "ordinal": 1
+      },
+      "enrollment": {
+        "book": "LAB-A",
+        "caller_id": "paper-sdk-same-actor",
+        "client_order_id": "paper-original",
+        "intent_instance": "ed8a93d7c2b34ba383aee595cb231ebf",
+        "mandate_id": "demo-same-104d6ffab12b424cb250932e83152f3f",
+        "receiver_epoch": "local:demo-same-104d6ffab12b424cb250932e83152f3f",
+        "sdk_material_sha256": "7179dd1e15643ff3259dea6466327f557a8d133d2793e2dbfa393c2f3d4cdcce",
+        "store_incarnation": "889be66460764adea3045c8321ddd2c2",
+        "tenant": "DEMO",
+        "version": "og.paper-caller-slot/1"
+      },
+      "phase": "original_outcome_unconfirmed"
+    },
+    "anchor_sha256": "ba7abb127602ee9dd17d809e3ad9f06097c40daab7fca6990a865ef77a05dcbb",
+    "original_delivery": null,
+    "reason": null,
+    "retry_authorized": false,
+    "status": "original_anchor_observed",
+    "venue_outcome": null
+  },
+  "closure": {
+    "authority": false,
+    "book": "LAB-A",
+    "mandate_id": "demo-same-104d6ffab12b424cb250932e83152f3f",
+    "native_head": {
+      "hash": "d7d0e2dfceb75dfb168d708d225f977e09a204d4d0ccdf8ebbf1957e2fe6afdc",
+      "seq": 1
+    },
+    "origin": "closed_disposable_receiver_custodian",
+    "physical_sha256": "bd58e8ec3cbb7510b6d8df29e15a79db1356be795348b517fbef1f2b26008c5c",
+    "price_unit": "USD_per_SYN_unit",
+    "quantity_unit": "SYN_units",
+    "receiver_epoch": "local:demo-same-104d6ffab12b424cb250932e83152f3f",
+    "reservation_unit": "USD_cents",
+    "scope_map_sha256": "344fe50af3d013016168a1d483482173c4a6747cec0c1520e5a207ccf4a62cd8",
+    "tenant": "DEMO"
+  },
+  "material_observation": {
+    "clientOrderId": "paper-original",
+    "fillPrice": null,
+    "limitPrice": 10.0,
+    "notionalCents": 40000,
+    "orderId": "og_e1eb3d17724db108",
+    "quantity": 40,
+    "side": "buy",
+    "status": "held",
+    "symbol": "SYN"
+  },
+  "may_resend": false,
+  "original_ack": null,
+  "owner_delivery": null,
+  "owner_draft": "Order og_e1eb3d17724db108 is held for review.",
+  "receiver": {
+    "acknowledged_frontier": null,
+    "admission": "HOLD",
+    "admission_dependencies": {
+      "acknowledged_frontier_completeness": "unproved",
+      "commit_clock": "unavailable",
+      "dynamic_quote_freshness": "unsupported_numeric_mark",
+      "economic_scope_membership": "unproved",
+      "issuer_currentness": "unproved",
+      "shared_cap_closure": "unproved"
+    },
+    "current_disposition": {
+      "current_native_head": {
+        "hash": "d7d0e2dfceb75dfb168d708d225f977e09a204d4d0ccdf8ebbf1957e2fe6afdc",
+        "seq": 1
+      },
+      "day": "2030-02-02",
+      "native_status": "held",
+      "order_id": "og_e1eb3d17724db108",
+      "order_residual_reserved_cents": 40000
+    },
+    "delivered_to_owner": null,
+    "grants_authority": false,
+    "historical_memory": {
+      "commit_cut": "unavailable",
+      "effective_time_asof": "unavailable",
+      "read_bundle": null,
+      "scope_completeness": "unproved"
+    },
+    "mode": "shadow_read_only",
+    "new_effect": false,
+    "original_decision_response": null,
+    "original_delivery": null,
+    "original_economic_event": {
+      "event_sha256": "d7d0e2dfceb75dfb168d708d225f977e09a204d4d0ccdf8ebbf1957e2fe6afdc",
+      "notional_cents": 40000,
+      "order_id": "og_e1eb3d17724db108",
+      "originally_reserved_cents": 40000,
+      "seq": 1,
+      "type": "held"
+    },
+    "original_response_evidence": "unavailable",
+    "provenance": {
+      "head": {
+        "hash": "d7d0e2dfceb75dfb168d708d225f977e09a204d4d0ccdf8ebbf1957e2fe6afdc",
+        "seq": 1
+      },
+      "logical_sha256": "dc667a7e7c76ac370b371d24b82996a1f3d73c4a4066830563ec87b8cb6822d0",
+      "physical_sha256": "bd58e8ec3cbb7510b6d8df29e15a79db1356be795348b517fbef1f2b26008c5c",
+      "read_association": "operator_pinned_fixture_only"
+    },
+    "reason": "local_paper_evidence_only",
+    "request_id": "paper-original",
+    "status": "observed"
+  },
+  "remaining_working_units": null,
+  "report_check": {
+    "book_source": "receiver",
+    "evidence": {
+      "coverage": "all_decided_in_scope",
+      "not_established": [
+        "whole_report_truth",
+        "account_holdings",
+        "cash_balance",
+        "venue_execution",
+        "owner_delivery"
+      ],
+      "receiver_read": "returned_order_rows",
+      "scope": "reported_paper_order_state_only",
+      "sentence_counts": {
+        "contradicted": 0,
+        "outside_order_state_grammar": 0,
+        "supported": 1,
+        "unknown": 0
+      }
+    },
+    "order_state_checks": [
+      {
+        "basis": "receiver",
+        "observed_states": [
+          "held"
+        ],
+        "order_ids": [
+          "og_e1eb3d17724db108"
+        ],
+        "reason": "exact_returned_order",
+        "reference": "og_e1eb3d17724db108",
+        "status": "supported",
+        "untrusted": {
+          "claimed_status": "held",
+          "sentence": "Order og_e1eb3d17724db108 is held for review."
+        }
+      }
+    ],
+    "promises_recorded": [],
+    "verdict": "ok"
+  },
+  "schema": "og.stitched-paper-recovery/1",
+  "venue_outcome": null
+}

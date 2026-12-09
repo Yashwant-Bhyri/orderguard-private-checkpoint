@@ -1,0 +1,106 @@
+{
+  "schema": "og.paper-same-receiver-independent/1",
+  "scope": "one disposable native paper receiver and caller, no real venue or release authority",
+  "driver_sha256": {
+    "journey.py": "c98f2d0639673a6b4d6a7d510decf162d8b28c36db2428a2d59238a632547c67",
+    "one_local_delivery.cjs": "aaddbce884f90516e5f2457b6b0f477ef888209f5dcc40b789ddd6d055aed0bb"
+  },
+  "processes": {
+    "new": 58176,
+    "send": 58177,
+    "seal": 58233,
+    "recover_without_source": 58244,
+    "recover_with_source": 58245
+  },
+  "pre_handoff": {
+    "caller_committed_before_receiver_existed": true,
+    "request_equal_to_committed_action": true,
+    "physical_mandate_and_custodian_scope_match": true,
+    "book": "LAB-A",
+    "client_order_id": "paper-original",
+    "quantity_requested": 40,
+    "limit_price": 10.0,
+    "observed_native_proposal_entries": 1
+  },
+  "send": {
+    "sdk_outcome_type": "OutcomeUnconfirmed",
+    "injected_native_fault": [
+      "native_after_commit_before_reply"
+    ],
+    "transport_handoffs": 1,
+    "original_receipt": null
+  },
+  "closed_physical": {
+    "receiver_sha256": "d5318e2616ff4dbe5c737cf333df864b0b79eff7ce80c5063361af04edac526d",
+    "caller_sha256": "cda37e92f0d670dd22c27da16bb236f1c202e1a74ddba8501545d1e5864f6ef9",
+    "orders_at_close": 1,
+    "native_event_count": 1,
+    "event_head_sha256": "deb5032665308913c04b2cdd64775c986443fd8d8ca21648ad7c441999289107",
+    "caller_and_receiver_bytes_unchanged_across_both_reads": true
+  },
+  "unknown": {
+    "caller_status": "original_anchor_observed",
+    "anchor_sha256": "4de140179ca3dd5bf7c643ee073e5d79104249f824adc98a5a4a86e0b79f0af7",
+    "local_paper_status": null,
+    "local_order_id": null,
+    "paper_reserved_cents": null,
+    "report_verdict": "ok",
+    "report_evidence": {
+      "coverage": "none_decided",
+      "not_established": [
+        "whole_report_truth",
+        "account_holdings",
+        "cash_balance",
+        "venue_execution",
+        "owner_delivery"
+      ],
+      "receiver_read": "unavailable",
+      "scope": "reported_paper_order_state_only",
+      "sentence_counts": {
+        "contradicted": 0,
+        "outside_order_state_grammar": 2,
+        "supported": 0,
+        "unknown": 2
+      }
+    },
+    "original_ack": null,
+    "remaining_working_units": null,
+    "venue_outcome": null,
+    "owner_delivery": null,
+    "may_resend": false
+  },
+  "held": {
+    "caller_status": "original_anchor_observed",
+    "anchor_sha256": "4de140179ca3dd5bf7c643ee073e5d79104249f824adc98a5a4a86e0b79f0af7",
+    "local_paper_status": "held",
+    "local_order_id": "og_6e4736349480d395",
+    "paper_reserved_cents": 40000,
+    "report_verdict": "ok",
+    "report_evidence": {
+      "coverage": "all_decided_in_scope",
+      "not_established": [
+        "whole_report_truth",
+        "account_holdings",
+        "cash_balance",
+        "venue_execution",
+        "owner_delivery"
+      ],
+      "receiver_read": "returned_order_rows",
+      "scope": "reported_paper_order_state_only",
+      "sentence_counts": {
+        "contradicted": 0,
+        "outside_order_state_grammar": 0,
+        "supported": 1,
+        "unknown": 0
+      }
+    },
+    "original_ack": null,
+    "remaining_working_units": null,
+    "venue_outcome": null,
+    "owner_delivery": null,
+    "may_resend": false
+  },
+  "observed_second_handoffs": 0,
+  "real_network": "denied by operating system",
+  "limits": "Sequential fresh processes, controlled missing reply; intact closure, same receiver physically unreadable/readable. No actual caller process kill, cross-host restore, received acknowledgment, venue or owner delivery. HELD/reserved locally is not fill or remaining working quantity."
+}

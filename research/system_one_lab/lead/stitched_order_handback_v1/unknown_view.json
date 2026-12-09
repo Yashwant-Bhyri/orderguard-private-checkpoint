@@ -1,0 +1,77 @@
+{
+  "caller_intent": {
+    "action": {
+      "limit_price": 10.0,
+      "quantity": 40,
+      "side": "buy",
+      "symbol": "SYN"
+    },
+    "anchor_sha256": "ba7abb127602ee9dd17d809e3ad9f06097c40daab7fca6990a865ef77a05dcbb",
+    "book": "LAB-A",
+    "caller_id": "paper-sdk-same-actor",
+    "client_order_id": "paper-original",
+    "intent_instance": "ed8a93d7c2b34ba383aee595cb231ebf",
+    "mandate_id": "demo-same-104d6ffab12b424cb250932e83152f3f",
+    "receiver_epoch": "local:demo-same-104d6ffab12b424cb250932e83152f3f",
+    "sdk_material_sha256": "7179dd1e15643ff3259dea6466327f557a8d133d2793e2dbfa393c2f3d4cdcce",
+    "store_incarnation": "889be66460764adea3045c8321ddd2c2",
+    "tenant": "DEMO"
+  },
+  "checked_vs_advisory": {
+    "advisory": {
+      "advice": null,
+      "status": "not_run"
+    },
+    "charge_or_trade_authority": false,
+    "checked": {
+      "claim_limit": "The caller recorded this original and made one local fixture handoff. At this read the paper receiver's disposition was unavailable. Neither success nor rejection was established. If a disposition is needed, inspect only the same enrolled original; do not resend.",
+      "effective_at": "local recovery cut only; not venue time",
+      "evidence_receipts": [
+        "79a2287530b442a24001ec8dbaeb365bb30f5b7106cd121a265038a1625312d3",
+        "301a89e8246c39746ef1393f12dbbb27af2c661ac48036e43589a56e9d49ea9e"
+      ],
+      "known_at": "this separately enrolled paper sender and recovery read",
+      "scope": "paper-sdk-same-actor/DEMO/LAB-A/local:demo-same-104d6ffab12b424cb250932e83152f3f",
+      "source_kind": "native closed stitched paper recovery",
+      "status": "observed",
+      "subject": "paper-original",
+      "unit": "caller record and local receiver observation",
+      "values": {
+        "local_status_at_cut": null,
+        "local_transport_handoffs": 1,
+        "original_enrolled": true,
+        "original_order_receipt_in_this_sdk_return": false,
+        "paper_reservation_cents": null,
+        "supported_draft_sentences": 0
+      }
+    },
+    "outcome": "no action",
+    "schema": "og.checked-advisory-view/1"
+  },
+  "local_receiver": null,
+  "may_resend": false,
+  "operator_note": "The caller recorded this original and made one local fixture handoff. At this read the paper receiver's disposition was unavailable. Neither success nor rejection was established. If a disposition is needed, inspect only the same enrolled original; do not resend.",
+  "original_ack": null,
+  "owner_delivery": null,
+  "performed_lookup": false,
+  "permission": false,
+  "recovery_source_sha256": "79a2287530b442a24001ec8dbaeb365bb30f5b7106cd121a265038a1625312d3",
+  "remaining_working_units": null,
+  "schema": "og.operator.stitched-paper-read/v1",
+  "sdk_handback": {
+    "local_fixture_handoffs": 1,
+    "original_order_receipt_in_this_return": false,
+    "real_network_calls": 0,
+    "recorded_before_local_handoff": true,
+    "result": "OutcomeUnconfirmed",
+    "source_sha256": "301a89e8246c39746ef1393f12dbbb27af2c661ac48036e43589a56e9d49ea9e"
+  },
+  "status": "original_known_paper_disposition_unavailable",
+  "unsent_draft_check": {
+    "draft": "I have the original paper request. I cannot verify its current paper disposition.",
+    "draft_only": true,
+    "state_coverage": "none_decided",
+    "supported_local_order_sentences": 0
+  },
+  "venue_outcome": null
+}

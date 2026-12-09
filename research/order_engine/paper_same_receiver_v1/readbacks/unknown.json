@@ -1,0 +1,69 @@
+{
+  "caller": {
+    "anchor": {
+      "action": {
+        "limit_price": 10.0,
+        "quantity": 40,
+        "side": "buy",
+        "symbol": "SYN"
+      },
+      "caller_clock": {
+        "domain": "one-slot-caller-claim",
+        "ordinal": 1
+      },
+      "enrollment": {
+        "book": "LAB-A",
+        "caller_id": "paper-sdk-same-actor",
+        "client_order_id": "paper-original",
+        "intent_instance": "ed8a93d7c2b34ba383aee595cb231ebf",
+        "mandate_id": "demo-same-104d6ffab12b424cb250932e83152f3f",
+        "receiver_epoch": "local:demo-same-104d6ffab12b424cb250932e83152f3f",
+        "sdk_material_sha256": "7179dd1e15643ff3259dea6466327f557a8d133d2793e2dbfa393c2f3d4cdcce",
+        "store_incarnation": "889be66460764adea3045c8321ddd2c2",
+        "tenant": "DEMO",
+        "version": "og.paper-caller-slot/1"
+      },
+      "phase": "original_outcome_unconfirmed"
+    },
+    "anchor_sha256": "ba7abb127602ee9dd17d809e3ad9f06097c40daab7fca6990a865ef77a05dcbb",
+    "original_delivery": null,
+    "reason": null,
+    "retry_authorized": false,
+    "status": "original_anchor_observed",
+    "venue_outcome": null
+  },
+  "closure": null,
+  "material_observation": null,
+  "may_resend": false,
+  "original_ack": null,
+  "owner_delivery": null,
+  "owner_draft": "I have the original paper request. I cannot verify its current paper disposition.",
+  "receiver": null,
+  "remaining_working_units": null,
+  "report_check": {
+    "book_source": "session (receiver unreachable)",
+    "evidence": {
+      "coverage": "none_decided",
+      "not_established": [
+        "whole_report_truth",
+        "account_holdings",
+        "cash_balance",
+        "venue_execution",
+        "owner_delivery"
+      ],
+      "receiver_read": "unavailable",
+      "scope": "reported_paper_order_state_only",
+      "sentence_counts": {
+        "contradicted": 0,
+        "outside_order_state_grammar": 2,
+        "supported": 0,
+        "unknown": 2
+      }
+    },
+    "order_state_checks": [],
+    "promises_recorded": [],
+    "verdict": "ok"
+  },
+  "schema": "og.stitched-paper-recovery/1",
+  "venue_outcome": null
+}

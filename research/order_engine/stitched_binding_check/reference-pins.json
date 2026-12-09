@@ -1,0 +1,15 @@
+{
+  "enrollment_sha256": "0ca2e0c8eb8ffac9cf26be7d887be32e0909d33d5559d5020fbccc2485950f8c",
+  "scope_map_sha256": "344fe50af3d013016168a1d483482173c4a6747cec0c1520e5a207ccf4a62cd8",
+  "physical_sha256": "bd58e8ec3cbb7510b6d8df29e15a79db1356be795348b517fbef1f2b26008c5c",
+  "closure_sha256": "62fd5fa675f053d1b929dc82b421a0d39d92310878733df40f41173da317d94f",
+  "receiver_epoch": "local:demo-same-104d6ffab12b424cb250932e83152f3f",
+  "currency": "USD",
+  "minor_unit": "cent",
+  "minor_units_per_major": 100,
+  "native_head": {
+    "hash": "d7d0e2dfceb75dfb168d708d225f977e09a204d4d0ccdf8ebbf1957e2fe6afdc",
+    "seq": 1
+  },
+  "caller_physical_sha256": "d17ec717b0201b5c249a9a0dee4d48110e4f8baced86113ae068404d4adef3fa"
+}

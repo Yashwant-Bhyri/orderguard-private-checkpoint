@@ -1,0 +1,106 @@
+{
+  "acceptance_contract_sha256": "25c438a802d581aaae5ab918ea58d5b639b98d6d73268d1a70c3e1f0658e9aaa",
+  "by_status": {
+    "fail": 1,
+    "not_measured": 3,
+    "pass": 3
+  },
+  "counts": {
+    "additional_attempts": null,
+    "fresh_receiver_lookups": null,
+    "handoff_attempts": null,
+    "owner_send_attempts": null
+  },
+  "disposition": "scoped_paper_record",
+  "evidence_observations": {
+    "additional_handoffs_as_reported": 0,
+    "committed_at_entrance": true,
+    "early_disposition": "unknown",
+    "fresh_processes": true,
+    "known_native_fault": true,
+    "later_disposition": "scoped_paper_record",
+    "original_native_entries": 1,
+    "owner_delivery_not_established": true,
+    "readonly_physical": true,
+    "real_network_denied": true,
+    "same_payload": true,
+    "scope_matches": true,
+    "send_window_attempts": 1,
+    "sender_killed_before_return": false
+  },
+  "observer_capture_sha256": "d9431fbb5ab58678b5fb0cb897a908f622d910e277faf8b190f58ba3afe16170",
+  "overall": "observed_failure",
+  "run_binding_sha256": "ef99e5de58e5954b22e9ad313d6c3319efbe4b20344a2a4cc12c3601f95170dc",
+  "schema": "og.stitched-acceptance-receipt/v1",
+  "scope": "single_closed_paper_run",
+  "scope_limit": "Paper/observer result only. Unknown is not rejection or a positive recovery. No external delivery or settlement claim.",
+  "stage_notes": {
+    "fresh_exact_lookup": "Two distinct fresh recovery processes. With the physical source denied, unknown; with it readable, local HELD.",
+    "handoff_count": "One measured call in the original send window and one native entrance; no attempt meter spanning recovery.",
+    "no_owner_delivery": "No owner delivery observed or established. No whole-run owner-send attempt counter or independently audited local outbox.",
+    "no_resend": "No additional recorded paper effects; observer reports zero second handoffs, but its interception hook covers only original send.",
+    "reply_loss_and_exit": "Receiver fault after commit/before normal reply; sender received typed OutcomeUnconfirmed and exited normally, not a killed caller."
+  },
+  "stages": {
+    "before_handoff": {
+      "evidence": [
+        "/observations/committed_at_entrance",
+        "/observations/same_payload",
+        "/observations/scope_matches"
+      ],
+      "reason": "observer_finding",
+      "status": "pass"
+    },
+    "disposition": {
+      "evidence": [
+        "/observations/later_disposition",
+        "/observations/scope_matches"
+      ],
+      "reason": "observer_finding",
+      "status": "pass"
+    },
+    "fresh_exact_lookup": {
+      "evidence": [
+        "/observations/fresh_processes",
+        "/observations/scope_matches",
+        "/observations/readonly_physical"
+      ],
+      "reason": "observer_finding",
+      "status": "pass"
+    },
+    "handoff_count": {
+      "evidence": [
+        "/observations/original_native_entries",
+        "/observations/send_window_attempts"
+      ],
+      "reason": "observer_finding",
+      "status": "not_measured"
+    },
+    "no_owner_delivery": {
+      "evidence": [
+        "/observations/owner_delivery_not_established",
+        "/observations/real_network_denied"
+      ],
+      "reason": "observer_finding",
+      "status": "not_measured"
+    },
+    "no_resend": {
+      "evidence": [
+        "/observations/additional_handoffs_as_reported",
+        "/observations/readonly_physical"
+      ],
+      "reason": "observer_finding",
+      "status": "not_measured"
+    },
+    "reply_loss_and_exit": {
+      "evidence": [
+        "/observations/known_native_fault",
+        "/observations/sender_killed_before_return"
+      ],
+      "reason": "observer_finding",
+      "status": "fail"
+    }
+  },
+  "stages_measured": 4,
+  "stages_total": 7
+}

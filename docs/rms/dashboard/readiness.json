@@ -1,7 +1,7 @@
 {
   "schema": "orderguard.readiness.v1",
-  "as_of": "2026-12-09T17:54:33+00:00",
-  "mvp_score": 53.75,
+  "as_of": "2026-12-09T17:59:16+00:00",
+  "mvp_score": 57.0,
   "mvp_max": 100,
   "production_target": 150,
   "hardening_earned": 0,
@@ -31,11 +31,11 @@
       "id": "C04",
       "name": "Order path",
       "weight": 13,
-      "tier": 2,
-      "earned": 6.5,
-      "works": "One actual paper SDK flow handled a lost reply without resubmitting; a fresh process separately recovered a saved original intent.",
-      "next": "Record intent before the same simulated send, then recover and reconcile that exact attempt in one stitched flow.",
-      "evidence": "Public paper journey; independent caller restart and exact original-intent read"
+      "tier": 3,
+      "earned": 9.75,
+      "works": "A paper request was recorded before its only send. After a lost reply, a fresh read found the same order held when its ledger was readable, and left the result unknown when not.",
+      "next": "Prove capacity stays reserved through a late correction, and that a revoked proposal cannot commit.",
+      "evidence": "Independent same-receiver replay and read-only owner report; one hold, no fill or resend"
     },
     {
       "id": "C05",
