@@ -48,3 +48,7 @@ On thirteen independent development turns, the deterministic temporal router imp
 ## Review release and drift knowledge cuts verified; 60.75 unchanged
 
 The [preferred paper approval readout](../../research/system_one_lab/lead/paper_review_release_handback_v1/native_recheck_v2_1/README.md) distinguishes a failed old challenge from a fresh exact owner approval, and a later lookup from a new submission. The synthetic review acknowledgment does not establish that a real supervisory concern closed; C13 stays tier 2. Separately, the [drift reader](../../research/order_engine/paper_drift_known_cut_v1/README.md) preserves the earlier recorded alert while explaining a recomputation under a later admitted signed amendment. Evidence still covers one history; C11 stays tier 1.
+
+## From 60.75 to 62.00
+
+C11 moved from 1.25/5 to 2.50/5. In [the independent development comparison](../../research/order_engine/paper_drift_independent_history_dev_v1/witness.json), the real cumulative monitor detected 11 of 12 planted changes; a rolling-eight comparator detected 8 of 12. Neither flagged its 12 matched clean histories. All three extra detections came from slow recurring changes. The monitor configuration was fixed; the comparator was calibrated on separate clean roots to the same alarm budget. This is directional synthetic evidence, not statistical superiority, production false-alarm assurance or authorization. A new signed-change world and the connected alert-to-review flow are still open. No production points.

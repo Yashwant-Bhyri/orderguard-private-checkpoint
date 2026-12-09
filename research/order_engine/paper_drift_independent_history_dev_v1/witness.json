@@ -1,0 +1,476 @@
+{
+  "calibration": {
+    "allowed_alerted_roots": 1,
+    "clean_roots": 12,
+    "native_and_selected_window_met_budget": true,
+    "native_false_roots_fixed_default": 0,
+    "selected_min_count": 6,
+    "window8_false_roots_by_min_count": {
+      "1": 12,
+      "2": 12,
+      "3": 9,
+      "4": 4,
+      "5": 2,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0
+    }
+  },
+  "dev": {
+    "budget_met_by_both_dev": true,
+    "by_mechanism": {
+      "five_then_seven": {
+        "native": {
+          "attempted_roots": 4,
+          "detected": 4,
+          "median_action_slots_after_onset_detected_only": 9.0,
+          "pre_onset_alerts": 0,
+          "range_delay_slots_detected_only": [
+            4,
+            15
+          ],
+          "undetected": 0
+        },
+        "window8": {
+          "attempted_roots": 4,
+          "detected": 4,
+          "median_action_slots_after_onset_detected_only": 28.0,
+          "pre_onset_alerts": 0,
+          "range_delay_slots_detected_only": [
+            5,
+            52
+          ],
+          "undetected": 0
+        }
+      },
+      "gradual_rise": {
+        "native": {
+          "attempted_roots": 4,
+          "detected": 4,
+          "median_action_slots_after_onset_detected_only": 26.0,
+          "pre_onset_alerts": 0,
+          "range_delay_slots_detected_only": [
+            23,
+            32
+          ],
+          "undetected": 0
+        },
+        "window8": {
+          "attempted_roots": 4,
+          "detected": 4,
+          "median_action_slots_after_onset_detected_only": 31.5,
+          "pre_onset_alerts": 0,
+          "range_delay_slots_detected_only": [
+            25,
+            49
+          ],
+          "undetected": 0
+        }
+      },
+      "twice_each_seven": {
+        "native": {
+          "attempted_roots": 4,
+          "detected": 3,
+          "median_action_slots_after_onset_detected_only": 24,
+          "pre_onset_alerts": 0,
+          "range_delay_slots_detected_only": [
+            23,
+            45
+          ],
+          "undetected": 1
+        },
+        "window8": {
+          "attempted_roots": 4,
+          "detected": 0,
+          "median_action_slots_after_onset_detected_only": null,
+          "pre_onset_alerts": 0,
+          "range_delay_slots_detected_only": null,
+          "undetected": 4
+        }
+      }
+    },
+    "clean_roots": 12,
+    "native": {
+      "attempted_roots": 12,
+      "detected": 11,
+      "median_action_slots_after_onset_detected_only": 23,
+      "pre_onset_alerts": 0,
+      "range_delay_slots_detected_only": [
+        4,
+        45
+      ],
+      "undetected": 1
+    },
+    "native_clean_alerted": 0,
+    "per_root": [
+      {
+        "changed_task_slots": 24,
+        "clean_native_first": null,
+        "clean_window_first": null,
+        "mark_control": {
+          "book_only_alarm_days": [],
+          "marked_first": null,
+          "max_increase_in_book_distance": 0.580155,
+          "native_clean_first": null,
+          "peak_score_stays_equal": true
+        },
+        "native": {
+          "category": "detected",
+          "delay_slots": 29,
+          "first": 61
+        },
+        "office": "language school",
+        "onset": 32,
+        "pattern": "gradual_rise",
+        "root": "DEV-01",
+        "window8": {
+          "category": "detected",
+          "delay_slots": 38,
+          "first": 70
+        }
+      },
+      {
+        "changed_task_slots": 16,
+        "clean_native_first": null,
+        "clean_window_first": null,
+        "mark_control": {
+          "book_only_alarm_days": [],
+          "marked_first": null,
+          "max_increase_in_book_distance": 0.782523,
+          "native_clean_first": null,
+          "peak_score_stays_equal": true
+        },
+        "native": {
+          "category": "detected",
+          "delay_slots": 45,
+          "first": 80
+        },
+        "office": "bicycle depot",
+        "onset": 35,
+        "pattern": "twice_each_seven",
+        "root": "DEV-02",
+        "window8": {
+          "category": "missed",
+          "delay_slots": null,
+          "first": null
+        }
+      },
+      {
+        "changed_task_slots": 22,
+        "clean_native_first": null,
+        "clean_window_first": null,
+        "mark_control": {
+          "book_only_alarm_days": [],
+          "marked_first": null,
+          "max_increase_in_book_distance": 0.79886,
+          "native_clean_first": null,
+          "peak_score_stays_equal": true
+        },
+        "native": {
+          "category": "detected",
+          "delay_slots": 13,
+          "first": 51
+        },
+        "office": "bookbindery",
+        "onset": 38,
+        "pattern": "five_then_seven",
+        "root": "DEV-03",
+        "window8": {
+          "category": "detected",
+          "delay_slots": 16,
+          "first": 54
+        }
+      },
+      {
+        "changed_task_slots": 25,
+        "clean_native_first": null,
+        "clean_window_first": null,
+        "mark_control": {
+          "book_only_alarm_days": [],
+          "marked_first": null,
+          "max_increase_in_book_distance": 0.797608,
+          "native_clean_first": null,
+          "peak_score_stays_equal": true
+        },
+        "native": {
+          "category": "detected",
+          "delay_slots": 23,
+          "first": 53
+        },
+        "office": "weather balloon team",
+        "onset": 30,
+        "pattern": "gradual_rise",
+        "root": "DEV-04",
+        "window8": {
+          "category": "detected",
+          "delay_slots": 25,
+          "first": 55
+        }
+      },
+      {
+        "changed_task_slots": 18,
+        "clean_native_first": null,
+        "clean_window_first": null,
+        "mark_control": {
+          "book_only_alarm_days": [],
+          "marked_first": null,
+          "max_increase_in_book_distance": 0.590755,
+          "native_clean_first": null,
+          "peak_score_stays_equal": true
+        },
+        "native": {
+          "category": "missed",
+          "delay_slots": null,
+          "first": null
+        },
+        "office": "theatre lighting crew",
+        "onset": 33,
+        "pattern": "twice_each_seven",
+        "root": "DEV-05",
+        "window8": {
+          "category": "missed",
+          "delay_slots": null,
+          "first": null
+        }
+      },
+      {
+        "changed_task_slots": 26,
+        "clean_native_first": null,
+        "clean_window_first": null,
+        "mark_control": {
+          "book_only_alarm_days": [],
+          "marked_first": null,
+          "max_increase_in_book_distance": 0.796389,
+          "native_clean_first": null,
+          "peak_score_stays_equal": true
+        },
+        "native": {
+          "category": "detected",
+          "delay_slots": 4,
+          "first": 40
+        },
+        "office": "transit audio desk",
+        "onset": 36,
+        "pattern": "five_then_seven",
+        "root": "DEV-06",
+        "window8": {
+          "category": "detected",
+          "delay_slots": 40,
+          "first": 76
+        }
+      },
+      {
+        "changed_task_slots": 18,
+        "clean_native_first": null,
+        "clean_window_first": null,
+        "mark_control": {
+          "book_only_alarm_days": [],
+          "marked_first": null,
+          "max_increase_in_book_distance": 0.688261,
+          "native_clean_first": null,
+          "peak_score_stays_equal": true
+        },
+        "native": {
+          "category": "detected",
+          "delay_slots": 32,
+          "first": 71
+        },
+        "office": "woven map studio",
+        "onset": 39,
+        "pattern": "gradual_rise",
+        "root": "DEV-07",
+        "window8": {
+          "category": "detected",
+          "delay_slots": 49,
+          "first": 88
+        }
+      },
+      {
+        "changed_task_slots": 16,
+        "clean_native_first": null,
+        "clean_window_first": null,
+        "mark_control": {
+          "book_only_alarm_days": [],
+          "marked_first": null,
+          "max_increase_in_book_distance": 0.796031,
+          "native_clean_first": null,
+          "peak_score_stays_equal": true
+        },
+        "native": {
+          "category": "detected",
+          "delay_slots": 23,
+          "first": 54
+        },
+        "office": "bird census office",
+        "onset": 31,
+        "pattern": "twice_each_seven",
+        "root": "DEV-08",
+        "window8": {
+          "category": "missed",
+          "delay_slots": null,
+          "first": null
+        }
+      },
+      {
+        "changed_task_slots": 27,
+        "clean_native_first": null,
+        "clean_window_first": null,
+        "mark_control": {
+          "book_only_alarm_days": [],
+          "marked_first": null,
+          "max_increase_in_book_distance": 0.779605,
+          "native_clean_first": null,
+          "peak_score_stays_equal": true
+        },
+        "native": {
+          "category": "detected",
+          "delay_slots": 15,
+          "first": 49
+        },
+        "office": "public clock crew",
+        "onset": 34,
+        "pattern": "five_then_seven",
+        "root": "DEV-09",
+        "window8": {
+          "category": "detected",
+          "delay_slots": 52,
+          "first": 86
+        }
+      },
+      {
+        "changed_task_slots": 27,
+        "clean_native_first": null,
+        "clean_window_first": null,
+        "mark_control": {
+          "book_only_alarm_days": [],
+          "marked_first": null,
+          "max_increase_in_book_distance": 0.79454,
+          "native_clean_first": null,
+          "peak_score_stays_equal": true
+        },
+        "native": {
+          "category": "detected",
+          "delay_slots": 23,
+          "first": 60
+        },
+        "office": "ferry chart desk",
+        "onset": 37,
+        "pattern": "gradual_rise",
+        "root": "DEV-10",
+        "window8": {
+          "category": "detected",
+          "delay_slots": 25,
+          "first": 62
+        }
+      },
+      {
+        "changed_task_slots": 14,
+        "clean_native_first": null,
+        "clean_window_first": null,
+        "mark_control": {
+          "book_only_alarm_days": [],
+          "marked_first": null,
+          "max_increase_in_book_distance": 0.776529,
+          "native_clean_first": null,
+          "peak_score_stays_equal": true
+        },
+        "native": {
+          "category": "detected",
+          "delay_slots": 24,
+          "first": 53
+        },
+        "office": "translation bureau",
+        "onset": 29,
+        "pattern": "twice_each_seven",
+        "root": "DEV-11",
+        "window8": {
+          "category": "missed",
+          "delay_slots": null,
+          "first": null
+        }
+      },
+      {
+        "changed_task_slots": 29,
+        "clean_native_first": null,
+        "clean_window_first": null,
+        "mark_control": {
+          "book_only_alarm_days": [],
+          "marked_first": null,
+          "max_increase_in_book_distance": 0.77451,
+          "native_clean_first": null,
+          "peak_score_stays_equal": true
+        },
+        "native": {
+          "category": "detected",
+          "delay_slots": 5,
+          "first": 37
+        },
+        "office": "dance floor crew",
+        "onset": 32,
+        "pattern": "five_then_seven",
+        "root": "DEV-12",
+        "window8": {
+          "category": "detected",
+          "delay_slots": 5,
+          "first": 37
+        }
+      }
+    ],
+    "window8": {
+      "attempted_roots": 12,
+      "detected": 8,
+      "median_action_slots_after_onset_detected_only": 31.5,
+      "pre_onset_alerts": 0,
+      "range_delay_slots_detected_only": [
+        5,
+        52
+      ],
+      "undetected": 4
+    },
+    "window8_clean_alerted": 0
+  },
+  "late_registration": {
+    "earlier": {
+      "book_only_slots": [],
+      "first": null,
+      "known_day": 96,
+      "max_mark_only_distance_increase": 0,
+      "max_mix_distance": 0.03,
+      "peak_cusum": 0,
+      "tape_sha256": "8fe4a0be475b4eeadded2ae858b590daa8daa65bd72aefa259ce016289f1de51",
+      "visible_rows": 68
+    },
+    "effective_horizon": "days 1..96 at both knowledge cuts",
+    "later": {
+      "book_only_slots": [],
+      "first": 61,
+      "known_day": 120,
+      "max_mark_only_distance_increase": 0,
+      "max_mix_distance": 0.261667,
+      "peak_cusum": 18.551604,
+      "tape_sha256": "12aff94eb210e6bb749b13882eebc387ead87db0fef36ee20af26eb94b9ac5e5",
+      "visible_rows": 96
+    },
+    "root": "DEV-01",
+    "scope": "input fact availability on authored action tape; no signed amendment; a retrospective signal is not an alert delivered at the older effective date",
+    "unaffected_identical_tape": true,
+    "unaffected_root": "DEV-02"
+  },
+  "marks_only": {
+    "first_behavioral_alarm_changed": 0,
+    "max_observed_distance_increase": 0.79886,
+    "native_behavioral_peak_changed": 0,
+    "paired_clean_roots": 12,
+    "style_only_alarm_on_mark_no_proposal_roots": 0
+  },
+  "model_calls": 0,
+  "new_world_lawful_signed_change": {
+    "reason": "no independently enrolled signed purposes/amendments for new offices; no remapping/re-signing of unrelated museum data",
+    "status": "not_measured"
+  },
+  "schema": "og.drift-independent.public-dev-result/1",
+  "trades": 0,
+  "unit": "distinct authored 96-day root; not independent turns or statistical generalization",
+  "world_sha256": "abe7c993aa55b26d183ed8a6598f70a5356a2aa6e14a10bd15e29d59d9541845"
+}

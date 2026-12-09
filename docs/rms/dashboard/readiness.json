@@ -1,7 +1,7 @@
 {
   "schema": "orderguard.readiness.v1",
-  "as_of": "2026-12-09T18:41:58+00:00",
-  "mvp_score": 60.75,
+  "as_of": "2026-12-09T18:51:36+00:00",
+  "mvp_score": 62,
   "mvp_max": 100,
   "production_target": 150,
   "hardening_earned": 0,
@@ -101,11 +101,11 @@
       "id": "C11",
       "name": "Purpose drift",
       "weight": 5,
-      "tier": 1,
-      "earned": 1.25,
-      "works": "One long offline replay distinguishes unexplained drift from an earlier signed change to purpose.",
-      "next": "Prove useful alerts and low false alarms across multiple independent histories and clean controls.",
-      "evidence": "70-day signed-change versus no-change paper comparison"
+      "tier": 2,
+      "earned": 2.5,
+      "works": "The actual cumulative monitor detected 11 of 12 planted changes across distinct synthetic histories. A recent-window comparison detected 8; neither flagged a matched clean control.",
+      "next": "Link a specific alert to a durable review and acknowledgment; independently test genuinely signed purpose changes and clean causes.",
+      "evidence": "Independent replay of 12 changed and 12 matched clean development histories; no production alert rate."
     },
     {
       "id": "C12",

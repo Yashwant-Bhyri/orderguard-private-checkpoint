@@ -1,9 +1,9 @@
 {
-  "captured_utc": "2026-12-09T18:48:46+00:00",
+  "captured_utc": "2026-12-09T18:51:36+00:00",
   "source_base_commit": "28714a04d755740e80d2ffd954a5454ef9a927d9",
-  "scope": "Prior screened private checkpoint plus verified scoped native paper approvals and preserved drift knowledge-cut views. Unsafe or unfinished paths, secrets, raw logs and prior ambiguous report wording excluded.",
-  "included_files": 25127,
-  "included_bytes": 334052629,
+  "scope": "Prior screened private checkpoint plus verified offline drift development comparison, exact timestamp lookup, and readiness update. Active successors excluded.",
+  "included_files": 25138,
+  "included_bytes": 334299884,
   "omitted_by_reason": {
     "legacy offensive tooling or reproduction assets": 31,
     "credential URL": 1,

@@ -1,63 +1,63 @@
 {
-  "updated_at": "2026-12-09T18:41:58+00:00",
-  "headline": "The paper timer recovered a missed review after restart and remembered the same acknowledgment on the next restart.",
-  "founder_ask": "No decision needed. The process stop was real, the clock advance was simulated, and no owner notification was sent.",
-  "next_checkpoint": "Verify an owner can release only the right paper review under current authority.",
+  "updated_at": "2026-12-09T18:51:36+00:00",
+  "headline": "The drift monitor caught slow changes that a short recent window missed in synthetic development histories.",
+  "founder_ask": "No decision needed. This measures one detector on fictional histories, not a production false-alarm rate.",
+  "next_checkpoint": "Verify what happens after an alert, including which evidence a reviewer can acknowledge. The separate held-order review still needs a durable evidence record.",
   "lanes": [
     {
       "id": "harness",
-      "name": "Build the operator and due-review flows",
+      "name": "Build exact review and time-cut reads",
       "state": "Two builders",
-      "summary": "The builder is joining a due review with receiver recovery. The report baseline now explains what a receipt cannot prove.",
-      "next": "Recover exactly the right open review. Do not close a sibling or infer delivery.",
+      "summary": "The paper review is being tied to the exact concern and source. The router has an independently tested exact-time lookup.",
+      "next": "Keep an evidence resolution separate from order approval; compare two authorized cuts without blending them.",
       "agents": [
         {
           "name": "1 · Order-engine builder",
           "role": "Builds the paper order path",
-          "state": "Building the due-review scenario"
+          "state": "Building durable, scoped evidence concern records"
         },
         {
           "name": "2 · Owner-report builder",
           "role": "Builds the readout; also prepares separate System One comparisons",
-          "state": "Building a scoped System One intent interface"
+          "state": "Adding a two-cut comparison with no fallback"
         }
       ]
     },
     {
       "id": "risk",
-      "name": "Verify account reads and test intent",
+      "name": "Measure Memory and drift behavior",
       "state": "One accounting checker, one researcher",
-      "summary": "The new opt-in receiver mode withholds stale account data on a disconnect. The researcher is testing the deterministic router on separately authored questions.",
-      "next": "Check only the clean receiver supports its own named order.",
+      "summary": "Memory is running a real mixed workload. Independent drift histories tested sustained small changes and clean controls.",
+      "next": "Expose contention honestly and define the actual drift review handoff.",
       "agents": [
         {
           "name": "3 · Ledger checker",
           "role": "Independent accounting and source verification",
-          "state": "Checking the recovered duty against the paper source"
+          "state": "Testing mixed work and correction contention"
         },
         {
           "name": "4 · Evidence and test researcher",
           "role": "Studies existing accounting and designs a test it can fail",
-          "state": "Authoring independent router questions"
+          "state": "Defining independent drift review acceptance"
         }
       ]
     },
     {
       "id": "program",
-      "name": "Verify Memory persistence and freshness",
+      "name": "Independent product verification",
       "state": "Two independent checks",
-      "summary": "The exact source arrived as tool data and stayed in that role after restart. This did not prove a fresh lookup on every turn.",
-      "next": "Independently accept the corrected-head and wrong-scope resume controls.",
+      "summary": "Evidence is checked separately from the builders before readiness changes.",
+      "next": "Verify one source-scoped review across restart without granting order authority.",
       "agents": [
         {
           "name": "5 · Independent tester",
           "role": "Runs the failure and normal cases",
-          "state": "Testing latest source and stale-session refusal"
+          "state": "Independently observing the single review-case run"
         },
         {
           "name": "6 · Coordinator and reviewer",
           "role": "Challenges conclusions, checks handoffs and applies readiness criteria",
-          "state": "Reviewing receiver fallback and the next Memory controls"
+          "state": "Accepted narrow drift gate; reviewing release evidence"
         }
       ]
     }
