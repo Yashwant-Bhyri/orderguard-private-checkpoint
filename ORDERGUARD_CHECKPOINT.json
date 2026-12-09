@@ -1,9 +1,9 @@
 {
-  "captured_utc": "2026-12-09T18:00:43+00:00",
+  "captured_utc": "2026-12-09T18:05:15+00:00",
   "source_base_commit": "28714a04d755740e80d2ffd954a5454ef9a927d9",
-  "scope": "Prior screened private checkpoint plus the verified current paper integration and readiness artifacts; next work remains local.",
-  "included_files": 24658,
-  "included_bytes": 331342997,
+  "scope": "Prior screened private checkpoint plus verified paper revocation, reporting, accounting, budget test contract and founder board. Unverified next-build changes stay local.",
+  "included_files": 24720,
+  "included_bytes": 331595869,
   "omitted_by_reason": {
     "legacy offensive tooling or reproduction assets": 31,
     "credential URL": 1,

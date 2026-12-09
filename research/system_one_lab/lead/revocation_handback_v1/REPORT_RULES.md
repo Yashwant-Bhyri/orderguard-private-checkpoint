@@ -1,0 +1,15 @@
+# Unsent owner report: review before revocation ≠ authority at commit
+
+Write each proposition from the actual recorded source, or withhold it:
+
+- **Earlier check:** Which scoped paper request, caller, proposed instrument and amount did the earlier check concern? Did the evidence show an actual check on these terms, or only a general rule? “Passed the earlier check” is not an approval at execution time.
+- **Revocation:** Show a revocation as an observed source event that precedes the final decision for the same scope. Do not infer real-world signer authentication, literal wall-clock ordering, or a user's changing preferences from a test driver.
+- **Final result:** Name the actual terminal local outcome; do not replace “unavailable” with “rejected”. “No reservation was made for this request as of this observed cut” requires the source to support attribution to this particular request, not merely a zero account balance or missing lookup. Do not claim a later release, refund, account cash, settlement, or venue-level nonplacement.
+- **Second scope:** State a disjoint scope only if its own enrolled comparison demonstrates a specific operation/state. “Not affected by this revocation in this example” does not establish global system health, continued permission or another owner’s funds. Exclude another owner's identifying details from the individual owner's draft; a separate non-identifying operator control may be appropriate.
+- **Failure display:** A missing, mismatched, contradictory, or unenrolled receipt shows “I can't verify this sequence”; hide order-specific conclusions and do not advise retry. No inferred compensation or owner message. Default output is an **unsent draft** plus checked facts/no model/no financial permission.
+
+The presenter is read-only: no SDK proposal, receiver/venue call, provider, account action, benchmark, or live proof. Previously observed paper holds or checkpoints are not accepted as evidence of this new sequence. Core builds the source; the independent reviewer can adjudicate its conclusions. Available tests on this side distinguish report behavior only.
+
+Specific native limit confirmed before sampling: a denial is a per-invocation return, not a per-order denial event. A revocation event is mandate-wide and need not name an order. If the reply is absent but the snapshot is verified, a successor may report a revoked mandate and no matching local order at that cut; it may **not** report that the original individual request received a denial. Keep the decision receipt's provenance separate.
+
+The planned local wire is `og.paper-revocation-cut/1` with scope, precheck, handoff and at-cut sections. Treat a valid ledger-only *view* of an enrolled output as an intentionally limited read if appropriate: “I can verify the ledger facts, not the missing reply.” Do not simulate a real crash or missing artifact by rewriting signed/pinned fields. Acceptance should use real unavailable/mismatched-source evidence where present, and label a deliberate projection or negative unit test as such.

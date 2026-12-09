@@ -12,3 +12,7 @@ The founder's scale: **100 = fully functional MVP**, **150 = robust production g
 Only C04 moved, from 6.5/13 to 9.75/13. An [independent run](../../research/order_engine/paper_same_receiver_acceptance_v1/witness.json) observed the exact paper intent on disk before the SDK’s single local send. The receiver recorded one HELD order and then lost the return. A fresh reader denied access to the receiver file preserved the original request but could not confirm the outcome. With the same ledger readable, a fresh reader confirmed the real local hold: 40 fictional units, $400 reserved, not filled. No second order or owner message was sent. The SDK exited normally after receiving an unconfirmed outcome; this is not evidence of an OS-killed sender, venue acknowledgment, or live trading.
 
 Next: connect that held order to capacity accounting through late or corrected evidence, and verify stale authority cannot commit. C05 outcome recovery, C14 reporting, and production hardening have not gained points from this run.
+
+## Revocation proof; score held at 57.00
+
+A [separate independent paper run](../../research/order_engine/paper_revocation_acceptance_v1/witness.json) verified that a signed precheck accepted a request, but a mandate revocation before commitment stopped it with no order and no reservation. The direct local reply proves the refusal; a later ledger-only view cannot prove the reply. C02 stays at tier 2 until a concurrent test covers two distinct mandates under one explicitly enrolled, atomic owner budget. No production hardening points were earned.

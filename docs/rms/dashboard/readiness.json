@@ -13,9 +13,9 @@
       "weight": 10,
       "tier": 2,
       "earned": 5.0,
-      "works": "Native paper checks distinguish a scoped rule, a proposed change, and local revocation.",
-      "next": "Make current authority and shared capacity part of the same commitment; prove stale or revoked intent cannot commit.",
-      "evidence": "Scoped authority check; independent native restore/revocation drill"
+      "works": "A paper order passed its first check, then a revocation before final commitment stopped it without reserving funds.",
+      "next": "Prove that two separately authorized mandates cannot exceed one owner-wide budget together.",
+      "evidence": "Independent revocation replay and closed ledger: zero order, zero reservation."
     },
     {
       "id": "C03",
@@ -224,9 +224,9 @@
     }
   ],
   "next_checkpoint": {
-    "title": "One joined paper-order restart from start to finish",
-    "why": "The caller record and receiver lookup work separately. A user needs the same request to survive a lost reply without OrderGuard guessing or sending again.",
-    "proof": "Use one disposable paper receiver: persist the original request before one simulated send, lose the reply, recover it from a fresh process, and show the checked status or explicit unknown without a second send. Independent test of both outcomes."
+    "title": "Make two paper orders share one owner budget",
+    "why": "Two orders can each fit their own mandate but still cost more than the owner allows in total.",
+    "proof": "Release two orders under different mandates against the same enrolled budget at once. Verify the actual ledger admits only what fits, and that an unrelated owner can still place an eligible paper order."
   },
   "scope_note": "Rough engineering estimate from verified local C02–C16 PRD artifacts, not percent complete, effort spent, a release certificate, or permission to trade. Points move only when the stated evidence improves. A full MVP means all declared capabilities work together at a named supported scope. Beyond 100, only confirmed production-grade hardening earns the additional 50. Local partial hardening may be useful without yet earning release credit."
 }

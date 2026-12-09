@@ -1,0 +1,75 @@
+{
+  "schema": "og.independent-local-revocation-race/1",
+  "code_pins": {
+    "campaign.py": "45058f25c41f919a41ad4ff1606885c4baa123055bbb94e5061329781ff6ecae",
+    "actor.cjs": "0caa556bb9ca9b1f4294151f60462298a1fc706bcd8cd9d4d1ba00af8b02f265",
+    "closed.mjs": "7bd8c3081c707e65ea95814976721c47caedb31272bef95417b331f810ef1f4c"
+  },
+  "scope": "one deterministic fixture campaign, three isolated disposable native ledgers, no network/venue",
+  "race": {
+    "signed_precheck": "allow",
+    "active_at_native_liveness_check": true,
+    "liveness_origin": "local double",
+    "native_trigger": "mandate.approval.before_commit",
+    "native_revoke_applied": true,
+    "native_call_return": {
+      "decision": "denied",
+      "reason": "mandate_revoked",
+      "reasons": [
+        "mandate_revoked"
+      ],
+      "ledgerEffect": false
+    },
+    "sdk_received_reply": true,
+    "sdk_public_type": "Reject",
+    "request_matched_committed_caller": true,
+    "actor_book": "A",
+    "physical_sha256": "820aa10e7f17fe4ca12af1c9be23f57bd5727b087f7285d135b7156c8384aa08",
+    "revoked_event_seq": 1,
+    "event_types": [
+      "revoked"
+    ],
+    "order_rows_at_cut": 0,
+    "held_reservation_cents_at_cut": 0,
+    "native_per_order_denial_row": false,
+    "no_venue_or_owner_receipt": true
+  },
+  "without_call_receipt": {
+    "same_closed_cut": true,
+    "call_response": null,
+    "owner_draft": "I cannot establish the reply to the original paper request from this ledger alone. At this local cut the mandate was revoked, with no order or reservation recorded for the request.",
+    "may_retry": false,
+    "receipt_file_OS_read_denied": true
+  },
+  "clean": {
+    "same_signed_parent_as_race": true,
+    "same_receiver_incarnation_as_race": false,
+    "local_decision": "filled",
+    "recorded_paper_units": 40,
+    "recorded_paper_unit_price": 10,
+    "receiver_sha256": "e03d2072f04c749e45ba31d20e57076fa86b1c645f953fb10e99abc6b21f0494"
+  },
+  "other": {
+    "earlier_separate_local_paper_fill_units": 40,
+    "different_parent_and_receiver": true,
+    "byte_identical_before_after_race": true,
+    "receiver_sha256": "fde639cf228079dc421fc7d495fcd714916a73517c33a87875045e361f84c4ed",
+    "another_request_was_sent_after_revocation_to_B": false
+  },
+  "observable_boundaries": {
+    "native_delivery_entries_by_arm": {
+      "other": 1,
+      "race": 1,
+      "clean": 1
+    },
+    "receiver_files_unchanged_during_readback": true,
+    "native_fault_injected": true,
+    "local_denial_persisted_as_order": false,
+    "does_not_prove": [
+      "Asynchronous cross-process issuer revocation ordering",
+      "Cross-account, shared-balance or production guarantees",
+      "Hard sender crash, lost native denial reply or venue rejection",
+      "Zero attempted transport calls by uninstrumented processes"
+    ]
+  }
+}

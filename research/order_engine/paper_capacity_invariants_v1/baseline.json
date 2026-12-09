@@ -1,0 +1,37 @@
+{
+  "schema": "og.paper-local-capacity-at-cut/1",
+  "status": "observed_local_ledger_only",
+  "reason": null,
+  "scope": {
+    "tenant": "DEMO",
+    "book": "LAB-A",
+    "mandate_id": "demo-same-104d6ffab12b424cb250932e83152f3f",
+    "receiver_epoch": "local:demo-same-104d6ffab12b424cb250932e83152f3f"
+  },
+  "physical_sha256": "bd58e8ec3cbb7510b6d8df29e15a79db1356be795348b517fbef1f2b26008c5c",
+  "scope_binding": "local_custodian_only",
+  "native_head": {
+    "seq": 1,
+    "hash": "d7d0e2dfceb75dfb168d708d225f977e09a204d4d0ccdf8ebbf1957e2fe6afdc"
+  },
+  "accounting": {
+    "all_days_outstanding_held_cents": 40000,
+    "day_held_cents": 40000,
+    "day_native_simulated_filled_notional_cents": 0,
+    "day_cancelled_original_notional_cents": 0,
+    "day_charged_to_local_notional_cap_cents": 40000,
+    "peak_day_charged_notional_over_native_event_prefixes_cents": 40000,
+    "all_days_outstanding_held_count": 1,
+    "checked_day_utc": "2030-02-02",
+    "persisted_parent_daily_ceiling_cents": 200000,
+    "native_revocation_seq": null,
+    "native_policy_revision": null,
+    "creations_after_committed_revoke": null,
+    "authority_transitions": [],
+    "unit": "USD_cents",
+    "order_rows": 1
+  },
+  "authorization_for_new_use": null,
+  "external_fill_or_release": null,
+  "externally_effective_authority": null
+}

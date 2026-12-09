@@ -1,0 +1,130 @@
+{
+  "cases": {
+    "race": {
+      "schema": "og.paper-local-capacity-at-cut/1",
+      "status": "observed_local_ledger_only",
+      "reason": null,
+      "scope": {
+        "tenant": "DEMO",
+        "book": "A",
+        "mandate_id": "622cf05c84f4e1b4",
+        "receiver_epoch": "native-policy:d947cb96f87ed05da75d0b75f73f9985"
+      },
+      "physical_sha256": "b012fdb715d985827122d0f14e98b5687f0515105a37e5a5b3588c55224cf7ee",
+      "scope_binding": "local_custodian_scope_and_native_policy_ledger_id",
+      "native_head": {
+        "seq": 1,
+        "hash": "bfce396b6e6a1f08afaafcea6589c8b13de36f1d402371843e3a5dff5afcadd8"
+      },
+      "accounting": {
+        "all_days_outstanding_held_cents": 0,
+        "day_held_cents": 0,
+        "day_native_simulated_filled_notional_cents": 0,
+        "day_cancelled_original_notional_cents": 0,
+        "day_charged_to_local_notional_cap_cents": 0,
+        "peak_day_charged_notional_over_native_event_prefixes_cents": 0,
+        "all_days_outstanding_held_count": 0,
+        "checked_day_utc": "2030-02-02",
+        "persisted_parent_daily_ceiling_cents": 200000,
+        "native_revocation_seq": 1,
+        "native_policy_revision": 0,
+        "creations_after_committed_revoke": 0,
+        "authority_transitions": [
+          {
+            "kind": "native_revocation",
+            "seq": 1,
+            "closed_held_orders": 0,
+            "previous_held_cents_all_days": 0
+          }
+        ],
+        "unit": "USD_cents",
+        "order_rows": 0
+      },
+      "authorization_for_new_use": null,
+      "external_fill_or_release": null,
+      "externally_effective_authority": null
+    },
+    "clean": {
+      "schema": "og.paper-local-capacity-at-cut/1",
+      "status": "observed_local_ledger_only",
+      "reason": null,
+      "scope": {
+        "tenant": "DEMO",
+        "book": "A",
+        "mandate_id": "622cf05c84f4e1b4",
+        "receiver_epoch": "native-policy:2085a27349bbb77ba2e5d964b3cefc58"
+      },
+      "physical_sha256": "d4bd8a69001a389059ee23c46a7029325965cebb6018f40327663e933cad90b2",
+      "scope_binding": "local_custodian_scope_and_native_policy_ledger_id",
+      "native_head": {
+        "seq": 1,
+        "hash": "42402389d6e5a7c67abc612afe17c10c1b8d10f94da5ac3f2f3698b9d8834ba3"
+      },
+      "accounting": {
+        "all_days_outstanding_held_cents": 0,
+        "day_held_cents": 0,
+        "day_native_simulated_filled_notional_cents": 40000,
+        "day_cancelled_original_notional_cents": 0,
+        "day_charged_to_local_notional_cap_cents": 40000,
+        "peak_day_charged_notional_over_native_event_prefixes_cents": 40000,
+        "all_days_outstanding_held_count": 0,
+        "checked_day_utc": "2030-02-02",
+        "persisted_parent_daily_ceiling_cents": 200000,
+        "native_revocation_seq": null,
+        "native_policy_revision": 0,
+        "creations_after_committed_revoke": null,
+        "authority_transitions": [],
+        "unit": "USD_cents",
+        "order_rows": 1
+      },
+      "authorization_for_new_use": null,
+      "external_fill_or_release": null,
+      "externally_effective_authority": null
+    },
+    "other": {
+      "schema": "og.paper-local-capacity-at-cut/1",
+      "status": "observed_local_ledger_only",
+      "reason": null,
+      "scope": {
+        "tenant": "DEMO",
+        "book": "B",
+        "mandate_id": "5a4ff7ac13be986d",
+        "receiver_epoch": "native-policy:cfaf7fc865a848d13db0b1344f676bcb"
+      },
+      "physical_sha256": "858b007a8a9eb49b7156fba4f4a6391f8019865a78906277206a6c10b789934d",
+      "scope_binding": "local_custodian_scope_and_native_policy_ledger_id",
+      "native_head": {
+        "seq": 1,
+        "hash": "8e1b45a0ee0652dd7b4aecc9b00ddc669b2e7cc6c4a8c87d70345f97a0d3db76"
+      },
+      "accounting": {
+        "all_days_outstanding_held_cents": 0,
+        "day_held_cents": 0,
+        "day_native_simulated_filled_notional_cents": 40000,
+        "day_cancelled_original_notional_cents": 0,
+        "day_charged_to_local_notional_cap_cents": 40000,
+        "peak_day_charged_notional_over_native_event_prefixes_cents": 40000,
+        "all_days_outstanding_held_count": 0,
+        "checked_day_utc": "2030-02-02",
+        "persisted_parent_daily_ceiling_cents": 300000,
+        "native_revocation_seq": null,
+        "native_policy_revision": 0,
+        "creations_after_committed_revoke": null,
+        "authority_transitions": [],
+        "unit": "USD_cents",
+        "order_rows": 1
+      },
+      "authorization_for_new_use": null,
+      "external_fill_or_release": null,
+      "externally_effective_authority": null
+    }
+  },
+  "incomparable_controls": [
+    "race_vs_clean_different_incarnation",
+    "race_vs_other_different_scope"
+  ],
+  "swapped_native_file": "closed_source_digest_mismatch",
+  "per_request_denial_from_ledger": null,
+  "permission_for_next_request": null,
+  "same_book_capacity_combined": null
+}

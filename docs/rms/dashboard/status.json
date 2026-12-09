@@ -1,261 +1,65 @@
 {
-  "updated_at": "2026-12-09T16:17:05+00:00",
-  "headline": "A paper fill was corrected from 19 to 18. OrderGuard now has evidence of 38 units executed and one cancelled. The last of the 40 is unexplained.",
-  "founder_ask": "No action needed from you. The execution report and reservation assessment used the old number and were recomputed. A handoff with no record of what it relied on needs review. The unrelated ticket was left alone.",
-  "next_checkpoint": "Open Team journal and search “recall packet” for the before-and-after, what stayed untouched and why. No order was sent, no reservation changed, and the verified native record is a local hold, not a venue fill.",
+  "updated_at": "2026-12-09T18:03:05+00:00",
+  "headline": "A paper order passed its first check, but the owner's revocation stopped it before commitment. No order or reservation was recorded.",
+  "founder_ask": "No decision needed right now. Each roster shows what that worker owns; this is a verified snapshot, not a live meter.",
+  "next_checkpoint": "Two orders under different mandates can each look affordable. Next, prove that their combined cost cannot exceed one owner-wide cap.",
   "lanes": [
     {
-      "id": "memory",
-      "name": "Memory",
-      "state": "usable read API; shifted-effective-date cases unsupported",
-      "summary": "The Memory bundle resolved exact source bytes or gave an explicit gap. Independent replay passed 19 supported assertions; three cases requiring changed effective dates were unrepresentable, not passes. In the paper story the original review remains visible after a correction.",
-      "next": "Extend time semantics only under an explicit version; a missing source must keep the review open.",
+      "id": "harness",
+      "name": "Build the order path and the owner report",
+      "state": "Two builders",
+      "summary": "The first builder connects the actual order checks. The second makes the report say exactly what those checks prove.",
+      "next": "Connect the revocation result to the owner report. A missing reply and a known denial must look different.",
       "agents": [
         {
-          "name": "Literature and open source",
-          "role": "GPT‑6.2 Astra xhigh · research",
-          "state": "checkpoint delivered"
+          "name": "1 · Order-engine builder",
+          "role": "Builds the paper order path",
+          "state": "Connecting revocation to the final check"
         },
         {
-          "name": "First principles",
-          "role": "GPT‑6.2 Astra xhigh · invariants and counterexamples",
-          "state": "checkpoint delivered"
-        },
-        {
-          "name": "Architecture",
-          "role": "GPT‑6.2 Astra xhigh · alternatives and trade-offs",
-          "state": "checkpoint delivered"
-        },
-        {
-          "name": "Scale and fixtures",
-          "role": "GPT‑6.2 Astra xhigh · independent test infrastructure",
-          "state": "fixture verified"
-        },
-        {
-          "name": "Memory lead",
-          "role": "GPT‑6.2 Astra xhigh · challenge and approve scope",
-          "state": "prototype only approved"
-        },
-        {
-          "name": "Receipt builder",
-          "role": "GPT‑6.2 Astra xhigh · isolated implementation",
-          "state": "finished this slice"
-        },
-        {
-          "name": "Receipt assessor",
-          "role": "GPT‑6.2 Astra xhigh · independently scored frozen examples",
-          "state": "finished this slice"
-        },
-        {
-          "name": "Memory Goal",
-          "role": "Codex · real-runtime preflight and ready-job handoff",
-          "state": "packet finished; runtime blocked"
-        },
-        {
-          "name": "Memory receipt bridge",
-          "role": "GPT‑6.2 Astra xhigh · Runtime fixture and restart",
-          "state": "finished this slice"
-        },
-        {
-          "name": "Memory load preflight",
-          "role": "GPT‑6.2 Astra xhigh · Offered workload and bottleneck measurement",
-          "state": "finished this slice"
+          "name": "2 · Owner-report builder",
+          "role": "Builds the readout; also prepares separate System One comparisons",
+          "state": "Binding the report to verified evidence"
         }
       ]
     },
     {
       "id": "risk",
-      "name": "Pending-order risk",
-      "state": "fictional bursary mismatch reproduced",
-      "summary": "The bursary called for 40 units. A custodian posting on the same voucher showed 39. An older software reader said to proceed; the newer one compared both records and asked to reconcile the difference. This was not a model prediction or a real payment.",
-      "next": "Only a matching final posting can clear this condition in the fixture. The separate duty to notify on reallocation remains. No owner was notified.",
+      "name": "Protect reservations and shared budgets",
+      "state": "One accounting checker, one researcher",
+      "summary": "One worker reads the actual ledger for effects; the other defines how to expose the cross-order budget gap. Per-mandate caps are not proof of one shared owner budget.",
+      "next": "Hand the builder the exact shared-budget test; keep it separate from the revocation test.",
       "agents": [
         {
-          "name": "Risk lead",
-          "role": "GPT‑6.2 Astra xhigh · existing-controller behavior and design",
-          "state": "finished this round"
+          "name": "3 · Ledger checker",
+          "role": "Independent accounting and source verification",
+          "state": "Checking for an order or reservation after revocation"
         },
         {
-          "name": "Independent paper tester",
-          "role": "GPT‑6.2 Astra xhigh · integer-amount oracle and negative controls",
-          "state": "finished this round"
-        },
-        {
-          "name": "Paper follow-through",
-          "role": "GPT‑6.2 Astra xhigh · isolated refusal and reconciliation tests",
-          "state": "finished this packet"
-        },
-        {
-          "name": "Paper crash audit",
-          "role": "GPT‑6.2 Astra xhigh · Process interruption and reservation recovery",
-          "state": "finished this slice"
-        },
-        {
-          "name": "Paper review parity",
-          "role": "GPT‑6.2 Astra xhigh · Waiting for review versus reserved capacity",
-          "state": "finished this slice"
+          "name": "4 · Shared-budget researcher",
+          "role": "Studies existing accounting and designs a test it can fail",
+          "state": "Designing the two-orders, one-budget test"
         }
       ]
     },
     {
-      "id": "harness",
-      "name": "Harness and simulations",
-      "state": "same-ticket demo and linked-brief simulator delivered",
-      "summary": "The reusable reviewer recommended closing only the matched paper ticket; the genuinely corrected but unmatched ticket stayed open. A cross-scope lookup disclosed no order.",
-      "next": "The separate lifecycle simulator reopened only the affected brief after a correction; the unaffected proof stayed unchanged. Next gate: carry the reviewed evidence into a versioned shadow interface, without enabling native reservations.",
+      "id": "program",
+      "name": "Prove the results and decide what is ready",
+      "state": "Two independent checks",
+      "summary": "The tester watches the paper flow, then reads the resulting ledger without trusting the builder’s report. The reviewer decides what the evidence supports.",
+      "next": "Give the founder the verified result, the remaining gap, and any score change.",
       "agents": [
         {
-          "name": "Harness builder",
-          "role": "GPT‑6.2 Astra xhigh · offline decision loop",
-          "state": "completed earlier packet"
+          "name": "5 · Independent tester",
+          "role": "Runs the failure and normal cases",
+          "state": "Preparing a separate replay of the revocation test"
         },
         {
-          "name": "Focal simulation",
-          "role": "GPT‑6.2 Astra xhigh · institutional treasury story",
-          "state": "completed earlier packet"
-        },
-        {
-          "name": "Second simulation",
-          "role": "GPT‑6.2 Astra xhigh · authority update and receipt order",
-          "state": "completed earlier packet"
-        },
-        {
-          "name": "Independent acceptance",
-          "role": "GPT‑6.2 Astra xhigh · frozen tests and mismatches",
-          "state": "completed earlier packet"
-        },
-        {
-          "name": "Observability",
-          "role": "GPT‑6.2 Astra xhigh · trace validity and measurement",
-          "state": "completed earlier packet"
-        },
-        {
-          "name": "Plan challenger",
-          "role": "GPT‑6.2 Astra xhigh · independent architecture review",
-          "state": "completed earlier packet"
-        },
-        {
-          "name": "Authority protocol gate",
-          "role": "GPT‑6.2 Astra xhigh · synthetic provenance and issuer preflight",
-          "state": "completed earlier packet"
-        },
-        {
-          "name": "Receipt protocol gate",
-          "role": "GPT‑6.2 Astra xhigh · scoped identity and safe reconciliation controls",
-          "state": "completed earlier packet"
-        },
-        {
-          "name": "Binding builder",
-          "role": "GPT‑6.2 Astra xhigh · single-store compare-and-reserve",
-          "state": "completed this offline round"
-        },
-        {
-          "name": "Independent acceptance",
-          "role": "GPT‑6.2 Astra xhigh · persisted process/replay checks",
-          "state": "completed this offline round"
-        },
-        {
-          "name": "Receipt test engineer",
-          "role": "GPT‑6.2 Astra xhigh · not sent versus outcome unknown",
-          "state": "completed this offline round"
-        },
-        {
-          "name": "Evidence engineer",
-          "role": "GPT‑6.2 Astra xhigh · run-manifest validation",
-          "state": "completed this offline round"
-        },
-        {
-          "name": "Scale engineer",
-          "role": "GPT‑6.2 Astra xhigh · queue behavior and isolation",
-          "state": "completed this offline round"
-        },
-        {
-          "name": "Safety reviewer",
-          "role": "GPT‑6.2 Astra xhigh · independent binding challenge",
-          "state": "completed this offline round"
+          "name": "6 · Coordinator and reviewer",
+          "role": "Challenges conclusions, checks handoffs and applies readiness criteria",
+          "state": "Reviewing evidence; no score change until earned"
         }
       ]
-    },
-    {
-      "id": "next",
-      "name": "Earlier Astra roster · 23:14 Shenzhen",
-      "state": "historical roster, superseded by the 23:30 check",
-      "summary": "Six workers were observed: five on new packets and one finishing independent reproduction of the prior packet. The board updater is marked finished below rather than counted as continuing.",
-      "next": "Post a fresh roster when a worker finishes, blocks or hands off. Completion on the earlier lanes is not evidence that an agent is still running.",
-      "agents": [
-        {
-          "name": "Native migration designer",
-          "role": "GPT‑6.2 Astra xhigh · Map the real writer and current-authority check",
-          "state": "active at the stated snapshot"
-        },
-        {
-          "name": "Queue pacing engineer",
-          "role": "GPT‑6.2 Astra xhigh · Test independent read progress under delayed arrivals",
-          "state": "active at the stated snapshot"
-        },
-        {
-          "name": "Native acceptance reviewer",
-          "role": "GPT‑6.2 Astra xhigh · Write the independent shared-budget and authority test matrix",
-          "state": "active at the stated snapshot"
-        },
-        {
-          "name": "Receipt reconciliation engineer",
-          "role": "GPT‑6.2 Astra xhigh · Define sufficient evidence to close an unknown receipt",
-          "state": "active at the stated snapshot"
-        },
-        {
-          "name": "Evidence and board updater",
-          "role": "GPT‑6.2 Astra xhigh · Verify prior results and publish this founder checkpoint",
-          "state": "completed this update; no continuous run claimed"
-        },
-        {
-          "name": "Previous-round acceptance engineer",
-          "role": "GPT‑6.2 Astra xhigh · Finish the independent single-store race/crash reproduction record",
-          "state": "active at the stated snapshot; finishing prior round"
-        }
-      ]
-    },
-    {
-      "id": "current",
-      "name": "Earlier staffing snapshot · 23:30 Shenzhen",
-      "state": "historical only; staffing was not rechecked for this report",
-      "summary": "Five Astra workers were active at the coordinator’s check. The core same-ticket demonstration had already been delivered; it was not counted as a sixth worker.",
-      "next": "Report a fresh snapshot after a meaningful handoff. This board refresh is complete at publication.",
-      "agents": [
-        {
-          "name": "Independent acceptance",
-          "role": "GPT‑6.2 Astra xhigh · Review the product test plan and its claims",
-          "state": "active at snapshot"
-        },
-        {
-          "name": "Observability",
-          "role": "GPT‑6.2 Astra xhigh · Verify the evidence and update this board",
-          "state": "active at snapshot; board refresh now complete"
-        },
-        {
-          "name": "Lifecycle simulator",
-          "role": "GPT‑6.2 Astra xhigh · Build the next paper lifecycle case",
-          "state": "active at snapshot; simulator checkpoint since delivered"
-        },
-        {
-          "name": "System One fresh author",
-          "role": "GPT‑6.2 Astra xhigh · Create an independently authored decision challenge",
-          "state": "active at snapshot"
-        },
-        {
-          "name": "System One research",
-          "role": "GPT‑6.2 Astra xhigh · Investigate the reviewer and model experiment",
-          "state": "active at snapshot"
-        }
-      ]
-    },
-    {
-      "id": "system-one",
-      "name": "System One reviewer",
-      "state": "known Cedar case reviewed; model advice only",
-      "summary": "The reviewer had the relevant records but miscalculated the reserve in one case and misread who was changing policy in the other. The owner had already lowered the minimum; the desk was asking to switch investments, not to change that rule.",
-      "next": "Check the two owner clauses against the same arithmetic and request. Passing the reserve check is not permission to trade.",
-      "agents": []
     }
   ]
 }

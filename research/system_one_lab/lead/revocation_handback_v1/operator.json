@@ -1,0 +1,64 @@
+{
+  "available_cash": null,
+  "caller_anchor_sha256": "e37158fadc095638ad1a3868911cfcc44c7ea643285f76a692ebdcc5524bc374",
+  "checked_vs_advisory": {
+    "advisory": {
+      "advice": null,
+      "status": "not_run"
+    },
+    "charge_or_trade_authority": false,
+    "checked": {
+      "claim_limit": "No financial permission, account completeness, live venue status, owner-message delivery or proof beyond this bounded paper path.",
+      "effective_at": "receiver-local recorded stages only",
+      "evidence_receipts": [
+        "47f7b225f670565bd8e8447f69645c5888cece767139ad8f2b869ec62eae7d4d",
+        "b012fdb715d985827122d0f14e98b5687f0515105a37e5a5b3588c55224cf7ee"
+      ],
+      "known_at": "bfce396b6e6a1f08afaafcea6589c8b13de36f1d402371843e3a5dff5afcadd8",
+      "scope": "DEMO/A/native-policy:d947cb96f87ed05da75d0b75f73f9985",
+      "source_kind": "enrolled revocation paper fixture",
+      "status": "observed",
+      "subject": "paper-original",
+      "unit": "one scoped paper request",
+      "values": {
+        "earlier_check": "allowed_at_earlier_check_only",
+        "mandate_revoked_at_cut": true,
+        "matching_local_order_count": 0,
+        "observed_return": "denied_at_commit",
+        "per_order_denial_in_ledger": false,
+        "request_reserved_usd_cents_at_cut": 0
+      }
+    },
+    "outcome": "no action",
+    "schema": "og.checked-advisory-view/1"
+  },
+  "decision_source": "retained local SDK/receiver reply",
+  "disjoint_operator_control": {
+    "does_not_establish": "Parallel health of another live account, unrestricted concurrency, venue fill, or authority.",
+    "finding": "A different enrolled paper scope recorded its own simulated fill in a separate generation.",
+    "operator_only": true,
+    "source_sha256": "853d9709eb6a79865ad13604254df716ec669d8e0b43b26b6b69dc82928a0d3c"
+  },
+  "draft": "The 40-unit paper request passed the earlier check; that was not a final approval. The paper receiver refused this request when it checked again after revocation. At the checked cut, the local ledger showed the mandate revoked and no matching order. No reserve for this request was recorded at that cut. This is a local paper record, not a venue confirmation. It grants no permission to retry or release cash.",
+  "draft_sent": false,
+  "earlier_check": "allowed_at_earlier_check_only",
+  "mandate_revoked_at_cut": true,
+  "matching_order_count": 0,
+  "may_resend": false,
+  "owner_delivery": null,
+  "permission": false,
+  "receiver_final_status": "denied_at_commit",
+  "reservation_from_request": {
+    "at_cut": {
+      "hash": "bfce396b6e6a1f08afaafcea6589c8b13de36f1d402371843e3a5dff5afcadd8",
+      "seq": 1
+    },
+    "unit": "USD_cents",
+    "value": 0
+  },
+  "schema": "og.operator.revocation-handback/1",
+  "side_effects": [],
+  "source_sha256": "47f7b225f670565bd8e8447f69645c5888cece767139ad8f2b869ec62eae7d4d",
+  "status": "bounded_paper_read",
+  "venue_outcome": null
+}

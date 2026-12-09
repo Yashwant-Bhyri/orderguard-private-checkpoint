@@ -20,6 +20,8 @@ Only write material intended for the founder, never keys, system prompts, privat
 
 `GET /api/board` returns allowlisted data fields, warnings and document availability. Only GET and HEAD are supported. Document routes are fixed constant slugs, not filesystem paths. The server refuses unrecognized Host headers, directory listings, file symlinks and traversal. Document text and known token patterns are redacted on a best-effort basis; curation is necessary. The page never evaluates source markup. This is a loopback-only tool, not a hardened multi-user service.
 
+The roster is the last verified assignment snapshot, not a live worker meter. On each founder checkpoint, replace it with the current six seats and separate research, implementation, testing and review. Say which proof or decision each seat is handing to whom. Keep older milestones in the journal rather than mixing them into the current roster.
+
 ## Verify
 
 Run `python3 -B -m unittest -v tests_board` and `node --check app.js`. HTTP tests use an ephemeral port and synthetic data; founder source files are not modified.

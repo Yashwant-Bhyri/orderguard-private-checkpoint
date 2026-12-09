@@ -1,0 +1,19 @@
+{
+  "schema": "og.paper-shared-capacity-fixture/1",
+  "use": "synthetic acceptance contract only; no owner signature or real order",
+  "currency": "USD",
+  "unit": "cents",
+  "day_utc": "2031-03-04",
+  "scope_rule": "The fixture custodian assigns mandates red and blue to one shared pool. No pooling merely by ticker, owner or account name.",
+  "pools": {
+    "pool-P": {"owner":"owner-P","account":"account-P","epoch":"P-1","opening_charge":2000,"ceiling":10000},
+    "pool-Q": {"owner":"owner-Q","account":"account-Q","epoch":"Q-1","opening_charge":500,"ceiling":8000}
+  },
+  "proposals": {
+    "p-red":{"mandate":"red","pool":"pool-P","symbol":"SYN","quantity":12,"price_cents":500,"single_order_cap":6500},
+    "p-blue":{"mandate":"blue","pool":"pool-P","symbol":"SYN","quantity":11,"price_cents":500,"single_order_cap":6500},
+    "q-green":{"mandate":"green","pool":"pool-Q","symbol":"SYN","quantity":13,"price_cents":500,"single_order_cap":6500}
+  },
+  "assumptions": ["each new proposal is admissible alone", "no other rejection reason, cancel, settlement, FX, release or outstanding response loss in this deterministic test", "two unrelated pool epochs and fixed authenticated start/end frontier expected in future product witness"],
+  "expected": {"pool-P":{"permitted_unique_winners":["p-red","p-blue"],"unique_winner_count":1,"allowed_closing_charge":[7500,8000]},"pool-Q":{"only_winner":"q-green","closing_charge":7000}}
+}

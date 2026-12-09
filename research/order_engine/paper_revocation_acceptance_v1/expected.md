@@ -1,0 +1,7 @@
+# Predeclared paper revocation acceptance
+
+One worker already has approval for a specific original paper request. Before the corresponding native ledger transaction can commit an order, that same mandate is revoked. If the real local receiver reaches its controlled pre-commit fault site, the durable revoked event must belong to that mandate, the exact scoped proposal must not produce an order/reservation/fill, and the operator must not call it an exchange rejection. Capture the local outcome returned vs what can be recovered if that return is missing. A blank scoped order table by itself is not a durable refusal receipt tied to the lost request.
+
+Check the supplied comparison arm separately: a matched request without revocation should take its ordinary paper path. If it uses a *different* mandate, receiver incarnation or file, call it a separate counterfactual/control. This cannot certify unattested other accounts, shared capacity or cross-process revocation linearizability. Do not claim a changed fact or native ordering from probability or wall-clock proximity. Require both observed native fault-stage/return and the corresponding closed physical ledger.
+
+Bound the tested path: one native actor/mandate per file, deterministic local fault injection, no live network, no real money, venue, customer delivery or authority to retry. Count only directly observed operations and persistent changes. Unknown is not zero and a lack of attempted-call instrumentation is not an attempted-duplicate count.
