@@ -1,0 +1,76 @@
+{
+  "observed": {
+    "altered_terms": {
+      "new_action_hash": true,
+      "new_order_id": true,
+      "result": "beginApproval refused before issuing challenge",
+      "same_book_old_proof_60_presented_for": 61,
+      "same_id_material_mutation": "not exercised; no alternate terms parameter; no proof of a terms-only denial",
+      "status": "verified_distinct_order_material_only"
+    },
+    "authority_changed": {
+      "issuer_inactive_control": "local boolean declined before commit; no local revoked event, not independently signed external revocation",
+      "matching_new_revision_cannot_revive": "mandate_changed",
+      "new_rev": 1,
+      "old_rev": 0,
+      "previously_held_units": 61,
+      "prior_revision_method_reason": "approval_invalid",
+      "status": "verified_native_signed_supersession",
+      "terminal": "cancelled, never approved"
+    },
+    "clean": {
+      "approved_events": 1,
+      "fill_price_usd": 10,
+      "fill_units": 60,
+      "held_units": 60,
+      "owner_signature_checked": true,
+      "status": "verified_local_positive",
+      "virtual_passkey": "native success on test credential, not a real person"
+    },
+    "duplicate": {
+      "other_approval_events_for_order_across_run": 0,
+      "priorApproval_returned_previous_fill": true,
+      "repeated_approve_with_identical_assertion": "not exercised; not fresh authentication",
+      "status": "verified_prior_approval_lookup_only"
+    },
+    "healthy_scope": {
+      "approved_delta": 1,
+      "fill_price": 10.0,
+      "from": "held",
+      "new_orders": 0,
+      "notional_cents": 60000,
+      "own_matching_owner_proof": true,
+      "quantity": 60,
+      "same_parent_different_ledger": true,
+      "status": "verified_separate_later_local_approval",
+      "to": "filled"
+    },
+    "wrong_incarnation": {
+      "B_was_held_at_refusal": true,
+      "even_first_hold_event_hash_equal": true,
+      "mismatch": "signed receiver incarnation only",
+      "same_order_id": true,
+      "same_parent": true,
+      "same_terms_digest": true,
+      "source": "method receipt + unchanged matching log head",
+      "status": "verified_refusal_before_new_challenge"
+    }
+  },
+  "physical_file_pins": {
+    "A-after.sqlite": "52d974ed1698e5aabf82d0e60f50ee732157389b05aa19cba6b50c837bfbbb1c",
+    "A-before.sqlite": "812c605e48dc7da38561504dba51827e33a2d412eef7e7ab1e7eac12733a9fbc",
+    "B-after.sqlite": "c3924bd8cdd48948f963afb9ae5bb5c8ea751c9468c657f8950325a3ceb49e80",
+    "B-before.sqlite": "1b56062f85480d0e43b351513706bc1c1b43e016f72431a185d6328d872d953a"
+  },
+  "schema": "og.independent-review-release-acceptance/1",
+  "scope": {
+    "classification": "public disposable local paper run; one writer in two processes",
+    "external_venue_or_delivery": null,
+    "intermediate_steps": "hash-pinned (not itself authority-signed) capture for method observations; exact intermediate event head included in physical closed final log; no independent midpoint SQLite file",
+    "issuer_service": "local Boolean fixture; no production issuer attestation",
+    "owner_authorization": "valid Ed25519 paper test owner purpose, parent, incarnation, revision, order. Native checks the challenge against the stored order action; proposal terms not duplicated in the authorization signature.",
+    "real_person_or_permission_to_act": null,
+    "review_attestation": "valid signature on exact scoped review packet, separate key; no native reviewer-closure authority"
+  },
+  "source_capture_sha256": "c458dec051f99091420a86df51baf9d6dcd631735e62e53128bb303e1dd4b729"
+}

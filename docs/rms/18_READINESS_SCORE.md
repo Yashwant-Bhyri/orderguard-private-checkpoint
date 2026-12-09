@@ -44,3 +44,7 @@ C09 moved from 2.50/5 to 3.75/5. In the [observed paper catch-up](../../research
 ## Temporal routing and provenance verification; 60.75 unchanged
 
 On thirteen independent development turns, the deterministic temporal router improved from five to nine responsive answers and stopped three wrong or unselected source opens. It still asks unnecessarily on exact timestamp phrasing. A separate exact proof read retains the earlier $150 calculation and recomputes $192 under the new source; equal-looking evidence from an older version does not pass a fresh check. No model, public release, owner delivery or authorization was established.
+
+## Review release and drift knowledge cuts verified; 60.75 unchanged
+
+The [preferred paper approval readout](../../research/system_one_lab/lead/paper_review_release_handback_v1/native_recheck_v2_1/README.md) distinguishes a failed old challenge from a fresh exact owner approval, and a later lookup from a new submission. The synthetic review acknowledgment does not establish that a real supervisory concern closed; C13 stays tier 2. Separately, the [drift reader](../../research/order_engine/paper_drift_known_cut_v1/README.md) preserves the earlier recorded alert while explaining a recomputation under a later admitted signed amendment. Evidence still covers one history; C11 stays tier 1.

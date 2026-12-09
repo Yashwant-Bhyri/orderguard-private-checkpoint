@@ -1,0 +1,39 @@
+{
+  "action": "none",
+  "desk_review_closed": null,
+  "draft": "At the release check the fixture issuer reported inactive. The local receiver declined this 61-unit request, leaving it HELD at that cut; it did not record a fill.",
+  "financial_settlement": null,
+  "fixture_review_ack": null,
+  "human_saw_this": null,
+  "local_record": {
+    "quantity": 61,
+    "simulated_original_event": null,
+    "status_at_observed_cut": "held"
+  },
+  "owner_delivery": null,
+  "permission_to_act": false,
+  "receiver_call": {
+    "new_ledger_effect": false,
+    "reason": "mandate_revoked",
+    "result": "denied"
+  },
+  "schema": "og.operator.paper-review-release/2",
+  "source": {
+    "capture_sha256": "c458dec051f99091420a86df51baf9d6dcd631735e62e53128bb303e1dd4b729",
+    "observed_native_head": {
+      "hash": "083d196c41ea289922a73482ff236f136d4b6af72076deb193fe33022543cdea",
+      "seq": 3
+    },
+    "physical_archive_role": "same scoped chain, not necessarily the intermediate cut",
+    "physical_archive_sha256": "52d974ed1698e5aabf82d0e60f50ee732157389b05aa19cba6b50c837bfbbb1c",
+    "selected_step": "issuer_inactive_at_release"
+  },
+  "status": "verified_scoped_paper_capture",
+  "subject": {
+    "ledger": "78945c616a7959abf09dcd3ca428dcf3",
+    "order_id": "og_c1b476510449bd8c",
+    "original": "review-61",
+    "scope": "C13-fiction/book-A"
+  },
+  "venue_execution": null
+}

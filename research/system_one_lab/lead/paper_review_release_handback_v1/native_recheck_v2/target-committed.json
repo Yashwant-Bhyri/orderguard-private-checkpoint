@@ -1,0 +1,47 @@
+{
+  "action": "none",
+  "desk_review_closed": null,
+  "draft": "After restart, a fresh challenge and the owner proof for this exact order passed the local paper receiver\u2019s checks. The receiver recorded one simulated 60-unit execution. This does not establish closure of a separate desk review or any venue action.",
+  "financial_settlement": null,
+  "fixture_review_ack": {
+    "grants_approval": false,
+    "scope": "exact held terms",
+    "synthetic_acknowledgment": true
+  },
+  "human_saw_this": null,
+  "local_record": {
+    "quantity": 60,
+    "simulated_original_event": {
+      "event_hash": "083d196c41ea289922a73482ff236f136d4b6af72076deb193fe33022543cdea",
+      "seq": 3,
+      "units": 60
+    },
+    "status_at_observed_cut": "filled"
+  },
+  "owner_delivery": null,
+  "permission_to_act": false,
+  "receiver_call": {
+    "new_ledger_effect": true,
+    "reason": "owner_passkey_approved",
+    "result": "filled"
+  },
+  "schema": "og.operator.paper-review-release/2",
+  "source": {
+    "capture_sha256": "c458dec051f99091420a86df51baf9d6dcd631735e62e53128bb303e1dd4b729",
+    "observed_native_head": {
+      "hash": "083d196c41ea289922a73482ff236f136d4b6af72076deb193fe33022543cdea",
+      "seq": 3
+    },
+    "physical_archive_role": "same scoped chain, not necessarily the intermediate cut",
+    "physical_archive_sha256": "52d974ed1698e5aabf82d0e60f50ee732157389b05aa19cba6b50c837bfbbb1c",
+    "selected_step": "owner_released_exact"
+  },
+  "status": "verified_scoped_paper_capture",
+  "subject": {
+    "ledger": "78945c616a7959abf09dcd3ca428dcf3",
+    "order_id": "og_9862ccef700f8b3d",
+    "original": "review-60",
+    "scope": "C13-fiction/book-A"
+  },
+  "venue_execution": null
+}

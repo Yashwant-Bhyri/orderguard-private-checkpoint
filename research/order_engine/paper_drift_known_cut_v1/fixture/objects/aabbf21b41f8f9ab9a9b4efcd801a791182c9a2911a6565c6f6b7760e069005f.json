@@ -1,0 +1,27 @@
+{
+      "activity_sha256": "2da02d1a4ee29b14f5b2f6082591e17bcfefbb6b63fe733e7486a9a801bf1fd0",
+      "hours": 21,
+      "first_alarm": "work-18",
+      "earlier_epoch_alarms": [],
+      "work_18": {
+        "work_id": "work-18",
+        "recorded_at": "2025-02-24T12:00:00Z",
+        "style_epoch": 1,
+        "baseline_body_sha256": "af7ba90c35ac2440889e5d794075eef9d9d4327dcf7cc74b0e08ac931c215180",
+        "original_baseline_native_cusum": 7.04763,
+        "active_baseline_native_cusum": 7.04763,
+        "active_baseline_alarm": true
+      },
+      "at_final_work": {
+        "work_id": "work-21",
+        "recorded_at": "2025-03-05T12:00:00Z",
+        "style_epoch": 1,
+        "baseline_body_sha256": "af7ba90c35ac2440889e5d794075eef9d9d4327dcf7cc74b0e08ac931c215180",
+        "original_baseline_native_cusum": 8.80953,
+        "active_baseline_native_cusum": 8.80953,
+        "active_baseline_alarm": true
+      },
+      "operator_read": "Review the exhibition work against this desk’s recorded purpose; seek clarification if a change was intended.",
+      "unauthorized": "not_inferred",
+      "action": "none"
+    }

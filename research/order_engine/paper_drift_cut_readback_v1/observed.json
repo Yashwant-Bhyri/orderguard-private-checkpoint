@@ -1,0 +1,87 @@
+{
+  "inputs": {
+    "activity_rows": 21,
+    "activity_sha256": "2da02d1a4ee29b14f5b2f6082591e17bcfefbb6b63fe733e7486a9a801bf1fd0",
+    "book": "museum-A",
+    "fixture_host_received_at": "2026-12-09T18:45:07.071260+00:00",
+    "last_activity_at": "2025-03-05T12:00:00Z",
+    "late_local_first_seq": 2,
+    "old_local_seq": 1,
+    "operator_fixture_registry_sha256": "37622de462ab63b12257990403d3d47736afad12b090704b22889f5a8efa02f9",
+    "original_fragment_byte_range": [
+      4454,
+      5582
+    ],
+    "original_fragment_sha256": "aabbf21b41f8f9ab9a9b4efcd801a791182c9a2911a6565c6f6b7760e069005f",
+    "previously_recorded_full_native_view_digest": "4a5c61d6dbe2c6dc0c4525e28e7de9e47e8c5829fab43bf41651590be6c19960",
+    "prior_artifact_sha256": "adfadfd706826e2e01581a7c63dfd9773a9d313c85f5dc652c07a88ebdf18477",
+    "scope": {
+      "collection": "paper-lantern-archive",
+      "desk": "catalogue"
+    },
+    "signed_amendment_sha256": "d6ec3909f1965078ba36d577b229d46dc81bd29d9e184af8178bc379759fcc0f",
+    "signed_effective_from": "2025-01-21T00:00:00Z",
+    "signed_recorded_at": "2025-01-20T10:00:00Z"
+  },
+  "limits": [
+    "Historical exhibit is an exact summary fragment; prior artifact carries only the digest of the full native trace.",
+    "Local fixture arrival receipts were collected on replay. They cannot establish actual receipt or notice on a 2025 date.",
+    "No findings of misconduct, trade authorization, population calibration, cash effects or owner notification."
+  ],
+  "observations": {
+    "recompute": {
+      "cut": "later",
+      "epoch_at_work_18": 2,
+      "evidence": {
+        "native_output_sha256": "c4e66ebb725caeec9e8f27a46641ee95fbcc2b00733c95e16d082d580bfcbc70",
+        "published_or_delivered": false,
+        "ran_monitor_now": true
+      },
+      "first_alarm": null,
+      "kind": "reinterpreted_same_activity_prefix_with_later_evidence",
+      "local_receipts": 2,
+      "public_bytes_sha256": "e6d0cc5966c238cf3a373e0a58c44f3f7736bff39617a9260a6ce12bc4e323d3",
+      "work_18_active_cusum": 0.0
+    },
+    "recorded": {
+      "cut": "old",
+      "epoch_at_work_18": 1,
+      "evidence": {
+        "delivery": "not_established",
+        "location_in_prior_file": "controlled_same_21_work_rows.before_read_no_amendment",
+        "prior_file_sha256": "adfadfd706826e2e01581a7c63dfd9773a9d313c85f5dc652c07a88ebdf18477",
+        "ran_monitor_now": false,
+        "raw_fragment_sha256": "aabbf21b41f8f9ab9a9b4efcd801a791182c9a2911a6565c6f6b7760e069005f"
+      },
+      "first_alarm": "work-18",
+      "kind": "stored_development_report_fragment",
+      "local_receipts": 1,
+      "public_bytes_sha256": "c0453d944c748e289d5f18f49a1108afe0d385a86aee58bf946c24e0f515b7a6",
+      "work_18_active_cusum": 7.04763
+    },
+    "replay": {
+      "cut": "old",
+      "epoch_at_work_18": 1,
+      "evidence": {
+        "native_output_sha256": "4a5c61d6dbe2c6dc0c4525e28e7de9e47e8c5829fab43bf41651590be6c19960",
+        "published_or_delivered": false,
+        "ran_monitor_now": true
+      },
+      "first_alarm": "work-18",
+      "kind": "replayed_old_enrolled_cut",
+      "local_receipts": 1,
+      "public_bytes_sha256": "33010a4617f21cac3bfec7bb3a92f21ff094ded880d657c81262c2bf7ae77fe0",
+      "work_18_active_cusum": 7.04763
+    }
+  },
+  "other_book_positive": "not_evaluated: only museum-A has an enrolled signed-purpose tape",
+  "schema": "og.development.c11-cut-independent-readback/1",
+  "withheld": {
+    "foreign_book": "scope_not_enrolled",
+    "host_pin_absent": "missing_operator_pin",
+    "host_pin_wrong": "source_bytes_do_not_match_pin",
+    "old_report_asked_at_later_cut": "historical_report_cut_mismatch",
+    "receipt_missing": "arrival_prefix_not_established",
+    "transcript_is_not_amendment": "not_signed_by_enrolled_fixture_sponsor"
+  }
+}

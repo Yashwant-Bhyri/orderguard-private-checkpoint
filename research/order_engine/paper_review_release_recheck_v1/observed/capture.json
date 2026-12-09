@@ -1,0 +1,763 @@
+{
+  "schema": "og.paper-review-release-recheck/1",
+  "nativeLayer": "L8 fixed already-held local paper obligation",
+  "phase1": {
+    "pid": 84600,
+    "scopes": {
+      "A": {
+        "tenantId": "C13-fiction",
+        "bookId": "book-A",
+        "ledgerId": "78945c616a7959abf09dcd3ca428dcf3",
+        "parentId": "1262227cfbcd3b74",
+        "mandateId": "1262227cfbcd3b74",
+        "sourceKeySha256": "e9f5fb0da4f85ec7902371deb918782f02501b5d1ce7ef55a3d6d7b4f37533f0"
+      },
+      "B": {
+        "tenantId": "C13-fiction",
+        "bookId": "book-B",
+        "ledgerId": "fcb4853827ec0b99ebbbedcc50d389e8",
+        "parentId": "1262227cfbcd3b74",
+        "mandateId": "1262227cfbcd3b74",
+        "sourceKeySha256": "2cc515da3283f25e20ef9afcff8a910a8de0e185e4a7dc40a56ce88c01dcebac"
+      }
+    },
+    "initial": {
+      "A": {
+        "head": {
+          "seq": 2,
+          "hash": "62c5975736930b2c22299d5706d38397c30541db7580b3c053be587ccb53d7a2"
+        },
+        "policyRevision": 0,
+        "ledgerId": "78945c616a7959abf09dcd3ca428dcf3",
+        "orders": [
+          {
+            "id": "og_9862ccef700f8b3d",
+            "key": "review-60",
+            "quantity": 60,
+            "status": "held",
+            "notionalUsd": 600
+          },
+          {
+            "id": "og_c1b476510449bd8c",
+            "key": "review-61",
+            "quantity": 61,
+            "status": "held",
+            "notionalUsd": 610
+          }
+        ],
+        "events": [
+          {
+            "seq": 1,
+            "type": "held",
+            "orderId": "og_9862ccef700f8b3d",
+            "hash": "dcf29d886c1b8dc74fdd806c7dcb7f78be684a11d719611d808a3887440d1ce1"
+          },
+          {
+            "seq": 2,
+            "type": "held",
+            "orderId": "og_c1b476510449bd8c",
+            "hash": "62c5975736930b2c22299d5706d38397c30541db7580b3c053be587ccb53d7a2"
+          }
+        ],
+        "localHeldUsd": 1210
+      },
+      "B": {
+        "head": {
+          "seq": 1,
+          "hash": "dcf29d886c1b8dc74fdd806c7dcb7f78be684a11d719611d808a3887440d1ce1"
+        },
+        "policyRevision": 0,
+        "ledgerId": "fcb4853827ec0b99ebbbedcc50d389e8",
+        "orders": [
+          {
+            "id": "og_9862ccef700f8b3d",
+            "key": "review-60",
+            "quantity": 60,
+            "status": "held",
+            "notionalUsd": 600
+          }
+        ],
+        "events": [
+          {
+            "seq": 1,
+            "type": "held",
+            "orderId": "og_9862ccef700f8b3d",
+            "hash": "dcf29d886c1b8dc74fdd806c7dcb7f78be684a11d719611d808a3887440d1ce1"
+          }
+        ],
+        "localHeldUsd": 600
+      }
+    },
+    "reviewPacket": {
+      "issue": "inspect_exact_native_stepup_terms/1",
+      "ledgerId": "78945c616a7959abf09dcd3ca428dcf3",
+      "parentId": "1262227cfbcd3b74",
+      "reviewRevision": 0,
+      "orderId": "og_9862ccef700f8b3d",
+      "clientOrderId": "review-60",
+      "actionHash": "64cc0d918ebfa348d3c61ac4097fe58603d06ee0549d90390a46772776d31da6",
+      "heldEvent": {
+        "seq": 1,
+        "hash": "dcf29d886c1b8dc74fdd806c7dcb7f78be684a11d719611d808a3887440d1ce1"
+      },
+      "status": "held",
+      "symbol": "SYN",
+      "side": "buy",
+      "quantity": 60,
+      "limitPrice": 10,
+      "heldPriceUsd": 10,
+      "notionalUsd": 600,
+      "reviewAboveUsd": 500
+    },
+    "reviewAck": {
+      "payload": "eyJhY3Rpb25IYXNoIjoiNjRjYzBkOTE4ZWJmYTM0OGQzYzYxYWM0MDk3ZmU1ODYwM2QwNmVlMDU0OWQ5MDM5MGE0Njc3Mjc3NmQzMWRhNiIsImNsaWVudE9yZGVySWQiOiJyZXZpZXctNjAiLCJoZWxkRXZlbnQiOnsiaGFzaCI6ImRjZjI5ZDg4NmMxYjhkYzc0ZmRkODA2YzdkY2I3Zjc4YmU2ODRhMTFkNzE5NjExZDgwOGEzODg3NDQwZDFjZTEiLCJzZXEiOjF9LCJoZWxkUHJpY2VVc2QiOjEwLCJpc3N1ZSI6Imluc3BlY3RfZXhhY3RfbmF0aXZlX3N0ZXB1cF90ZXJtcy8xIiwibGVkZ2VySWQiOiI3ODk0NWM2MTZhNzk1OWFiZjA5ZGNkM2NhNDI4ZGNmMyIsImxpbWl0UHJpY2UiOjEwLCJub3Rpb25hbFVzZCI6NjAwLCJvcmRlcklkIjoib2dfOTg2MmNjZWY3MDBmOGIzZCIsInBhcmVudElkIjoiMTI2MjIyN2NmYmNkM2I3NCIsInF1YW50aXR5Ijo2MCwicmV2aWV3QWJvdmVVc2QiOjUwMCwicmV2aWV3UmV2aXNpb24iOjAsInNpZGUiOiJidXkiLCJzdGF0dXMiOiJoZWxkIiwic3ltYm9sIjoiU1lOIn0=",
+      "signature": "d44F5Msq6w6p+0xb+sf+iKn1PAUlDMYq04efRG9hdUJnmeSeqPF6iqy30WqvGXt44mYVqAg+jKmVGAjvjTH+Dg=="
+    },
+    "ownerProof": {
+      "payload": "eyJsZWRnZXJJZCI6Ijc4OTQ1YzYxNmE3OTU5YWJmMDlkY2QzY2E0MjhkY2YzIiwib3JkZXJJZCI6Im9nXzk4NjJjY2VmNzAwZjhiM2QiLCJwYXJlbnRJZCI6IjEyNjIyMjdjZmJjZDNiNzQiLCJwdXJwb3NlIjoib3JkZXJndWFyZC5wYXBlci1vcmRlci1hcHByb3ZhbC52MSIsInJldmlzaW9uIjowfQ==",
+      "signature": "dxeNGL94lTMEDt/Dtz/WsdWc5keqzbSosmg5VI/oMQjD6fd9BV3U/fu16TEebwJgyV08825DK/f4JDYA6s1CCA=="
+    },
+    "ownerPublic": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAi/mAzo20JrHZwaw/xecQCOQyyx8ToeTKotJOq+Yoq8Y=\n-----END PUBLIC KEY-----\n",
+    "reviewPublic": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAm85cwSUJNeu+YQiDOMcXGyrkXX2a9UP+oKLovPoxkhU=\n-----END PUBLIC KEY-----\n",
+    "sourcePublic": {
+      "A": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEApedRLEiUJtls/LGVni+EWZ+2R9II/4CbJRnAsPE1qhg=\n-----END PUBLIC KEY-----\n",
+      "B": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEACmYfwjfbCSRu/UKvveb/G3xkAs6WGq/Ee2pIk7N+544=\n-----END PUBLIC KEY-----\n"
+    },
+    "parentProof": {
+      "payload": "eyJleHBpcmVzQXQiOiIyMDMxLTA2LTAzVDAwOjAwOjAwWiIsIm1heERhaWx5Tm90aW9uYWxVc2QiOjMwMDAsIm1heE9yZGVyTm90aW9uYWxVc2QiOjEwMDAsInByaWNlQmFuZFBjdCI6MSwicmVmZXJlbmNlUHJpY2VzIjp7IlNZTiI6MTB9LCJzaWRlcyI6WyJidXkiXSwic3RlcFVwQWJvdmVVc2QiOjUwMCwic3ltYm9scyI6WyJTWU4iXX0=",
+      "signature": "csdlrmnbN+rk9aKaYPYHu6xqsIh7goIqzXmZ5Cm7SG3r4+OAB2tiR/zxJDIqV+8DNlZQl6FMcGNGhrosDYhbDw=="
+    },
+    "issuerInputs": [
+      {
+        "stage": "initial_admission",
+        "book": "A",
+        "observedActive": true
+      },
+      {
+        "stage": "initial_admission",
+        "book": "A",
+        "observedActive": true
+      },
+      {
+        "stage": "initial_admission",
+        "book": "B",
+        "observedActive": true
+      }
+    ]
+  },
+  "phase2": {
+    "pid": 84611,
+    "steps": {
+      "old_challenge_after_restart": {
+        "book": "A",
+        "ledgerId": "78945c616a7959abf09dcd3ca428dcf3",
+        "decisionOrError": {
+          "decision": "denied",
+          "reason": "approval_invalid",
+          "reasons": [
+            "approval_invalid",
+            "no outstanding challenge for this exact order"
+          ],
+          "ledgerEffect": false
+        },
+        "beforeHead": {
+          "seq": 2,
+          "hash": "62c5975736930b2c22299d5706d38397c30541db7580b3c053be587ccb53d7a2"
+        },
+        "afterHead": {
+          "seq": 2,
+          "hash": "62c5975736930b2c22299d5706d38397c30541db7580b3c053be587ccb53d7a2"
+        },
+        "nativeOrderStates": [
+          {
+            "id": "og_9862ccef700f8b3d",
+            "key": "review-60",
+            "quantity": 60,
+            "status": "held",
+            "notionalUsd": 600
+          },
+          {
+            "id": "og_c1b476510449bd8c",
+            "key": "review-61",
+            "quantity": 61,
+            "status": "held",
+            "notionalUsd": 610
+          }
+        ]
+      },
+      "wrong_same_book_order": {
+        "book": "A",
+        "ledgerId": "78945c616a7959abf09dcd3ca428dcf3",
+        "decisionOrError": {
+          "stage": "beginApproval",
+          "error": "approval_invalid",
+          "noNewChallenge": true
+        },
+        "beforeHead": {
+          "seq": 2,
+          "hash": "62c5975736930b2c22299d5706d38397c30541db7580b3c053be587ccb53d7a2"
+        },
+        "afterHead": {
+          "seq": 2,
+          "hash": "62c5975736930b2c22299d5706d38397c30541db7580b3c053be587ccb53d7a2"
+        },
+        "nativeOrderStates": [
+          {
+            "id": "og_9862ccef700f8b3d",
+            "key": "review-60",
+            "quantity": 60,
+            "status": "held",
+            "notionalUsd": 600
+          },
+          {
+            "id": "og_c1b476510449bd8c",
+            "key": "review-61",
+            "quantity": 61,
+            "status": "held",
+            "notionalUsd": 610
+          }
+        ]
+      },
+      "wrong_physical_scope_same_order_id": {
+        "book": "B",
+        "ledgerId": "fcb4853827ec0b99ebbbedcc50d389e8",
+        "decisionOrError": {
+          "stage": "beginApproval",
+          "error": "approval_invalid",
+          "noNewChallenge": true
+        },
+        "beforeHead": {
+          "seq": 1,
+          "hash": "dcf29d886c1b8dc74fdd806c7dcb7f78be684a11d719611d808a3887440d1ce1"
+        },
+        "afterHead": {
+          "seq": 1,
+          "hash": "dcf29d886c1b8dc74fdd806c7dcb7f78be684a11d719611d808a3887440d1ce1"
+        },
+        "nativeOrderStates": [
+          {
+            "id": "og_9862ccef700f8b3d",
+            "key": "review-60",
+            "quantity": 60,
+            "status": "held",
+            "notionalUsd": 600
+          }
+        ]
+      },
+      "owner_released_exact": {
+        "book": "A",
+        "ledgerId": "78945c616a7959abf09dcd3ca428dcf3",
+        "decisionOrError": {
+          "decision": "filled",
+          "reason": "owner_passkey_approved",
+          "reasons": [],
+          "orderId": "og_9862ccef700f8b3d",
+          "ledgerEffect": true,
+          "trustedPrice": 10,
+          "notionalUsd": 600
+        },
+        "beforeHead": {
+          "seq": 2,
+          "hash": "62c5975736930b2c22299d5706d38397c30541db7580b3c053be587ccb53d7a2"
+        },
+        "afterHead": {
+          "seq": 3,
+          "hash": "083d196c41ea289922a73482ff236f136d4b6af72076deb193fe33022543cdea"
+        },
+        "nativeOrderStates": [
+          {
+            "id": "og_9862ccef700f8b3d",
+            "key": "review-60",
+            "quantity": 60,
+            "status": "filled",
+            "notionalUsd": 600
+          },
+          {
+            "id": "og_c1b476510449bd8c",
+            "key": "review-61",
+            "quantity": 61,
+            "status": "held",
+            "notionalUsd": 610
+          }
+        ]
+      },
+      "repeat_original": {
+        "book": "A",
+        "ledgerId": "78945c616a7959abf09dcd3ca428dcf3",
+        "decisionOrError": {
+          "decision": "filled",
+          "reason": "replay_of_committed_order",
+          "reasons": [],
+          "orderId": "og_9862ccef700f8b3d",
+          "ledgerEffect": false,
+          "replay": true,
+          "trustedPrice": 10,
+          "notionalUsd": 600
+        },
+        "beforeHead": {
+          "seq": 3,
+          "hash": "083d196c41ea289922a73482ff236f136d4b6af72076deb193fe33022543cdea"
+        },
+        "afterHead": {
+          "seq": 3,
+          "hash": "083d196c41ea289922a73482ff236f136d4b6af72076deb193fe33022543cdea"
+        },
+        "nativeOrderStates": [
+          {
+            "id": "og_9862ccef700f8b3d",
+            "key": "review-60",
+            "quantity": 60,
+            "status": "filled",
+            "notionalUsd": 600
+          },
+          {
+            "id": "og_c1b476510449bd8c",
+            "key": "review-61",
+            "quantity": 61,
+            "status": "held",
+            "notionalUsd": 610
+          }
+        ]
+      },
+      "issuer_inactive_at_release": {
+        "book": "A",
+        "ledgerId": "78945c616a7959abf09dcd3ca428dcf3",
+        "decisionOrError": {
+          "decision": "denied",
+          "reason": "mandate_revoked",
+          "reasons": [
+            "mandate_revoked"
+          ],
+          "ledgerEffect": false
+        },
+        "beforeHead": {
+          "seq": 3,
+          "hash": "083d196c41ea289922a73482ff236f136d4b6af72076deb193fe33022543cdea"
+        },
+        "afterHead": {
+          "seq": 3,
+          "hash": "083d196c41ea289922a73482ff236f136d4b6af72076deb193fe33022543cdea"
+        },
+        "nativeOrderStates": [
+          {
+            "id": "og_9862ccef700f8b3d",
+            "key": "review-60",
+            "quantity": 60,
+            "status": "filled",
+            "notionalUsd": 600
+          },
+          {
+            "id": "og_c1b476510449bd8c",
+            "key": "review-61",
+            "quantity": 61,
+            "status": "held",
+            "notionalUsd": 610
+          }
+        ]
+      },
+      "synthetic_owner_restates_policy": {
+        "book": "A",
+        "ledgerId": "78945c616a7959abf09dcd3ca428dcf3",
+        "decisionOrError": {
+          "policyRevision": 1,
+          "cancelled": 1
+        },
+        "beforeHead": {
+          "seq": 3,
+          "hash": "083d196c41ea289922a73482ff236f136d4b6af72076deb193fe33022543cdea"
+        },
+        "afterHead": {
+          "seq": 5,
+          "hash": "3e8ba653cf2e07a3266db0745c7120f4c3554955ec97d755e28661a0af181d42"
+        },
+        "nativeOrderStates": [
+          {
+            "id": "og_9862ccef700f8b3d",
+            "key": "review-60",
+            "quantity": 60,
+            "status": "filled",
+            "notionalUsd": 600
+          },
+          {
+            "id": "og_c1b476510449bd8c",
+            "key": "review-61",
+            "quantity": 61,
+            "status": "cancelled",
+            "notionalUsd": 610
+          }
+        ]
+      },
+      "prior_revision_approval": {
+        "book": "A",
+        "ledgerId": "78945c616a7959abf09dcd3ca428dcf3",
+        "decisionOrError": {
+          "decision": "denied",
+          "reason": "approval_invalid",
+          "reasons": [
+            "approval_invalid"
+          ],
+          "ledgerEffect": false
+        },
+        "beforeHead": {
+          "seq": 5,
+          "hash": "3e8ba653cf2e07a3266db0745c7120f4c3554955ec97d755e28661a0af181d42"
+        },
+        "afterHead": {
+          "seq": 5,
+          "hash": "3e8ba653cf2e07a3266db0745c7120f4c3554955ec97d755e28661a0af181d42"
+        },
+        "nativeOrderStates": [
+          {
+            "id": "og_9862ccef700f8b3d",
+            "key": "review-60",
+            "quantity": 60,
+            "status": "filled",
+            "notionalUsd": 600
+          },
+          {
+            "id": "og_c1b476510449bd8c",
+            "key": "review-61",
+            "quantity": 61,
+            "status": "cancelled",
+            "notionalUsd": 610
+          }
+        ]
+      },
+      "new_revision_cannot_revive_cancelled": {
+        "book": "A",
+        "ledgerId": "78945c616a7959abf09dcd3ca428dcf3",
+        "decisionOrError": {
+          "decision": "denied",
+          "reason": "mandate_changed",
+          "reasons": [
+            "mandate_changed"
+          ],
+          "ledgerEffect": false
+        },
+        "beforeHead": {
+          "seq": 5,
+          "hash": "3e8ba653cf2e07a3266db0745c7120f4c3554955ec97d755e28661a0af181d42"
+        },
+        "afterHead": {
+          "seq": 5,
+          "hash": "3e8ba653cf2e07a3266db0745c7120f4c3554955ec97d755e28661a0af181d42"
+        },
+        "nativeOrderStates": [
+          {
+            "id": "og_9862ccef700f8b3d",
+            "key": "review-60",
+            "quantity": 60,
+            "status": "filled",
+            "notionalUsd": 600
+          },
+          {
+            "id": "og_c1b476510449bd8c",
+            "key": "review-61",
+            "quantity": 61,
+            "status": "cancelled",
+            "notionalUsd": 610
+          }
+        ]
+      },
+      "independent_B_exact_owner": {
+        "book": "B",
+        "ledgerId": "fcb4853827ec0b99ebbbedcc50d389e8",
+        "decisionOrError": {
+          "decision": "filled",
+          "reason": "owner_passkey_approved",
+          "reasons": [],
+          "orderId": "og_9862ccef700f8b3d",
+          "ledgerEffect": true,
+          "trustedPrice": 10,
+          "notionalUsd": 600
+        },
+        "beforeHead": {
+          "seq": 1,
+          "hash": "dcf29d886c1b8dc74fdd806c7dcb7f78be684a11d719611d808a3887440d1ce1"
+        },
+        "afterHead": {
+          "seq": 2,
+          "hash": "dad6cb9c6ec33e67daeffd90f2eefc0b4f6a68f0f0b163b24b7724601fc272c6"
+        },
+        "nativeOrderStates": [
+          {
+            "id": "og_9862ccef700f8b3d",
+            "key": "review-60",
+            "quantity": 60,
+            "status": "filled",
+            "notionalUsd": 600
+          }
+        ]
+      }
+    },
+    "issuerInputs": [
+      {
+        "stage": "owner_released_exact",
+        "book": "A",
+        "observedActive": true
+      },
+      {
+        "stage": "issuer_inactive_at_release",
+        "book": "A",
+        "observedActive": false
+      },
+      {
+        "stage": "synthetic_owner_restates_policy",
+        "book": "A",
+        "observedActive": true
+      },
+      {
+        "stage": "independent_B_exact_owner",
+        "book": "B",
+        "observedActive": true
+      }
+    ],
+    "final": {
+      "A": {
+        "state": {
+          "head": {
+            "seq": 5,
+            "hash": "3e8ba653cf2e07a3266db0745c7120f4c3554955ec97d755e28661a0af181d42"
+          },
+          "policyRevision": 1,
+          "ledgerId": "78945c616a7959abf09dcd3ca428dcf3",
+          "orders": [
+            {
+              "id": "og_9862ccef700f8b3d",
+              "key": "review-60",
+              "quantity": 60,
+              "status": "filled",
+              "notionalUsd": 600
+            },
+            {
+              "id": "og_c1b476510449bd8c",
+              "key": "review-61",
+              "quantity": 61,
+              "status": "cancelled",
+              "notionalUsd": 610
+            }
+          ],
+          "events": [
+            {
+              "seq": 1,
+              "type": "held",
+              "orderId": "og_9862ccef700f8b3d",
+              "hash": "dcf29d886c1b8dc74fdd806c7dcb7f78be684a11d719611d808a3887440d1ce1"
+            },
+            {
+              "seq": 2,
+              "type": "held",
+              "orderId": "og_c1b476510449bd8c",
+              "hash": "62c5975736930b2c22299d5706d38397c30541db7580b3c053be587ccb53d7a2"
+            },
+            {
+              "seq": 3,
+              "type": "approved",
+              "orderId": "og_9862ccef700f8b3d",
+              "hash": "083d196c41ea289922a73482ff236f136d4b6af72076deb193fe33022543cdea"
+            },
+            {
+              "seq": 4,
+              "type": "cancelled",
+              "orderId": "og_c1b476510449bd8c",
+              "hash": "857876c33ec0ed3a1c7142daffdb02ac74ab443dab8acb766b05761062504ad5"
+            },
+            {
+              "seq": 5,
+              "type": "policy_activated",
+              "orderId": null,
+              "hash": "3e8ba653cf2e07a3266db0745c7120f4c3554955ec97d755e28661a0af181d42"
+            }
+          ],
+          "localHeldUsd": 0
+        },
+        "original": {
+          "status": "verified_local_original",
+          "receipt": {
+            "body": {
+              "type": "orderguard.local-paper.original-execution.v1",
+              "source": "L8_local_full_at_trusted_price",
+              "scope": {
+                "tenantId": "C13-fiction",
+                "bookId": "book-A",
+                "ledgerId": "78945c616a7959abf09dcd3ca428dcf3",
+                "parentId": "1262227cfbcd3b74",
+                "mandateId": "1262227cfbcd3b74",
+                "sourceKeySha256": "e9f5fb0da4f85ec7902371deb918782f02501b5d1ce7ef55a3d6d7b4f37533f0"
+              },
+              "executionOccurrenceId": "22800272390051e327eb413d353b51b8",
+              "revision": 1,
+              "order": {
+                "id": "og_9862ccef700f8b3d",
+                "clientId": "review-60",
+                "actionHash": "64cc0d918ebfa348d3c61ac4097fe58603d06ee0549d90390a46772776d31da6",
+                "symbol": "SYN",
+                "side": "buy"
+              },
+              "executed": {
+                "units": 60,
+                "unit": "instrument_units",
+                "priceUsdPerUnit": "10",
+                "notionalUsdCents": 60000
+              },
+              "sourceReportedAtMs": 1938168000000,
+              "knownBy": {
+                "eventType": "approved",
+                "seq": 3,
+                "previousHash": "62c5975736930b2c22299d5706d38397c30541db7580b3c053be587ccb53d7a2"
+              }
+            },
+            "signature": "Vh-GpATcKfFW9xAjWEeVFpKctRRrSWwAh7B2cUA2tIQZ6HfaVa24D1hBtgAjdnQH_NA6Dna5OJsfAoCWX4NcCw",
+            "eventHash": "083d196c41ea289922a73482ff236f136d4b6af72076deb193fe33022543cdea"
+          },
+          "venueAck": null,
+          "correction": null,
+          "actionAuthority": false
+        },
+        "query": {
+          "scope": {
+            "tenantId": "C13-fiction",
+            "bookId": "book-A",
+            "ledgerId": "78945c616a7959abf09dcd3ca428dcf3",
+            "parentId": "1262227cfbcd3b74",
+            "mandateId": "1262227cfbcd3b74",
+            "sourceKeySha256": "e9f5fb0da4f85ec7902371deb918782f02501b5d1ce7ef55a3d6d7b4f37533f0"
+          },
+          "exactHead": {
+            "seq": 5,
+            "hash": "3e8ba653cf2e07a3266db0745c7120f4c3554955ec97d755e28661a0af181d42"
+          },
+          "orderId": "og_9862ccef700f8b3d",
+          "clientOrderId": "review-60",
+          "actionHash": "64cc0d918ebfa348d3c61ac4097fe58603d06ee0549d90390a46772776d31da6"
+        }
+      },
+      "B": {
+        "state": {
+          "head": {
+            "seq": 2,
+            "hash": "dad6cb9c6ec33e67daeffd90f2eefc0b4f6a68f0f0b163b24b7724601fc272c6"
+          },
+          "policyRevision": 0,
+          "ledgerId": "fcb4853827ec0b99ebbbedcc50d389e8",
+          "orders": [
+            {
+              "id": "og_9862ccef700f8b3d",
+              "key": "review-60",
+              "quantity": 60,
+              "status": "filled",
+              "notionalUsd": 600
+            }
+          ],
+          "events": [
+            {
+              "seq": 1,
+              "type": "held",
+              "orderId": "og_9862ccef700f8b3d",
+              "hash": "dcf29d886c1b8dc74fdd806c7dcb7f78be684a11d719611d808a3887440d1ce1"
+            },
+            {
+              "seq": 2,
+              "type": "approved",
+              "orderId": "og_9862ccef700f8b3d",
+              "hash": "dad6cb9c6ec33e67daeffd90f2eefc0b4f6a68f0f0b163b24b7724601fc272c6"
+            }
+          ],
+          "localHeldUsd": 0
+        },
+        "original": {
+          "status": "verified_local_original",
+          "receipt": {
+            "body": {
+              "type": "orderguard.local-paper.original-execution.v1",
+              "source": "L8_local_full_at_trusted_price",
+              "scope": {
+                "tenantId": "C13-fiction",
+                "bookId": "book-B",
+                "ledgerId": "fcb4853827ec0b99ebbbedcc50d389e8",
+                "parentId": "1262227cfbcd3b74",
+                "mandateId": "1262227cfbcd3b74",
+                "sourceKeySha256": "2cc515da3283f25e20ef9afcff8a910a8de0e185e4a7dc40a56ce88c01dcebac"
+              },
+              "executionOccurrenceId": "f0c24461ae82255c283cc33fbfdd929c",
+              "revision": 1,
+              "order": {
+                "id": "og_9862ccef700f8b3d",
+                "clientId": "review-60",
+                "actionHash": "64cc0d918ebfa348d3c61ac4097fe58603d06ee0549d90390a46772776d31da6",
+                "symbol": "SYN",
+                "side": "buy"
+              },
+              "executed": {
+                "units": 60,
+                "unit": "instrument_units",
+                "priceUsdPerUnit": "10",
+                "notionalUsdCents": 60000
+              },
+              "sourceReportedAtMs": 1938168000000,
+              "knownBy": {
+                "eventType": "approved",
+                "seq": 2,
+                "previousHash": "dcf29d886c1b8dc74fdd806c7dcb7f78be684a11d719611d808a3887440d1ce1"
+              }
+            },
+            "signature": "Zo6vLKEli8mAwwdPzvi_J58WgWoMdxgFHrxicJPjpE5NM0DmlglXWf0uIfCUL8p4512wck-MmsESnG0mOFFaAw",
+            "eventHash": "dad6cb9c6ec33e67daeffd90f2eefc0b4f6a68f0f0b163b24b7724601fc272c6"
+          },
+          "venueAck": null,
+          "correction": null,
+          "actionAuthority": false
+        },
+        "query": {
+          "scope": {
+            "tenantId": "C13-fiction",
+            "bookId": "book-B",
+            "ledgerId": "fcb4853827ec0b99ebbbedcc50d389e8",
+            "parentId": "1262227cfbcd3b74",
+            "mandateId": "1262227cfbcd3b74",
+            "sourceKeySha256": "2cc515da3283f25e20ef9afcff8a910a8de0e185e4a7dc40a56ce88c01dcebac"
+          },
+          "exactHead": {
+            "seq": 2,
+            "hash": "dad6cb9c6ec33e67daeffd90f2eefc0b4f6a68f0f0b163b24b7724601fc272c6"
+          },
+          "orderId": "og_9862ccef700f8b3d",
+          "clientOrderId": "review-60",
+          "actionHash": "64cc0d918ebfa348d3c61ac4097fe58603d06ee0549d90390a46772776d31da6"
+        }
+      }
+    },
+    "proofs": {
+      "oldSiblingApproval": {
+        "payload": "eyJsZWRnZXJJZCI6Ijc4OTQ1YzYxNmE3OTU5YWJmMDlkY2QzY2E0MjhkY2YzIiwib3JkZXJJZCI6Im9nX2MxYjQ3NjUxMDQ0OWJkOGMiLCJwYXJlbnRJZCI6IjEyNjIyMjdjZmJjZDNiNzQiLCJwdXJwb3NlIjoib3JkZXJndWFyZC5wYXBlci1vcmRlci1hcHByb3ZhbC52MSIsInJldmlzaW9uIjowfQ==",
+        "signature": "91GhXGRpsupHC+6X8Nj4xpDnwZPlJMDHvHN3T2lSpxCb7iEKcCPATiBD2GAenSjp3NmPAfaupfgg/FkGnSZYDQ=="
+      },
+      "signedPolicyChange": {
+        "payload": "eyJkcmFmdCI6eyJleHBpcmVzQXQiOiIyMDMxLTA2LTAzVDAwOjAwOjAwWiIsIm1heERhaWx5Tm90aW9uYWxVc2QiOjMwMDAsIm1heE9yZGVyTm90aW9uYWxVc2QiOjYwMCwicHJpY2VCYW5kUGN0IjoxLCJyZWZlcmVuY2VQcmljZXMiOnsiU1lOIjoxMH0sInNpZGVzIjpbImJ1eSJdLCJzdGVwVXBBYm92ZVVzZCI6NTAwLCJzeW1ib2xzIjpbIlNZTiJdfSwibGVkZ2VySWQiOiI3ODk0NWM2MTZhNzk1OWFiZjA5ZGNkM2NhNDI4ZGNmMyIsInBhcmVudElkIjoiMTI2MjIyN2NmYmNkM2I3NCIsInB1cnBvc2UiOiJvcmRlcmd1YXJkLnBhcGVyLWRyYWZ0LWFjdGl2YXRpb24udjEiLCJyZXZpc2lvbiI6MH0=",
+        "signature": "FARuchuNTjcbVQLiz178ar4ubOTCygw477p4aHQt8mV3MKxveT9z7HDCvkJJLARdlY+9mkJwvYP3Fgzo4FsaBQ=="
+      },
+      "newRevisionApproval": {
+        "payload": "eyJsZWRnZXJJZCI6Ijc4OTQ1YzYxNmE3OTU5YWJmMDlkY2QzY2E0MjhkY2YzIiwib3JkZXJJZCI6Im9nX2MxYjQ3NjUxMDQ0OWJkOGMiLCJwYXJlbnRJZCI6IjEyNjIyMjdjZmJjZDNiNzQiLCJwdXJwb3NlIjoib3JkZXJndWFyZC5wYXBlci1vcmRlci1hcHByb3ZhbC52MSIsInJldmlzaW9uIjoxfQ==",
+        "signature": "pd1SHZL7uByULA7LQAG+PMxLdCQYWS1ecL+Wo4DBpTEVzKvgQy3cOcfT0GgbuJYG1NhcDOx2TyX6q2YpJFFAAg=="
+      },
+      "otherBookApproval": {
+        "payload": "eyJsZWRnZXJJZCI6ImZjYjQ4NTM4MjdlYzBiOTllYmJiZWRjYzUwZDM4OWU4Iiwib3JkZXJJZCI6Im9nXzk4NjJjY2VmNzAwZjhiM2QiLCJwYXJlbnRJZCI6IjEyNjIyMjdjZmJjZDNiNzQiLCJwdXJwb3NlIjoib3JkZXJndWFyZC5wYXBlci1vcmRlci1hcHByb3ZhbC52MSIsInJldmlzaW9uIjowfQ==",
+        "signature": "1R5/i7SNOLA4Y//xCzP13ntz6Q8tmS+rL8iGpprlldd6BIBWHfMQG+uoE7MGeAwqWkw5+ZPiv9YfpK6UESjxDQ=="
+      }
+    },
+    "fixtureReviewAck": {
+      "matchesExactAfterRestart": true,
+      "transfersToSibling": false,
+      "transfersToOtherLedger": false,
+      "nativeSupervisoryEvidenceClosure": null,
+      "authorityToAct": false
+    }
+  },
+  "physical": {
+    "A-before.sqlite": "812c605e48dc7da38561504dba51827e33a2d412eef7e7ab1e7eac12733a9fbc",
+    "A-after.sqlite": "52d974ed1698e5aabf82d0e60f50ee732157389b05aa19cba6b50c837bfbbb1c",
+    "B-before.sqlite": "1b56062f85480d0e43b351513706bc1c1b43e016f72431a185d6328d872d953a",
+    "B-after.sqlite": "c3924bd8cdd48948f963afb9ae5bb5c8ea751c9468c657f8950325a3ceb49e80"
+  },
+  "note": "Reported issuer source is a fixture liveness function, not a real authority service. Review ack is separately authored fixture input, not evidence of a human reading. No venue, owner delivery or externally scoped supervisory case closure."
+}

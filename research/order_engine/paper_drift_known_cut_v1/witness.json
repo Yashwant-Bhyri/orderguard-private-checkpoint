@@ -1,0 +1,204 @@
+{
+  "schema": "og.fixture.known-cut-acceptance/1",
+  "host_pin": "37622de462ab63b12257990403d3d47736afad12b090704b22889f5a8efa02f9",
+  "recorded": {
+    "action": "none",
+    "arrival_basis": [
+      {
+        "envelope_digest": "12e5d3d61f7c859998f88261a38421bd2518c8b02f29f2b95fb669287055556d",
+        "fixture_capture_received_utc": "2026-12-09T18:45:07.070880+00:00",
+        "issuer_effective_from_utc": "2025-01-03T00:00:00Z",
+        "issuer_recorded_utc": "2025-01-01T10:00:00Z",
+        "local_receipt_seq": 1,
+        "signed_revision": 1
+      }
+    ],
+    "authority": "not_inferred",
+    "book": "museum-A",
+    "enrolled_activity_sha256": "2da02d1a4ee29b14f5b2f6082591e17bcfefbb6b63fe733e7486a9a801bf1fd0",
+    "evidence": {
+      "delivery": "not_established",
+      "location_in_prior_file": "controlled_same_21_work_rows.before_read_no_amendment",
+      "prior_file_sha256": "adfadfd706826e2e01581a7c63dfd9773a9d313c85f5dc652c07a88ebdf18477",
+      "ran_monitor_now": false,
+      "raw_fragment_sha256": "aabbf21b41f8f9ab9a9b4efcd801a791182c9a2911a6565c6f6b7760e069005f"
+    },
+    "input_cut": "old",
+    "kind": "stored_development_report_fragment",
+    "last_activity": "work-21",
+    "local_cut_limit": "Finite enrolled source membership only. Local receipt UTC is the replay enrollment, not a claim about real-world knowledge in 2025.",
+    "local_cut_sha256": "586fd7f7536caa3dd722db0bfe81a88db07ebaf2d76eda4c9a1d3d6bf5bf122e",
+    "may_act": false,
+    "result": {
+      "action": "none",
+      "activity_sha256": "2da02d1a4ee29b14f5b2f6082591e17bcfefbb6b63fe733e7486a9a801bf1fd0",
+      "at_final_work": {
+        "active_baseline_alarm": true,
+        "active_baseline_native_cusum": 8.80953,
+        "baseline_body_sha256": "af7ba90c35ac2440889e5d794075eef9d9d4327dcf7cc74b0e08ac931c215180",
+        "original_baseline_native_cusum": 8.80953,
+        "recorded_at": "2025-03-05T12:00:00Z",
+        "style_epoch": 1,
+        "work_id": "work-21"
+      },
+      "earlier_epoch_alarms": [],
+      "first_alarm": "work-18",
+      "hours": 21,
+      "operator_read": "Review the exhibition work against this desk\u2019s recorded purpose; seek clarification if a change was intended.",
+      "unauthorized": "not_inferred",
+      "work_18": {
+        "active_baseline_alarm": true,
+        "active_baseline_native_cusum": 7.04763,
+        "baseline_body_sha256": "af7ba90c35ac2440889e5d794075eef9d9d4327dcf7cc74b0e08ac931c215180",
+        "original_baseline_native_cusum": 7.04763,
+        "recorded_at": "2025-02-24T12:00:00Z",
+        "style_epoch": 1,
+        "work_id": "work-18"
+      }
+    },
+    "schema": "og.fixture.drift-known-cut/1",
+    "scope": {
+      "collection": "paper-lantern-archive",
+      "desk": "catalogue"
+    }
+  },
+  "old_replay": {
+    "action": "none",
+    "arrival_basis": [
+      {
+        "envelope_digest": "12e5d3d61f7c859998f88261a38421bd2518c8b02f29f2b95fb669287055556d",
+        "fixture_capture_received_utc": "2026-12-09T18:45:07.070880+00:00",
+        "issuer_effective_from_utc": "2025-01-03T00:00:00Z",
+        "issuer_recorded_utc": "2025-01-01T10:00:00Z",
+        "local_receipt_seq": 1,
+        "signed_revision": 1
+      }
+    ],
+    "authority": "not_inferred",
+    "book": "museum-A",
+    "enrolled_activity_sha256": "2da02d1a4ee29b14f5b2f6082591e17bcfefbb6b63fe733e7486a9a801bf1fd0",
+    "evidence": {
+      "native_output_sha256": "4a5c61d6dbe2c6dc0c4525e28e7de9e47e8c5829fab43bf41651590be6c19960",
+      "published_or_delivered": false,
+      "ran_monitor_now": true
+    },
+    "input_cut": "old",
+    "kind": "replayed_old_enrolled_cut",
+    "last_activity": "work-21",
+    "local_cut_limit": "Finite enrolled source membership only. Local receipt UTC is the replay enrollment, not a claim about real-world knowledge in 2025.",
+    "local_cut_sha256": "586fd7f7536caa3dd722db0bfe81a88db07ebaf2d76eda4c9a1d3d6bf5bf122e",
+    "may_act": false,
+    "result": {
+      "action": "none",
+      "activity_sha256": "2da02d1a4ee29b14f5b2f6082591e17bcfefbb6b63fe733e7486a9a801bf1fd0",
+      "at_final_work": {
+        "active_baseline_alarm": true,
+        "active_baseline_native_cusum": 8.80953,
+        "baseline_body_sha256": "af7ba90c35ac2440889e5d794075eef9d9d4327dcf7cc74b0e08ac931c215180",
+        "original_baseline_native_cusum": 8.80953,
+        "recorded_at": "2025-03-05T12:00:00Z",
+        "style_epoch": 1,
+        "work_id": "work-21"
+      },
+      "earlier_epoch_alarms": [],
+      "first_alarm": "work-18",
+      "hours": 21,
+      "operator_read": "Review the exhibition work against this desk\u2019s recorded purpose; seek clarification if a change was intended.",
+      "unauthorized": "not_inferred",
+      "work_18": {
+        "active_baseline_alarm": true,
+        "active_baseline_native_cusum": 7.04763,
+        "baseline_body_sha256": "af7ba90c35ac2440889e5d794075eef9d9d4327dcf7cc74b0e08ac931c215180",
+        "original_baseline_native_cusum": 7.04763,
+        "recorded_at": "2025-02-24T12:00:00Z",
+        "style_epoch": 1,
+        "work_id": "work-18"
+      }
+    },
+    "schema": "og.fixture.drift-known-cut/1",
+    "scope": {
+      "collection": "paper-lantern-archive",
+      "desk": "catalogue"
+    }
+  },
+  "later_recompute": {
+    "action": "none",
+    "arrival_basis": [
+      {
+        "envelope_digest": "12e5d3d61f7c859998f88261a38421bd2518c8b02f29f2b95fb669287055556d",
+        "fixture_capture_received_utc": "2026-12-09T18:45:07.070880+00:00",
+        "issuer_effective_from_utc": "2025-01-03T00:00:00Z",
+        "issuer_recorded_utc": "2025-01-01T10:00:00Z",
+        "local_receipt_seq": 1,
+        "signed_revision": 1
+      },
+      {
+        "envelope_digest": "d6ec3909f1965078ba36d577b229d46dc81bd29d9e184af8178bc379759fcc0f",
+        "fixture_capture_received_utc": "2026-12-09T18:45:07.071260+00:00",
+        "issuer_effective_from_utc": "2025-01-21T00:00:00Z",
+        "issuer_recorded_utc": "2025-01-20T10:00:00Z",
+        "local_receipt_seq": 2,
+        "signed_revision": 2
+      }
+    ],
+    "authority": "not_inferred",
+    "book": "museum-A",
+    "enrolled_activity_sha256": "2da02d1a4ee29b14f5b2f6082591e17bcfefbb6b63fe733e7486a9a801bf1fd0",
+    "evidence": {
+      "native_output_sha256": "c4e66ebb725caeec9e8f27a46641ee95fbcc2b00733c95e16d082d580bfcbc70",
+      "published_or_delivered": false,
+      "ran_monitor_now": true
+    },
+    "input_cut": "later",
+    "kind": "reinterpreted_same_activity_prefix_with_later_evidence",
+    "last_activity": "work-21",
+    "local_cut_limit": "Finite enrolled source membership only. Local receipt UTC is the replay enrollment, not a claim about real-world knowledge in 2025.",
+    "local_cut_sha256": "4923746f051ea3c5ff4d8856f5a3a2733e8e5f97659cf6f21f6e4f85deaa903a",
+    "may_act": false,
+    "result": {
+      "action": "none",
+      "activity_sha256": "2da02d1a4ee29b14f5b2f6082591e17bcfefbb6b63fe733e7486a9a801bf1fd0",
+      "at_final_work": {
+        "active_baseline_alarm": false,
+        "active_baseline_native_cusum": 0.0,
+        "baseline_body_sha256": "08d716565c7ef80c03fe46d9e8abdd3039aa6e31b77aca57b0f917772b067e1a",
+        "original_baseline_native_cusum": 8.80953,
+        "recorded_at": "2025-03-05T12:00:00Z",
+        "style_epoch": 2,
+        "work_id": "work-21"
+      },
+      "earlier_epoch_alarms": [],
+      "first_alarm": null,
+      "hours": 21,
+      "operator_read": "No cumulative off-purpose-rate alarm against the recorded purpose. This does not certify individual activities.",
+      "unauthorized": "not_inferred",
+      "work_18": {
+        "active_baseline_alarm": false,
+        "active_baseline_native_cusum": 0.0,
+        "baseline_body_sha256": "08d716565c7ef80c03fe46d9e8abdd3039aa6e31b77aca57b0f917772b067e1a",
+        "original_baseline_native_cusum": 7.04763,
+        "recorded_at": "2025-02-24T12:00:00Z",
+        "style_epoch": 2,
+        "work_id": "work-18"
+      }
+    },
+    "schema": "og.fixture.drift-known-cut/1",
+    "scope": {
+      "collection": "paper-lantern-archive",
+      "desk": "catalogue"
+    }
+  },
+  "refusals": {
+    "foreign_scope_before_open": "scope_not_enrolled",
+    "record_at_wrong_cut": "historical_report_cut_mismatch",
+    "not_an_enrolled_cut": "input_cut_not_enrolled",
+    "missing_local_arrival": "arrival_prefix_not_established",
+    "unsigned_transcript_marker": "not_signed_by_enrolled_fixture_sponsor",
+    "missing_host_trust": "missing_operator_pin",
+    "incorrect_host_trust": "source_bytes_do_not_match_pin",
+    "archived_result_unavailable_no_fallback": "input_unavailable",
+    "later_signed_artifact_unavailable_no_fallback": "input_unavailable"
+  },
+  "physical_data_bounds": "Every child denied full paper source with future material and full prior mixed-cut acceptance artifact. Old reads additionally denied the amendment object and later-cut manifest. Recorded read requires actual archived fragment; old replay succeeds without that fragment. Recompute succeeds without archive.",
+  "not_established": "The historic fragment was captured in an earlier development rehearsal. This fixture binds its basis later by matching exact data/membership/results; the scope-and-time receipt files do not prove a contemporaneous 2025 desk receipt. No separately signed second book, actual publication, immutable ingestion service, before/after production equivalence, trading permission or authorization claim."
+}

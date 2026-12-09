@@ -1,0 +1,39 @@
+{
+  "action": "none",
+  "desk_review_closed": null,
+  "draft": "The 60-unit paper order exceeded the step-up threshold and was held. The test reviewer acknowledged those exact terms. That acknowledgment was not the owner\u2019s approval or a fill.",
+  "financial_settlement": null,
+  "fixture_review_ack": {
+    "grants_approval": false,
+    "scope": "exact held terms",
+    "synthetic_acknowledgment": true
+  },
+  "human_saw_this": null,
+  "local_record": {
+    "quantity": 60,
+    "simulated_original_event": null,
+    "status_at_observed_cut": "held"
+  },
+  "owner_delivery": null,
+  "permission_to_act": false,
+  "receiver_call": null,
+  "schema": "og.operator.paper-review-release/2",
+  "source": {
+    "capture_sha256": "c458dec051f99091420a86df51baf9d6dcd631735e62e53128bb303e1dd4b729",
+    "observed_native_head": {
+      "hash": "62c5975736930b2c22299d5706d38397c30541db7580b3c053be587ccb53d7a2",
+      "seq": 2
+    },
+    "physical_archive_role": "same scoped chain, not necessarily the intermediate cut",
+    "physical_archive_sha256": "812c605e48dc7da38561504dba51827e33a2d412eef7e7ab1e7eac12733a9fbc",
+    "selected_step": "before"
+  },
+  "status": "verified_scoped_paper_capture",
+  "subject": {
+    "ledger": "78945c616a7959abf09dcd3ca428dcf3",
+    "order_id": "og_9862ccef700f8b3d",
+    "original": "review-60",
+    "scope": "C13-fiction/book-A"
+  },
+  "venue_execution": null
+}
