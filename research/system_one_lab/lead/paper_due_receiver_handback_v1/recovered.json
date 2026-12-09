@@ -1,0 +1,26 @@
+{
+  "action": "none",
+  "as_of": "2030-02-04T10:05:00+00:00",
+  "draft": "At this review time the archived receiver record verified the same request's original 60-unit paper execution. Only the review was marked closed. This is when the receipt was reviewed, not when the order executed. The owner-notification duty stayed open; delivery is unverified.",
+  "economic_discharge": null,
+  "owner_delivery": null,
+  "owner_notice_bookkeeping": "open",
+  "paper_source_evidence": {
+    "issuer_reported_at_ms": 1896264000000,
+    "occurrence_units": 60,
+    "original_event_hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256",
+    "status": "matched_original_paper_receipt",
+    "symbol": "SYN"
+  },
+  "review": {
+    "bookkeeping_after": "closed",
+    "bookkeeping_before": "open",
+    "bookkeeping_closures_in_step": 1,
+    "calendar_days_since_due": 1,
+    "id": "B1",
+    "recorded_due_date": "2030-02-03"
+  },
+  "schema": "og.operator.paper-due-receiver/1",
+  "status": "observed_local_review",
+  "venue_execution": null
+}

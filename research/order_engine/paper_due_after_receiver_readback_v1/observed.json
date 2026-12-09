@@ -1,0 +1,74 @@
+{
+  "schema": "og.due-receiver-independent-read/1",
+  "original_deadline": "2030-02-03",
+  "reopened_earlier_and_later_receiver_heads": [
+    2,
+    3
+  ],
+  "same_book_other_occurrence": {
+    "valid_local_signature": true,
+    "units": 40,
+    "qualifies_for_B1_review": false
+  },
+  "restored_exact_occurrence": {
+    "native_event_hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256",
+    "units": 60,
+    "qualifies_for_B1_review": true
+  },
+  "phase_agendas_before_any_closure": {
+    "start": {
+      "open_orders": [
+        "og_2d3f08020b9d0386"
+      ],
+      "bookkeeping": {
+        "B1": "open",
+        "B2": "open"
+      }
+    },
+    "due_gap": {
+      "open_orders": null,
+      "bookkeeping": {
+        "B1": "open",
+        "B2": "open"
+      }
+    },
+    "overdue_gap": {
+      "open_orders": null,
+      "bookkeeping": {
+        "B1": "open",
+        "B2": "open"
+      }
+    },
+    "wrong": {
+      "open_orders": [],
+      "bookkeeping": {
+        "B1": "open",
+        "B2": "open"
+      }
+    },
+    "restored": {
+      "open_orders": [],
+      "bookkeeping": {
+        "B1": "open",
+        "B2": "open"
+      }
+    },
+    "replay": {
+      "open_orders": [],
+      "bookkeeping": {
+        "B1": "closed",
+        "B2": "open"
+      }
+    }
+  },
+  "only_saved_changes": [
+    "B1.status",
+    "B1.closed",
+    "B1.resolution"
+  ],
+  "B2_identical": true,
+  "original_due_dates_preserved": true,
+  "economic_discharge": null,
+  "owner_delivery": null,
+  "scope_binding": "separately enrolled fixture mapping, not a durable native duty foreign key"
+}

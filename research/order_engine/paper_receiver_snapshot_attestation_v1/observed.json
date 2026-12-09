@@ -1,0 +1,139 @@
+{
+  "claim": "existing native immutable cut and representation equivalence under operator fixture pins; no network sender authentication or live-current attestation",
+  "publicSnapshotKeys": [
+    "ledgerIntegrity",
+    "orders",
+    "revoked",
+    "usedNotionalUsd"
+  ],
+  "nativeLatestStillContainsOlderHead": true,
+  "cases": {
+    "earlier_as_requested": {
+      "status": "matches_closed_local_snapshot",
+      "scope": {
+        "tenant": "isolated-tenant",
+        "book": "paper-book",
+        "ledgerId": "1df121f076fc362f144dfdad2500e1d2",
+        "parentId": "849c53d10430723a",
+        "mandateId": "849c53d10430723a"
+      },
+      "scopeSource": "local_fixture_pin_and_native_source_metadata",
+      "cut": {
+        "seq": 2,
+        "hash": "9e99563454ba3b6b1a8f96f57580241f2445df48bba5a547e0301d384eb8d500"
+      },
+      "policyRevision": 0,
+      "bodySha256": "9f2edc1159250d5cc71ed21c82b4daea3cdce3d91913f81fef8b761f16660028",
+      "orderCount": 2,
+      "rows": [
+        {
+          "symbol": "SYN",
+          "localStatus": "filled",
+          "units": 40
+        },
+        {
+          "symbol": "SYN",
+          "localStatus": "held",
+          "units": 60
+        }
+      ],
+      "locallyCapturedOnly": true,
+      "liveFreshness": "not_established",
+      "transportIdentity": "not_established",
+      "venueOrActionAuthority": false
+    },
+    "later_as_requested": {
+      "status": "matches_closed_local_snapshot",
+      "scope": {
+        "tenant": "isolated-tenant",
+        "book": "paper-book",
+        "ledgerId": "1df121f076fc362f144dfdad2500e1d2",
+        "parentId": "849c53d10430723a",
+        "mandateId": "849c53d10430723a"
+      },
+      "scopeSource": "local_fixture_pin_and_native_source_metadata",
+      "cut": {
+        "seq": 3,
+        "hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256"
+      },
+      "policyRevision": 0,
+      "bodySha256": "b7efb287fc3b5908ebaa49f87eec5f7d862b78fa0100ebd036e3efc7476a707b",
+      "orderCount": 2,
+      "rows": [
+        {
+          "symbol": "SYN",
+          "localStatus": "filled",
+          "units": 40
+        },
+        {
+          "symbol": "SYN",
+          "localStatus": "filled",
+          "units": 60
+        }
+      ],
+      "locallyCapturedOnly": true,
+      "liveFreshness": "not_established",
+      "transportIdentity": "not_established",
+      "venueOrActionAuthority": false
+    },
+    "old_response_and_valid_old_source_for_later": {
+      "status": "unavailable",
+      "reason": "not_exact_requested_cut",
+      "rows": null,
+      "venueOrActionAuthority": false
+    },
+    "newer_source_for_requested_historical_cut": {
+      "status": "unavailable",
+      "reason": "not_exact_requested_cut",
+      "rows": null,
+      "venueOrActionAuthority": false
+    },
+    "valid_foreign_store_and_its_self_consistent_rows": {
+      "status": "unavailable",
+      "reason": "different_enrolled_receiver",
+      "rows": null,
+      "venueOrActionAuthority": false
+    },
+    "later_reference_but_substituted_legitimate_earlier_response": {
+      "status": "unavailable",
+      "reason": "response_not_the_enrolled_representation",
+      "rows": null,
+      "venueOrActionAuthority": false
+    },
+    "foreign_control_under_own_enrollment": {
+      "status": "matches_closed_local_snapshot",
+      "scope": {
+        "tenant": "DEMO",
+        "book": "B",
+        "ledgerId": "cfaf7fc865a848d13db0b1344f676bcb",
+        "parentId": "5a4ff7ac13be986d",
+        "mandateId": "5a4ff7ac13be986d"
+      },
+      "scopeSource": "operator_fixture_pin_only_for_tenant_book",
+      "cut": {
+        "seq": 1,
+        "hash": "8e1b45a0ee0652dd7b4aecc9b00ddc669b2e7cc6c4a8c87d70345f97a0d3db76"
+      },
+      "policyRevision": 0,
+      "bodySha256": "41781570a7df2ab1e45d623893c2251999f36a14994548e339c16abdd660b4b4",
+      "orderCount": 1,
+      "rows": [
+        {
+          "symbol": "SYN",
+          "localStatus": "filled",
+          "units": 40
+        }
+      ],
+      "locallyCapturedOnly": true,
+      "liveFreshness": "not_established",
+      "transportIdentity": "not_established",
+      "venueOrActionAuthority": false
+    },
+    "stock_body_with_no_trusted_reference": {
+      "status": "unavailable",
+      "reason": "no_independently_pinned_reference",
+      "rows": null,
+      "venueOrActionAuthority": false
+    }
+  }
+}

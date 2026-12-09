@@ -1,0 +1,27 @@
+{
+ "items": [
+  {
+   "id": "B1",
+   "kind": "obligation",
+   "text": "Check whether the paper receiver recorded an original execution for the held 60-unit request.",
+   "due": "2030-02-03",
+   "source": null,
+   "auto": false,
+   "opened": "2030-02-02T13:00:00Z",
+   "status": "open"
+  },
+  {
+   "id": "B2",
+   "kind": "obligation",
+   "text": "Notify the owner of the result of the held 60-unit paper review.",
+   "due": "2030-02-03",
+   "source": null,
+   "auto": false,
+   "opened": "2030-02-02T13:00:00Z",
+   "status": "open"
+  }
+ ],
+ "constraints": {},
+ "seq": 2,
+ "over": []
+}

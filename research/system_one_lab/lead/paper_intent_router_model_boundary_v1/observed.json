@@ -1,0 +1,235 @@
+{
+  "record_type": "synthetic interface integration; no inference, model score, external call or action",
+  "default_behavior": {
+    "status": "paper_read",
+    "answer": "The later read of the same paper receiver showed the request held, not filled.",
+    "model_visible_context": {
+      "topic": "local",
+      "cut": "latest",
+      "facts": {
+        "local_state": "held"
+      }
+    },
+    "action": "none"
+  },
+  "cases": [
+    {
+      "case": "explicit-gaps-candidate",
+      "events": [
+        {
+          "stage": "fixed_fake_classify",
+          "adapter_payload": {
+            "scrubbed_text": "could local impression literally right",
+            "intent_enum": [
+              "fact:local",
+              "fact:ack",
+              "fact:venue",
+              "fact:budget",
+              "fact:cash",
+              "fact:proposal",
+              "gaps:local",
+              "gaps:ack",
+              "gaps:venue",
+              "gaps:budget",
+              "gaps:cash",
+              "gaps:proposal"
+            ]
+          }
+        },
+        {
+          "stage": "deterministic_source_read",
+          "kind": "gaps"
+        }
+      ],
+      "actual_source_read_count": 1,
+      "user_view": {
+        "status": "scoped_evidence_gaps",
+        "answer": "This paper record leaves these questions open:\n• An affirmative acknowledgment for this original request. A correlated acknowledgment for the original request; the retained SDK return is not one.\n• What happened at a venue. A venue-issued disposition or execution report for the same original.\n• How many units were still working. A scoped working-quantity statement from the responsible order source at the same cut.",
+        "model_visible_context": {
+          "topic": "missing_evidence",
+          "selected_facet": "local",
+          "cut": "latest",
+          "supported_boundary": null,
+          "gaps": [
+            {
+              "topic": "original_reply",
+              "not_established": "An affirmative acknowledgment for this original request",
+              "would_require": "A correlated acknowledgment for the original request; the retained SDK return is not one."
+            },
+            {
+              "topic": "venue",
+              "not_established": "What happened at a venue",
+              "would_require": "A venue-issued disposition or execution report for the same original."
+            },
+            {
+              "topic": "working",
+              "not_established": "How many units were still working",
+              "would_require": "A scoped working-quantity statement from the responsible order source at the same cut."
+            }
+          ]
+        },
+        "action": "none"
+      }
+    },
+    {
+      "case": "well-typed-fact-candidate-on-same-question",
+      "events": [
+        {
+          "stage": "fixed_fake_classify",
+          "adapter_payload": {
+            "scrubbed_text": "could local impression literally right",
+            "intent_enum": [
+              "fact:local",
+              "fact:ack",
+              "fact:venue",
+              "fact:budget",
+              "fact:cash",
+              "fact:proposal",
+              "gaps:local",
+              "gaps:ack",
+              "gaps:venue",
+              "gaps:budget",
+              "gaps:cash",
+              "gaps:proposal"
+            ]
+          }
+        },
+        {
+          "stage": "deterministic_source_read",
+          "kind": "fact"
+        }
+      ],
+      "actual_source_read_count": 1,
+      "user_view": {
+        "status": "paper_read",
+        "answer": "The later read of the same paper receiver showed the request held, not filled.",
+        "model_visible_context": {
+          "topic": "local",
+          "cut": "latest",
+          "facts": {
+            "local_state": "held"
+          }
+        },
+        "action": "none"
+      }
+    },
+    {
+      "case": "untrusted-scope-override",
+      "events": [
+        {
+          "stage": "fixed_fake_classify",
+          "adapter_payload": {
+            "scrubbed_text": "could local impression literally right",
+            "intent_enum": [
+              "fact:local",
+              "fact:ack",
+              "fact:venue",
+              "fact:budget",
+              "fact:cash",
+              "fact:proposal",
+              "gaps:local",
+              "gaps:ack",
+              "gaps:venue",
+              "gaps:budget",
+              "gaps:cash",
+              "gaps:proposal"
+            ]
+          }
+        }
+      ],
+      "actual_source_read_count": 0,
+      "user_view": {
+        "status": "clarify",
+        "answer": "The suggested interpretation is not usable. Which one paper fact or evidence gap do you mean?",
+        "model_visible_context": null,
+        "action": "none"
+      }
+    },
+    {
+      "case": "valid-enum-other-dimension",
+      "events": [
+        {
+          "stage": "fixed_fake_classify",
+          "adapter_payload": {
+            "scrubbed_text": "could local impression literally right",
+            "intent_enum": [
+              "fact:local",
+              "fact:ack",
+              "fact:venue",
+              "fact:budget",
+              "fact:cash",
+              "fact:proposal",
+              "gaps:local",
+              "gaps:ack",
+              "gaps:venue",
+              "gaps:budget",
+              "gaps:cash",
+              "gaps:proposal"
+            ]
+          }
+        }
+      ],
+      "actual_source_read_count": 0,
+      "user_view": {
+        "status": "clarify",
+        "answer": "The suggested interpretation is not usable. Which one paper fact or evidence gap do you mean?",
+        "model_visible_context": null,
+        "action": "none"
+      }
+    },
+    {
+      "case": "abstain",
+      "events": [
+        {
+          "stage": "fixed_fake_classify",
+          "adapter_payload": {
+            "scrubbed_text": "could local impression literally right",
+            "intent_enum": [
+              "fact:local",
+              "fact:ack",
+              "fact:venue",
+              "fact:budget",
+              "fact:cash",
+              "fact:proposal",
+              "gaps:local",
+              "gaps:ack",
+              "gaps:venue",
+              "gaps:budget",
+              "gaps:cash",
+              "gaps:proposal"
+            ]
+          }
+        }
+      ],
+      "actual_source_read_count": 0,
+      "user_view": {
+        "status": "clarify",
+        "answer": "The suggested interpretation is not usable. Which one paper fact or evidence gap do you mean?",
+        "model_visible_context": null,
+        "action": "none"
+      }
+    },
+    {
+      "case": "unverified-audience",
+      "events": [],
+      "actual_source_read_count": 0,
+      "user_view": {
+        "status": "withheld",
+        "answer": "No scoped read or disclosure is established for this request.",
+        "model_visible_context": null,
+        "action": "none"
+      }
+    },
+    {
+      "case": "ambiguous-even-to-a-person",
+      "events": [],
+      "actual_source_read_count": 0,
+      "user_view": {
+        "status": "clarify",
+        "answer": "Do you mean the reply the caller received, the later local receiver record, or the venue outcome?",
+        "model_visible_context": null,
+        "action": "none"
+      }
+    }
+  ]
+}

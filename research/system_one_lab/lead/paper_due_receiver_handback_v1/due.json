@@ -1,0 +1,23 @@
+{
+  "action": "none",
+  "as_of": "2030-02-03T12:00:00+00:00",
+  "draft": "The review was due today and still open. The paper receiver could not be read; the order outcome was unknown. The separate duty to notify the owner was still open.",
+  "economic_discharge": null,
+  "owner_delivery": null,
+  "owner_notice_bookkeeping": "open",
+  "paper_source_evidence": {
+    "original_effect": null,
+    "status": "receiver_unavailable"
+  },
+  "review": {
+    "bookkeeping_after": "open",
+    "bookkeeping_before": "open",
+    "bookkeeping_closures_in_step": 0,
+    "calendar_days_since_due": 0,
+    "id": "B1",
+    "recorded_due_date": "2030-02-03"
+  },
+  "schema": "og.operator.paper-due-receiver/1",
+  "status": "observed_local_review",
+  "venue_execution": null
+}

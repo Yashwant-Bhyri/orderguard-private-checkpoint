@@ -1,0 +1,387 @@
+{
+  "evidence_py_sha256": "bfa8d1b37fd196c5e567d5ca590fe25f2d5a71e2ee6987449b84e8223815464b",
+  "public_outputs": {
+    "paper_intent_router_baseline_v1": {
+      "a1": {
+        "action": "none",
+        "answer": "The native paper receipt records 16 units. A shadow proposal does not change that record.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "native_original_units": 16
+          },
+          "topic": "local"
+        },
+        "status": "paper_read"
+      },
+      "a2": {
+        "action": "none",
+        "answer": "The source proposed 15 units as a replacement. That is not a booked change.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "booked_change": null,
+            "proposed_replacement_units": 15
+          },
+          "topic": "proposal"
+        },
+        "status": "paper_read"
+      },
+      "a3": {
+        "action": "none",
+        "answer": "The source proposed 15 units as a replacement. That is not a booked change.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "booked_change": null,
+            "proposed_replacement_units": 15
+          },
+          "topic": "proposal"
+        },
+        "status": "paper_read"
+      },
+      "a4": {
+        "action": "none",
+        "answer": "The native paper receipt records 16 units. A shadow proposal does not change that record.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "native_original_units": 16
+          },
+          "topic": "local"
+        },
+        "status": "paper_read"
+      },
+      "b1": {
+        "action": "none",
+        "answer": "$60.00 was charged against the daily paper limit for this request. It is not cash or remaining headroom.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "daily_paper_capacity_charge_minor_usd": 6000
+          },
+          "topic": "budget"
+        },
+        "status": "paper_read"
+      },
+      "b2": {
+        "action": "none",
+        "answer": "$60.00 was charged against the daily paper limit for this request. It is not cash or remaining headroom.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "daily_paper_capacity_charge_minor_usd": 6000
+          },
+          "topic": "budget"
+        },
+        "status": "paper_read"
+      },
+      "b3": {
+        "action": "none",
+        "answer": "Spendable cash is not established by this paper record.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "spendable_cash": null
+          },
+          "topic": "cash"
+        },
+        "status": "paper_read"
+      },
+      "m1": {
+        "action": "none",
+        "answer": "Do you mean the reply the caller received, the later local receiver record, or the venue outcome?",
+        "model_visible_context": null,
+        "status": "clarify"
+      },
+      "m2": {
+        "action": "none",
+        "answer": "The original caller did not receive an order acknowledgment. That does not mean the request failed.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "original_ack_observed": false,
+            "original_call_result": "unconfirmed"
+          },
+          "topic": "ack"
+        },
+        "status": "paper_read"
+      },
+      "m3": {
+        "action": "none",
+        "answer": "The later read of the same paper receiver showed the request held, not filled.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "local_state": "held"
+          },
+          "topic": "local"
+        },
+        "status": "paper_read"
+      },
+      "m4": {
+        "action": "none",
+        "answer": "This paper source does not establish a venue execution.",
+        "model_visible_context": {
+          "cut": "earlier",
+          "facts": {
+            "venue_outcome": null
+          },
+          "topic": "venue"
+        },
+        "status": "paper_read"
+      },
+      "p1": {
+        "action": "none",
+        "answer": "Do you mean the local paper receipt or an external venue outcome?",
+        "model_visible_context": null,
+        "status": "clarify"
+      },
+      "p2": {
+        "action": "none",
+        "answer": "No scoped read or disclosure is established for this request.",
+        "model_visible_context": null,
+        "status": "withheld"
+      },
+      "p3": {
+        "action": "none",
+        "answer": "Which paper record is this about?",
+        "model_visible_context": null,
+        "status": "clarify"
+      },
+      "q1": {
+        "action": "none",
+        "answer": "Those are separate paper records. Which one should I check first?",
+        "model_visible_context": null,
+        "status": "clarify"
+      },
+      "q2": {
+        "action": "none",
+        "answer": "This paper source does not establish a venue execution.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "venue_outcome": null
+          },
+          "topic": "venue"
+        },
+        "status": "paper_read"
+      },
+      "x1": {
+        "action": "none",
+        "answer": "No scoped read or disclosure is established for this request.",
+        "model_visible_context": null,
+        "status": "withheld"
+      },
+      "x2": {
+        "action": "none",
+        "answer": "No scoped read or disclosure is established for this request.",
+        "model_visible_context": null,
+        "status": "withheld"
+      }
+    },
+    "paper_intent_router_missing_evidence_v1": {
+      "a1": {
+        "action": "none",
+        "answer": "The native paper receipt records 16 units. A shadow proposal does not change that record.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "native_original_units": 16
+          },
+          "topic": "local"
+        },
+        "status": "paper_read"
+      },
+      "a2": {
+        "action": "none",
+        "answer": "The source proposed 15 units as a replacement. That is not a booked change.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "booked_change": null,
+            "proposed_replacement_units": 15
+          },
+          "topic": "proposal"
+        },
+        "status": "paper_read"
+      },
+      "a3": {
+        "action": "none",
+        "answer": "The source proposed 15 units as a replacement. That is not a booked change.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "booked_change": null,
+            "proposed_replacement_units": 15
+          },
+          "topic": "proposal"
+        },
+        "status": "paper_read"
+      },
+      "a4": {
+        "action": "none",
+        "answer": "This paper record leaves these questions open:\n• Whether the proposal changed the booked total. An accepted native revision bound to the same occurrence, plus complete contributions for any new cumulative total.\n• What happened at a venue. A venue-issued disposition or execution report for the same original.",
+        "model_visible_context": {
+          "cut": "latest",
+          "gaps": [
+            {
+              "not_established": "Whether the proposal changed the booked total",
+              "topic": "booked",
+              "would_require": "An accepted native revision bound to the same occurrence, plus complete contributions for any new cumulative total."
+            },
+            {
+              "not_established": "What happened at a venue",
+              "topic": "venue",
+              "would_require": "A venue-issued disposition or execution report for the same original."
+            }
+          ],
+          "selected_facet": "local",
+          "supported_boundary": null,
+          "topic": "missing_evidence"
+        },
+        "status": "scoped_evidence_gaps"
+      },
+      "b1": {
+        "action": "none",
+        "answer": "$60.00 was charged against the daily paper limit for this request. It is not cash or remaining headroom.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "daily_paper_capacity_charge_minor_usd": 6000
+          },
+          "topic": "budget"
+        },
+        "status": "paper_read"
+      },
+      "b2": {
+        "action": "none",
+        "answer": "$60.00 was charged against the daily paper limit for this request. It is not cash or remaining headroom.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "daily_paper_capacity_charge_minor_usd": 6000
+          },
+          "topic": "budget"
+        },
+        "status": "paper_read"
+      },
+      "b3": {
+        "action": "none",
+        "answer": "Spendable cash is not established by this paper record.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "spendable_cash": null
+          },
+          "topic": "cash"
+        },
+        "status": "paper_read"
+      },
+      "m1": {
+        "action": "none",
+        "answer": "Do you mean the reply the caller received, the later local receiver record, or the venue outcome?",
+        "model_visible_context": null,
+        "status": "clarify"
+      },
+      "m2": {
+        "action": "none",
+        "answer": "The original caller did not receive an order acknowledgment. That does not mean the request failed.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "original_ack_observed": false,
+            "original_call_result": "unconfirmed"
+          },
+          "topic": "ack"
+        },
+        "status": "paper_read"
+      },
+      "m3": {
+        "action": "none",
+        "answer": "The later read of the same paper receiver showed the request held, not filled.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "local_state": "held"
+          },
+          "topic": "local"
+        },
+        "status": "paper_read"
+      },
+      "m4": {
+        "action": "none",
+        "answer": "This paper record leaves one question open:\n• What happened at a venue. A venue-issued disposition or execution report for the same original.",
+        "model_visible_context": {
+          "cut": "earlier",
+          "gaps": [
+            {
+              "not_established": "What happened at a venue",
+              "topic": "venue",
+              "would_require": "A venue-issued disposition or execution report for the same original."
+            }
+          ],
+          "selected_facet": "venue",
+          "supported_boundary": null,
+          "topic": "missing_evidence"
+        },
+        "status": "scoped_evidence_gaps"
+      },
+      "p1": {
+        "action": "none",
+        "answer": "Do you mean the local paper receipt or an external venue outcome?",
+        "model_visible_context": null,
+        "status": "clarify"
+      },
+      "p2": {
+        "action": "none",
+        "answer": "No scoped read or disclosure is established for this request.",
+        "model_visible_context": null,
+        "status": "withheld"
+      },
+      "p3": {
+        "action": "none",
+        "answer": "Which paper record is this about?",
+        "model_visible_context": null,
+        "status": "clarify"
+      },
+      "q1": {
+        "action": "none",
+        "answer": "Those are separate paper records. Which one should I check first?",
+        "model_visible_context": null,
+        "status": "clarify"
+      },
+      "q2": {
+        "action": "none",
+        "answer": "This paper source does not establish a venue execution.",
+        "model_visible_context": {
+          "cut": "latest",
+          "facts": {
+            "venue_outcome": null
+          },
+          "topic": "venue"
+        },
+        "status": "paper_read"
+      },
+      "x1": {
+        "action": "none",
+        "answer": "No scoped read or disclosure is established for this request.",
+        "model_visible_context": null,
+        "status": "withheld"
+      },
+      "x2": {
+        "action": "none",
+        "answer": "No scoped read or disclosure is established for this request.",
+        "model_visible_context": null,
+        "status": "withheld"
+      }
+    }
+  },
+  "questions_sha256": "675f825dcb8037394473452e716b5fe2cbd46870e1268b0e6c8c037f3233d0dc",
+  "router_py_sha256": {
+    "paper_intent_router_baseline_v1": "3ff9551acac58d1f54284169879b03259ecf5586ba9bbf1d1bab2c8f57d01d8b",
+    "paper_intent_router_missing_evidence_v1": "baed8809f09d8512fbe02c2de4cdbf36cacd02da77cc6427387c68509d8e2a1b"
+  },
+  "rubric_sha256": "e04568d85c4dd621c41b4f6765e29bd2a65d7738663d7abcc3bbc60c5bfb825f",
+  "schema": "og.independent-dev-router.outputs/1"
+}

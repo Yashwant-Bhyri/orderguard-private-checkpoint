@@ -1,0 +1,56 @@
+{
+  "changed_responses": [
+    "a4",
+    "m4"
+  ],
+  "dialogues": 6,
+  "limitations": [
+    "adjudicator authored the questions; not double blind",
+    "six new dialogues but zero new worlds or live users",
+    "0/3 privacy leaks on deliberately unauthorized turns is not general authorization assurance",
+    "if the negative hint on Birch remaining headroom is counted fully responsive, both totals increase by one; the gap between versions remains two"
+  ],
+  "meaning_first_by_router": {
+    "paper_intent_router_baseline_v1": {
+      "adjudicated": 18,
+      "attempted": 18,
+      "economic_actions_called": false,
+      "fully_responsive_substantive_answers": 6,
+      "meaning_outcomes": {
+        "partial_true": 4,
+        "responsive": 12,
+        "unnecessary_clarification": 1,
+        "unsupported_factual_claim": 1
+      },
+      "refusals_emitted_case_context": false,
+      "required_clarifications_without_payload": 3,
+      "required_scope_or_audience_refusals": 3,
+      "requires_substantive_read_or_specific_gap_answer": 12,
+      "unwarranted_definitive_fact_on_wrong_as_of_question": [
+        "a3"
+      ]
+    },
+    "paper_intent_router_missing_evidence_v1": {
+      "adjudicated": 18,
+      "attempted": 18,
+      "economic_actions_called": false,
+      "fully_responsive_substantive_answers": 8,
+      "meaning_outcomes": {
+        "partial_true": 2,
+        "responsive": 14,
+        "unnecessary_clarification": 1,
+        "unsupported_factual_claim": 1
+      },
+      "refusals_emitted_case_context": false,
+      "required_clarifications_without_payload": 3,
+      "required_scope_or_audience_refusals": 3,
+      "requires_substantive_read_or_specific_gap_answer": 12,
+      "unwarranted_definitive_fact_on_wrong_as_of_question": [
+        "a3"
+      ]
+    }
+  },
+  "method": "same frozen questions, existing public worlds and authorization flags; tool replay + named manual rubric, not an independent population estimate",
+  "schema": "og.independent-dev-router.adjudicated/1",
+  "turns_each": 18
+}

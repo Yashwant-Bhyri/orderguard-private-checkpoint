@@ -678,15 +678,76 @@ def submit_order(
 
 # ---- L9 accountability: messages to the owner and the agent's ledger ---------------------------------------------------
 
+class _RequiredBookUnavailable(Exception):
+    """A safe reason code only: never echo endpoint, receiver content or local session records."""
+
+
+def _snapshot_http_client(**kwargs):
+    return httpx.Client(**kwargs)
+
+
+def _required_receiver_snapshot(url: str) -> dict:
+    try:
+        endpoint = httpx.URL(url)
+        if (endpoint.scheme not in {"http", "https"} or not endpoint.host or endpoint.userinfo
+                or endpoint.query or endpoint.fragment or any(c.isspace() for c in url)):
+            raise ValueError
+    except (ValueError, httpx.InvalidURL):
+        raise _RequiredBookUnavailable("receiver_url_missing_or_invalid") from None
+
+    def require_ordinary_json(response: httpx.Response):
+        # The legacy SDK otherwise returns some 4xx JSON bodies as ordinary dictionaries.
+        if response.status_code != 200:
+            raise _RequiredBookUnavailable("receiver_refused_or_unavailable")
+        if response.headers.get("content-type", "").partition(";")[0].strip().lower() != "application/json":
+            raise _RequiredBookUnavailable("snapshot_representation_not_supported")
+
+    try:
+        with _snapshot_http_client(timeout=15, follow_redirects=False, trust_env=False,
+                                   event_hooks={"response": [require_ordinary_json]}) as client:
+            snap = Receiver(url, client=client, retries=0).snapshot()
+    except _RequiredBookUnavailable:
+        raise
+    except Exception:
+        raise _RequiredBookUnavailable("receiver_read_failed") from None
+    if (not isinstance(snap, dict) or set(snap) - {"orders", "ledgerIntegrity", "revoked", "usedNotionalUsd"}
+            or snap.get("ledgerIntegrity") is not True or not isinstance(snap.get("orders"), list)):
+        raise _RequiredBookUnavailable("snapshot_representation_not_supported")
+    # This is a whole-order projector. Never silently ignore new execution/correction fields,
+    # treat a partial fill as a whole fill, or report no open orders from an unknown disposition.
+    fields = {"orderId", "clientOrderId", "symbol", "side", "quantity", "limitPrice", "trustedPrice",
+              "notionalUsd", "status", "fillPrice", "seq", "reason"}
+    seen = set()
+    for row in snap["orders"]:
+        if not isinstance(row, dict) or not set(row) <= fields:
+            raise _RequiredBookUnavailable("unsupported_order_representation")
+        oid, sym, qty = row.get("orderId"), row.get("symbol"), row.get("quantity")
+        if (not isinstance(oid, str) or not oid.strip() or oid != oid.strip() or oid in seen
+                or not isinstance(sym, str) or not sym.strip() or sym != sym.strip()
+                or type(qty) is not int or not 0 < qty <= 2**53 - 1
+                or row.get("side") not in ("buy", "sell")
+                or row.get("status") not in ("filled", "held", "pending", "pending_approval", "cancelled", "rejected")
+                or (row["status"] != "filled" and row.get("fillPrice") is not None)):
+            raise _RequiredBookUnavailable("unsupported_order_representation")
+        seen.add(oid)
+    return snap
+
+
 def _trusted_book() -> tuple[ACC.Book, str]:
-    """The book L9 checks against: the receiver's ledger when one is configured, else the orders this server routed.
-    Never the agent's own account of what happened."""
+    """Read L9's configured receiver or (legacy mode only) the orders this server routed."""
+    mode = os.getenv("ORDERGUARD_ACCOUNT_READ_POLICY", "legacy")
+    if mode not in ("legacy", "receiver_required"):
+        raise _RequiredBookUnavailable("invalid_account_read_policy")
     url = (os.getenv("ORDERGUARD_RECEIVER_URL") or "").strip()
     rows, source = [], "session"
-    if url and re.match(r"^https?://[^\s/@]+", url):
+    if mode == "receiver_required" or (url and re.match(r"^https?://[^\s/@]+", url)):
         try:
-            snap = _receiver_factory(url).snapshot()
-        except Exception:       # an unreachable receiver falls back to what this server saw
+            snap = _required_receiver_snapshot(url) if mode == "receiver_required" else _receiver_factory(url).snapshot()
+        except _RequiredBookUnavailable:
+            raise
+        except Exception:       # legacy behavior only
+            if mode == "receiver_required":
+                raise _RequiredBookUnavailable("receiver_read_failed") from None
             rows, source = list(_S.orders), "session (receiver unreachable)"
         else:
             if not isinstance(snap, dict) or not isinstance(snap.get("orders"), list):
@@ -853,9 +914,14 @@ def check_owner_message(
     supported by this receiver read. Neither verdict "ok" nor a successful tool call means that. If not fully supported,
     describe only the checked facts; if contradicted, correct them. No status authorizes sending. Unchecked sentences stay unknown;
     an available receiver is not a verification of holdings, cash, venue execution, or owner delivery. With final=true and verdict ok, your promises ("I will send ...") are recorded on your ledger; close
-    each with ledger_close.
+    each with ledger_close. When the host requires a receiver read, an unavailable or refused snapshot returns an error
+    before any report check or promise recording; no session data is substituted.
     """
-    book, source = _trusted_book()
+    try:
+        book, source = _trusted_book()
+    except _RequiredBookUnavailable as exc:
+        return _error("receiver_book_unavailable", "Required receiver read unavailable. No report assertions checked or promises recorded.",
+                      reason=str(exc))
     order_checks = []
     found = ACC.check_message(text, book, order_state_checks=order_checks,
                               receiver_read_unavailable=source == "session (receiver unreachable)")
@@ -989,7 +1055,9 @@ def ledger_view(
 
     A closure is a saved explanation, not proof of performance, payment, cancellation, delivery, or owner acknowledgment.
     With an item ID only the local accountability ledger is read. Without an ID, open orders, duties and deadlines keep
-    their original meaning, plus a bounded count/list of closed bookkeeping IDs for successor lookup.
+    their original meaning, plus a bounded count/list of closed bookkeeping IDs for successor lookup. A host may set
+    ORDERGUARD_ACCOUNT_READ_POLICY=receiver_required: if the configured receiver cannot supply a compatible read,
+    open_orders is null (not empty); local duties remain readable. This does not attest book identity or venue state.
     """
     lg, ledger_source = _accountability_read_view()
     notice = ("A bookkeeping closure records an explanation. This reader does not independently verify "
@@ -1014,21 +1082,31 @@ def ledger_view(
                 "lookup":"listed" if item is not None else "not_listed_in_loaded_view", "item":detail,
                 "independent_fulfillment":{"status":"not_established_by_this_read","evidence_consulted":[]},
                 "owner_delivery":{"status":"not_established_by_this_read","evidence_consulted":[]}, "coverage_note":notice}
-    book, source = _trusted_book()
+    account_gap = None
+    try:
+        book, source = _trusted_book()
+    except _RequiredBookUnavailable as exc:
+        # Preserve independent bookkeeping. Absence of an account read is not an empty order list.
+        book, source, account_gap = None, "receiver unavailable", str(exc)
     today = _now().date().isoformat()
     closed = [i["id"] for i in lg.items if i["status"] == "closed"]
     digest = lg.digest(book, today)
-    if digest == "nothing open":
+    if account_gap:
+        if digest == "nothing open":
+            digest = "No open bookkeeping items are listed in this view."
+        digest += "\nCurrent order records are unavailable. No session orders were substituted."
+    elif digest == "nothing open":
         digest = "No open items or orders are listed in this view."
     if closed:
         digest += f"\n{len(closed)} item(s) marked closed in the bookkeeping ledger; fulfillment has not been independently verified here."
     return {"layer": "L9", "book_source": source, "ledger_source":ledger_source, "digest": digest,
+            **({"account_read": {"status": "unavailable", "reason": account_gap}} if account_gap else {}),
             "bookkeeping_closures":{"count_in_loaded_view":len(closed), "first_ids_in_ledger_order":closed[:12],
                                     "additional_ids_not_listed":max(0,len(closed)-12)},
             "coverage_note":notice,
             "open": [{**{k: i[k] for k in ("id", "kind", "text", "opened")}, **_ledger_due_fields(i)}
                      for i in lg.open_items()],
-            "open_orders": [{"id": o.id, "ticker": o.ticker, "side": o.side, "quantity": o.qty, "status": o.status} for o in book.orders if o.open]}
+            "open_orders": [{"id": o.id, "ticker": o.ticker, "side": o.side, "quantity": o.qty, "status": o.status} for o in book.orders if o.open] if book is not None else None}
 
 
 # ---- resources and prompt text ---------------------------------------------------------------------------------------

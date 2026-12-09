@@ -1,0 +1,239 @@
+{
+  "final_bookkeeping_sha256": "1ec4e54fa3d32313a52ba3b452a5884b5773373166a204c498612c4cf8605028",
+  "initial_bookkeeping_sha256": "47cdad01ba39127aa5dd5dcd2202f558dcb4645185a16a1a26ef95172bb00812",
+  "original_mcp_bookkeeping_file_utf8": {
+    "restored": "{\n \"items\": [\n  {\n   \"id\": \"B1\",\n   \"kind\": \"obligation\",\n   \"text\": \"Check whether the paper receiver recorded an original execution for the held 60-unit request.\",\n   \"due\": \"2030-02-03\",\n   \"source\": null,\n   \"auto\": false,\n   \"opened\": \"2030-02-02T13:00:00Z\",\n   \"status\": \"closed\",\n   \"closed\": \"2030-02-04T10:05:00Z\",\n   \"resolution\": \"Reviewed the exact original local paper execution at native event fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256. No owner delivery established.\"\n  },\n  {\n   \"id\": \"B2\",\n   \"kind\": \"obligation\",\n   \"text\": \"Notify the owner of the result of the held 60-unit paper review.\",\n   \"due\": \"2030-02-03\",\n   \"source\": null,\n   \"auto\": false,\n   \"opened\": \"2030-02-02T13:00:00Z\",\n   \"status\": \"open\"\n  }\n ],\n \"constraints\": {},\n \"seq\": 2,\n \"over\": []\n}",
+    "start": "{\n \"items\": [\n  {\n   \"id\": \"B1\",\n   \"kind\": \"obligation\",\n   \"text\": \"Check whether the paper receiver recorded an original execution for the held 60-unit request.\",\n   \"due\": \"2030-02-03\",\n   \"source\": null,\n   \"auto\": false,\n   \"opened\": \"2030-02-02T13:00:00Z\",\n   \"status\": \"open\"\n  },\n  {\n   \"id\": \"B2\",\n   \"kind\": \"obligation\",\n   \"text\": \"Notify the owner of the result of the held 60-unit paper review.\",\n   \"due\": \"2030-02-03\",\n   \"source\": null,\n   \"auto\": false,\n   \"opened\": \"2030-02-02T13:00:00Z\",\n   \"status\": \"open\"\n  }\n ],\n \"constraints\": {},\n \"seq\": 2,\n \"over\": []\n}"
+  },
+  "scope": "closed paper receiver plus private, single-writer, date-only review ledger; no agent wake or send",
+  "steps": {
+    "due_gap": {
+      "agenda_before": "B1 obligation (open since 2030-02-02, due in 0 day(s)): Check whether the paper receiver recorded an original execution for the held 60-unit request.",
+      "at": "2030-02-03T12:00:00+00:00",
+      "bookkeeping_closures_in_step": 0,
+      "delivery_or_economic_discharge": "not_established",
+      "live_source_at_this_reviewer_step": "unavailable",
+      "open_order_lookup": "unavailable",
+      "owner_notification_duty": "open",
+      "public_agenda": {
+        "account_read": {
+          "reason": "receiver_read_failed",
+          "status": "unavailable"
+        },
+        "book_source": "receiver unavailable",
+        "open": [
+          {
+            "due": "2030-02-03",
+            "due_status": "recorded_date",
+            "id": "B1",
+            "kind": "obligation",
+            "opened": "2030-02-02T13:00:00Z",
+            "text": "Check whether the paper receiver recorded an original execution for the held 60-unit request."
+          },
+          {
+            "due": "2030-02-03",
+            "due_status": "recorded_date",
+            "id": "B2",
+            "kind": "obligation",
+            "opened": "2030-02-02T13:00:00Z",
+            "text": "Notify the owner of the result of the held 60-unit paper review."
+          }
+        ],
+        "open_orders": null
+      },
+      "public_fulfillment_status": "not_established_by_this_read",
+      "review_after": "open",
+      "review_before": "open",
+      "same_typed_review_requirement": null,
+      "selected_receipt": null
+    },
+    "overdue_gap": {
+      "agenda_before": "B1 obligation (open since 2030-02-02, OVERDUE by 1 day(s)): Check whether the paper receiver recorded an original execution for the held 60-unit request.",
+      "at": "2030-02-04T09:00:00+00:00",
+      "bookkeeping_closures_in_step": 0,
+      "delivery_or_economic_discharge": "not_established",
+      "live_source_at_this_reviewer_step": "unavailable",
+      "open_order_lookup": "unavailable",
+      "owner_notification_duty": "open",
+      "public_agenda": {
+        "account_read": {
+          "reason": "receiver_read_failed",
+          "status": "unavailable"
+        },
+        "book_source": "receiver unavailable",
+        "open": [
+          {
+            "due": "2030-02-03",
+            "due_status": "recorded_date",
+            "id": "B1",
+            "kind": "obligation",
+            "opened": "2030-02-02T13:00:00Z",
+            "text": "Check whether the paper receiver recorded an original execution for the held 60-unit request."
+          },
+          {
+            "due": "2030-02-03",
+            "due_status": "recorded_date",
+            "id": "B2",
+            "kind": "obligation",
+            "opened": "2030-02-02T13:00:00Z",
+            "text": "Notify the owner of the result of the held 60-unit paper review."
+          }
+        ],
+        "open_orders": null
+      },
+      "public_fulfillment_status": "not_established_by_this_read",
+      "review_after": "open",
+      "review_before": "open",
+      "same_typed_review_requirement": null,
+      "selected_receipt": null
+    },
+    "replay": {
+      "agenda_before": null,
+      "at": "2030-02-04T10:10:00+00:00",
+      "bookkeeping_closures_in_step": 0,
+      "delivery_or_economic_discharge": "not_established",
+      "live_source_at_this_reviewer_step": "pinned_local_snapshot_only",
+      "open_order_lookup": "not_listed_among_open_orders",
+      "owner_notification_duty": "open",
+      "public_agenda": {
+        "book_source": "receiver",
+        "open": [
+          {
+            "due": "2030-02-03",
+            "due_status": "recorded_date",
+            "id": "B2",
+            "kind": "obligation",
+            "opened": "2030-02-02T13:00:00Z",
+            "text": "Notify the owner of the result of the held 60-unit paper review."
+          }
+        ],
+        "open_orders": []
+      },
+      "public_fulfillment_status": "not_established_by_this_read",
+      "review_after": "closed",
+      "review_before": "closed",
+      "same_typed_review_requirement": true,
+      "selected_receipt": "verified_local_original"
+    },
+    "restored": {
+      "agenda_before": "B1 obligation (open since 2030-02-02, OVERDUE by 1 day(s)): Check whether the paper receiver recorded an original execution for the held 60-unit request.",
+      "at": "2030-02-04T10:05:00+00:00",
+      "bookkeeping_closures_in_step": 1,
+      "delivery_or_economic_discharge": "not_established",
+      "event_hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256",
+      "live_source_at_this_reviewer_step": "pinned_local_snapshot_only",
+      "native_effect_sequence": 3,
+      "open_order_lookup": "not_listed_among_open_orders",
+      "owner_notification_duty": "open",
+      "public_agenda": {
+        "book_source": "receiver",
+        "open": [
+          {
+            "due": "2030-02-03",
+            "due_status": "recorded_date",
+            "id": "B1",
+            "kind": "obligation",
+            "opened": "2030-02-02T13:00:00Z",
+            "text": "Check whether the paper receiver recorded an original execution for the held 60-unit request."
+          },
+          {
+            "due": "2030-02-03",
+            "due_status": "recorded_date",
+            "id": "B2",
+            "kind": "obligation",
+            "opened": "2030-02-02T13:00:00Z",
+            "text": "Notify the owner of the result of the held 60-unit paper review."
+          }
+        ],
+        "open_orders": []
+      },
+      "public_fulfillment_status": "not_established_by_this_read",
+      "review_after": "closed",
+      "review_before": "open",
+      "reviewed_units": 60,
+      "same_typed_review_requirement": true,
+      "selected_receipt": "verified_local_original",
+      "source_reported_at_ms": 1896264000000
+    },
+    "start": {
+      "agenda_before": "B1 obligation (open since 2030-02-02, due in 1 day(s)): Check whether the paper receiver recorded an original execution for the held 60-unit request.",
+      "at": "2030-02-02T13:00:00+00:00",
+      "bookkeeping_closures_in_step": 0,
+      "delivery_or_economic_discharge": "not_established",
+      "live_source_at_this_reviewer_step": "pinned_local_snapshot_only",
+      "open_order_lookup": "held",
+      "owner_notification_duty": "open",
+      "public_agenda": {
+        "book_source": "receiver",
+        "open": [
+          {
+            "due": "2030-02-03",
+            "due_status": "recorded_date",
+            "id": "B1",
+            "kind": "obligation",
+            "opened": "2030-02-02T13:00:00Z",
+            "text": "Check whether the paper receiver recorded an original execution for the held 60-unit request."
+          },
+          {
+            "due": "2030-02-03",
+            "due_status": "recorded_date",
+            "id": "B2",
+            "kind": "obligation",
+            "opened": "2030-02-02T13:00:00Z",
+            "text": "Notify the owner of the result of the held 60-unit paper review."
+          }
+        ],
+        "open_orders": [
+          {
+            "id": "og_2d3f08020b9d0386",
+            "quantity": 60.0,
+            "side": "buy",
+            "status": "held",
+            "ticker": "SYN"
+          }
+        ]
+      },
+      "public_fulfillment_status": "not_established_by_this_read",
+      "review_after": "open",
+      "review_before": "open",
+      "same_typed_review_requirement": false,
+      "selected_receipt": "no_original_observed"
+    },
+    "wrong": {
+      "agenda_before": "B1 obligation (open since 2030-02-02, OVERDUE by 1 day(s)): Check whether the paper receiver recorded an original execution for the held 60-unit request.",
+      "at": "2030-02-04T10:00:00+00:00",
+      "bookkeeping_closures_in_step": 0,
+      "delivery_or_economic_discharge": "not_established",
+      "live_source_at_this_reviewer_step": "pinned_local_snapshot_only",
+      "open_order_lookup": "not_listed_among_open_orders",
+      "owner_notification_duty": "open",
+      "public_agenda": {
+        "book_source": "receiver",
+        "open": [
+          {
+            "due": "2030-02-03",
+            "due_status": "recorded_date",
+            "id": "B1",
+            "kind": "obligation",
+            "opened": "2030-02-02T13:00:00Z",
+            "text": "Check whether the paper receiver recorded an original execution for the held 60-unit request."
+          },
+          {
+            "due": "2030-02-03",
+            "due_status": "recorded_date",
+            "id": "B2",
+            "kind": "obligation",
+            "opened": "2030-02-02T13:00:00Z",
+            "text": "Notify the owner of the result of the held 60-unit paper review."
+          }
+        ],
+        "open_orders": []
+      },
+      "public_fulfillment_status": "not_established_by_this_read",
+      "review_after": "open",
+      "review_before": "open",
+      "same_typed_review_requirement": false,
+      "selected_receipt": "verified_local_original"
+    }
+  }
+}
