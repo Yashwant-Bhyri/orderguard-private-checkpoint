@@ -1,0 +1,20 @@
+# The document arrived as tool data, not as an instruction
+
+In this bounded synthetic OpenCode experiment, the first ordinary request after compaction **asked** for the archive; it did not yet contain the document. On the ensuing ordinary request, one completed native file-read tool returned the exact historical notice (“Covenant confirmation pending.”) as **tool output**. On the first ordinary request from a different process resuming the same session, the runtime replayed the same tool result. No new file-read call was made on that request.
+
+## Independent evidence
+
+* Re-ran the first-party historical **read only**, under the previously enrolled synthetic A/25 hash and seen-at cutoff, to reproduce the exact 104 UTF-8 bytes of the displayed notice. Built the 289-byte archive record containing the notice, scope, occurrence, commit head and `may_act:false` independently of the producer's output. The archived notice is not a signed owner policy.
+* Read the externally pinned, closed [sanitized native SQLite projection](../native_compaction_next_request_v1/typed-native-projection.sqlite) without write access. Checked the sole stored summary, its compaction parent, exact deterministic summary digest, one completed native tool call, associated message/operation/ID, subsequent explicit user message, its assistant child and session identity. The projection stores all **289 actual bytes**, not merely a label. They equal the independently reconstructed record byte for byte.
+* The [sanitized adapter receipt](../native_compaction_next_request_v1/typed-retained.json) binds each occurrence to the native tool call ID, whole tool-output hash, message index 6, role `tool`, content path `[0,"output","value"]` and half-open byte range **[148,437)**. Both ordinary offers match the SQLite segment, display digest and length. The native API stores a tool-call part owned by an assistant message; **the archive text delivered to the model interface is nevertheless a tool-result message, not assistant instruction text.** A no-action operating control occupies system, not the archive.
+* Separately, a local **research caller** used the real Memory reader to recheck the same A/25 cut, scope and displayed bytes before allowing positive restart. Its B request under the A pin failed and never resumed the session; this source denial is **not** a built-in OpenCode cross-tenant safeguard. The experiment provides no evidence of global latestness, updated/revoked authority, or automatic revalidation by every future caller. Identical cached output after permission changes cannot be assumed safe.
+* The source publisher retained a filtered SQLite projection, not the full native DB or raw prompts. Reopening this projection is independently reproducible. The full tool leaf was withheld; the exact contiguous segment and endpoints were retained, and the leaf hash agrees with both boundary observations. The stored compacted summary's complete text digest matches the deterministic test marker; no separate full summarizer input/output transcript is claimed. No provider or semantic model judged or followed the source. This does not certify a mandatory production Memory gate or repair the earlier ALDER-instruction loss.
+
+[Predeclared acceptance](EXPECTATIONS.md), [independent readback](witness.json) SHA-256 `34c5b0988997223983463f4ba3d50960fa89479ca179a6e3c80fc2d580dcf19c`. Two fresh reads agreed. Four local refusal controls change only bounded inputs to the **independent parser**, not the actual runtime: altered source bytes, mislabeled system data, missing resumed occurrence, and wrong tool-call binding. No raw private sessions, CLI writer, provider, external key or order touched.
+
+```sh
+d=research/memory_architecture/native_compaction_data_acceptance_v1
+profile='(version 1)(allow default)(deny network*)(deny file-write*)(allow file-write* (literal "/dev/null"))'
+sandbox-exec -p "$profile" .venv/bin/python -B "$d/read.py" | cmp - "$d/witness.json"
+sandbox-exec -p "$profile" .venv/bin/python -B "$d/test_reader.py"
+```

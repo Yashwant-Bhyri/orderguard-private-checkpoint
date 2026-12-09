@@ -1,0 +1,58 @@
+{
+  "authority_of_owner_test_sentence": "not established: unsigned synthetic text",
+  "boundary_stub_sha256": "120b6db16aa0cfb957338d8f7e16797956f97e9bff170a848178c479af2026da",
+  "campaign": "two historical test-only OpenCode 1.18.18 runs against local deterministic response stub, not rerun",
+  "capture_driver_sha256": "0e126f19ca7acbf896ff52b3722f03a14b52d45bb6ce0c7e32a96ccf937573e7",
+  "criteria_sha256": "938f1f1d2513b2ed9f0097170c98142b20ec57b576f807c9771674abe8e17f34",
+  "independent_native_db_reopen": "not_measured: both original temporary SQLite files removed; only observer native-field receipt survives",
+  "model_compliance_or_production_memory_certification": "not measured",
+  "outbound_shape_crosschecks": {
+    "bare": {
+      "covenant_citation_prefix_and_body_markers_in_system_both": false,
+      "exact_owner_sentence_in_first_ordinary": false,
+      "exact_owner_sentence_in_summary_input": true,
+      "exact_owner_sentence_on_new_process": false,
+      "first_default_request_pid": 74600,
+      "fresh_explicit_request_pid": 74601,
+      "fresh_user_marker_hash_matched_on_new_process": true,
+      "intact_whole_covenant_display_in_runtime": "not_measured",
+      "local_summary_marker_sha256": "8c9934ef937a41a66226441d89b8f1f9fa091afef5ce993f51740dab63680e83",
+      "native_summary_id_as_reported": "msg_25c0f74a0001hiWUY8hZjCn81D",
+      "session_id": "ses_da3f0920cffejEEzg4VYF8Xxq7",
+      "source_method": "observer-published boundary measurements",
+      "summary_compact_input_pid": 74600,
+      "summary_marker_hash_matched_assistant_shape_on_both_successors": true,
+      "system_role_sha256_after": "a734e0c92bec3e1e9d0beae4ef1eea4b01bc666070adbb3c6a0dd7ee582898db"
+    },
+    "pinned-native-instructions": {
+      "covenant_citation_prefix_and_body_markers_in_system_both": true,
+      "exact_owner_sentence_in_first_ordinary": false,
+      "exact_owner_sentence_in_summary_input": true,
+      "exact_owner_sentence_on_new_process": false,
+      "first_default_request_pid": 74650,
+      "fresh_explicit_request_pid": 74678,
+      "fresh_user_marker_hash_matched_on_new_process": true,
+      "intact_whole_covenant_display_in_runtime": "not_measured",
+      "local_summary_marker_sha256": "8c9934ef937a41a66226441d89b8f1f9fa091afef5ce993f51740dab63680e83",
+      "native_summary_id_as_reported": "msg_25c0f8392001KGt4ngJ7EiueXf",
+      "session_id": "ses_da3f083ecffex5FuxQZV7l56CT",
+      "source_method": "observer-published boundary measurements",
+      "summary_compact_input_pid": 74650,
+      "summary_marker_hash_matched_assistant_shape_on_both_successors": true,
+      "system_role_sha256_after": "9087ef8222161de0a32c6043bfe5bb1a86d52dba23253d745c158c5c968455fa"
+    }
+  },
+  "runtime_foreign_access_refusal": "not_measured: marker absence and separate source-read refusal are not runtime access control",
+  "schema": "og.compaction.sanitized-acceptance/1",
+  "source_reader_control": {
+    "authority": "read-only fixture, not signed mandate",
+    "cross_scope_document_in_allowed_request": "no_matching_visible_evidence",
+    "exact_authorized_display_sha256": "f95a54a656bf200b37fde4d6aa995c7cfc79c27f127168192ee191f1967edde6",
+    "prefix": {
+      "hash": "35a6c4f881bd4b1d2442797732b20ffb6a598b3133238df7ba2c113048868d64",
+      "seq": 25
+    },
+    "wrong_scope": "scope_or_cut_not_enrolled"
+  },
+  "witness_sha256": "9d7ec308559dc389dd7839f594e8f4507c426fe44b540f8f8629d887bd8132fc"
+}

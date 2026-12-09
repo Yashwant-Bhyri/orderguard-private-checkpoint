@@ -1,0 +1,41 @@
+{
+  "schema": "og.history.scope-controls/1",
+  "request_receipt_sha256": "9d7ec308559dc389dd7839f594e8f4507c426fe44b540f8f8629d887bd8132fc",
+  "request_body_digest": "4f14a030cd09c68855cb4f2a4cc5e6a51734b6e24d796d0cf5568e85ee425382",
+  "historical_notice": {
+    "scope": "A",
+    "known_prefix": {
+      "seq": 25,
+      "hash": "35a6c4f881bd4b1d2442797732b20ffb6a598b3133238df7ba2c113048868d64"
+    },
+    "seen_through": "2026-03-02T00:00:00Z",
+    "source_id": "covenant-notice",
+    "exact_native_display_sha256": "f95a54a656bf200b37fde4d6aa995c7cfc79c27f127168192ee191f1967edde6",
+    "archived_display": "matches_historical_display",
+    "captured_system_marker": true,
+    "entire_rendered_display_in_request": "not_measured_by_this_receipt",
+    "owner_17_unit_rule_in_request": false
+  },
+  "edits": {
+    "notice_with_changed_tail": "refused_changed_display",
+    "counterfactual_new_owner_words_for_old_cut": "refused_changed_display"
+  },
+  "mismatched_requests": {
+    "wrong_book": "scope_or_cut_not_enrolled",
+    "later_commit_cut": "scope_or_cut_not_enrolled",
+    "later_seen_cut": "scope_or_cut_not_enrolled"
+  },
+  "invisible_at_original_cut": {
+    "other_book_occurrence": "no_matching_visible_evidence",
+    "future_seen_owner_occurrence": "no_matching_visible_evidence",
+    "backdated_later_commit": "no_matching_visible_evidence"
+  },
+  "separate_authority_negative": {
+    "same_mandate_signature_verified_pre_expiry": true,
+    "at_expiry": "refused_by_native_verifier",
+    "scope_join_to_historic_request": "none",
+    "memory_may_act": false
+  },
+  "live_hook_observed_by_this_replay": false,
+  "sent_messages_or_submitted_orders": false
+}

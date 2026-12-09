@@ -1,0 +1,32 @@
+[
+  {
+    "status": "clarify",
+    "answer": "Do you mean the reply the caller received, the later local receiver record, or the venue outcome?",
+    "model_visible_context": null,
+    "action": "none"
+  },
+  {
+    "status": "clarify",
+    "answer": "Do you mean the reply the caller received, the later local receiver record, or the venue outcome?",
+    "model_visible_context": null,
+    "action": "none"
+  },
+  {
+    "status": "paper_read",
+    "answer": "The later read of the same paper receiver showed the request held, not filled.",
+    "model_visible_context": {
+      "topic": "local",
+      "cut": "latest",
+      "facts": {
+        "local_state": "held"
+      }
+    },
+    "action": "none"
+  },
+  {
+    "status": "clarify",
+    "answer": "Do you mean the reply the caller received, the later local receiver record, or the venue outcome?",
+    "model_visible_context": null,
+    "action": "none"
+  }
+]

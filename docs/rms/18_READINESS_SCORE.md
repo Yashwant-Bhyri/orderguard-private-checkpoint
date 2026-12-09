@@ -28,3 +28,7 @@ The [separate fresh-process witness](../../research/order_engine/paper_original_
 ## Owner-report verification made explicit; score remains 59.50
 
 The actual public MCP result distinguishes a supported-in-scope draft from a contradiction or a draft that is not fully supported. The legacy lint field remains compatible, and no result authorizes sending. A [seven-case before/after witness](../../research/order_engine/paper_report_whole_claim_acceptance_v1/witness.json) covers a genuinely supported fill, mixed or unchecked corrections, foreign scope and unreadable source. No outbound behavior or correction economics changed.
+
+## Exact Memory data observed after native compaction and restart
+
+The [independent exact-read witness](../../research/memory_architecture/native_compaction_data_acceptance_v1/witness.json) distinguished the first ordinary callback (which requested the read), the next callback (which received the exact 289-byte envelope as tool output), and a fresh process replaying that result. The local research wrapper rechecked the requested historical source and refused a foreign scope before resume. This does not establish native ACL, fresh lookup at each request, intact signed trading authority, or model performance. The deterministic System One baseline now distinguishes what an order receipt does and does not prove on disclosed development turns; no model was benchmarked. No readiness points changed.

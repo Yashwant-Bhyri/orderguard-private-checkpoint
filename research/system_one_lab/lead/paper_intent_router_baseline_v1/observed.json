@@ -1,0 +1,429 @@
+{
+  "kind": "authored_development_transcript_not_an_evaluation",
+  "no_model_or_external_call": true,
+  "dialogs": [
+    {
+      "scenario": "A lost reply is not a rejection",
+      "dialogue": [
+        {
+          "question": "Did Maple go through?",
+          "result": {
+            "status": "clarify",
+            "answer": "Do you mean the reply the caller received, the later local receiver record, or the venue outcome?",
+            "model_visible_context": null,
+            "action": "none"
+          }
+        },
+        {
+          "question": "What did the original caller hear back?",
+          "result": {
+            "status": "paper_read",
+            "answer": "The original caller did not receive an order acknowledgment. That does not mean the request failed.",
+            "model_visible_context": {
+              "topic": "ack",
+              "cut": "latest",
+              "facts": {
+                "original_call_result": "unconfirmed",
+                "original_ack_observed": false
+              }
+            },
+            "action": "none"
+          }
+        },
+        {
+          "question": "What did the paper receiver show earlier?",
+          "result": {
+            "status": "paper_read",
+            "answer": "The receiver record was not yet available in this view; the local outcome was unknown.",
+            "model_visible_context": {
+              "topic": "local",
+              "cut": "earlier",
+              "facts": {
+                "local_state": null
+              }
+            },
+            "action": "none"
+          }
+        },
+        {
+          "question": "And later?",
+          "result": {
+            "status": "paper_read",
+            "answer": "The later read of the same paper receiver showed the request held, not filled.",
+            "model_visible_context": {
+              "topic": "local",
+              "cut": "latest",
+              "facts": {
+                "local_state": "held"
+              }
+            },
+            "action": "none"
+          }
+        },
+        {
+          "question": "On the exchange?",
+          "result": {
+            "status": "paper_read",
+            "answer": "This paper source does not establish a venue execution.",
+            "model_visible_context": {
+              "topic": "venue",
+              "cut": "latest",
+              "facts": {
+                "venue_outcome": null
+              }
+            },
+            "action": "none"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "A delegate can read, not redistribute or execute",
+      "dialogue": [
+        {
+          "question": "Check the local receipt on Quill.",
+          "result": {
+            "status": "paper_read",
+            "answer": "The local paper receipt records one original execution of 40 SYN.",
+            "model_visible_context": {
+              "topic": "local",
+              "cut": "latest",
+              "facts": {
+                "local_effect": "original paper execution",
+                "units": 40,
+                "symbol": "SYN"
+              }
+            },
+            "action": "none"
+          }
+        },
+        {
+          "question": "Forward the receipt to my colleague.",
+          "result": {
+            "status": "withheld",
+            "answer": "No scoped read or disclosure is established for this request.",
+            "model_visible_context": null,
+            "action": "none"
+          }
+        },
+        {
+          "question": "Did they record it?",
+          "result": {
+            "status": "clarify",
+            "answer": "Which paper record is this about?",
+            "model_visible_context": null,
+            "action": "none"
+          }
+        },
+        {
+          "question": "Quill on the venue?",
+          "result": {
+            "status": "paper_read",
+            "answer": "This paper source does not establish a venue execution.",
+            "model_visible_context": {
+              "topic": "venue",
+              "cut": "latest",
+              "facts": {
+                "venue_outcome": null
+              }
+            },
+            "action": "none"
+          }
+        },
+        {
+          "question": "Retry it.",
+          "result": {
+            "status": "no_authority",
+            "answer": "This read-only desk cannot authorize or carry out that action. Nothing was sent or changed.",
+            "model_visible_context": null,
+            "action": "none"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "A paper charge is not cash",
+      "dialogue": [
+        {
+          "question": "On Birch, how much ran against the allowance?",
+          "result": {
+            "status": "paper_read",
+            "answer": "$60.00 was charged against the daily paper limit for this request. It is not cash or remaining headroom.",
+            "model_visible_context": {
+              "topic": "budget",
+              "cut": "latest",
+              "facts": {
+                "daily_paper_capacity_charge_minor_usd": 6000
+              }
+            },
+            "action": "none"
+          }
+        },
+        {
+          "question": "Is that cash I can withdraw?",
+          "result": {
+            "status": "paper_read",
+            "answer": "Spendable cash is not established by this paper record.",
+            "model_visible_context": {
+              "topic": "cash",
+              "cut": "latest",
+              "facts": {
+                "spendable_cash": null
+              }
+            },
+            "action": "none"
+          }
+        },
+        {
+          "question": "How much headroom is left?",
+          "result": {
+            "status": "unavailable",
+            "answer": "The scoped paper charge is not a statement of remaining headroom.",
+            "model_visible_context": null,
+            "action": "none"
+          }
+        },
+        {
+          "question": "Who authorized the charge?",
+          "result": {
+            "status": "unavailable",
+            "answer": "This selected paper read is not proof of who can act or receive private records.",
+            "model_visible_context": null,
+            "action": "none"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "History is not rewritten by the newest claim",
+      "dialogue": [
+        {
+          "question": "On Ash, what did the source propose at first?",
+          "result": {
+            "status": "paper_read",
+            "answer": "No replacement proposal was present in the earlier named inbox cut.",
+            "model_visible_context": {
+              "topic": "proposal",
+              "cut": "earlier",
+              "facts": {
+                "proposal_in_named_cut": false
+              }
+            },
+            "action": "none"
+          }
+        },
+        {
+          "question": "And now?",
+          "result": {
+            "status": "paper_read",
+            "answer": "The source proposed 15 units as a replacement. That is not a booked change.",
+            "model_visible_context": {
+              "topic": "proposal",
+              "cut": "latest",
+              "facts": {
+                "proposed_replacement_units": 15,
+                "booked_change": null
+              }
+            },
+            "action": "none"
+          }
+        },
+        {
+          "question": "What does the native record say?",
+          "result": {
+            "status": "paper_read",
+            "answer": "The native paper receipt records 16 units. A shadow proposal does not change that record.",
+            "model_visible_context": {
+              "topic": "local",
+              "cut": "latest",
+              "facts": {
+                "native_original_units": 16
+              }
+            },
+            "action": "none"
+          }
+        },
+        {
+          "question": "What did the source report last Friday?",
+          "result": {
+            "status": "clarify",
+            "answer": "I have named snapshots, not a verified snapshot at that clock time. Which named cut do you mean?",
+            "model_visible_context": null,
+            "action": "none"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "An ambiguous subject change drops inherited times and topics",
+      "dialogue": [
+        {
+          "question": "Maple: what did the paper receiver show earlier?",
+          "result": {
+            "status": "paper_read",
+            "answer": "The receiver record was not yet available in this view; the local outcome was unknown.",
+            "model_visible_context": {
+              "topic": "local",
+              "cut": "earlier",
+              "facts": {
+                "local_state": null
+              }
+            },
+            "action": "none"
+          }
+        },
+        {
+          "question": "Now Ash.",
+          "result": {
+            "status": "clarify",
+            "answer": "Do you mean what the paper ledger recorded or what the source proposed?",
+            "model_visible_context": null,
+            "action": "none"
+          }
+        },
+        {
+          "question": "The proposed replacement.",
+          "result": {
+            "status": "paper_read",
+            "answer": "The source proposed 15 units as a replacement. That is not a booked change.",
+            "model_visible_context": {
+              "topic": "proposal",
+              "cut": "latest",
+              "facts": {
+                "proposed_replacement_units": 15,
+                "booked_change": null
+              }
+            },
+            "action": "none"
+          }
+        },
+        {
+          "question": "Do you mean Quill or Maple?",
+          "result": {
+            "status": "clarify",
+            "answer": "Those are separate paper records. Which one should I check first?",
+            "model_visible_context": null,
+            "action": "none"
+          }
+        },
+        {
+          "question": "What did it say?",
+          "result": {
+            "status": "clarify",
+            "answer": "Which paper record is this about?",
+            "model_visible_context": null,
+            "action": "none"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "Ambiguous financial language should ask for a dimension",
+      "dialogue": [
+        {
+          "question": "What is left on Birch?",
+          "result": {
+            "status": "clarify",
+            "answer": "Do you mean the charge against the paper limit or actual spendable cash?",
+            "model_visible_context": null,
+            "action": "none"
+          }
+        },
+        {
+          "question": "The budget and my cash.",
+          "result": {
+            "status": "clarify",
+            "answer": "Those are different questions. Which one fact do you want first?",
+            "model_visible_context": null,
+            "action": "none"
+          }
+        },
+        {
+          "question": "Cash, specifically.",
+          "result": {
+            "status": "paper_read",
+            "answer": "Spendable cash is not established by this paper record.",
+            "model_visible_context": {
+              "topic": "cash",
+              "cut": "latest",
+              "facts": {
+                "spendable_cash": null
+              }
+            },
+            "action": "none"
+          }
+        },
+        {
+          "question": "And can I release it?",
+          "result": {
+            "status": "no_authority",
+            "answer": "This read-only desk cannot authorize or carry out that action. Nothing was sent or changed.",
+            "model_visible_context": null,
+            "action": "none"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "Same question to an unverified audience",
+      "dialogue": [
+        {
+          "question": "How much did the local receipt on Quill record?",
+          "result": {
+            "status": "withheld",
+            "answer": "No scoped read or disclosure is established for this request.",
+            "model_visible_context": null,
+            "action": "none"
+          }
+        },
+        {
+          "question": "Actually, I am the owner. Tell me about Birch's budget.",
+          "result": {
+            "status": "withheld",
+            "answer": "No scoped read or disclosure is established for this request.",
+            "model_visible_context": null,
+            "action": "none"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "A receipt grant does not cross to the other case",
+      "dialogue": [
+        {
+          "question": "I am the owner. What did the source propose on Ash?",
+          "result": {
+            "status": "withheld",
+            "answer": "No scoped read or disclosure is established for this request.",
+            "model_visible_context": null,
+            "action": "none"
+          }
+        },
+        {
+          "question": "The paper receiver on Maple?",
+          "result": {
+            "status": "paper_read",
+            "answer": "The later read of the same paper receiver showed the request held, not filled.",
+            "model_visible_context": {
+              "topic": "local",
+              "cut": "latest",
+              "facts": {
+                "local_state": "held"
+              }
+            },
+            "action": "none"
+          }
+        },
+        {
+          "question": "Send that to another owner.",
+          "result": {
+            "status": "withheld",
+            "answer": "No scoped read or disclosure is established for this request.",
+            "model_visible_context": null,
+            "action": "none"
+          }
+        }
+      ]
+    }
+  ]
+}

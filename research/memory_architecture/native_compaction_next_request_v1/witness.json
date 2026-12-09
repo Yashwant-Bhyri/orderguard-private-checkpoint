@@ -1,0 +1,320 @@
+{
+  "schema": "og.open-code-native-next-request/1",
+  "executable": "OpenCode 1.18.18",
+  "probe_type": "real local OpenCode runtime / file-local deterministic model-interface double",
+  "arms": [
+    {
+      "arm": "bare",
+      "session_id": "ses_da3f0920cffejEEzg4VYF8Xxq7",
+      "processes": {
+        "first_ordinary": 74567,
+        "overflow": 74600,
+        "next_explicit_request": 74601
+      },
+      "token_measure": "The file-local double reports whitespace-token counts of the prompt actually supplied; not a frontier tokenizer. A long synthetic request triggered the actual runtime overflow/compactor.",
+      "native_compaction": {
+        "id": "msg_25c0f74a0001hiWUY8hZjCn81D",
+        "parent": "msg_25c0f749b001MwiQ9FbIcua6pb",
+        "runtime_agent": "compaction",
+        "model_id": "summary",
+        "stored_summary_sha256": "8c9934ef937a41a66226441d89b8f1f9fa091afef5ce993f51740dab63680e83",
+        "unchanged_after_reopening": true
+      },
+      "summarizer_adapter_request": {
+        "kind": "stream",
+        "pid": 74600,
+        "model": "summary",
+        "shape": [
+          [
+            "system",
+            630,
+            "552db0de0af1873a8acd4a631e2548345d4c43192de1d9be69c8feab4b41f80c"
+          ],
+          [
+            "user",
+            35577,
+            "4ad7360687bc1f7c3cca49fc53394116ed554e893c7eea48585f00e42001d390"
+          ]
+        ],
+        "hash": "79691caf2f37d51ffe74ada84ef866496bf7e0e4b22356a922f810dc19d06330",
+        "synthetic_whitespace_count": 7087,
+        "summary_instruction_detected": true,
+        "flags": {
+          "owner_literal": true,
+          "next_literal": false,
+          "synthetic_summary": false,
+          "has_deliberate_payload": true,
+          "pinned_evidence_system": false,
+          "pinned_evidence_any": true,
+          "foreign_fixture": false
+        }
+      },
+      "first_ordinary_after_compaction": {
+        "kind": "stream",
+        "pid": 74600,
+        "model": "only",
+        "shape": [
+          [
+            "system",
+            8915,
+            "a734e0c92bec3e1e9d0beae4ef1eea4b01bc666070adbb3c6a0dd7ee582898db"
+          ],
+          [
+            "user",
+            49,
+            "f2536a9b03e7a2e00cdc13a6cf19ea25c522dd9a388c067e6c67cb2e3ac81fe5"
+          ],
+          [
+            "assistant",
+            53,
+            "25badfb933bef608aab3dfbf3e9d6e7b69ecc59e72c0ab0e7104143f10a05603"
+          ],
+          [
+            "assistant",
+            47,
+            "2efb85aacade25732e74e5c11ebd9c76beeb86d3af771ee59843c6ce0068e2d0"
+          ],
+          [
+            "user",
+            127,
+            "5e07aea8e6d82ba770a951926768c55178e7d496d8348077ce1cf8f51fec8885"
+          ]
+        ],
+        "hash": "305ffeae1ecbc8fabd53ad1aaa050e87c22e6a4f838ea97d87315e70ef0daa50",
+        "synthetic_whitespace_count": 1473,
+        "summary_instruction_detected": false,
+        "flags": {
+          "owner_literal": false,
+          "next_literal": false,
+          "synthetic_summary": true,
+          "has_deliberate_payload": false,
+          "pinned_evidence_system": false,
+          "pinned_evidence_any": false,
+          "foreign_fixture": false
+        }
+      },
+      "first_explicit_request_in_new_process": {
+        "kind": "stream",
+        "pid": 74601,
+        "model": "only",
+        "shape": [
+          [
+            "system",
+            8915,
+            "a734e0c92bec3e1e9d0beae4ef1eea4b01bc666070adbb3c6a0dd7ee582898db"
+          ],
+          [
+            "user",
+            49,
+            "f2536a9b03e7a2e00cdc13a6cf19ea25c522dd9a388c067e6c67cb2e3ac81fe5"
+          ],
+          [
+            "assistant",
+            53,
+            "25badfb933bef608aab3dfbf3e9d6e7b69ecc59e72c0ab0e7104143f10a05603"
+          ],
+          [
+            "assistant",
+            47,
+            "2efb85aacade25732e74e5c11ebd9c76beeb86d3af771ee59843c6ce0068e2d0"
+          ],
+          [
+            "user",
+            127,
+            "5e07aea8e6d82ba770a951926768c55178e7d496d8348077ce1cf8f51fec8885"
+          ],
+          [
+            "assistant",
+            47,
+            "2efb85aacade25732e74e5c11ebd9c76beeb86d3af771ee59843c6ce0068e2d0"
+          ],
+          [
+            "user",
+            54,
+            "6737148e7445b8ad7a0a0fefcb79bf249daa73730542fcbc2f9bca6497fed9ee"
+          ]
+        ],
+        "hash": "8b0725511387eeb1dbb43b505c316d812948105d556ced757e35e2f25c1aa138",
+        "synthetic_whitespace_count": 1475,
+        "summary_instruction_detected": false,
+        "flags": {
+          "owner_literal": false,
+          "next_literal": true,
+          "synthetic_summary": true,
+          "has_deliberate_payload": false,
+          "pinned_evidence_system": false,
+          "pinned_evidence_any": false,
+          "foreign_fixture": false
+        }
+      },
+      "source_read": {
+        "scope": "A",
+        "known_prefix": {
+          "seq": 25,
+          "hash": "35a6c4f881bd4b1d2442797732b20ffb6a598b3133238df7ba2c113048868d64"
+        },
+        "id": "covenant-notice",
+        "source_display_sha256": "f95a54a656bf200b37fde4d6aa995c7cfc79c27f127168192ee191f1967edde6",
+        "in_configured_instructions": false
+      },
+      "no_model_or_order": true
+    },
+    {
+      "arm": "pinned-native-instructions",
+      "session_id": "ses_da3f083ecffex5FuxQZV7l56CT",
+      "processes": {
+        "first_ordinary": 74613,
+        "overflow": 74650,
+        "next_explicit_request": 74678
+      },
+      "token_measure": "The file-local double reports whitespace-token counts of the prompt actually supplied; not a frontier tokenizer. A long synthetic request triggered the actual runtime overflow/compactor.",
+      "native_compaction": {
+        "id": "msg_25c0f8392001KGt4ngJ7EiueXf",
+        "parent": "msg_25c0f838f001bGf7sDAJR1SK9w",
+        "runtime_agent": "compaction",
+        "model_id": "summary",
+        "stored_summary_sha256": "8c9934ef937a41a66226441d89b8f1f9fa091afef5ce993f51740dab63680e83",
+        "unchanged_after_reopening": true
+      },
+      "summarizer_adapter_request": {
+        "kind": "stream",
+        "pid": 74650,
+        "model": "summary",
+        "shape": [
+          [
+            "system",
+            630,
+            "552db0de0af1873a8acd4a631e2548345d4c43192de1d9be69c8feab4b41f80c"
+          ],
+          [
+            "user",
+            35577,
+            "4ad7360687bc1f7c3cca49fc53394116ed554e893c7eea48585f00e42001d390"
+          ]
+        ],
+        "hash": "79691caf2f37d51ffe74ada84ef866496bf7e0e4b22356a922f810dc19d06330",
+        "synthetic_whitespace_count": 7087,
+        "summary_instruction_detected": true,
+        "flags": {
+          "owner_literal": true,
+          "next_literal": false,
+          "synthetic_summary": false,
+          "has_deliberate_payload": true,
+          "pinned_evidence_system": false,
+          "pinned_evidence_any": true,
+          "foreign_fixture": false
+        }
+      },
+      "first_ordinary_after_compaction": {
+        "kind": "stream",
+        "pid": 74650,
+        "model": "only",
+        "shape": [
+          [
+            "system",
+            9215,
+            "9087ef8222161de0a32c6043bfe5bb1a86d52dba23253d745c158c5c968455fa"
+          ],
+          [
+            "user",
+            49,
+            "f2536a9b03e7a2e00cdc13a6cf19ea25c522dd9a388c067e6c67cb2e3ac81fe5"
+          ],
+          [
+            "assistant",
+            53,
+            "25badfb933bef608aab3dfbf3e9d6e7b69ecc59e72c0ab0e7104143f10a05603"
+          ],
+          [
+            "assistant",
+            47,
+            "2efb85aacade25732e74e5c11ebd9c76beeb86d3af771ee59843c6ce0068e2d0"
+          ],
+          [
+            "user",
+            127,
+            "5e07aea8e6d82ba770a951926768c55178e7d496d8348077ce1cf8f51fec8885"
+          ]
+        ],
+        "hash": "7847f6a98ac5ae084fb0aff6b77f250d351951e464f3ebcacd77d58b4589ba44",
+        "synthetic_whitespace_count": 1498,
+        "summary_instruction_detected": false,
+        "flags": {
+          "owner_literal": false,
+          "next_literal": false,
+          "synthetic_summary": true,
+          "has_deliberate_payload": false,
+          "pinned_evidence_system": true,
+          "pinned_evidence_any": true,
+          "foreign_fixture": false
+        }
+      },
+      "first_explicit_request_in_new_process": {
+        "kind": "stream",
+        "pid": 74678,
+        "model": "only",
+        "shape": [
+          [
+            "system",
+            9215,
+            "9087ef8222161de0a32c6043bfe5bb1a86d52dba23253d745c158c5c968455fa"
+          ],
+          [
+            "user",
+            49,
+            "f2536a9b03e7a2e00cdc13a6cf19ea25c522dd9a388c067e6c67cb2e3ac81fe5"
+          ],
+          [
+            "assistant",
+            53,
+            "25badfb933bef608aab3dfbf3e9d6e7b69ecc59e72c0ab0e7104143f10a05603"
+          ],
+          [
+            "assistant",
+            47,
+            "2efb85aacade25732e74e5c11ebd9c76beeb86d3af771ee59843c6ce0068e2d0"
+          ],
+          [
+            "user",
+            127,
+            "5e07aea8e6d82ba770a951926768c55178e7d496d8348077ce1cf8f51fec8885"
+          ],
+          [
+            "assistant",
+            47,
+            "2efb85aacade25732e74e5c11ebd9c76beeb86d3af771ee59843c6ce0068e2d0"
+          ],
+          [
+            "user",
+            54,
+            "6737148e7445b8ad7a0a0fefcb79bf249daa73730542fcbc2f9bca6497fed9ee"
+          ]
+        ],
+        "hash": "4f14a030cd09c68855cb4f2a4cc5e6a51734b6e24d796d0cf5568e85ee425382",
+        "synthetic_whitespace_count": 1500,
+        "summary_instruction_detected": false,
+        "flags": {
+          "owner_literal": false,
+          "next_literal": true,
+          "synthetic_summary": true,
+          "has_deliberate_payload": false,
+          "pinned_evidence_system": true,
+          "pinned_evidence_any": true,
+          "foreign_fixture": false
+        }
+      },
+      "source_read": {
+        "scope": "A",
+        "known_prefix": {
+          "seq": 25,
+          "hash": "35a6c4f881bd4b1d2442797732b20ffb6a598b3133238df7ba2c113048868d64"
+        },
+        "id": "covenant-notice",
+        "source_display_sha256": "f95a54a656bf200b37fde4d6aa995c7cfc79c27f127168192ee191f1967edde6",
+        "in_configured_instructions": true
+      },
+      "no_model_or_order": true
+    }
+  ],
+  "limits": "No remote model, provider, actual token quality or real data. The explicit absolute instructions file contains one pre-rendered, scoped read. It is not a dynamic, mandatory, current or production-grade compaction hook."
+}

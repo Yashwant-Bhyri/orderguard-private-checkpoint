@@ -1,0 +1,66 @@
+{
+  "boundary": {
+    "controller_role": "system",
+    "data_segment_byte_interval": [
+      148,
+      437
+    ],
+    "first_explicit_resumed_ordinary_replayed_same_tool_result": true,
+    "first_ordinary_requested_read_without_source": true,
+    "following_ordinary_received_tool_data": true,
+    "independently_reconstructed_wire_sha256": "dca102dc8ae63acdc09df5cf0dcfe673b94e3836075f3a537fc53eef28ef5e8c",
+    "independently_reconstructed_wire_size": 289,
+    "known_cut": {
+      "hash": "35a6c4f881bd4b1d2442797732b20ffb6a598b3133238df7ba2c113048868d64",
+      "seq": 25
+    },
+    "native_read_call_id": "LOCAL-READ-REQUEST",
+    "native_summary_is_not_source": true,
+    "native_tool_leaf_sha256": "83116db47801c664ad8003380cb4ba43c19d77e5aa017c4873368f61b8af3925",
+    "native_tool_message_id": "msg_25c13a4930014n9G8jN0qZ7DSo",
+    "ordinary_requests_sha256": [
+      "888d172714505fed4fe04c9e591a367900f272f3be9d2c83616b5c4fa0dd64b4",
+      "148fedb1c41f75e930b0a924319879cad001f8123c3b669df7a024bea511d957",
+      "7431e698db7cd5a2b8b092a461bb9928ca6ee40b0174ca94abaa317a21b53bad"
+    ],
+    "scope": "A",
+    "source_display_utf8_sha256": "f95a54a656bf200b37fde4d6aa995c7cfc79c27f127168192ee191f1967edde6",
+    "source_marker_roles_on_offering_and_reopen": [
+      "tool"
+    ],
+    "summary_message_id": "msg_25c13a486001lawO1PnhPr9K1K",
+    "summary_sha256": "8c9934ef937a41a66226441d89b8f1f9fa091afef5ce993f51740dab63680e83",
+    "wrong_scope_native_runtime_resume_attempted": false,
+    "wrong_scope_source_reader_status": "scope_or_cut_not_enrolled"
+  },
+  "criteria_sha256": "f86eba975bb79c4fe4decd86d0da4a0bec4551a50497a08492e7def659177cd0",
+  "narrow_claim": "Offer of one historical archive record on the ordinary tool-data channel, not current owner authority, semantic model compliance or a production Memory gate.",
+  "native_projection": {
+    "entire_tool_leaf_retained": false,
+    "native_record_versus_model_role": "assistant-owned native tool-call part; outbound archive result exclusively tool role",
+    "native_session": "ses_da3ec63d1ffex5KltEqdEmSpWO",
+    "ordinary_assistant_after_resume": "msg_25c13a83f001r78FRUu8bEK652",
+    "original_native_db_reopenable": false,
+    "projected_sqlite_sha256": "f7b680ab742ef09e6a50eaa8fb332273d8707b49f0139f84e95dc3da10e33b2f",
+    "projection_row_matches_reconstructed_source_byte_for_byte": true,
+    "resume_user_message": "msg_25c13a767001IZrnyXGMYWAU67",
+    "source_slice_present_in_full": true
+  },
+  "not_measured": [
+    "original native SQLite: only safe projection retained",
+    "full tool leaf: only slice + digest retained",
+    "all-message full prompt independent rescanning: no raw prompts kept",
+    "separate summarizer request not retained in this DATA receipt; stored summary digest matches known marker",
+    "signed active owner instruction survival, every-call enforcement, changed/revoked source/head across process restart"
+  ],
+  "restart": {
+    "global_latest_source_freshness": "not_established",
+    "host_read_same_archival_scope_head_and_bytes_before_resume": true,
+    "native_always_revalidates_scope_or_recovers_changed_head": "not_measured",
+    "native_read_reran_in_new_process": false,
+    "original_tool_result_replayed_in_first_new_ordinary_request": true,
+    "wrong_scope_refused_before_starting_open_code": true
+  },
+  "schema": "og.native-data-source-independent/1",
+  "source_witness_sha256": "8d3a5f9b3f070e439da9c92cc70a04e40992e36b778f15648c941c0572dcc75f"
+}

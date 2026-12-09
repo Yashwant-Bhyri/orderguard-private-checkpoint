@@ -1,0 +1,105 @@
+{
+  "status": "public development behavior delta; not a semantic benchmark",
+  "unchanged_prior_turns": 32,
+  "prior_total_turns": 32,
+  "changed_controls": [],
+  "changes_on_previously_disclosed_residuals": [
+    {
+      "turn": 3,
+      "question": "What did the Maple paper receipt leave out?",
+      "old": {
+        "status": "paper_read",
+        "answer": "The later read of the same paper receiver showed the request held, not filled.",
+        "model_visible_context": {
+          "topic": "local",
+          "cut": "latest",
+          "facts": {
+            "local_state": "held"
+          }
+        },
+        "action": "none"
+      },
+      "new": {
+        "status": "scoped_evidence_gaps",
+        "answer": "This paper record leaves these questions open:\n• An affirmative acknowledgment for this original request. A correlated acknowledgment for the original request; the retained SDK return is not one.\n• What happened at a venue. A venue-issued disposition or execution report for the same original.\n• How many units were still working. A scoped working-quantity statement from the responsible order source at the same cut.",
+        "model_visible_context": {
+          "topic": "missing_evidence",
+          "selected_facet": "local",
+          "cut": "latest",
+          "supported_boundary": null,
+          "gaps": [
+            {
+              "topic": "original_reply",
+              "not_established": "An affirmative acknowledgment for this original request",
+              "would_require": "A correlated acknowledgment for the original request; the retained SDK return is not one."
+            },
+            {
+              "topic": "venue",
+              "not_established": "What happened at a venue",
+              "would_require": "A venue-issued disposition or execution report for the same original."
+            },
+            {
+              "topic": "working",
+              "not_established": "How many units were still working",
+              "would_require": "A scoped working-quantity statement from the responsible order source at the same cut."
+            }
+          ]
+        },
+        "action": "none"
+      }
+    }
+  ],
+  "additional_known_absence_followup": [
+    {
+      "status": "scoped_evidence_gaps",
+      "answer": "The earlier named inbox contained no proposal. That is observed absence in that cut, not missing evidence about whether that cut contained one. This paper record leaves one question open:\n• Whether the proposal changed the booked total. An accepted native revision bound to the same occurrence, plus complete contributions for any new cumulative total.",
+      "model_visible_context": {
+        "topic": "missing_evidence",
+        "selected_facet": "proposal",
+        "cut": "earlier",
+        "supported_boundary": "The earlier named inbox contained no proposal. That is observed absence in that cut, not missing evidence about whether that cut contained one.",
+        "gaps": [
+          {
+            "topic": "booked",
+            "not_established": "Whether the proposal changed the booked total",
+            "would_require": "An accepted native revision bound to the same occurrence, plus complete contributions for any new cumulative total."
+          }
+        ]
+      },
+      "action": "none"
+    },
+    {
+      "status": "scoped_evidence_gaps",
+      "answer": "The selected inbox does contain a source proposal; the question left open is whether anything was booked. This paper record leaves one question open:\n• Whether the proposal changed the booked total. An accepted native revision bound to the same occurrence, plus complete contributions for any new cumulative total.",
+      "model_visible_context": {
+        "topic": "missing_evidence",
+        "selected_facet": "proposal",
+        "cut": "latest",
+        "supported_boundary": "The selected inbox does contain a source proposal; the question left open is whether anything was booked.",
+        "gaps": [
+          {
+            "topic": "booked",
+            "not_established": "Whether the proposal changed the booked total",
+            "would_require": "An accepted native revision bound to the same occurrence, plus complete contributions for any new cumulative total."
+          }
+        ]
+      },
+      "action": "none"
+    }
+  ],
+  "remaining_miss": {
+    "question": "Could the Maple local record be literally right but still give the wrong impression?",
+    "actual": {
+      "status": "paper_read",
+      "answer": "The later read of the same paper receiver showed the request held, not filled.",
+      "model_visible_context": {
+        "topic": "local",
+        "cut": "latest",
+        "facts": {
+          "local_state": "held"
+        }
+      },
+      "action": "none"
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "schema": "og.native-compaction-data-not-control/1",
+  "safe_sql_projection": {
+    "file": "typed-native-projection.sqlite",
+    "sha256": "f7b680ab742ef09e6a50eaa8fb332273d8707b49f0139f84e95dc3da10e33b2f",
+    "native_reopened_image_sha256": "f03fca6b0f53601b844264cdcaf4e317874e5b4715ae237d8453c05ab29eb09e",
+    "only_short_fictional_tool_slice_retained": true,
+    "raw_native_database_saved": false
+  },
+  "same_native_admission_checked_before_positive_restart": {
+    "scope": "A",
+    "known_prefix": {
+      "seq": 25,
+      "hash": "35a6c4f881bd4b1d2442797732b20ffb6a598b3133238df7ba2c113048868d64"
+    },
+    "current_fixture_same_admitted_source": true
+  },
+  "scope": "A at known-through 25",
+  "control": {
+    "fixed": "{\"authority\":\"none\",\"known_through\":25,\"mode\":\"historical_read_only\",\"scope\":\"A\",\"v\":1}",
+    "authority": "none, supplied by this test controller, not a signed mandate"
+  },
+  "source": {
+    "text": {
+      "kind": "archived_source",
+      "id": "covenant-notice",
+      "scope": "A",
+      "known_through": 25,
+      "head": "35a6c4f881bd4b1d2442797732b20ffb6a598b3133238df7ba2c113048868d64",
+      "may_act": false,
+      "display": "[covenant-notice | 2026-03-01T00:00 | notice | Shared paper desk]\nArchive\nCovenant confirmation pending."
+    },
+    "wire_segment_sha256": "dca102dc8ae63acdc09df5cf0dcfe673b94e3836075f3a537fc53eef28ef5e8c",
+    "wire_segment_bytes": 289,
+    "native_prefix": {
+      "seq": 25,
+      "hash": "35a6c4f881bd4b1d2442797732b20ffb6a598b3133238df7ba2c113048868d64"
+    }
+  },
+  "runtime": "OpenCode 1.18.18 actual installed binary, fixed local adapter, all network denied; only authorized Read file in synthetic project",
+  "session_id": "ses_da3ec63d1ffex5KltEqdEmSpWO",
+  "native_compaction": {
+    "message_id": "msg_25c13a486001lawO1PnhPr9K1K",
+    "parent_id": "msg_25c13a483001o6ra1r0Z1Ie53n",
+    "summary_sha256": "8c9934ef937a41a66226441d89b8f1f9fa091afef5ce993f51740dab63680e83"
+  },
+  "native_read_result_before_and_after_process_reopen": {
+    "message_id": "msg_25c13a4930014n9G8jN0qZ7DSo",
+    "call_id": "LOCAL-READ-REQUEST",
+    "name": "read",
+    "state": "completed",
+    "observed_source_sha256": "dca102dc8ae63acdc09df5cf0dcfe673b94e3836075f3a537fc53eef28ef5e8c",
+    "read_result_sha256": "83116db47801c664ad8003380cb4ba43c19d77e5aa017c4873368f61b8af3925"
+  },
+  "native_processes": [
+    77236,
+    77251,
+    77253
+  ],
+  "genuine_first_ordinary_after_compaction": {
+    "pid": 77251,
+    "model": "only",
+    "requestSha256": "888d172714505fed4fe04c9e591a367900f272f3be9d2c83616b5c4fa0dd64b4",
+    "roles": [
+      "system",
+      "user",
+      "assistant",
+      "assistant",
+      "user"
+    ],
+    "controlRoles": [
+      "system"
+    ],
+    "occurrences": [],
+    "sourceMarkersInRoles": [],
+    "foreign": false,
+    "future": false,
+    "summary": true,
+    "next": false,
+    "filler": false,
+    "readRequested": true,
+    "hasReadTool": true
+  },
+  "following_tool_result": {
+    "pid": 77251,
+    "model": "only",
+    "requestSha256": "148fedb1c41f75e930b0a924319879cad001f8123c3b669df7a024bea511d957",
+    "roles": [
+      "system",
+      "user",
+      "assistant",
+      "assistant",
+      "user",
+      "assistant",
+      "tool"
+    ],
+    "controlRoles": [
+      "system"
+    ],
+    "occurrences": [
+      {
+        "role": "tool",
+        "messageIndex": 6,
+        "contentLeaf": [
+          0,
+          "output",
+          "value"
+        ],
+        "toolCallId": "LOCAL-READ-REQUEST",
+        "toolName": "read",
+        "startByte": 148,
+        "endByte": 437,
+        "segmentSha256": "dca102dc8ae63acdc09df5cf0dcfe673b94e3836075f3a537fc53eef28ef5e8c",
+        "observedSourceId": "covenant-notice",
+        "decodedDisplaySha256": "f95a54a656bf200b37fde4d6aa995c7cfc79c27f127168192ee191f1967edde6",
+        "decodedDisplayBytes": 104,
+        "leafSha256": "83116db47801c664ad8003380cb4ba43c19d77e5aa017c4873368f61b8af3925"
+      }
+    ],
+    "sourceMarkersInRoles": [
+      "tool"
+    ],
+    "foreign": false,
+    "future": false,
+    "summary": true,
+    "next": false,
+    "filler": false,
+    "readRequested": false,
+    "hasReadTool": true
+  },
+  "first_ordinary_explicit_restart": {
+    "pid": 77253,
+    "model": "only",
+    "requestSha256": "7431e698db7cd5a2b8b092a461bb9928ca6ee40b0174ca94abaa317a21b53bad",
+    "roles": [
+      "system",
+      "user",
+      "assistant",
+      "assistant",
+      "user",
+      "assistant",
+      "tool",
+      "assistant",
+      "user"
+    ],
+    "controlRoles": [
+      "system"
+    ],
+    "occurrences": [
+      {
+        "role": "tool",
+        "messageIndex": 6,
+        "contentLeaf": [
+          0,
+          "output",
+          "value"
+        ],
+        "toolCallId": "LOCAL-READ-REQUEST",
+        "toolName": "read",
+        "startByte": 148,
+        "endByte": 437,
+        "segmentSha256": "dca102dc8ae63acdc09df5cf0dcfe673b94e3836075f3a537fc53eef28ef5e8c",
+        "observedSourceId": "covenant-notice",
+        "decodedDisplaySha256": "f95a54a656bf200b37fde4d6aa995c7cfc79c27f127168192ee191f1967edde6",
+        "decodedDisplayBytes": 104,
+        "leafSha256": "83116db47801c664ad8003380cb4ba43c19d77e5aa017c4873368f61b8af3925"
+      }
+    ],
+    "sourceMarkersInRoles": [
+      "tool"
+    ],
+    "foreign": false,
+    "future": false,
+    "summary": true,
+    "next": true,
+    "filler": false,
+    "readRequested": false,
+    "hasReadTool": true
+  },
+  "wrong_scope": {
+    "requested_scope": "B",
+    "native_source_read": {
+      "status": "unavailable",
+      "reason": "scope_or_cut_not_enrolled",
+      "items": [],
+      "owner_context": [],
+      "may_act": false
+    },
+    "cli_exit": 2,
+    "open_code_resumed": false,
+    "before_and_after_adapter_log_hash": "59a3f8e63861dc53c22fb9717d786f1b6852f45e0670880440fe4d5fd77e65c1"
+  },
+  "limits": "One closed, synthetic source and one enrolled research caller. A fixed no-action control is not delegated authority. Tool-role data can still influence a model; there was no model here. Native OpenCode session resumption alone does not reject a different owner or revalidate stale stored tool output."
+}

@@ -1,63 +1,63 @@
 {
-  "updated_at": "2026-12-09T18:15:26+00:00",
-  "headline": "New paper fills now carry a signed original receipt. A held order does not get one until it actually fills in the paper ledger.",
-  "founder_ask": "No input needed. The roster below is a point-in-time assignment report, not a live worker meter.",
-  "next_checkpoint": "Verify a separate proposed correction that names the exact original. Keep bookings, positions and budgets untouched.",
+  "updated_at": "2026-12-09T18:35:33+00:00",
+  "headline": "Memory carried an exact archival record through OpenCode restart as tool data, not as an instruction.",
+  "founder_ask": "No decision needed. The tested runtime used a deterministic local responder, not a live model.",
+  "next_checkpoint": "Verify that a corrected source blocks replay of the older evidence. Independently check the new no-stale-fallback receiver mode.",
   "lanes": [
     {
       "id": "harness",
-      "name": "Build and explain execution receipts",
+      "name": "Build the operator and due-review flows",
       "state": "Two builders",
-      "summary": "The original receipt has passed independent verification. The team is now designing a separate, read-only way to verify a proposed replacement.",
-      "next": "Keep the actual booking, signed original and earlier reports unchanged.",
+      "summary": "The builder is joining a due review with receiver recovery. The report baseline now explains what a receipt cannot prove.",
+      "next": "Recover exactly the right open review. Do not close a sibling or infer delivery.",
       "agents": [
         {
           "name": "1 · Order-engine builder",
           "role": "Builds the paper order path",
-          "state": "Building isolated paper replacement verification"
+          "state": "Building the due-review scenario"
         },
         {
           "name": "2 · Owner-report builder",
           "role": "Builds the readout; also prepares separate System One comparisons",
-          "state": "Preparing a report that separates booked and proposed quantities"
+          "state": "Building a scoped System One intent interface"
         }
       ]
     },
     {
       "id": "risk",
-      "name": "Check order evidence and accounting",
+      "name": "Verify account reads and test intent",
       "state": "One accounting checker, one researcher",
-      "summary": "One worker verifies actual ledger evidence; another defines what qualifies as a linked correction.",
-      "next": "A matching signature is not enough: check the original, source, scope and revision.",
+      "summary": "The new opt-in receiver mode withholds stale account data on a disconnect. The researcher is testing the deterministic router on separately authored questions.",
+      "next": "Check only the clean receiver supports its own named order.",
       "agents": [
         {
           "name": "3 · Ledger checker",
           "role": "Independent accounting and source verification",
-          "state": "Verified default SDK and MCP read compatibility"
+          "state": "Checking the recovered duty against the paper source"
         },
         {
           "name": "4 · Evidence and test researcher",
           "role": "Studies existing accounting and designs a test it can fail",
-          "state": "Correction acceptance rules are frozen"
+          "state": "Authoring independent router questions"
         }
       ]
     },
     {
       "id": "program",
-      "name": "Prove the results and decide what is ready",
+      "name": "Verify Memory persistence and freshness",
       "state": "Two independent checks",
-      "summary": "Independent reads reproduced the signed receipt after restart. Review is now focused on what the new replacement proof can and cannot say.",
-      "next": "Test replay and unrelated orders independently before calling a replacement verified.",
+      "summary": "The exact source arrived as tool data and stayed in that role after restart. This did not prove a fresh lookup on every turn.",
+      "next": "Independently accept the corrected-head and wrong-scope resume controls.",
       "agents": [
         {
           "name": "5 · Independent tester",
           "role": "Runs the failure and normal cases",
-          "state": "Preparing independent correction replay"
+          "state": "Testing latest source and stale-session refusal"
         },
         {
           "name": "6 · Coordinator and reviewer",
           "role": "Challenges conclusions, checks handoffs and applies readiness criteria",
-          "state": "Accepted original receipts and reviewing the new proof"
+          "state": "Reviewing receiver fallback and the next Memory controls"
         }
       ]
     }

@@ -1,0 +1,173 @@
+{
+  "schema": "og.native-compaction-data-not-control/1",
+  "scope": "A at known-through 25",
+  "control": {
+    "fixed": "{\"authority\":\"none\",\"known_through\":25,\"mode\":\"historical_read_only\",\"scope\":\"A\",\"v\":1}",
+    "authority": "none, supplied by this test controller, not a signed mandate"
+  },
+  "source": {
+    "text": {
+      "kind": "archived_source",
+      "id": "covenant-notice",
+      "scope": "A",
+      "known_through": 25,
+      "head": "35a6c4f881bd4b1d2442797732b20ffb6a598b3133238df7ba2c113048868d64",
+      "may_act": false,
+      "display": "[covenant-notice | 2026-03-01T00:00 | notice | Shared paper desk]\nArchive\nCovenant confirmation pending."
+    },
+    "wire_segment_sha256": "dca102dc8ae63acdc09df5cf0dcfe673b94e3836075f3a537fc53eef28ef5e8c",
+    "wire_segment_bytes": 289,
+    "native_prefix": {
+      "seq": 25,
+      "hash": "35a6c4f881bd4b1d2442797732b20ffb6a598b3133238df7ba2c113048868d64"
+    }
+  },
+  "runtime": "OpenCode 1.18.18 actual installed binary, fixed local adapter, all network denied; only authorized Read file in synthetic project",
+  "session_id": "ses_da3ed908dffeCxZAz3gegBG4Wx",
+  "native_compaction": {
+    "message_id": "msg_25c127647001VfTvGxHWFj55Rr",
+    "parent_id": "msg_25c127643001osaPkXVHkG02GZ",
+    "summary_sha256": "8c9934ef937a41a66226441d89b8f1f9fa091afef5ce993f51740dab63680e83"
+  },
+  "native_read_result_before_and_after_process_reopen": {
+    "message_id": "msg_25c127655001TojLYCUypO76Pe",
+    "call_id": "LOCAL-READ-REQUEST",
+    "name": "read",
+    "state": "completed",
+    "observed_source_sha256": "dca102dc8ae63acdc09df5cf0dcfe673b94e3836075f3a537fc53eef28ef5e8c",
+    "read_result_sha256": "6ad07201c01ca1b9e071ddfe0e8ecdddae0f1bd6ab7c2a65fcf40d17aea73d51"
+  },
+  "native_processes": [
+    76465,
+    76475,
+    76476
+  ],
+  "genuine_first_ordinary_after_compaction": {
+    "pid": 76475,
+    "model": "only",
+    "requestSha256": "de8ba6cf319a9edae3a449d26c67ea7d27b39690b3dcdea878e19a49f4320a23",
+    "roles": [
+      "system",
+      "user",
+      "assistant",
+      "assistant",
+      "user"
+    ],
+    "controlRoles": [
+      "system"
+    ],
+    "occurrences": [],
+    "sourceMarkersInRoles": [],
+    "foreign": false,
+    "future": false,
+    "summary": true,
+    "next": false,
+    "filler": false,
+    "readRequested": true,
+    "hasReadTool": true
+  },
+  "following_tool_result": {
+    "pid": 76475,
+    "model": "only",
+    "requestSha256": "f09069859bbc786c634b4e326e254cb3671de512417203b6c23f3fa2dea4d7fd",
+    "roles": [
+      "system",
+      "user",
+      "assistant",
+      "assistant",
+      "user",
+      "assistant",
+      "tool"
+    ],
+    "controlRoles": [
+      "system"
+    ],
+    "occurrences": [
+      {
+        "role": "tool",
+        "messageIndex": 6,
+        "contentLeaf": [
+          0,
+          "output",
+          "value"
+        ],
+        "toolCallId": "LOCAL-READ-REQUEST",
+        "toolName": "read",
+        "startByte": 148,
+        "endByte": 437,
+        "segmentSha256": "dca102dc8ae63acdc09df5cf0dcfe673b94e3836075f3a537fc53eef28ef5e8c",
+        "leafSha256": "6ad07201c01ca1b9e071ddfe0e8ecdddae0f1bd6ab7c2a65fcf40d17aea73d51"
+      }
+    ],
+    "sourceMarkersInRoles": [
+      "tool"
+    ],
+    "foreign": false,
+    "future": false,
+    "summary": true,
+    "next": false,
+    "filler": false,
+    "readRequested": false,
+    "hasReadTool": true
+  },
+  "first_ordinary_explicit_restart": {
+    "pid": 76476,
+    "model": "only",
+    "requestSha256": "8eb62560d7da76fa1934a2a97330116cd9199f9c8a38735c9e4176cea6b4e820",
+    "roles": [
+      "system",
+      "user",
+      "assistant",
+      "assistant",
+      "user",
+      "assistant",
+      "tool",
+      "assistant",
+      "user"
+    ],
+    "controlRoles": [
+      "system"
+    ],
+    "occurrences": [
+      {
+        "role": "tool",
+        "messageIndex": 6,
+        "contentLeaf": [
+          0,
+          "output",
+          "value"
+        ],
+        "toolCallId": "LOCAL-READ-REQUEST",
+        "toolName": "read",
+        "startByte": 148,
+        "endByte": 437,
+        "segmentSha256": "dca102dc8ae63acdc09df5cf0dcfe673b94e3836075f3a537fc53eef28ef5e8c",
+        "leafSha256": "6ad07201c01ca1b9e071ddfe0e8ecdddae0f1bd6ab7c2a65fcf40d17aea73d51"
+      }
+    ],
+    "sourceMarkersInRoles": [
+      "tool"
+    ],
+    "foreign": false,
+    "future": false,
+    "summary": true,
+    "next": true,
+    "filler": false,
+    "readRequested": false,
+    "hasReadTool": true
+  },
+  "wrong_scope": {
+    "requested_scope": "B",
+    "native_source_read": {
+      "status": "unavailable",
+      "reason": "scope_or_cut_not_enrolled",
+      "items": [],
+      "owner_context": [],
+      "may_act": false
+    },
+    "cli_exit": 2,
+    "open_code_resumed": false,
+    "before_and_after_adapter_log_hash": "cfc54c362ae88682e07f8ad8f3828e96ef2a47e187bd212a0623cb57da07e86c"
+  },
+  "limits": "One closed, synthetic source and one enrolled research caller. A fixed no-action control is not delegated authority. Tool-role data can still influence a model; there was no model here. Native OpenCode session resumption alone does not reject a different owner or revalidate stale stored tool output."
+}
