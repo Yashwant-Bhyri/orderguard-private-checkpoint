@@ -1,7 +1,7 @@
 {
   "schema": "orderguard.readiness.v1",
-  "as_of": "2026-12-09T18:35:33+00:00",
-  "mvp_score": 59.5,
+  "as_of": "2026-12-09T18:41:58+00:00",
+  "mvp_score": 60.75,
   "mvp_max": 100,
   "production_target": 150,
   "hardening_earned": 0,
@@ -81,11 +81,11 @@
       "id": "C09",
       "name": "Time and deadlines",
       "weight": 5,
-      "tier": 2,
-      "earned": 2.5,
-      "works": "A local clock catch-up gives one scoped review item; an impossible date no longer hides other duties.",
-      "next": "Prove durable catch-up/acknowledgment through real process downtime and both time axes.",
-      "evidence": "Native invalid-date agenda regression and C09 offline catch-up"
+      "tier": 3,
+      "earned": 3.75,
+      "works": "A local paper timer recovered one review after its worker was killed. It offered the same review until a persisted local acknowledgement, then stopped reoffering it.",
+      "next": "Prove operating-time wake and independently observed delivery acknowledgement where required; distinguish late from expired duties.",
+      "evidence": "Real worker stop; simulated deadline jump; five saved SQLite cuts, one reminder and one local acknowledgement."
     },
     {
       "id": "C10",
@@ -224,9 +224,9 @@
     }
   ],
   "next_checkpoint": {
-    "title": "Prevent stale Memory when an agent resumes",
-    "why": "A session can remember a real document accurately while still remembering the wrong version for a current decision.",
-    "proof": "Accept replay only if it is still the right scope and cut. Independently verify a corrected head or wrong scope is withheld before the next request starts."
+    "title": "Make a paper review release recheck the exact request",
+    "why": "Approving a review must not approve a different order or survive a change of authority without a check.",
+    "proof": "Use an actual local paper hold. Prove the matching current release works and stale terms, revoked authority or the wrong scope cannot move it."
   },
   "scope_note": "Rough engineering estimate from verified local C02–C16 PRD artifacts, not percent complete, effort spent, a release certificate, or permission to trade. Points move only when the stated evidence improves. A full MVP means all declared capabilities work together at a named supported scope. Beyond 100, only confirmed production-grade hardening earns the additional 50. Local partial hardening may be useful without yet earning release credit."
 }

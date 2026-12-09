@@ -1,0 +1,59 @@
+{
+  "schema": "og.catchup-durable-readback/1",
+  "source_capture_sha256": "9e617b672c15cc69a96a221fbc801ac636699ce54c11643aa93783ecfcb104cc",
+  "occurrence_id": "5f2f238d0876d76aa05062354e01de9cd73d91f87ed939349590226e7ded3544",
+  "duty": "B1",
+  "source_due_day": "2030-02-03",
+  "reminder_eligible_utc": "2030-02-03T09:00:00Z",
+  "first_identified_utc": "2030-02-04T10:00:00Z",
+  "locally_acknowledged_utc": "2030-02-04T10:05:00Z",
+  "simulation_delay_hours": 25,
+  "independent_physical_checkpoints": [
+    {
+      "checkpoint": "before_shutdown",
+      "identified_count": 0,
+      "ack_count": 0,
+      "last_serial": 1
+    },
+    {
+      "checkpoint": "while_down",
+      "identified_count": 0,
+      "ack_count": 0,
+      "last_serial": 1
+    },
+    {
+      "checkpoint": "caught_unacked",
+      "identified_count": 1,
+      "ack_count": 0,
+      "last_serial": 2
+    },
+    {
+      "checkpoint": "after_ack",
+      "identified_count": 1,
+      "ack_count": 1,
+      "last_serial": 3
+    },
+    {
+      "checkpoint": "final_restart",
+      "identified_count": 1,
+      "ack_count": 1,
+      "last_serial": 3
+    }
+  ],
+  "as_known_at_eligibility_and_serial_frontier": {
+    "due_but_before_restart": "eligible_but_no_identification_in_this_cut",
+    "first_restart": "identified_pending_local_ack",
+    "retrospective_at_identification_cut": "identified_pending_local_ack",
+    "after_local_ack": "acknowledged_locally",
+    "wrong_scope": "not_enrolled",
+    "unenrolled_sibling": "not_enrolled"
+  },
+  "B1_and_B2_source_status": [
+    "open",
+    "open"
+  ],
+  "owner_delivery": null,
+  "economic_discharge": null,
+  "process_witness": "SIGKILL/reap reported by pinned controller; process absence not derivable from SQLite",
+  "clock_scope": "scenario UTC plus SQLite sequence; not elapsed outage or trusted off-host time"
+}

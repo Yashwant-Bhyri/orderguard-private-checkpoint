@@ -1,9 +1,9 @@
 {
-  "captured_utc": "2026-12-09T18:39:08+00:00",
+  "captured_utc": "2026-12-09T18:42:21+00:00",
   "source_base_commit": "28714a04d755740e80d2ffd954a5454ef9a927d9",
-  "scope": "Prior screened private checkpoint plus verified receiver-required reads, linked paper due recovery, closed-snapshot audit and deterministic router development evidence. No runtime or unfinished successor artifacts.",
-  "included_files": 25024,
-  "included_bytes": 333437628,
+  "scope": "Prior screened private checkpoint plus durable one-review catch-up and bounded native Memory freshness/rebrief. Raw OpenCode session and unfinished successor files excluded.",
+  "included_files": 25057,
+  "included_bytes": 333666483,
   "omitted_by_reason": {
     "legacy offensive tooling or reproduction assets": 31,
     "credential URL": 1,

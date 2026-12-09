@@ -1,0 +1,214 @@
+{
+  "cuts": {
+    "after_ack": {
+      "ack_count": 1,
+      "file_sha256": "8d4295c661d047d1792afd5235b64c66685b743bd6028bcc1477d469b458cb16",
+      "history": [
+        {
+          "kind": "enrolled",
+          "observed_at": "2030-02-02T16:00:00Z",
+          "occurrence_id": null,
+          "recorded_at": "2030-02-02T16:00:00Z",
+          "seq": 1
+        },
+        {
+          "kind": "identified",
+          "observed_at": "2030-02-04T10:00:00Z",
+          "occurrence_id": "5f2f238d0876d76aa05062354e01de9cd73d91f87ed939349590226e7ded3544",
+          "recorded_at": "2030-02-04T10:00:00Z",
+          "seq": 2
+        },
+        {
+          "kind": "acknowledged",
+          "observed_at": "2030-02-04T10:05:00Z",
+          "occurrence_id": "5f2f238d0876d76aa05062354e01de9cd73d91f87ed939349590226e7ded3544",
+          "recorded_at": "2030-02-04T10:05:00Z",
+          "seq": 3
+        }
+      ],
+      "occurrence_count": 1
+    },
+    "before_shutdown": {
+      "ack_count": 0,
+      "file_sha256": "866ea2069472cebbc3caeb51dca70462c168e39fb89c7436d20c3ac6e13b3529",
+      "history": [
+        {
+          "kind": "enrolled",
+          "observed_at": "2030-02-02T16:00:00Z",
+          "occurrence_id": null,
+          "recorded_at": "2030-02-02T16:00:00Z",
+          "seq": 1
+        }
+      ],
+      "occurrence_count": 0
+    },
+    "caught_unacked": {
+      "ack_count": 0,
+      "file_sha256": "04b97fda6bd31c1168c3ab836b1ad722af36f156a046edcadf46150d97511d26",
+      "history": [
+        {
+          "kind": "enrolled",
+          "observed_at": "2030-02-02T16:00:00Z",
+          "occurrence_id": null,
+          "recorded_at": "2030-02-02T16:00:00Z",
+          "seq": 1
+        },
+        {
+          "kind": "identified",
+          "observed_at": "2030-02-04T10:00:00Z",
+          "occurrence_id": "5f2f238d0876d76aa05062354e01de9cd73d91f87ed939349590226e7ded3544",
+          "recorded_at": "2030-02-04T10:00:00Z",
+          "seq": 2
+        }
+      ],
+      "occurrence_count": 1
+    },
+    "final_restart": {
+      "ack_count": 1,
+      "file_sha256": "5d8e13d7c119e974b48db729aefcb7ff16fdcb3ebe56e590e1c0877bd777e3df",
+      "history": [
+        {
+          "kind": "enrolled",
+          "observed_at": "2030-02-02T16:00:00Z",
+          "occurrence_id": null,
+          "recorded_at": "2030-02-02T16:00:00Z",
+          "seq": 1
+        },
+        {
+          "kind": "identified",
+          "observed_at": "2030-02-04T10:00:00Z",
+          "occurrence_id": "5f2f238d0876d76aa05062354e01de9cd73d91f87ed939349590226e7ded3544",
+          "recorded_at": "2030-02-04T10:00:00Z",
+          "seq": 2
+        },
+        {
+          "kind": "acknowledged",
+          "observed_at": "2030-02-04T10:05:00Z",
+          "occurrence_id": "5f2f238d0876d76aa05062354e01de9cd73d91f87ed939349590226e7ded3544",
+          "recorded_at": "2030-02-04T10:05:00Z",
+          "seq": 3
+        }
+      ],
+      "occurrence_count": 1
+    },
+    "while_down": {
+      "ack_count": 0,
+      "file_sha256": "866ea2069472cebbc3caeb51dca70462c168e39fb89c7436d20c3ac6e13b3529",
+      "history": [
+        {
+          "kind": "enrolled",
+          "observed_at": "2030-02-02T16:00:00Z",
+          "occurrence_id": null,
+          "recorded_at": "2030-02-02T16:00:00Z",
+          "seq": 1
+        }
+      ],
+      "occurrence_count": 0
+    }
+  },
+  "incarnation": "de1760b3-544d-4e20-a1bf-8e41bcd8f02d",
+  "notification_sent_or_business_duty_closed": false,
+  "runs": {
+    "first_local_ack": {
+      "ack_seq": 3,
+      "new_ack": true,
+      "occurrence_id": "5f2f238d0876d76aa05062354e01de9cd73d91f87ed939349590226e7ded3544",
+      "ok": true,
+      "pid": 81528,
+      "state": "local_attention_acknowledged"
+    },
+    "first_restart": {
+      "ack_seq": null,
+      "effective_due_day": "2030-02-03",
+      "eligible_at": "2030-02-03T09:00:00Z",
+      "identified_seq": 2,
+      "new_occurrences": 1,
+      "observed_at": "2030-02-04T10:00:00Z",
+      "ok": true,
+      "pending_ids": [
+        "5f2f238d0876d76aa05062354e01de9cd73d91f87ed939349590226e7ded3544"
+      ],
+      "pid": 81523,
+      "state": "attention_pending"
+    },
+    "live_before_due": {
+      "ack_seq": null,
+      "effective_due_day": "2030-02-03",
+      "eligible_at": "2030-02-03T09:00:00Z",
+      "identified_seq": null,
+      "new_occurrences": 0,
+      "observed_at": "2030-02-02T16:00:00Z",
+      "ok": true,
+      "pending_ids": [],
+      "pid": 81522,
+      "state": "not_due"
+    },
+    "provision": {
+      "eligible_at": "2030-02-03T09:00:00Z",
+      "item": "B1",
+      "ok": true,
+      "pid": 81512,
+      "state": "enrolled"
+    },
+    "repeat_same_ack": {
+      "ack_seq": 3,
+      "new_ack": false,
+      "occurrence_id": "5f2f238d0876d76aa05062354e01de9cd73d91f87ed939349590226e7ded3544",
+      "ok": true,
+      "pid": 81529,
+      "state": "local_attention_acknowledged"
+    },
+    "restart_after_ack": {
+      "ack_seq": 3,
+      "effective_due_day": "2030-02-03",
+      "eligible_at": "2030-02-03T09:00:00Z",
+      "identified_seq": 2,
+      "new_occurrences": 0,
+      "observed_at": "2030-02-05T09:00:00Z",
+      "ok": true,
+      "pending_ids": [],
+      "pid": 81530,
+      "state": "already_acknowledged"
+    },
+    "restart_before_ack": {
+      "ack_seq": null,
+      "effective_due_day": "2030-02-03",
+      "eligible_at": "2030-02-03T09:00:00Z",
+      "identified_seq": 2,
+      "new_occurrences": 0,
+      "observed_at": "2030-02-04T10:00:00Z",
+      "ok": true,
+      "pending_ids": [
+        "5f2f238d0876d76aa05062354e01de9cd73d91f87ed939349590226e7ded3544"
+      ],
+      "pid": 81527,
+      "state": "attention_pending"
+    },
+    "wrong_generation_ack": {
+      "ok": false,
+      "reason": "scope_or_incarnation_mismatch"
+    },
+    "wrong_occurrence_ack": {
+      "ok": false,
+      "reason": "no_matching_pending_occurrence"
+    },
+    "wrong_scope_ack": {
+      "ok": false,
+      "reason": "scope_or_incarnation_mismatch"
+    }
+  },
+  "schema": "og.paper-attention-catchup-capture/1",
+  "scope": "fictional-attention-owner:paper-book:2030-v1",
+  "source_remote_read_or_venue": false,
+  "source_sha256": "47cdad01ba39127aa5dd5dcd2202f558dcb4645185a16a1a26ef95172bb00812",
+  "terminated_and_reaped_worker": {
+    "measured_real_runner_absence_ns_before_restart": 151141250,
+    "method": "SIGKILL",
+    "pid": 81522,
+    "synthetic_clock_updates_while_no_runner": [
+      "2030-02-03T09:00:01Z",
+      "2030-02-04T10:00:00Z"
+    ],
+    "wait_returncode": -9
+  }
+}

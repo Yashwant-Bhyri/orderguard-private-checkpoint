@@ -36,3 +36,7 @@ The [independent exact-read witness](../../research/memory_architecture/native_c
 ## Receiver-required reads and linked due lookup verified; 59.50 unchanged
 
 The opt-in receiver-required mode withholds stale order facts on refusal or disconnect, preserving independent local duty reads. The stock endpoint still cannot prove which exact receiver and head served a successful snapshot. In a [linked paper due journey](../../research/order_engine/paper_due_after_receiver_gap_v1/observed.json), a genuine different receipt could not close a late review; the exact 60-unit original closed only that lookup and left the distinct notification duty open. Replaying changed nothing. This does not prove durable catch-up and acknowledgment during a real outage, a production clock, or any delivery. C09 remains 2.5/5.
+
+## From 59.50 to 60.75
+
+C09 moved from 2.50/5 to 3.75/5. In the [observed paper catch-up](../../research/order_engine/paper_due_catchup_observation_v1/witness.json), the process was stopped before the due time and a later process found one still-open review. The clock moved 25 simulated hours past the deadline; the process gap was real. Before acknowledgment, another restart offered the same occurrence. After a local acknowledgment, the next restart offered nothing, while both source duties stayed open. Separate readback verified the saved cuts. No operating-time scheduler, external delivery, fulfillment or production hardening was demonstrated.

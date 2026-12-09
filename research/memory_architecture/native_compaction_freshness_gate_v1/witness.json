@@ -1,0 +1,139 @@
+{
+  "schema": "og.native-compaction-freshness/1",
+  "capture": "isolated synthetic native OpenCode 1.18.18, in-process deterministic adapter, OS network denied",
+  "initial_processes": [
+    78540,
+    78590
+  ],
+  "bound_session": {
+    "session": "ses_da3e9c8cfffeQ5TvRInR0Vj1fr",
+    "book": "A",
+    "head": "35a6c4f881bd4b1d2442797732b20ffb6a598b3133238df7ba2c113048868d64",
+    "through": 25,
+    "item": "covenant-notice",
+    "digest": "dca102dc8ae63acdc09df5cf0dcfe673b94e3836075f3a537fc53eef28ef5e8c",
+    "bytes": 289,
+    "native_call": "LOCAL-READ-REQUEST",
+    "native_part": "prt_25c164d7e001C8Ntw7ELeR93Yy"
+  },
+  "source_heads": {
+    "A@25": {
+      "old_archival_read_still_valid": true,
+      "head": "35a6c4f881bd4b1d2442797732b20ffb6a598b3133238df7ba2c113048868d64",
+      "item": "covenant-notice",
+      "shown": "[covenant-notice | 2026-03-01T00:00 | notice | Shared paper desk]\nArchive\nCovenant confirmation pending.",
+      "wire_sha256": "dca102dc8ae63acdc09df5cf0dcfe673b94e3836075f3a537fc53eef28ef5e8c"
+    },
+    "A@26": {
+      "head": "74c838473941741096b6730c4d87c12209aade1e3fb8f942ef829841d38dd468",
+      "item": "covenant-confirmed-notice",
+      "shown": "[covenant-confirmed-notice | 2026-03-02T00:01 | notice | Shared paper desk]\nRevision of covenant-notice\nCovenant confirmation received.",
+      "wire_sha256": "d708c8afaa28a6582ba052d6a6d5259242ecef7c1a2e8229cb3d77d3844e2891",
+      "newly_enrolled_in_fixture_tick": 120
+    }
+  },
+  "attempts": [
+    {
+      "arm": "same_head_after_elapsed_time",
+      "status": "resumed_exact_bound_session",
+      "tick": 107,
+      "current_enrollment": "v1",
+      "actual_process": 78639,
+      "current_head": "35a6c4f881bd4b1d2442797732b20ffb6a598b3133238df7ba2c113048868d64",
+      "current_item": "covenant-notice",
+      "current_wire_sha256": "dca102dc8ae63acdc09df5cf0dcfe673b94e3836075f3a537fc53eef28ef5e8c",
+      "current_wire_bytes": 289,
+      "actual_opencode_invocations": 1,
+      "new_adapter_requests": 1,
+      "session_storage_unchanged": false,
+      "adapter_receipt_sha_before": "973e4c624c6539bc405b2762118330d4ce86386d6d2a11ab87d24c6288caad63",
+      "adapter_receipt_sha_after": "15f6d41c91debece34a377f181df760df7cb469a45b4029056bba33ebdccfcde",
+      "actual_first_ordinary": {
+        "pid": 78639,
+        "requestSha256": "1708a34b4d9230ff0242fb49df5e3ef23bb65ca6ce4bafaa1432cea37d667d02",
+        "controlRoles": [
+          "system"
+        ],
+        "sourceMarkersInRoles": [
+          "tool"
+        ],
+        "occurrences": [
+          {
+            "role": "tool",
+            "messageIndex": 6,
+            "contentLeaf": [
+              0,
+              "output",
+              "value"
+            ],
+            "toolCallId": "LOCAL-READ-REQUEST",
+            "toolName": "read",
+            "startByte": 153,
+            "endByte": 442,
+            "segmentSha256": "dca102dc8ae63acdc09df5cf0dcfe673b94e3836075f3a537fc53eef28ef5e8c",
+            "observedSourceId": "covenant-notice",
+            "decodedDisplaySha256": "f95a54a656bf200b37fde4d6aa995c7cfc79c27f127168192ee191f1967edde6",
+            "decodedDisplayBytes": 104,
+            "leafSha256": "d30a35728b5c9238c719fa38952a21723a7006ecf168a4a062f4534df1c61424"
+          }
+        ],
+        "next": true,
+        "summary": true
+      }
+    },
+    {
+      "arm": "wrong_book_same_clock",
+      "status": "held_wrong_book",
+      "tick": 108,
+      "current_enrollment": "v1",
+      "actual_opencode_invocations": 0,
+      "new_adapter_requests": 0,
+      "session_storage_unchanged": true,
+      "adapter_receipt_sha_before": "15f6d41c91debece34a377f181df760df7cb469a45b4029056bba33ebdccfcde",
+      "adapter_receipt_sha_after": "15f6d41c91debece34a377f181df760df7cb469a45b4029056bba33ebdccfcde"
+    },
+    {
+      "arm": "fits_no_longer_under_available_budget",
+      "status": "held_packet_overflow",
+      "tick": 109,
+      "current_enrollment": "v1",
+      "budget": 256,
+      "current_head": "35a6c4f881bd4b1d2442797732b20ffb6a598b3133238df7ba2c113048868d64",
+      "current_item": "covenant-notice",
+      "current_wire_sha256": "dca102dc8ae63acdc09df5cf0dcfe673b94e3836075f3a537fc53eef28ef5e8c",
+      "current_wire_bytes": 289,
+      "actual_opencode_invocations": 0,
+      "new_adapter_requests": 0,
+      "session_storage_unchanged": true,
+      "adapter_receipt_sha_before": "15f6d41c91debece34a377f181df760df7cb469a45b4029056bba33ebdccfcde",
+      "adapter_receipt_sha_after": "15f6d41c91debece34a377f181df760df7cb469a45b4029056bba33ebdccfcde"
+    },
+    {
+      "arm": "old_enrollment_expired_without_replacement",
+      "status": "held_clock_not_current",
+      "tick": 114,
+      "current_enrollment": "v1",
+      "actual_opencode_invocations": 0,
+      "new_adapter_requests": 0,
+      "session_storage_unchanged": true,
+      "adapter_receipt_sha_before": "15f6d41c91debece34a377f181df760df7cb469a45b4029056bba33ebdccfcde",
+      "adapter_receipt_sha_after": "15f6d41c91debece34a377f181df760df7cb469a45b4029056bba33ebdccfcde"
+    },
+    {
+      "arm": "new_independently_enrolled_corrected_head",
+      "status": "held_rebind_required",
+      "tick": 121,
+      "current_enrollment": "v2",
+      "current_head": "74c838473941741096b6730c4d87c12209aade1e3fb8f942ef829841d38dd468",
+      "current_item": "covenant-confirmed-notice",
+      "current_wire_sha256": "d708c8afaa28a6582ba052d6a6d5259242ecef7c1a2e8229cb3d77d3844e2891",
+      "current_wire_bytes": 330,
+      "actual_opencode_invocations": 0,
+      "new_adapter_requests": 0,
+      "session_storage_unchanged": true,
+      "adapter_receipt_sha_before": "15f6d41c91debece34a377f181df760df7cb469a45b4029056bba33ebdccfcde",
+      "adapter_receipt_sha_after": "15f6d41c91debece34a377f181df760df7cb469a45b4029056bba33ebdccfcde"
+    }
+  ],
+  "authority_and_limits": "One trusted synthetic host schedule and one file-only scoped task. No global currentness, cross-host rollback guard, source-signature service, concurrent mutation fence or model judgment. Caller applies before launching OpenCode; a caller bypass can resume stale history. The corrected 26 view was read locally; not delivered to any model-interface request. No live account or order."
+}

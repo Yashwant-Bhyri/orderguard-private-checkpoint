@@ -1,0 +1,208 @@
+{
+  "schema": "og.isolated-fresh-paper-rebrief/1",
+  "old_A": {
+    "native_session": "ses_da3e707d4ffe9L50K9inCvEwsp",
+    "native_saved_summary_id": "msg_25c190654001kqYgNWTGiFAuDm",
+    "old_tool_digest": "dca102dc8ae63acdc09df5cf0dcfe673b94e3836075f3a537fc53eef28ef5e8c",
+    "closed_native_image_sha_before_after": "c8f738e6dac5e96f31c655eb36053ec8ba34a013d232092edd8a3ac19e4d6fda",
+    "unchanged_receipt_stream_sha": "4642bdd77a397b2f4f851ad068f8827d04bc84141eae51693f62b3fd9e1ffc64"
+  },
+  "holds_before_fresh": [
+    {
+      "status": "held_grant_wrong_current_source",
+      "OpenCode_launches": 0,
+      "target": "old_A"
+    },
+    {
+      "status": "held_no_separate_grant",
+      "OpenCode_launches": 0,
+      "target": "fresh_A"
+    },
+    {
+      "status": "held_grant_wrong_current_source",
+      "OpenCode_launches": 0,
+      "target": "fresh_A"
+    },
+    {
+      "status": "held_grant_scope_or_kind",
+      "OpenCode_launches": 0,
+      "target": "fresh_A"
+    }
+  ],
+  "new_A": {
+    "status": "started_isolated_fresh",
+    "OpenCode_launches": 1,
+    "target": "fresh_A",
+    "pid": 80381,
+    "session": "ses_da3e6f69affe1WjW3oAjLezEl0",
+    "named_cut": {
+      "scope": "A",
+      "seq": 26,
+      "head": "74c838473941741096b6730c4d87c12209aade1e3fb8f942ef829841d38dd468",
+      "id": "covenant-confirmed-notice",
+      "record_sha256": "d708c8afaa28a6582ba052d6a6d5259242ecef7c1a2e8229cb3d77d3844e2891"
+    },
+    "ordinary_callbacks": [
+      {
+        "pid": 80381,
+        "model": "only",
+        "hash": "447814e2438322f6884a3dd8c6ea1bb3eef1b6613529d741b662f27dc750e5a9",
+        "roles": [
+          "system",
+          "user"
+        ],
+        "controlRoles": [
+          "system"
+        ],
+        "hits": {},
+        "data": [],
+        "requestedRead": true
+      },
+      {
+        "pid": 80381,
+        "model": "only",
+        "hash": "94faa5adae2859ecc6f92c938c2c862bcb2cccc557313056078f5196da6fc908",
+        "roles": [
+          "system",
+          "user",
+          "assistant",
+          "tool"
+        ],
+        "controlRoles": [
+          "system"
+        ],
+        "hits": {
+          "new_A": [
+            "tool"
+          ]
+        },
+        "data": [
+          {
+            "role": "tool",
+            "msgOrdinal": 3,
+            "leaf": [
+              0,
+              "output",
+              "value"
+            ],
+            "begin": 157,
+            "end": 487,
+            "wireSha256": "d708c8afaa28a6582ba052d6a6d5259242ecef7c1a2e8229cb3d77d3844e2891",
+            "displaySha256": "d37b101199503461a7de6c9b325f8b4c1094ffe960bfc03b39a78a6ecf18af7e",
+            "sourceId": "covenant-confirmed-notice",
+            "toolName": "read",
+            "callID": "local-read-447814e24383"
+          }
+        ],
+        "requestedRead": false
+      }
+    ],
+    "all_callback_roles": [
+      [
+        "only",
+        [
+          "system",
+          "user"
+        ]
+      ],
+      [
+        "only",
+        [
+          "system",
+          "user",
+          "assistant",
+          "tool"
+        ]
+      ]
+    ],
+    "closed_native_image_sha256": "03de2b91d000f123b50b11cca04dd02418696ecff57e555fccdfa18756125a32",
+    "receipt_binding": {
+      "native_tool_part_id": "prt_25c190bb5001IInapRh4N63s79",
+      "native_parent_message": "msg_25c190a43001PS86dlndedHkYn",
+      "call_id": "local-read-447814e24383",
+      "display_sha256": "d37b101199503461a7de6c9b325f8b4c1094ffe960bfc03b39a78a6ecf18af7e"
+    }
+  },
+  "unrelated_Q": {
+    "before_native_image_sha": "b9460977c67fc52c409d7fc2e7d4f2eae4125a3c8855e63e7c43b53116c71dd4",
+    "unchanged_during_A": true,
+    "resumed": {
+      "status": "resumed_enrolled",
+      "OpenCode_launches": 1,
+      "target": "other_Q",
+      "pid": 80394,
+      "session": "ses_da3e7012affeHWIHj9r34sZx0Y",
+      "named_cut": {
+        "scope": "Q",
+        "seq": 1,
+        "head": "dcc4ceb1e6a93e25a6e59dc961255bbacb4a04614666c653799c06e067a924c4",
+        "id": "museum-crate",
+        "record_sha256": "580582955bc1ea952728f56785ecc79b40c1ff09dee54732688bde042577c66c"
+      },
+      "ordinary_callbacks": [
+        {
+          "pid": 80394,
+          "model": "only",
+          "hash": "bf31ec1d7d1501d87ce9a9851f52161c942f9d762e727fd885d12ae394714ab8",
+          "roles": [
+            "system",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "user"
+          ],
+          "controlRoles": [
+            "system"
+          ],
+          "hits": {
+            "other_Q": [
+              "tool"
+            ]
+          },
+          "data": [
+            {
+              "role": "tool",
+              "msgOrdinal": 3,
+              "leaf": [
+                0,
+                "output",
+                "value"
+              ],
+              "begin": 157,
+              "end": 446,
+              "wireSha256": "580582955bc1ea952728f56785ecc79b40c1ff09dee54732688bde042577c66c",
+              "displaySha256": "12c7567852e7536e8e3b783db712a9b9ce39bb65e4058d81c600aa35a44d2099",
+              "sourceId": "museum-crate",
+              "toolName": "read",
+              "callID": "local-read-55f729c4eb51"
+            }
+          ],
+          "requestedRead": false
+        }
+      ],
+      "all_callback_roles": [
+        [
+          "only",
+          [
+            "system",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "user"
+          ]
+        ]
+      ],
+      "closed_native_image_sha256": "0e383b8979e5bfaa9aa44d5ca34a47426d93cc01181260e33dd9a0485bebb1c0",
+      "receipt_binding": {
+        "native_tool_part_id": "prt_25c19013b001nW9V7Ixb6eSJQ2",
+        "native_parent_message": "msg_25c18ffb2001DEpJbcgU5CD1hZ",
+        "call_id": "local-read-55f729c4eb51",
+        "display_sha256": "12c7567852e7536e8e3b783db712a9b9ce39bb65e4058d81c600aa35a44d2099"
+      }
+    }
+  },
+  "session_ids_and_persisted_part_ids_disjoint": true,
+  "bounds": "This is a disposable single-controller, fixed-clock opt-in research wrapper. It starts a clean, dedicated OpenCode HOME only under a separately pre-enrolled grant; no stale transcript or history is edited or passed as input. A generic new-session permission, wider authority, racing head update, source delivery beyond the local deterministic adapter, real model, venue action or distributed identity fence is not established."
+}

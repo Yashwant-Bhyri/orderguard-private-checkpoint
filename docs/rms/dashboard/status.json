@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-09T18:35:33+00:00",
-  "headline": "Memory carried an exact archival record through OpenCode restart as tool data, not as an instruction.",
-  "founder_ask": "No decision needed. The tested runtime used a deterministic local responder, not a live model.",
-  "next_checkpoint": "Verify that a corrected source blocks replay of the older evidence. Independently check the new no-stale-fallback receiver mode.",
+  "updated_at": "2026-12-09T18:41:58+00:00",
+  "headline": "The paper timer recovered a missed review after restart and remembered the same acknowledgment on the next restart.",
+  "founder_ask": "No decision needed. The process stop was real, the clock advance was simulated, and no owner notification was sent.",
+  "next_checkpoint": "Verify an owner can release only the right paper review under current authority.",
   "lanes": [
     {
       "id": "harness",
