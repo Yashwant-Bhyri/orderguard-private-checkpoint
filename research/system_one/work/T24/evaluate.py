@@ -527,7 +527,7 @@ def downstream_tables(
                 if text not in memo[extractor]:
                     memo[extractor][text] = offline_facts(text, extractor, caches)
                 facts_by_text[text] = memo[extractor][text]
-            modified = apply_facts(episode, facts_by_text)
+            modified = apply_facts(episode, facts_by_text, admission="historical")
             x, _, _ = featurize(modified)
             pooled[extractor]["X"].append(x)
             pooled[extractor]["y"].append(y)

@@ -1,0 +1,100 @@
+{
+  "fixture_cut": "2030-04-11T12:00:00Z",
+  "same_final_database_bytes": true,
+  "schema_at_cut_from_final_database": "not_reconstructible_for_these_histories",
+  "at_cut_if_applied_before": {
+    "physical_image_sha256": "4a951c4cbf45fb52fe9adb97d442354e5cde48d93a5f6c10b18179cebde9197c",
+    "old_source": [
+      [
+        "K7",
+        6.0
+      ]
+    ],
+    "column_names_from_select_star": [
+      "row_id",
+      "source",
+      "known_from",
+      "known_until",
+      "reopened",
+      "unit",
+      "temperature",
+      "inspection_band"
+    ],
+    "inspection_band_descriptor": {
+      "type": "label",
+      "about": "Fictional brass-valve inspection category",
+      "choices": [
+        "blue lantern",
+        "violet bell"
+      ]
+    },
+    "followups_description": "Fictional valve inspection queue",
+    "can_query_followups": true,
+    "document_head": [
+      1,
+      "23762e12c5b995211937a1af766ed349d33a37db6f2497414e2141472bbe6597"
+    ],
+    "schema_trial_decisions": 0
+  },
+  "at_cut_if_applied_after": {
+    "physical_image_sha256": "87ba3d2e4f1d2cc7476d6c3297ad5fee28a6b94da9511c3a1d0235915b1f8d0f",
+    "old_source": [
+      [
+        "K7",
+        6.0
+      ]
+    ],
+    "column_names_from_select_star": [
+      "row_id",
+      "source",
+      "known_from",
+      "known_until",
+      "reopened",
+      "unit",
+      "temperature"
+    ],
+    "inspection_band_descriptor": null,
+    "followups_description": null,
+    "can_query_followups": false,
+    "document_head": [
+      1,
+      "23762e12c5b995211937a1af766ed349d33a37db6f2497414e2141472bbe6597"
+    ],
+    "schema_trial_decisions": 0
+  },
+  "final_native_read_for_either_history": {
+    "physical_image_sha256": "4a951c4cbf45fb52fe9adb97d442354e5cde48d93a5f6c10b18179cebde9197c",
+    "old_source": [
+      [
+        "K7",
+        6.0
+      ]
+    ],
+    "column_names_from_select_star": [
+      "row_id",
+      "source",
+      "known_from",
+      "known_until",
+      "reopened",
+      "unit",
+      "temperature",
+      "inspection_band"
+    ],
+    "inspection_band_descriptor": {
+      "type": "label",
+      "about": "Fictional brass-valve inspection category",
+      "choices": [
+        "blue lantern",
+        "violet bell"
+      ]
+    },
+    "followups_description": "Fictional valve inspection queue",
+    "can_query_followups": true,
+    "document_head": [
+      1,
+      "23762e12c5b995211937a1af766ed349d33a37db6f2497414e2141472bbe6597"
+    ],
+    "schema_trial_decisions": 0
+  },
+  "trust_boundary": "Driver-observed fixture captures, not a deployed checkpoint or clock authority."
+}

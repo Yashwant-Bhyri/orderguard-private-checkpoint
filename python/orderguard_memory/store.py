@@ -296,8 +296,9 @@ class Memory:
         """Try a schema change on a copy, refile what it affects, and ask the past questions again. Keep it only if nothing that was
         answered correctly is lost and something new is answered."""
         before = before if before is not None else score(self)
-        mark = self._mark()
-        trial = self.copy()
+        with self.lock:
+            mark = self._mark()
+            trial = self.copy()
         try:
             trial.apply(ops)
             refile(trial)
@@ -322,7 +323,15 @@ class Memory:
 
     @locked
     def _mark(self) -> tuple:
-        return tuple(self.db.execute(f"SELECT coalesce(max({c}), 0) FROM {t}").fetchone()[0] for t, c in (("log", "n"), ("rows", "row_id"), ("changes", "n")))
+        # Row maxima miss a newly enabled provenance schema, and an in-place
+        # or bookkeeping edit need not add a log/row/version ID at all.
+        # SQLite's schema cookie covers DDL; total_changes covers this connection's
+        # DML (a rolled-back write may conservatively require another trial).
+        # data_version also detects other connections' commits *observed before*
+        # this check. The check + backup are serialized only for this Memory owner;
+        # this is not a fence against independently opened writers.
+        return (self.db.execute("PRAGMA main.schema_version").fetchone()[0], self.db.total_changes,
+                self.db.execute("PRAGMA main.data_version").fetchone()[0])
 
     @locked
     def copy(self) -> "Memory":

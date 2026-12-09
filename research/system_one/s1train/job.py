@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 import threading
@@ -75,51 +76,98 @@ def queue_lane(i, card, qdir, idle_min, status):
                 return
             time.sleep(15)
             continue
-        task = json.loads(claimed.read_text())
         sub = []
-        lane(f"{i}-{task['name']}", card, task["cmds"], sub)
+        try:
+            task = json.loads(claimed.read_text())
+            if not isinstance(task, dict) or not isinstance(task.get("name"), str):
+                raise ValueError("missing task identity")
+            cmds = task.get("cmds")
+            if not isinstance(cmds, list) or not cmds or not all(isinstance(c, list) and c and all(isinstance(a, str) for a in c) for c in cmds):
+                raise ValueError("missing command list")
+            lane(f"{i}-{task['name']}", card, cmds, sub)
+            ok = len(sub) == len(cmds) and all(rc == 0 for _, _, rc in sub)
+        except (OSError, ValueError, TypeError, KeyError) as exc:
+            # Retain the task and report its terminal failure without treating an unrun
+            # command as a model answer. Only the class is suitable for this diagnostic.
+            print(f"[lane {i}] task could not run: {type(exc).__name__}", flush=True)
+            sub.append((i, "task_error", 1))
+            ok = False
         status.extend(sub)
-        ok = all(rc == 0 for _, _, rc in sub) and len(sub) == len(task["cmds"])
         claimed.rename((done if ok else fail) / claimed.name)
         idle_since = time.time()
 
 
+def assigned_cards(raw):
+    """A wrapper assignment, not an independent assertion of hardware idleness.
+
+    Do not fall back to device 0. Off/empty, malformed, repeated or >2 tokens are
+    not assignments under the local job contract. Accept full GPU UUIDs as well
+    as the decimal physical ids used by run_job.sh.
+    """
+    if not isinstance(raw, str):
+        return None
+    cards = [c.strip() for c in raw.split(",")]
+    if not 1 <= len(cards) <= 2 or len(set(cards)) != len(cards):
+        return None
+    token = r"(?:0|[1-9][0-9]*|GPU-[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12})"
+    if not all(re.fullmatch(token, c) for c in cards):
+        return None
+    # Mixed numbering and UUIDs could alias one device; the lab emits one scheme.
+    if len({c.startswith("GPU-") for c in cards}) > 1 or len({c.lower() for c in cards}) != len(cards):
+        return None
+    return cards
+
+
+def run_threads(target, args, status):
+    def wrapped(a):
+        try:
+            target(*a, status)
+        except Exception as exc:
+            # Thread.join does not otherwise propagate a worker exception.
+            print(f"lane failed outside normal command completion: {type(exc).__name__}", flush=True)
+            status.append((a[0], "lane_error", 1))
+    ts = [threading.Thread(target=wrapped, args=(a,)) for a in args]
+    for t in ts:
+        t.start()
+    for t in ts:
+        t.join()
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--plan")
-    ap.add_argument("--queue", help="queue dir: lanes pull tasks from <queue>/pending")
+    mode = ap.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--plan")
+    mode.add_argument("--queue", help="queue dir: lanes pull tasks from <queue>/pending")
     ap.add_argument("--idle-min", type=float, default=20)
+    ap.add_argument("--cpu-only", action="store_true", help="explicit local CPU work: one lane, CUDA_VISIBLE_DEVICES empty in its child (not a hardware sandbox)")
     a = ap.parse_args()
-    if a.queue:
-        cards = os.environ.get("CUDA_VISIBLE_DEVICES", "0").split(",")
-        (O / "logs").mkdir(parents=True, exist_ok=True)
-        os.makedirs("/tmp/og_s1_rpc", exist_ok=True)
-        status = []
-        ths = [threading.Thread(target=queue_lane, args=(i, c, Path(a.queue), a.idle_min, status)) for i, c in enumerate(cards)]
-        for t in ths:
-            t.start()
-        for t in ths:
-            t.join()
-        print("queue runner finished;", sum(1 for s in status if s[2] != 0), "failed commands", flush=True)
-        return
-    plan = json.loads(Path(a.plan).read_text())
-    cards = os.environ.get("CUDA_VISIBLE_DEVICES", "0").split(",")
-    lanes = plan["lanes"]
-    assert len(lanes) <= len(cards), f"{len(lanes)} lanes but {len(cards)} card(s)"
+    cards = [""] if a.cpu_only else assigned_cards(os.environ.get("CUDA_VISIBLE_DEVICES"))
+    if cards is None:
+        print("not admitted: no valid assigned GPU; no task claimed or run", file=sys.stderr, flush=True)
+        return 75  # temporary unavailability; never success, never automatic retry here
+    if a.plan:
+        lanes = json.loads(Path(a.plan).read_text())["lanes"]
+        if not lanes or len(lanes) > len(cards):
+            ap.error("plan must have 1..number of assigned lanes")
     (O / "logs").mkdir(parents=True, exist_ok=True)
-    os.makedirs("/tmp/og_s1_rpc", exist_ok=True)
+    if not a.cpu_only:
+        os.makedirs("/tmp/og_s1_rpc", exist_ok=True)
     status = []
-    # One lane on several cards (a 27B split across two cards): give that lane every selected card.
+    if a.queue:
+        run_threads(queue_lane, [(i, c, Path(a.queue), a.idle_min) for i, c in enumerate(cards)], status)
+        failed_cmds = sum(1 for _, step, rc in status if isinstance(step, int) and rc != 0)
+        worker_errors = sum(1 for _, step, rc in status if isinstance(step, str) and rc != 0)
+        if worker_errors:
+            print("queue runner had", worker_errors, "task or lane errors", flush=True)
+        print("queue runner finished;", failed_cmds, "failed commands", flush=True)
+        return 1 if failed_cmds or worker_errors else 0
+    # A one-lane plan may use both assigned GPUs. Explicit CPU mode always gets one blank lane.
     lane_cards = [",".join(cards)] if len(lanes) == 1 else cards
-    ths = [threading.Thread(target=lane, args=(i, lane_cards[i], cmds, status)) for i, cmds in enumerate(lanes)]
-    for t in ths:
-        t.start()
-    for t in ths:
-        t.join()
+    run_threads(lane, [(i, lane_cards[i], cmds) for i, cmds in enumerate(lanes)], status)
     bad = [s for s in status if s[2] != 0]
     print("job finished;", "failures: " + str(bad) if bad else "all commands ok", flush=True)
-    sys.exit(1 if bad else 0)
+    return 1 if bad else 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

@@ -1,0 +1,12 @@
+{
+  "additional_units_needed": 40,
+  "as_of": "2026-03-16T09:00:00Z",
+  "book_id": "paper-blue",
+  "declared_author_role": "owner",
+  "period_id": "paper-week-12",
+  "schema": "og.documented-additional-quantity/v1",
+  "side": "buy",
+  "source_ref": "paper-planning-register/week-12",
+  "ticker": "SYN",
+  "unit": "whole_units"
+}

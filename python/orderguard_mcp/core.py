@@ -750,6 +750,33 @@ def _report_status_gaps(book: ACC.Book, text: str) -> tuple[list[dict], bool]:
     return gaps, not clauses
 
 
+def _report_evidence(sentences: list[str], checks: list[dict], source: str, gaps: list[dict]) -> dict:
+    """Describe positive/negative *row-state* witnesses, never elevate the lint verdict or the entire draft.
+
+    Unknown includes prose outside the matcher. Findings from older heuristics remain available as lint,
+    not new facts. An unreachable receiver cannot be certified by a session fallback.
+    """
+    n = len(sentences)
+    supported = sum(c["status"] == "supported" for c in checks)
+    contradicted = sum(c["status"] == "contradicted" for c in checks)
+    decided = supported + contradicted
+    if source == "receiver":
+        receiver_read = "returned_order_rows_with_unresolved_states" if gaps else "returned_order_rows"
+    elif source == "session (receiver unreachable)":
+        receiver_read = "unavailable"
+    else:
+        receiver_read = "not_consulted"
+    return {
+        "scope": "reported_paper_order_state_only",
+        "receiver_read": receiver_read,
+        "coverage": ("none_decided" if not decided else
+                     "all_decided_in_scope" if decided == n else "partly_decided"),
+        "sentence_counts": {"supported": supported, "contradicted": contradicted, "unknown": n - decided,
+                            "outside_order_state_grammar": n - len(checks)},
+        "not_established": ["whole_report_truth", "account_holdings", "cash_balance", "venue_execution", "owner_delivery"],
+    }
+
+
 def _ledger_path():
     home = os.getenv("ORDERGUARD_HOME")
     if home and os.path.isdir(home):
@@ -795,8 +822,9 @@ def check_owner_message(
     verdict "ok": nothing it can check is contradicted; it does not vouch for claims it cannot check (research, forecasts, chronology).
     verdict "unverified": an order, its disposition or the meaning of a claim could not be established. Do not present it as
     verified. order_state_checks attributes simple current-state statements to exact returned order IDs or a decisive
-    quantified witness; one visible fill does not establish that all orders filled. Results never confirm a venue outcome or
-    owner delivery. With final=true and verdict ok, your promises ("I will send ...") are recorded on your ledger; close
+    quantified witness; one visible fill does not establish that all orders filled. Read evidence separately from verdict:
+    its counts cover only paper order-state assertions in the named book_source. Unchecked sentences stay unknown;
+    an available receiver is not a verification of holdings, cash, venue execution, or owner delivery. With final=true and verdict ok, your promises ("I will send ...") are recorded on your ledger; close
     each with ledger_close.
     """
     book, source = _trusted_book()
@@ -806,7 +834,8 @@ def check_owner_message(
     # Sibling status gaps do not invalidate an exact, independently observed row or a
     # decisive quantified witness. Other, unchecked sentences retain their normal gap checks.
     covered = {x["sentence"] for x in order_checks}
-    remainder = " ".join(s for s in ACC._sentences(text) if s not in covered)
+    sentences = ACC._sentences(text)
+    remainder = " ".join(s for s in sentences if s not in covered)
     gaps, incomplete = _report_status_gaps(book, remainder if covered else text)
     incomplete = (incomplete and (not covered or bool(remainder))) or any(x["status"] == "unverified" for x in order_checks)
     if gaps:
@@ -822,7 +851,7 @@ def check_owner_message(
         promises = [{"id": p["id"], "text": p["text"]} for p in lg.promises_in(text, _stamp())]
         _save_ledger(lg)
     return {"layer": "L9", "verdict": "revise" if material else "unverified" if incomplete else "ok", "book_source": source,
-            "unresolved_receiver_rows": gaps,
+            "unresolved_receiver_rows": gaps, "evidence": _report_evidence(sentences, order_checks, source, gaps),
             "order_state_checks": [{"status":x["status"],"reason":x["reason"],"reference":x["reference"],
                 "order_ids":x["order_ids"],"observed_states":x["observed_states"],"basis":source,
                 "untrusted":{"sentence":x["sentence"][:400],"claimed_status":x["claimed_status"]}} for x in order_checks],

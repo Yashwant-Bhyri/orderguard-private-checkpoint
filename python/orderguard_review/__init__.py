@@ -12,6 +12,7 @@ unchanged.
 from .advice import apply_advice, merge_probability, no_advice
 from .copilot import review_draft
 from .scope import scope_check
+from .need_review import review_scope_and_need
 from .triage import triage
 
-__all__ = ["apply_advice", "merge_probability", "no_advice", "review_draft", "scope_check", "triage"]
+__all__ = ["apply_advice", "merge_probability", "no_advice", "review_draft", "scope_check", "review_scope_and_need", "triage"]

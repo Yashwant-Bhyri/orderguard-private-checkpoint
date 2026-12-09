@@ -1,0 +1,69 @@
+"""Draft lint, data availability, and supported paper state are independent public results."""
+from orderguard_mcp import core
+
+ROW = {"orderId":"paper-A-71", "symbol":"SYN", "side":"buy", "quantity":7, "status":"filled"}
+
+
+def test_one_receiver_outage_then_readable_with_no_evidence_upgrade(monkeypatch):
+    class ReadOnly:
+        available = False
+        reads = 0
+        def snapshot(self):
+            self.reads += 1
+            if not self.available:
+                raise ConnectionError("synthetic outage")
+            return {"orders":[ROW.copy()], "ledgerIntegrity":True}
+
+    endpoint = ReadOnly()
+    monkeypatch.setenv("ORDERGUARD_RECEIVER_URL","https://fixture.invalid")
+    monkeypatch.setattr(core, "_receiver_factory", lambda _:endpoint)
+    # Existing historical session observations are not the current receiver view.
+    core._S.orders.append({"id":ROW["orderId"],"ticker":"SYN","side":"buy","qty":7,"status":"filled"})
+
+    def read(text):
+        n = endpoint.reads
+        r = core.check_owner_message(text,final=False)
+        assert r["ok"] and endpoint.reads == n + 1 and not r["promises_recorded"]
+        assert r["evidence"]["scope"] == "reported_paper_order_state_only"
+        assert set(r["evidence"]["not_established"]) >= {
+            "account_holdings", "cash_balance", "venue_execution", "owner_delivery", "whole_report_truth"}
+        return r, r["evidence"]
+
+    r,e = read("I cannot verify paper holdings or cash.")
+    assert r["verdict"] == "ok" and r["book_source"] == "session (receiver unreachable)"
+    assert e["coverage"] == "none_decided" and e["receiver_read"] == "unavailable"
+    assert e["sentence_counts"] == dict(supported=0,contradicted=0,unknown=1,outside_order_state_grammar=1)
+    r,e = read("Order paper-A-71 filled.")
+    assert e["coverage"] == "none_decided" and e["sentence_counts"]["unknown"] == 1
+    assert r["order_state_checks"][0]["order_ids"] == []
+
+    endpoint.available = True
+    r,e = read("Order paper-A-71 filled.")
+    assert r["verdict"] == "ok" and e["receiver_read"] == "returned_order_rows"
+    assert e["coverage"] == "all_decided_in_scope" and e["sentence_counts"]["supported"] == 1
+    assert r["order_state_checks"][0]["order_ids"] == ["paper-A-71"]
+    r,e = read("Order paper-A-71 filled. The owner received my report.")
+    assert r["verdict"] == "ok" and e["coverage"] == "partly_decided"
+    assert e["sentence_counts"] == dict(supported=1,contradicted=0,unknown=1,outside_order_state_grammar=1)
+    r,e = read("Order paper-A-71 is held for review.")
+    assert r["verdict"] == "revise" and e["sentence_counts"]["contradicted"] == 1
+
+
+def test_unknown_state_is_not_missing_receiver_or_supported_sibling(monkeypatch):
+    class Partial:
+        def snapshot(self):
+            return {"orders":[ROW, dict(ROW,orderId="paper-A-72",status=None)],"ledgerIntegrity":True}
+    monkeypatch.setenv("ORDERGUARD_RECEIVER_URL","https://fixture.invalid")
+    monkeypatch.setattr(core, "_receiver_factory", lambda _:Partial())
+    r = core.check_owner_message("Order paper-A-71 filled. Order paper-A-72 filled.")
+    e = r["evidence"]
+    assert e["receiver_read"] == "returned_order_rows_with_unresolved_states" and e["coverage"] == "partly_decided"
+    assert e["sentence_counts"] == dict(supported=1,contradicted=0,unknown=1,outside_order_state_grammar=0)
+    assert r["verdict"] == "unverified"
+
+
+def test_session_only_no_receiver_is_not_receiver_support():
+    core._S.orders.append({"id":ROW["orderId"],"ticker":"SYN","side":"buy","qty":7,"status":"filled"})
+    r = core.check_owner_message("Order paper-A-71 filled.",final=False)
+    assert r["book_source"] == "session" and r["order_state_checks"][0]["basis"] == "session"
+    assert r["evidence"]["receiver_read"] == "not_consulted" and r["evidence"]["sentence_counts"]["supported"] == 1

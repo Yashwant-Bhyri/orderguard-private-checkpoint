@@ -1,0 +1,17 @@
+{
+  "scope": "fictional/print-lab/job-planning",
+  "images": {
+    "tracked": "09e32c0643449f6e0c1bdd47d61eb33bef78329ea95b5b2b5f692c92abada576",
+    "legacy": "c9e16f3bded97e65c02639b1809ddd30605ab738c63a2f00d78ad5166443a84a"
+  },
+  "roles": {
+    "brief/A": "planner",
+    "quote/A-initial": "print-shop",
+    "brief/B": "planner",
+    "quote/B": "print-shop",
+    "calendar/A-first": "desk",
+    "quote/A-renewed": "print-shop",
+    "calendar/A-later": "desk",
+    "quote/A-correction": "print-shop"
+  }
+}

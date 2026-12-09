@@ -1,0 +1,6 @@
+# Controlled replay: no card admitted
+The foreground queue closed after one attempt. The official 16-sample admission scan found five other processes per card; all eight A6000s had less than the required 48,128 MiB free. Both the assigned-card and visible-device fields were empty. No GPU was allocated. The official queue nevertheless started the host-side controller, whose pre-sandbox guard requires one numeric card. It returned a typed generic rejection, inner command exit 2. The outer wrapper's zero is not success.
+
+No isolated child, checkpoint load, generation, sample, or stage marker was obtained. This does not further localize the previous native exit 134; stage reporting was not exercised on the GPU. All ten staged artifact pins matched the package. No scoring cases were staged or opened. To proceed, exactly the same package would need a genuinely idle admitted card and a fresh run decision. An unconditional run/retry would not be justified. No further job was started.
+
+Evidence: SHA-256 of receipt.txt is 1ec8ab35fd74fab08957e79c24e11852226abdd1e949479d25b9c3a95890cc1c; wrapper.log is 9976ca651d731641b6d3b4ed7401184d11a13d7f556b6c157643e74daf63905b. Run python3 -B read_receipt.py for a strict local readback. No raw guest stderr is present.

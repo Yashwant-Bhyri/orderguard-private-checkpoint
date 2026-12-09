@@ -134,3 +134,7 @@ In `orderguard_review.scope_check(...)`, the legacy `advice.model` string on suc
 - `native_live_method_entered` / `native_live_method_returned` observes only the native method boundary, not network delivery, billing or provider execution. Errors before a classified response can remain `unobserved` / `native_client_no_response_observed`. `attested_served_revision` is null: this contract does not authenticate served weights.
 
 This contract is on the **scope-check library result**. It is not yet on triage, draft review, HTTP/MCP responses for those other features, or the platform's own worker roster. See `python/tests/review/test_model_origin.py` for a real tracked-cache replay against the same typed answer returned by an unverified injected callback; no provider is called.
+
+### Optional documented-need comparison
+
+The native Python API `review_scope_and_need(mandate, order, intent, ...)` returns the unchanged agent-intent advisory alongside a finite comparison of the proposed whole-unit quantity with an independently supplied, pinned planning document. Missing, unbound or unsupported evidence remains “not checked.” Matching the document does not establish who authored it, that it covers all current needs, or permission to act. No need record is sent to the model. See the [public API example and limitations](../research/system_one_lab/lead/c03_owner_fit/native_need/README.md).

@@ -1,0 +1,102 @@
+{
+  "receipt": {
+    "id": "sha256:f64f8fd27967f9d6de390a5355d12ad754f5b23fc936a487ff1dfcb7abd6baf9",
+    "schema": "og.bound-calculation/1",
+    "rule": "planned-print-cost/1",
+    "operation_version": "multiply-positive-integer-quantity-by-quoted-unit-price/1",
+    "upstream_receipt_id": "sha256:392a687d466eb655bf572afebd1ae9c360496c900ce6b9ef4d95858a124b0e9d",
+    "scope": {
+      "book": "fictional/print-lab/job-planning",
+      "job": "Alpha"
+    },
+    "temporal": {
+      "clock": "native_source_seen_at",
+      "known_bound": "2027-03-06T00:00:00Z",
+      "requested_seen_at": "2027-03-07T00:00:00Z",
+      "effective_meaning": "scenario estimate at the filed planning basis; not an actual payable or effective contract"
+    },
+    "operands": [
+      {
+        "id": "sha256:0bef10ba7ad94ef837ceebc6e9ec610d68ee126e14487f1029db163eb982ca76",
+        "type": "planned_copies",
+        "unit": "copies"
+      },
+      {
+        "id": "sha256:33d1ed1cfbca98b24a0a0a28955ab8301ddd81c37dd3fda2dcf445fe513239d2",
+        "type": "quoted_unit_price",
+        "unit": "USD_cents_per_copy"
+      }
+    ],
+    "explicit_assumptions": [],
+    "value": 15000,
+    "quantity_type": "quoted_print_cost_for_planned_quantity",
+    "unit": "USD_cents",
+    "authority": "none_from_receipt"
+  },
+  "nodes": {
+    "sha256:0bef10ba7ad94ef837ceebc6e9ec610d68ee126e14487f1029db163eb982ca76": {
+      "id": "sha256:0bef10ba7ad94ef837ceebc6e9ec610d68ee126e14487f1029db163eb982ca76",
+      "kind": "pinned_filed_cell",
+      "quantity_type": "planned_copies",
+      "unit": "copies",
+      "value": 120,
+      "scope": {
+        "book": "fictional/print-lab/job-planning",
+        "job": "Alpha"
+      },
+      "field": "copies",
+      "native": {
+        "supplier": {
+          "source_id": "brief/A",
+          "source_n": 1,
+          "source_log_hash": "dabb220c259fe2d1110c7a5896a5bf0150ec4c49391cc4a91f3977e9c460487b",
+          "source_seen_at": "2027-03-01T00:00:00Z",
+          "attesting_row_id": 1
+        },
+        "span": {
+          "field": "body",
+          "start_byte": 13,
+          "end_byte": 23,
+          "field_sha256": "9b462d341351589fc008eb445406c130252a0013f8277188da0f016cd559d0b2",
+          "span_sha256": "eef8086127af311b1540adaf93c3e7e6e8547825e437befce3f4df6454e480e1",
+          "quote": "120 copies"
+        }
+      },
+      "closed_image_sha256": "09e32c0643449f6e0c1bdd47d61eb33bef78329ea95b5b2b5f692c92abada576",
+      "role": "planner",
+      "temporal_meaning": "native supplier seen time"
+    },
+    "sha256:33d1ed1cfbca98b24a0a0a28955ab8301ddd81c37dd3fda2dcf445fe513239d2": {
+      "id": "sha256:33d1ed1cfbca98b24a0a0a28955ab8301ddd81c37dd3fda2dcf445fe513239d2",
+      "kind": "pinned_filed_cell",
+      "quantity_type": "quoted_unit_price",
+      "unit": "USD_cents_per_copy",
+      "value": 125,
+      "scope": {
+        "book": "fictional/print-lab/job-planning",
+        "job": "Alpha"
+      },
+      "field": "cents_per_copy",
+      "native": {
+        "supplier": {
+          "source_id": "quote/A-renewed",
+          "source_n": 6,
+          "source_log_hash": "4062ed4b19807fa71eeaad5bfb055c1a390e5d30649fabacb7606b42e4940c37",
+          "source_seen_at": "2027-03-06T00:00:00Z",
+          "attesting_row_id": 6
+        },
+        "span": {
+          "field": "body",
+          "start_byte": 13,
+          "end_byte": 34,
+          "field_sha256": "3ae45b3b51d272c8b1563ca7bc8a245f38f2ced3af53364562fe86c136ba73cd",
+          "span_sha256": "022ee7fab61e41bcad669f804017318edebe745785b35f35223ff64cf1420aa1",
+          "quote": "125 US cents per copy"
+        }
+      },
+      "closed_image_sha256": "09e32c0643449f6e0c1bdd47d61eb33bef78329ea95b5b2b5f692c92abada576",
+      "role": "print-shop",
+      "temporal_meaning": "native supplier seen time"
+    }
+  }
+}

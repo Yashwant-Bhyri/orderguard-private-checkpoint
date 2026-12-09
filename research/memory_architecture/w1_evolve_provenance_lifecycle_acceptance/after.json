@@ -1,0 +1,22 @@
+{
+  "schema_trial": {
+    "accepted": false,
+    "reason": "the memory changed during the test: try again"
+  },
+  "legacy_evidence_before": "legacy_origin_unknown",
+  "legacy_evidence_after": "legacy_origin_unknown",
+  "tracking_was_enabled_before_trial_returned": true,
+  "after_trial_next_filing": {
+    "value": 6.0,
+    "status": "exact_source",
+    "source": "service-note",
+    "quote": "6 C",
+    "explanation": "service-note changed this value."
+  },
+  "run_scope": "only a fresh in-memory legacy layout, two threads, one forced interleaving; no live store or migration",
+  "new_trial_after_rejection": {
+    "accepted": true,
+    "reason": "kept",
+    "source_after_retry": "service-note"
+  }
+}

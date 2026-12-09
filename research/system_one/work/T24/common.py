@@ -13,6 +13,7 @@ from og_s1.extract import (
     Fact,
     JsonlCache,
     cache_key,
+    bound_schema_facts,
     extract,
     rule_extract,
     to_schema_facts,
@@ -173,10 +174,23 @@ def extracted_by_text(
     return {text: offline_facts(text, extractor, caches) for text in set(texts)}
 
 
-def apply_facts(episode: dict[str, Any], facts_by_text: dict[str, list[Fact]]) -> dict[str, Any]:
+def apply_facts(episode: dict[str, Any], facts_by_text: dict[str, list[Fact]], *,
+                admission: str = "bound") -> dict[str, Any]:
+    """T03 reads flat numerical facts. The default also preserves why each candidate was admitted or withheld.
+
+    The frozen T24 experiment explicitly requests 'historical' to reproduce its original unverified projection.
+    """
+    if admission not in ("bound", "historical"):
+        raise ValueError("unknown T24 admission mode")
     out = copy.deepcopy(episode)
     for doc in out.get("documents", []):
-        doc["facts"] = to_schema_facts(facts_by_text.get(doc["text"], []))
+        text = doc["text"]
+        facts = facts_by_text.get(text, [])
+        if admission == "historical":
+            doc["facts"] = to_schema_facts(facts)
+        else:
+            doc["facts"], doc["fact_admission"] = bound_schema_facts(text, facts)
+            doc["fact_admission"]["candidate_set_supplied"] = text in facts_by_text
     return out
 
 

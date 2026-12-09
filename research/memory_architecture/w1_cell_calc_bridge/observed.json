@@ -1,0 +1,35 @@
+{
+  "alpha_days_5_7_8": [
+    [
+      15000,
+      "quote/A-initial",
+      "inherited",
+      "sha256:61cd3e4f3767bf49f20f4ef824aeee4775c49ce78b35d54527f1769743c217c1"
+    ],
+    [
+      15000,
+      "quote/A-renewed",
+      "inherited",
+      "sha256:f64f8fd27967f9d6de390a5355d12ad754f5b23fc936a487ff1dfcb7abd6baf9"
+    ],
+    [
+      19200,
+      "quote/A-correction",
+      "changed",
+      "sha256:906c08680e6c8cde3d57ac713581aed98c811fce9b230a558f8cdb9fe746fda1"
+    ]
+  ],
+  "unrelated_beta_amount_and_computation_unchanged": [
+    15000,
+    "sha256:082637247cf16198c50e693592a1e3864c84865d70f0a6fb6872409911f489ef"
+  ],
+  "independent_alpha_copies_operand_unchanged": "sha256:0bef10ba7ad94ef837ceebc6e9ec610d68ee126e14487f1029db163eb982ca76",
+  "same_number_old_supplier_at_same_cut_refused": "DOES_NOT_MATCH_ENROLLED_NATIVE_FIELD_SUPPLIERS_AT_THIS_CUT",
+  "current_cache_reopened_sha256": "e4869cf9e84b62c36aaae478fbe4489e2aba612bb76570fc22f49cb059fa2008",
+  "legacy_missing_origin": {
+    "status": "WITHHELD",
+    "reason": "copies: legacy_origin_unknown",
+    "value_cents": null,
+    "payment_or_approval": false
+  }
+}

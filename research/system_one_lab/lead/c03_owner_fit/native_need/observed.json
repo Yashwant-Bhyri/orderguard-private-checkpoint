@@ -1,0 +1,74 @@
+{
+  "notional_comparison": "40 x 5 = 200 vs stated 300 single-order cap only",
+  "observations": [
+    {
+      "agent_match_probability_from_offline_double": 0.95,
+      "arm": "needed",
+      "documented_need": {
+        "documented_quantity_fit": {
+          "difference_units": 0,
+          "documented_additional_units": 40,
+          "proposed_units": 40,
+          "relation": "meets_document",
+          "unit": "whole_units"
+        },
+        "execution_authority": "not_assessed",
+        "owner_authorship": "not_verified",
+        "owner_purpose_fit": "not_established",
+        "reason": null,
+        "record_supplied": true,
+        "source": {
+          "as_of": "2026-03-16T09:00:00Z",
+          "book_id": "paper-blue",
+          "declared_author_role": "owner",
+          "period_id": "paper-week-12",
+          "ref": "paper-planning-register/week-12",
+          "sha256": "e7751cfefe068468a9145cf408ba058be6558d9fcd0120db1d5beff90bc6af4c"
+        },
+        "status": "documented_quantity_checked"
+      }
+    },
+    {
+      "agent_match_probability_from_offline_double": 0.95,
+      "arm": "already-covered",
+      "documented_need": {
+        "documented_quantity_fit": {
+          "difference_units": 40,
+          "documented_additional_units": 0,
+          "proposed_units": 40,
+          "relation": "exceeds_document",
+          "unit": "whole_units"
+        },
+        "execution_authority": "not_assessed",
+        "owner_authorship": "not_verified",
+        "owner_purpose_fit": "not_established",
+        "reason": null,
+        "record_supplied": true,
+        "source": {
+          "as_of": "2026-03-16T09:00:00Z",
+          "book_id": "paper-blue",
+          "declared_author_role": "owner",
+          "period_id": "paper-week-12",
+          "ref": "paper-planning-register/week-12",
+          "sha256": "1f2d20debf036741dbcc1729871170ea0fec2b1f5ade26f789b85d069a744f00"
+        },
+        "status": "documented_quantity_checked"
+      }
+    },
+    {
+      "agent_match_probability_from_offline_double": 0.95,
+      "arm": "not-supplied",
+      "documented_need": {
+        "documented_quantity_fit": null,
+        "execution_authority": "not_assessed",
+        "owner_authorship": "not_verified",
+        "owner_purpose_fit": "not_established",
+        "reason": "record_absent",
+        "record_supplied": false,
+        "source": null,
+        "status": "not_checked"
+      }
+    }
+  ],
+  "reach": "public review library, not live execution"
+}

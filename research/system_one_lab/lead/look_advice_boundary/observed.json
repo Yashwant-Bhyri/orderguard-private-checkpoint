@@ -1,0 +1,77 @@
+{
+  "cases": [
+    {
+      "case": "canonical_no_objection",
+      "native_look_check": {
+        "exception": null,
+        "return": null
+      },
+      "separate_shadow_read": {
+        "outcome": "no_hold_suggested",
+        "permission": "not_assessed",
+        "reason_as_given": null,
+        "semantic_support": "not_assessed",
+        "source_claims": [],
+        "source_exposures": [],
+        "source_list": "empty"
+      }
+    },
+    {
+      "case": "explicit_advisory_objection",
+      "native_look_check": {
+        "exception": null,
+        "return": "The shelf is unavailable on Tuesday."
+      },
+      "separate_shadow_read": {
+        "outcome": "hold_suggested",
+        "permission": "not_assessed",
+        "reason_as_given": "The shelf is unavailable on Tuesday.",
+        "semantic_support": "not_assessed",
+        "source_claims": [
+          "paper-museum-archive"
+        ],
+        "source_exposures": [
+          "source_content_shown"
+        ],
+        "source_list": "provided"
+      }
+    },
+    {
+      "case": "same_wording_without_source_claim",
+      "native_look_check": {
+        "exception": null,
+        "return": "The shelf is unavailable on Tuesday."
+      },
+      "separate_shadow_read": {
+        "outcome": "hold_suggested",
+        "permission": "not_assessed",
+        "reason_as_given": "The shelf is unavailable on Tuesday.",
+        "semantic_support": "not_assessed",
+        "source_claims": [],
+        "source_exposures": [],
+        "source_list": "empty"
+      }
+    },
+    {
+      "case": "no_assessment",
+      "native_look_check": {
+        "exception": "RuntimeError",
+        "return": null
+      },
+      "separate_shadow_read": {
+        "outcome": "unclear_review",
+        "permission": "not_assessed",
+        "reason_as_given": null,
+        "semantic_support": "not_assessed",
+        "source_claims": [],
+        "source_exposures": [],
+        "source_list": "empty"
+      }
+    }
+  ],
+  "gateway_calls": 0,
+  "model_generations": 0,
+  "no_permission_or_dispatch": true,
+  "providers": 0,
+  "purpose": "closed-synthetic advisory syntax and source exposure only"
+}

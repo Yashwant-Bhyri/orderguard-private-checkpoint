@@ -10,6 +10,7 @@ from typing import Callable, Iterable
 
 from .store import Memory, Rejected, SchemaError
 from .cell_explanation import explain_cell
+from .citation_exposure import Exposure
 
 Ask = Callable[[str], str]
 CAP = 9000
@@ -103,6 +104,47 @@ def tables(mem: Memory) -> str:
     return "\n".join(out) or "(none yet)"
 
 
+def dated_tables(mem: Memory, as_of: str) -> str:
+    """Interface for a dated question: values only from visible row versions.
+
+    Table definitions have no comparable native historical registry. Avoid
+    presenting today's free-text descriptions or declared choices as prior knowledge.
+    """
+    if not isinstance(as_of,str) or not as_of.strip():
+        raise ValueError("a nonempty native seen-at cutoff is required for a dated table question")
+    note = ("Current query interface, not a historical schema snapshot. Only populated "
+            "columns and labels in rows visible at the requested seen-at cutoff are listed. "
+            "Absence here does not establish that a table or label did not exist.")
+    visible = "known_from<=? AND (known_until IS NULL OR known_until>?)"
+    stamp = (as_of,as_of)
+    out = []
+    with mem.lock:
+        own = not mem.db.in_transaction
+        if own: mem.db.execute("BEGIN")
+        try:
+            for name,t in mem.schema().items():
+                names = list(t["columns"])
+                # One aggregate per physical table avoids rereading it once for every nullable field.
+                present = ",".join(f'max("{c}" IS NOT NULL)' for c in names)
+                mask = mem.db.execute(f'SELECT {present} FROM "{name}" WHERE {visible}',stamp).fetchone()
+                cols = []
+                for c,found in zip(names,mask):
+                    if not found: continue
+                    typ = t["columns"][c]["type"]
+                    labels = []
+                    if typ=="label":
+                        labels = [v for (v,) in mem.db.execute(
+                            f'SELECT "{c}" FROM "{name}" WHERE {visible} AND "{c}" IS NOT NULL '
+                            f'GROUP BY "{c}" ORDER BY count(*) DESC, "{c}" COLLATE BINARY LIMIT 40',stamp)]
+                    cols.append(f"{c} ({typ}"+(". In use: "+", ".join(labels) if labels else "")+")")
+                if cols:
+                    out.append(f"{name}. Key: {', '.join(t['key'])}. Columns: {'; '.join(cols)}. "
+                               "Also: row_id, source, known_from, known_until, reopened.")
+        finally:
+            if own: mem.db.rollback()  # close only this consistent read snapshot
+    return note+"\n"+("\n".join(out) if out else "(no populated tables at this cutoff)")
+
+
 def design(ask: Ask, mem: Memory, docs: Iterable[dict], need: Iterable[str] = ()) -> list[dict]:
     """Propose tables or columns. Nothing is applied here."""
     need = list(need)
@@ -168,32 +210,41 @@ def write(mem: Memory, proposed: list[dict]) -> list[tuple[dict, str]]:
 
 
 def answer(ask: Ask, mem: Memory, question: str, as_of: str, turns: int = 6, use_tables: bool = True) -> dict:
-    """Answer from the tables, from search, or say it isn't known. Returns the answer, its sources and the steps taken."""
-    log, steps = "", []
-    head = ANSWER % (SQL if use_tables else "", turns) + (f"\n\n## Tables\n{tables(mem)}" if use_tables else "") + f"\n\n## Time\n{as_of}\n\n## Question\n{question}"
+    """Answer from the tables, from search, or say it isn't known. Returns the answer, raw model-claimed sources, steps and a separate tool-exposure audit."""
+    log, steps, exposure = "", [], Exposure()
+    head = ANSWER % (SQL if use_tables else "", turns) + (f"\n\n## Tables\n{dated_tables(mem,as_of)}" if use_tables else "") + f"\n\n## Time\n{as_of}\n\n## Question\n{question}"
     for n in range(turns + 1):
         got = lines(ask(f"{head}\n\n## So far\n{log or '(nothing)'}\n\nTurn {min(n + 1, turns)} of {turns}." + (" Answer now." if n >= turns - 1 else "")))
         a = got[0] if got else {}
         steps.append(a)
         if "answer" in a:
-            return {"answer": a["answer"], "sources": a.get("sources", []), "steps": steps}
+            sources = a.get("sources", [])  # model claims, preserved verbatim for compatibility
+            return {"answer": a["answer"], "sources": sources, "steps": steps,
+                    "citation_exposure": exposure.audit(sources, supplied="sources" in a)}
         if a.get("sql") and use_tables:
             r = mem.query(str(a["sql"]), as_of)
             res = json.dumps(r, ensure_ascii=False)[:6000]
+            exposure.sql(r,res,n+1)
         elif "explain_cell" in a and use_tables:
             sel = a["explain_cell"]
             if isinstance(sel, dict) and set(sel) == {"row_id","column"}:
                 card = explain_cell(mem,sel["row_id"],sel["column"],as_of=as_of)
                 res = json.dumps(card,ensure_ascii=False)
                 if len(res)>6000: res = "Cell evidence exceeds this turn's display limit; no citation returned."
+                else: exposure.cell(card,n+1)
             else:
                 res = "Use only row_id and column to explain a filed cell."
         elif a.get("search"):
-            res = "\n\n".join(show(d, 900) for d in mem.search(str(a["search"]), 8, as_of)) or "nothing found"
+            docs = mem.search(str(a["search"]), 8, as_of)
+            res = "\n\n".join(show(d, 900) for d in docs) or "nothing found"
+            for d in docs: exposure.document(d,n+1,opened=False,cap=900)
         elif a.get("open"):
             d = mem.get(str(a["open"]))
-            res = show(d) if d and d["seen_at"] <= as_of else "no such item"
+            if d and d["seen_at"] <= as_of:
+                res = show(d); exposure.document(d,n+1,opened=True,cap=CAP)
+            else: res = "no such item"
         else:
             res = "reply with one JSON object in one of the forms above"
         log += f"\n> {json.dumps(a, ensure_ascii=False)[:800]}\n{res}\n"
-    return {"answer": None, "sources": [], "steps": steps}
+    return {"answer": None, "sources": [], "steps": steps,
+            "citation_exposure": exposure.audit([],supplied=False,final=False)}

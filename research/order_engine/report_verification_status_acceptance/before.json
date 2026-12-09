@@ -1,0 +1,121 @@
+{
+  "archived_fixture_sha256": "54579c7f637101e22fcadda6dc40bd21024ae814afbf004f561bcf1183bf2045",
+  "matching_row_sha256": "7b27c70de996109024ddb453d00cc30fb1f78dd3eaaa075fffc11ab0c76c3a03",
+  "checker_sha256": "967e880794c43afc43d19b564122b666eb3429b20288b3ad8e749adf7e672d17",
+  "reads": 5,
+  "test_boundary": "same in-memory development simulator; preloaded pinned row; zero proposals/sends/network; no proof of ACK or venue",
+  "out": {
+    "outage_draft": {
+      "draft": "I didn't receive confirmation for paper request journey-one-0001. I can't verify its status, the paper holdings, or the paper cash balance at this read. I haven't resubmitted it.",
+      "result": {
+        "ok": true,
+        "verdict": "ok",
+        "book_source": "session (receiver unreachable)",
+        "unresolved_receiver_rows": [],
+        "order_state_checks": [],
+        "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness.",
+        "findings": [],
+        "promises_recorded": []
+      }
+    },
+    "positive_while_unavailable": {
+      "draft": "Order L-00001 for SYN filled.",
+      "result": {
+        "ok": true,
+        "verdict": "unverified",
+        "book_source": "session (receiver unreachable)",
+        "unresolved_receiver_rows": [],
+        "order_state_checks": [
+          {
+            "status": "unverified",
+            "reason": "current_receiver_view_unavailable",
+            "reference": "L-00001",
+            "order_ids": [],
+            "observed_states": [],
+            "basis": "session (receiver unreachable)",
+            "untrusted": {
+              "sentence": "Order L-00001 for SYN filled.",
+              "claimed_status": "filled"
+            }
+          }
+        ],
+        "coverage_note": "An order claim could not be attributed or decided from this view; do not report it as verified.",
+        "findings": [],
+        "promises_recorded": []
+      }
+    },
+    "recovered_exact": {
+      "draft": "Order L-00001 for SYN filled.",
+      "result": {
+        "ok": true,
+        "verdict": "ok",
+        "book_source": "receiver",
+        "unresolved_receiver_rows": [],
+        "order_state_checks": [
+          {
+            "status": "supported",
+            "reason": "exact_returned_order",
+            "reference": "L-00001",
+            "order_ids": [
+              "L-00001"
+            ],
+            "observed_states": [
+              "filled"
+            ],
+            "basis": "receiver",
+            "untrusted": {
+              "sentence": "Order L-00001 for SYN filled.",
+              "claimed_status": "filled"
+            }
+          }
+        ],
+        "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness.",
+        "findings": [],
+        "promises_recorded": []
+      }
+    },
+    "recovered_original_draft": {
+      "draft": "The simulator recorded this original paper request as a fill of 7 SYN at $10.00 each. I still have no original acknowledgment. This is not a venue confirmation. The paper SDK now shows 7 SYN and $99,930.00 in simulated cash, not available buying power.",
+      "result": {
+        "ok": true,
+        "verdict": "ok",
+        "book_source": "receiver",
+        "unresolved_receiver_rows": [],
+        "order_state_checks": [],
+        "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness.",
+        "findings": [],
+        "promises_recorded": []
+      }
+    },
+    "recovered_mixed": {
+      "draft": "Order L-00001 for SYN filled. The customer received the original acknowledgment.",
+      "result": {
+        "ok": true,
+        "verdict": "ok",
+        "book_source": "receiver",
+        "unresolved_receiver_rows": [],
+        "order_state_checks": [
+          {
+            "status": "supported",
+            "reason": "exact_returned_order",
+            "reference": "L-00001",
+            "order_ids": [
+              "L-00001"
+            ],
+            "observed_states": [
+              "filled"
+            ],
+            "basis": "receiver",
+            "untrusted": {
+              "sentence": "Order L-00001 for SYN filled.",
+              "claimed_status": "filled"
+            }
+          }
+        ],
+        "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness.",
+        "findings": [],
+        "promises_recorded": []
+      }
+    }
+  }
+}

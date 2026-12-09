@@ -9,6 +9,7 @@ Living, internal record for builders, reviewers, and operators. Start with the [
 | [02 · Safety and alignment](02_SAFETY_ALIGNMENT.md) | Authority, scope, containment, review, and the evidence required for a model improvement or release. |
 | [03 · Scaling prior art](03_SCALE_PRIOR_ART.md) | Transfer concrete patterns from real data and event systems; decide which assumptions don't transfer. |
 | [04 · Decision and risk log](04_DECISION_LOG.md) | Append dated architecture decisions, risks, counterevidence, and follow-ups. |
+| [10 · Did the model run or answer?](10_MODEL_RUN_EVIDENCE.md) | Tell GPU admission, device computation, failed generation, a returned answer and an independently judged answer apart. |
 | [Reviewed assembly plan](../08_REVISED_HARNESS_BUILD_PLAN.md) | Current dependency gates; this handbook does not override them. |
 
 Maintenance contract: each meaningful work packet ends with evidence and a decision or risk log entry if it changed the plan or exposed a gap. The lead reviews before marking the work done. Preserve red results; append a superseding entry rather than rewriting history. Never include secrets, unrelated customer data, private model reasoning, or a live transaction. Reread the relevant source if the tool/implementation has changed. Lead: Bud. Separate owners maintain the observability, safety and scale chapters.

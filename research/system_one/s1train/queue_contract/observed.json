@@ -1,0 +1,142 @@
+{
+  "checks": [
+    {
+      "case": "empty",
+      "done": [],
+      "exit": 75,
+      "failed": [],
+      "marker": null,
+      "pending_untouched": true
+    },
+    {
+      "case": "unset",
+      "done": [],
+      "exit": 75,
+      "failed": [],
+      "marker": null,
+      "pending_untouched": true
+    },
+    {
+      "case": "partial_assignment",
+      "done": [],
+      "exit": 75,
+      "failed": [],
+      "marker": null,
+      "pending_untouched": true
+    },
+    {
+      "case": "same_device_twice",
+      "done": [],
+      "exit": 75,
+      "failed": [],
+      "marker": null,
+      "pending_untouched": true
+    },
+    {
+      "case": "disabled",
+      "done": [],
+      "exit": 75,
+      "failed": [],
+      "marker": null,
+      "pending_untouched": true
+    },
+    {
+      "case": "none_plan",
+      "done": [],
+      "exit": 75,
+      "failed": [],
+      "marker": null,
+      "pending_untouched": true
+    },
+    {
+      "case": "explicit_cpu",
+      "done": [
+        "00.lane0.json"
+      ],
+      "exit": 0,
+      "failed": [],
+      "marker": "visible=",
+      "pending_untouched": false
+    },
+    {
+      "case": "explicit_cpu_with_inherited_device_hidden",
+      "done": [
+        "00.lane0.json"
+      ],
+      "exit": 0,
+      "failed": [],
+      "marker": "visible=",
+      "pending_untouched": false
+    },
+    {
+      "case": "failed_child_then_successful_task",
+      "done": [
+        "01.lane0.json"
+      ],
+      "exit": 1,
+      "failed": [
+        "00.lane0.json"
+      ],
+      "marker": null,
+      "pending_untouched": false
+    },
+    {
+      "case": "bad_json",
+      "done": [],
+      "exit": 1,
+      "failed": [
+        "00.lane0.json"
+      ],
+      "marker": null,
+      "pending_untouched": false
+    },
+    {
+      "case": "no_commands",
+      "done": [],
+      "exit": 1,
+      "failed": [
+        "00.lane0.json"
+      ],
+      "marker": null,
+      "pending_untouched": false
+    },
+    {
+      "case": "missing_executable",
+      "done": [],
+      "exit": 1,
+      "failed": [
+        "00.lane0.json"
+      ],
+      "marker": null,
+      "pending_untouched": false
+    },
+    {
+      "case": "stop",
+      "done": [],
+      "exit": 0,
+      "failed": [],
+      "marker": null,
+      "pending_untouched": true
+    },
+    {
+      "case": "explicit_cpu_plan",
+      "done": [],
+      "exit": 0,
+      "failed": [],
+      "marker": "visible=",
+      "pending_untouched": true
+    },
+    {
+      "case": "missing_executable_plan",
+      "done": [],
+      "exit": 1,
+      "failed": [],
+      "marker": null,
+      "pending_untouched": true
+    }
+  ],
+  "model_outputs": 0,
+  "provider_calls": 0,
+  "remote_jobs": 0,
+  "runner_sha256": "26a3a163b86de3a45204e11478c949dc9d96d4ae2b2b3046fb52818c3c46bb86"
+}

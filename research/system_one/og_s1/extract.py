@@ -6,7 +6,9 @@ Three extractors share one contract:
 
 Every returned ``Fact`` carries an exact ``quote`` that is a substring of the
 document text.  ``validate_facts`` drops any fact whose quote is not a literal
-substring.  The rule extractor is deterministic and local.  The DeepSeek
+substring. This legacy split verifies only occurrence, not the claim fields.
+Use bound_schema_facts for numerical admission at the T24 downstream projection.
+The rule extractor is deterministic and local.  The DeepSeek
 extractor and the external decision-model extractor call OpenRouter through
 ``OPENROUTER_API_KEY`` and cache every parsed result on disk so a re-scoring
 run is free.
@@ -58,6 +60,8 @@ class Fact:
     period: str
     entity: str
     quote: str
+    # Keep the submitted spelling/types alongside lossy legacy normalizations. Do not change the historical six-field wire.
+    _submitted: dict[str, Any] | None = field(default=None, compare=False, repr=False)
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -78,6 +82,7 @@ class Fact:
             period=str(d.get("period", "") or ""),
             entity=str(d.get("entity", "") or ""),
             quote=str(d.get("quote", "") or ""),
+            _submitted={k: d[k] for k in ("name", "value", "unit", "period", "entity", "quote") if k in d},
         )
 
 
@@ -402,6 +407,12 @@ def to_schema_facts(facts: Iterable[Fact]) -> list[dict[str, Any]]:
     ]
 
 
+def bound_schema_facts(text: str, facts: Iterable[Fact]) -> tuple[list[dict], dict]:
+    """Project only five-field source-bound tuples. Also report unbound/contradictory literal quotes."""
+    from .fact_binding import bound_projection
+    return bound_projection(text, facts)
+
+
 def rule_extract(text: str) -> list[Fact]:
     facts: list[Fact] = []
     seen: set[tuple[str, float, str]] = set()
@@ -419,6 +430,7 @@ def rule_extract(text: str) -> list[Fact]:
 
 
 def validate_facts(text: str, facts: Iterable[Fact]) -> tuple[list[Fact], list[Fact]]:
+    """Historical quote-occurrence partition only; inclusion does not certify numerical or semantic support."""
     valid: list[Fact] = []
     rejected: list[Fact] = []
     for fact in facts:

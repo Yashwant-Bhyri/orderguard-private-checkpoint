@@ -72,6 +72,7 @@ Score everything. The 9B reference is:
 1. **Base.**
    - Use **Qwen3.8-27B** if its best gold bal across `q38_format`, `q38_book_v0` and `q38_book_v01` is at least 72.3, *or* its HITM bal_acc is at least 77.2.
    - Otherwise use Qwen3.5-9B, and in every command below use `Qwen/Qwen3.5-9B`, one card, no `--tp`.
+   - **Check the HITM arm, do not eyeball its headline.** Read the score artifact already produced: `python s1train/stage1_hitm_read.py --scores <scores.json> --model <row-name>`. This read-only check requires valid answers for every expected ID and both classes, reconciles the counts, and compares the reported balanced accuracy to the fixed 77.2. It never changes a threshold. Exit 0 = this arm met, 1 = measured below, 2 = **not evaluable**. A partial, malformed or legacy result with no coverage is not zero and is not a failed arm. The separate gold arm can independently satisfy the OR; if neither arm establishes a positive result and either is unknown, leave the choice undetermined rather than automatically switching to 9B. Verify the intended model and dataset separately.
 2. **Teacher book.** Pick whichever of book v0 and book v0.1 has the higher gold bal on the chosen base, among those with catch ≥ 85.
    - If neither reaches catch 85, take the higher catch.
    - If they tie within 1 point, take v0.1.
@@ -123,6 +124,7 @@ Use `--max-tokens 3072 --max-model-len 20480`.
 - Gold bal must be ≥ the Stage 1 teacher's (the base with the book) − 2. The student matches its teacher without the book.
 - Gold false_hold must be ≤ the teacher's.
 - HITM, DynaBench, MMLU-Pro and GSM8K must each be no more than their `ci` below the same base's untrained score.
+  Before applying the binary-front comparison, check complete two-class coverage for both runs and their common frozen reference. The current binary scorer’s `ci` is a Wilson half-width for **ordinary accuracy**, not an interval for balanced accuracy or a paired difference. Do not subtract it from a balanced-accuracy headline or fit a threshold on the measured subset. If the intended uncertainty/metric or cohort is not established, log **not evaluable**, not PASS or FAIL. This does not unpause Stages 2–6.
 
 ### Stage 6: round 1 and after (see the plan, section 6)
 1. **Mine.** Write `s1train/mine.py`:
