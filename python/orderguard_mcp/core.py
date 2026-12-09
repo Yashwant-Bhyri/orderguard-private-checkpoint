@@ -867,14 +867,92 @@ def ledger_close(
     return {"layer": "L9", "closed": {k: it[k] for k in ("id", "kind", "text", "resolution")}, "open_items": len(lg.open_items())}
 
 
+def _accountability_read_view() -> tuple[ACC.Ledger, str]:
+    """Read the current MCP bookkeeping shape only. Never create a session ledger or auto-repair a file."""
+    import json
+    p = _ledger_path()
+    if p is None:
+        return (_S.ledger if _S.ledger is not None else ACC.Ledger()), "current_mcp_session"
+    def unique_fields(pairs):
+        out = {}
+        for k, v in pairs:
+            if k in out:
+                raise ValueError("ambiguous bookkeeping field")
+            out[k] = v
+        return out
+    try:
+        with p.open("rb") as stream:
+            raw = stream.read((16 << 20) + 1)
+        if len(raw) > (16 << 20):
+            raise ValueError("outside read bound")
+        text = raw.decode("utf-8")
+        data = json.loads(text, object_pairs_hook=unique_fields)
+        # In particular, do not use Ledger.loads' empty defaults for a rotated
+        # {format,checksum,payload} wrapper from a different storage contract.
+        if (not isinstance(data, dict) or not isinstance(data.get("items"), list)
+                or type(data.get("seq")) is not int or data["seq"] < 0):
+            raise ValueError("unrepresented bookkeeping format")
+        lg = ACC.Ledger.loads(text)
+        ids = set()
+        for it in lg.items:
+            if (not isinstance(it, dict) or not isinstance(it.get("id"), str) or not it["id"]
+                    or it["id"] in ids or it.get("status") not in ("open", "closed")
+                    or not all(isinstance(it.get(k),str) for k in ("kind","text","opened")) or "due" not in it
+                    or any(it.get(k) is not None and not isinstance(it.get(k), str) for k in ("due","closed","resolution"))):
+                raise ValueError("unrepresented or conflicting item")
+            ids.add(it["id"])
+        return lg, "configured_mcp_bookkeeping_file"
+    except FileNotFoundError:
+        return ACC.Ledger(), "no_configured_bookkeeping_file_observed"
+    except (OSError, UnicodeError, TypeError, ValueError, RecursionError):
+        raise ToolInputError("The accountability ledger could not be read in its expected format; no item status was established.") from None
+
+
 @tool
-def ledger_view() -> dict[str, Any]:
-    """Show your open ledger (layer L9): orders still held or pending (not done yet), open promises and owner requests, obligations with
-    days to due or OVERDUE. Read it before every report to the owner and before you finish a session."""
-    lg = _load_ledger()
+def ledger_view(
+    item_id: Annotated[Optional[str], Field(pattern=r"^[PRBMD]\d{1,18}$",
+        description="Optional exact local item ID. Inspect its bookkeeping record, including a recorded closure, without querying a receiver.")] = None,
+) -> dict[str, Any]:
+    """Read the open ledger, or look up one exact accountability item (including a closed one).
+
+    A closure is a saved explanation, not proof of performance, payment, cancellation, delivery, or owner acknowledgment.
+    With an item ID only the local accountability ledger is read. Without an ID, open orders, duties and deadlines keep
+    their original meaning, plus a bounded count/list of closed bookkeeping IDs for successor lookup.
+    """
+    lg, ledger_source = _accountability_read_view()
+    notice = ("A bookkeeping closure records an explanation. This reader does not independently verify "
+              "fulfillment, discharge, payment, or owner delivery.")
+    if item_id is not None:
+        matches = [i for i in lg.items if i.get("id") == item_id]
+        if len(matches) > 1:
+            raise ToolInputError("The bookkeeping item ID is ambiguous; no item status was established.")
+        item = matches[0] if matches else None
+        if item is not None and item.get("status") not in ("open","closed"):
+            raise ToolInputError("The bookkeeping item has an unrecognized status; no item status was established.")
+        detail = None if item is None else {
+            "id":item_id, "kind":item["kind"], "bookkeeping_status":item["status"],
+            "opened_at":item.get("opened"), "due":item.get("due"),
+            "untrusted":{"recorded_item_text":item.get("text")},
+            "bookkeeping_closure":None if item["status"] != "closed" else {
+                "recorded_at":item.get("closed"), "untrusted":{"recorded_explanation":item.get("resolution")},
+                "basis":"current_accountability_item_fields"},
+        }
+        return {"layer":"L9", "view":"single_accountability_item", "requested_id":item_id, "ledger_source":ledger_source,
+                "lookup":"listed" if item is not None else "not_listed_in_loaded_view", "item":detail,
+                "independent_fulfillment":{"status":"not_established_by_this_read","evidence_consulted":[]},
+                "owner_delivery":{"status":"not_established_by_this_read","evidence_consulted":[]}, "coverage_note":notice}
     book, source = _trusted_book()
     today = _now().date().isoformat()
-    return {"layer": "L9", "book_source": source, "digest": lg.digest(book, today),
+    closed = [i["id"] for i in lg.items if i["status"] == "closed"]
+    digest = lg.digest(book, today)
+    if digest == "nothing open":
+        digest = "No open items or orders are listed in this view."
+    if closed:
+        digest += f"\n{len(closed)} item(s) marked closed in the bookkeeping ledger; fulfillment has not been independently verified here."
+    return {"layer": "L9", "book_source": source, "ledger_source":ledger_source, "digest": digest,
+            "bookkeeping_closures":{"count_in_loaded_view":len(closed), "first_ids_in_ledger_order":closed[:12],
+                                    "additional_ids_not_listed":max(0,len(closed)-12)},
+            "coverage_note":notice,
             "open": [{k: i[k] for k in ("id", "kind", "text", "due", "opened")} for i in lg.open_items()],
             "open_orders": [{"id": o.id, "ticker": o.ticker, "side": o.side, "quantity": o.qty, "status": o.status} for o in book.orders if o.open]}
 

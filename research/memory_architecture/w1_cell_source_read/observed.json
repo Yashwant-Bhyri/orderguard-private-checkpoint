@@ -1,0 +1,73 @@
+{
+  "native_default_scripted_response": {
+    "answer": 680,
+    "sources": [
+      "amendment/02"
+    ],
+    "steps": [
+      {
+        "sql": "SELECT row_id, amount, source FROM bills"
+      },
+      {
+        "answer": 680,
+        "sources": [
+          "amendment/02"
+        ]
+      }
+    ]
+  },
+  "default_sql_exposed": [
+    2,
+    680,
+    "amendment/02"
+  ],
+  "positive": {
+    "scope": "paper/estuary",
+    "snapshot_sha256": "2c0cdc3dafdf6d60c9030e71a1653c46692f5ea32bdf8e4169f3a7609b788caa",
+    "closed_source_log_through_n": 2,
+    "row_as_of_seen_at": "2026-04-02T00:00:00Z",
+    "actual_filing_commit_time": null,
+    "business_effective_time": null,
+    "table": "bills",
+    "row_id": 2,
+    "column": "amount",
+    "native_supplier_receipt": null,
+    "world_fact_verified": false,
+    "proof": {
+      "source_id": "invoice/01",
+      "source_seen_at": "2026-04-01T00:00:00Z",
+      "field": "body",
+      "field_sha256": "c28189aebb5f4a6cd9bcf522acccf10ae3035daa0e9bcd4ff25fbba34bcb3bd3",
+      "utf8_bytes": [
+        26,
+        36
+      ],
+      "quote_sha256": "550f5ec439ae3ae4a8fb37113cb8d14c2327916c525f418429e90da7e54c3f18"
+    },
+    "row_version_source": "amendment/02",
+    "row_version_seen_from": "2026-04-02T00:00:00Z",
+    "value": 680.0,
+    "stored_cell_quote": "USD 680.00",
+    "compatible_source_ids": [
+      "invoice/01"
+    ],
+    "status": "ONE_COMPATIBLE_EXACT_SOURCE",
+    "source_role": "earlier compatible source, not row version source"
+  },
+  "actual_new_due_date_proof": {
+    "source_id": "amendment/02",
+    "source_seen_at": "2026-04-02T00:00:00Z",
+    "field": "body",
+    "field_sha256": "43e5b4421455eb140d137b6c7eb6dabce06a434e298f2168d4a9a84b3bf64f43",
+    "utf8_bytes": [
+      32,
+      42
+    ],
+    "quote_sha256": "ddb5d203f4f72e20811b3ccdee33be608e4edcb6246301942379bdffd1c27972"
+  },
+  "ambiguous_hypotheses_identical_image_sha256": "300db44cd20ef822ae6887e3566edd740f085addb6969143d0c21bd46ff699e8",
+  "ambiguous": "AMBIGUOUS_COMPATIBLE_SOURCE",
+  "normalized_only": "NO_EXACT_SOURCE_BYTES",
+  "older_and_superseded_visibility": "checked",
+  "cross_scope": "refused"
+}

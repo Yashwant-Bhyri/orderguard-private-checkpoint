@@ -1,0 +1,91 @@
+{
+  "files": [
+    {
+      "distribution": "torch",
+      "relative_file": "torch-2.15.0.dist-info/METADATA",
+      "sha256": "d62a4b24197d91c72e2ced62213f5dd9356f008e8c454f969c70ac11cb82417e",
+      "version": "2.15.0"
+    },
+    {
+      "distribution": "torch",
+      "relative_file": "torch/__init__.py",
+      "sha256": "7ed81103f3d256de131b886e67be458b3205784e3b4af9c495041282391e19db",
+      "version": "2.15.0"
+    },
+    {
+      "distribution": "transformers",
+      "relative_file": "transformers-5.23.0.dist-info/METADATA",
+      "sha256": "49d3275b938d8dbb80f9d153a914a5ad515e06f585c711b3ce39c17dfe398856",
+      "version": "5.23.0"
+    },
+    {
+      "distribution": "transformers",
+      "relative_file": "transformers/models/qwen3_5/modeling_qwen3_5.py",
+      "sha256": "1a475c45d900e0bfb06b9b245257d7f3234fd247474fcbd3363b03430e504a68",
+      "version": "5.23.0"
+    },
+    {
+      "distribution": "transformers",
+      "relative_file": "transformers/models/auto/tokenization_auto.py",
+      "sha256": "18003acb72e6ad2015a125c202d026e8c72d200f95bf4e8abfa8a919962fa097",
+      "version": "5.23.0"
+    },
+    {
+      "distribution": "transformers",
+      "relative_file": "transformers/modeling_utils.py",
+      "sha256": "6338da270003bb76177782b73c246111b6589eecc067af0b226c673360bf46f2",
+      "version": "5.23.0"
+    },
+    {
+      "distribution": "accelerate",
+      "relative_file": "accelerate-1.16.0.dist-info/METADATA",
+      "sha256": "101afd7390757aeb7dbd8fdf487dbf5da755fe2ab7ce41dc9f245b55d42a8d82",
+      "version": "1.16.0"
+    },
+    {
+      "distribution": "accelerate",
+      "relative_file": "accelerate/big_modeling.py",
+      "sha256": "c23e33c25853e65f5d14332e5455cc35ea9b7b6750b08951e8d04b192c605450",
+      "version": "1.16.0"
+    },
+    {
+      "distribution": "safetensors",
+      "relative_file": "safetensors-0.8.0.dist-info/METADATA",
+      "sha256": "645be7b8d55e91534f991d144dc9e279581ea8dbea1a8c5b0be14e529d01e345",
+      "version": "0.8.0"
+    },
+    {
+      "distribution": "safetensors",
+      "relative_file": "safetensors/torch.py",
+      "sha256": "f3f476d1f8c04fe65fa3797426556a0b7afa43f8c4db9db6b799c7cf84748f3d",
+      "version": "0.8.0"
+    },
+    {
+      "distribution": "tokenizers",
+      "relative_file": "tokenizers-0.23.3.dist-info/METADATA",
+      "sha256": "87032ea29ec14be956ce0f15d164a8f436d6f1adbe19b261d6c179d9184f5cba",
+      "version": "0.23.3"
+    },
+    {
+      "distribution": "tokenizers",
+      "relative_file": "tokenizers/__init__.py",
+      "sha256": "b1cee924695651af5c3dab98e8c34406ab355a2cc1d633228646c470210e649e",
+      "version": "0.23.3"
+    },
+    {
+      "distribution": "huggingface_hub",
+      "relative_file": "huggingface_hub-2.4.0.dist-info/METADATA",
+      "sha256": "b575d5eabe0b381489db2c163bb382f4ef44588ffbf468a4052719bf161b4211",
+      "version": "2.4.0"
+    },
+    {
+      "distribution": "huggingface_hub",
+      "relative_file": "huggingface_hub/__init__.py",
+      "sha256": "03c34662a098fad1a3ad6939a6b6960f78e429b6f5f9563a39d9eaa552791368",
+      "version": "2.4.0"
+    }
+  ],
+  "interpreter": "3.12.16",
+  "limit": "Selected installed loader entrypoints/metadata, not a complete software supply-chain attestation",
+  "schema": "og.dev.trusted-installed-runtime/v1"
+}

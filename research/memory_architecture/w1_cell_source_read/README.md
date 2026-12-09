@@ -1,0 +1,26 @@
+# Which document supplied this cell?
+
+A revised bill still shows **$680**. The new document only changed its **due date**. The default table query returns `[row 2, 680, "amendment/02"]`. That last field identifies the row version, **not the source of every value**.
+
+## Reproduced via the actual reader
+
+The default `orderguard_memory.librarian.answer(..., use_tables=True)` asks `Memory.query` for projected tables. The real research table arm uses it in `research/system_one/experiments/selforg.py:270`; this is **not** the separate historical Look reader, which disables tables. Our scripted callback requested `SELECT row_id, amount, source FROM bills`. Its next prompt contained the row above. When the callback then cited the amendment, the default returned it without checking the citation. This shows the ordinary contract permits a false citation; it is not a claimed failure rate for any model. `Memory.why(2)` returned the stored amount quote under the new row, but no per-column source ID. See `observed.json`.
+
+The unchanged original native writer (`store.py:_put`) copies an omitted cell and its stored quote into the next row. Legacy persisted filing data does not record authoring vs carry-forward. It can also insert earlier-seen rows later and update missing values in following rows. Neither `row_id`, `known_from` nor a matching string in the latest document fixes this.
+
+## The narrow read-side migration
+
+```sh
+../../../.venv/bin/python -B cell.py carried bills 2 amount --scope paper/estuary --seen-through 2026-04-02T00:00:00Z
+../../../.venv/bin/python -B cell.py ambiguous bills 2 amount --scope paper/estuary --seen-through 2026-04-02T00:00:00Z
+../../../.venv/bin/python -B verify.py
+```
+
+After SQL returns one filed row+column, request this card **before** rendering a citation. It reopens a pre-enrolled closed single-book snapshot, verifies the native source chain, uses the actual native as-of table projection for the selected row, and reads the persisted cell quote. It considers **all** potentially compatible source documents in the bounded, closed fixture by the writer’s own case/punctuation/space-normalized containment rule, not just the latest row or a short search. It emits an exact-byte witness only if a single eligible source is compatible and a single literal UTF-8 occurrence exists in one field. Conservative false refusals (e.g. unrelated boilerplate that repeats a quote) are preferable to inventing its origin. Statement aggregation, joins, unrestricted SQL inference, multi-book selection and arbitrary uploads are outside this migration example.
+
+* **Carried amount:** the positive source is `invoice/01`; the amendment does not contain $680. Independently reopened SQLite body bytes and recomputed both the whole-field and selected-span hashes. **New due date:** belongs to `amendment/02`, not to the earlier invoice.
+* **Impossible attribution:** real native writer A omits the amount on the amendment; writer B explicitly files 680 again alongside the changed due date, with the same quote. Both source documents contain the same literal quote. The two persisted closed SQLite files are **byte-identical** (`300db44c…ff699e8`). A reader cannot distinguish the actual supplier: no selected proof. Both independently produced images are preserved. The builder pins legacy writer SHA `dada34ac…4540ffb4f` (available at Git revision `5afc3f687f3e0d500271774dbb599fab39f7366d`); do not regenerate that witness with new provenance-writing code.
+* **Normalized-only:** native filing accepted quote `USD 680.00` against source text with two spaces. An exact byte span for the stored quote does not exist; no pointer is returned.
+* **Cutoffs:** row 2 before the amendment, row 1 after replacement and the wrong book are refused. Row visibility follows the native **source seen-at label** inside a pinned closed image. An append-number and hash identify that source snapshot; legacy rows do not preserve the actual filing commit time. No business-effective date or independent external truth is inferred.
+
+The output explicitly separates `row_version_source`, exact witness, missing native supplier receipt and world-fact verification. Even unique correspondence in a trusted local fixture is not cryptographic proof of who supplied a fact. For **new** filings, the separately implemented native writer now records per-cell provenance. This consumer prefers that binding over retrospective matching, reopens its original attesting row/quote/value, checks the source sequence/log hash and resolves the exact stored byte interval. `verify_new.py` reproduced the former ambiguous pair against the new writer: the omitted case binds the invoice at row 1 (inherited); explicitly repeating $680 binds the amendment at row 2 (reattested). Both return the same value and same row version, but correctly different supplier documents and intervals. A normalized-only quote retains a recorded source but **no exact byte proof**. See `new-observed.json`. These new records do not create historical provenance for legacy rows. The callable integration is `cell.explain_closed`; the demo CLI is intentionally restricted to its three fixture-enrolled legacy labels. No default SQL report or source writer was edited by this reader.

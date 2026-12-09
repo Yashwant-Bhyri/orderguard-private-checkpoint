@@ -16,18 +16,26 @@ import re
 import sqlite3
 import threading
 import time
+from contextlib import contextmanager
 from dataclasses import dataclass, field
 from datetime import datetime
 from functools import wraps
 from pathlib import Path
-from typing import Any, Callable, Iterable
+from typing import Any, Callable, Iterable, NamedTuple
 
 NAME = re.compile(r"[a-z][a-z0-9_]{0,39}\Z")
 TYPES = {"text": "TEXT", "number": "REAL", "date": "TEXT", "flag": "INTEGER", "label": "TEXT"}
-RESERVED = {"log", "log_text", "rows", "quotes", "links", "tables_", "columns_", "changes", "unfiled"}
+RESERVED = {"log", "log_text", "rows", "quotes", "links", "tables_", "columns_", "changes", "unfiled", "cell_sources_v1"}
 BUILT_IN = ("row_id", "source", "known_from", "known_until", "reopened")
 MONTHS = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
 SCALE = {"k": 1e3, "thousand": 1e3, "m": 1e6, "mm": 1e6, "mn": 1e6, "million": 1e6, "b": 1e9, "bn": 1e9, "billion": 1e9}
+
+CELL_DDL = """CREATE TABLE cell_sources_v1(
+ row_id INTEGER NOT NULL REFERENCES rows(row_id), col TEXT NOT NULL,
+ mode TEXT NOT NULL CHECK(mode IN ('supplied','changed','reattested','inherited')),
+ attesting_row_id INTEGER REFERENCES rows(row_id), source_id TEXT REFERENCES log(id), source_n INTEGER,
+ source_log_hash TEXT, span_status TEXT NOT NULL CHECK(span_status IN ('exact','normalized_only','ambiguous','legacy_unknown')),
+ source_field TEXT, start_byte INTEGER, end_byte INTEGER, span_sha256 TEXT, PRIMARY KEY(row_id,col)) WITHOUT ROWID"""
 
 DDL = """
 CREATE TABLE log(id TEXT PRIMARY KEY, n INTEGER UNIQUE NOT NULL, seen_at TEXT NOT NULL, kind TEXT NOT NULL, origin TEXT NOT NULL, title TEXT NOT NULL,
@@ -43,7 +51,51 @@ CREATE TABLE quotes(row_id INTEGER NOT NULL, col TEXT NOT NULL, quote TEXT NOT N
 CREATE TABLE links(row_id INTEGER NOT NULL, rests_on INTEGER NOT NULL, PRIMARY KEY(row_id, rests_on));
 CREATE TABLE unfiled(source TEXT NOT NULL, why TEXT NOT NULL, PRIMARY KEY(source, why));
 CREATE TABLE changes(n INTEGER PRIMARY KEY, at REAL NOT NULL, ops TEXT NOT NULL, accepted INTEGER NOT NULL, report TEXT NOT NULL);
-"""
+""" + CELL_DDL + ";"
+
+
+class _Binding(NamedTuple):
+    mode: str
+    attesting_row_id: int | None
+    source_id: str | None
+    source_n: int | None
+    source_log_hash: str | None
+    span_status: str
+    source_field: str | None
+    start_byte: int | None
+    end_byte: int | None
+    span_sha256: str | None
+
+
+_UNKNOWN_CELL = _Binding("inherited",None,None,None,None,"legacy_unknown",None,None,None,None)
+
+
+def _occurrence(doc, quote: str, cell: dict, col: str) -> tuple:
+    """Only literal UTF-8 field intervals can earn 'exact'. Existing folded matching is not a byte locator."""
+    fields = {k:doc[k].encode("utf-8") for k in ("title","body")}
+    needle = quote.encode("utf-8")
+    if "span" in cell:
+        loc = cell["span"]
+        if (not isinstance(loc,dict) or set(loc) != {"field","start_byte","end_byte"} or
+                not isinstance(loc["field"],str) or loc["field"] not in fields or
+                type(loc["start_byte"]) is not int or type(loc["end_byte"]) is not int):
+            raise Rejected(f"{col}: invalid UTF-8 occurrence selector",col)
+        name,lo,hi = loc["field"],loc["start_byte"],loc["end_byte"]
+        if not (0 <= lo < hi <= len(fields[name]) and fields[name][lo:hi] == needle):
+            raise Rejected(f"{col}: selected source bytes do not equal the quote",col)
+    else:
+        hits = []
+        for name, raw in fields.items():
+            lo = raw.find(needle)
+            if lo < 0:
+                continue
+            if hits or raw.find(needle,lo+1) >= 0:
+                return ("ambiguous",None,None,None,None)
+            hits.append((name,lo,lo+len(needle)))
+        if not hits:
+            return ("normalized_only",None,None,None,None)
+        name,lo,hi = hits[0]
+    return ("exact",name,lo,hi,hashlib.sha256(needle).hexdigest())
 
 
 class Rejected(ValueError):
@@ -279,6 +331,43 @@ class Memory:
         return Memory(":memory:", db)
 
     # ---- filing -----------------------------------------------------------------------------------------------------------
+    def _cell_tracking(self) -> bool:
+        # A legacy user-defined table may already occupy this name. It is never
+        # considered our provenance owner or rewritten.
+        return bool(self.db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='cell_sources_v1'"
+                                    " AND NOT EXISTS(SELECT 1 FROM tables_ WHERE name='cell_sources_v1')").fetchone())
+
+    @locked
+    def enable_cell_sources(self) -> None:
+        """Explicitly enable future cell bindings on an older store. No old rows/quotes are attributed or backfilled."""
+        with self._tx():
+            if not self._cell_tracking():
+                if self.db.execute("SELECT 1 FROM sqlite_master WHERE name='cell_sources_v1'").fetchone():
+                    raise SchemaError("existing object occupies cell_sources_v1; not an eligible store")
+                self.db.execute(CELL_DDL)
+
+    @contextmanager
+    def _filing_tx(self):
+        # Even when a caller catches a filing failure inside its own transaction,
+        # no partially applied value/quote/evidence/dependency updates survive.
+        if not self.db.in_transaction:
+            with self._tx():
+                yield
+            return
+        self.db.execute("SAVEPOINT og_file_cell_sources")
+        try:
+            yield
+        except BaseException:
+            self.db.execute("ROLLBACK TO og_file_cell_sources")
+            raise
+        finally:
+            self.db.execute("RELEASE og_file_cell_sources")
+
+    def _cell_bindings(self, row_id):
+        return {r[0]:_Binding(*r[1:]) for r in self.db.execute(
+            "SELECT col,mode,attesting_row_id,source_id,source_n,source_log_hash,span_status,"
+            "source_field,start_byte,end_byte,span_sha256 FROM cell_sources_v1 WHERE row_id=?",(row_id,))}
+
     @locked
     def file(self, source: str, table: str, values: dict[str, dict], rests_on: Iterable[int] = (), trusted: bool = False) -> int:
         """File one row from a log item. `values` is {column: {"value": ..., "quote": "..."}}. A row with the same key replaces the old
@@ -305,23 +394,46 @@ class Memory:
         if missing:
             raise Rejected(f"{table} needs {', '.join(missing)}")
         rests = {int(r) for r in rests_on}
-        with self._tx():
+        with self._filing_tx():
             for r in rests:
                 if not self.db.execute("SELECT 1 FROM rows WHERE row_id=?", (r,)).fetchone():
                     raise Rejected(f"row {r} does not exist")
-            return self._put(source, doc["seen_at"], table, sch, vals, quotes, rests)
+            spans = ({c:_occurrence(doc,quotes[c],values[c],c) for c in vals} if self._cell_tracking() else None)
+            if spans is None and any("span" in v for v in values.values()):
+                raise Rejected("explicit occurrence selectors require cell source tracking")
+            return self._put(source, doc["seen_at"], table, sch, vals, quotes, rests, spans)
 
-    def _put(self, source, seen, table, sch, vals, quotes, rests) -> int:
+    def _put(self, source, seen, table, sch, vals, quotes, rests, spans) -> int:
         cols = list(sch["columns"])
         same = " AND ".join(f'lower("{k}")=lower(?)' if sch["columns"][k]["type"] == "text" else f'"{k}"=?' for k in sch["key"])
         hist = self.db.execute(f'SELECT row_id, known_from, known_until, {",".join(chr(34) + c + chr(34) for c in cols)} FROM "{table}" '
                                f"WHERE {same} ORDER BY known_from, row_id", [vals[k] for k in sch["key"]]).fetchall()
         prev = next((h for h in reversed(hist) if h[1] <= seen), None)
         later = next((h for h in hist if h[1] > seen), None)                   # an item filed late takes its place in history
+        supplied = set(vals)
+        carried, previous_bindings = {}, {}
+        if spans is not None:
+            source_n, source_hash = self.db.execute("SELECT n,hash FROM log WHERE id=?",(source,)).fetchone()
+            # Replay the same filing, even if another item shared its seen_at.
+            # Supplying fewer columns is a DIFFERENT assertion from repeating all of them.
+            for h in reversed(hist):
+                if h[1] != seen:
+                    continue
+                existing = self._cell_bindings(h[0])
+                direct = {c:b for c,b in existing.items() if b.mode != "inherited"}
+                if set(direct) != supplied or any(direct[c].source_id != source or tuple(direct[c][5:]) != spans[c] for c in supplied):
+                    continue
+                previous_values = dict(zip(cols,h[3:]))
+                previous_quotes = dict(self.db.execute("SELECT col,quote FROM quotes WHERE row_id=?",(h[0],)))
+                if (all(previous_values[c] == vals[c] and previous_quotes.get(c) == quotes[c] for c in supplied)
+                        and {r[0] for r in self.db.execute("SELECT rests_on FROM links WHERE row_id=?",(h[0],))} == rests):
+                    return h[0]
         if prev:
             carried = {c: v for c, v in zip(cols, prev[3:]) if v is not None}
-            if all(carried.get(c) == v for c, v in vals.items()):
+            if spans is None and all(carried.get(c) == v for c, v in vals.items()):
                 return prev[0]                                                  # nothing new: no new row, nothing to reopen
+            if spans is not None:
+                previous_bindings = self._cell_bindings(prev[0])
             q = dict(self.db.execute("SELECT col, quote FROM quotes WHERE row_id=?", (prev[0],)))
             vals, quotes = carried | vals, q | quotes
         rid = self.db.execute("INSERT INTO rows(tab) VALUES(?)", (table,)).lastrowid
@@ -330,10 +442,48 @@ class Memory:
                         f'VALUES({",".join("?" * (4 + len(names)))})', [rid, source, seen, later[1] if later else None, *[vals[c] for c in names]])
         self.db.executemany("INSERT INTO quotes VALUES(?,?,?)", [(rid, c, q) for c, q in quotes.items()])
         self.db.executemany("INSERT INTO links VALUES(?,?)", [(rid, r) for r in rests])
-        for h in (h for h in hist if h[1] > seen):                             # later rows inherit what they didn't mention
-            for c in (c for c, old in zip(cols, h[3:]) if old is None and c in vals):
-                self.db.execute(f'UPDATE "{table}" SET "{c}"=? WHERE row_id=?', (vals[c], h[0]))
-                self.db.execute("INSERT OR IGNORE INTO quotes VALUES(?,?,?)", (h[0], c, quotes[c]))
+        if spans is not None:
+            bind = {}
+            for c in vals:
+                if c in supplied:
+                    kind = "supplied" if c not in carried else "reattested" if carried[c] == vals[c] else "changed"
+                    bind[c] = _Binding(kind,rid,source,source_n,source_hash,*spans[c])
+                else:
+                    bind[c] = previous_bindings.get(c,_UNKNOWN_CELL)._replace(mode="inherited")
+            self.db.executemany("INSERT INTO cell_sources_v1 VALUES(?,?,?,?,?,?,?,?,?,?,?,?)",
+                                [(rid,c,*b) for c,b in bind.items()])
+        flow = set(vals)
+        for h in (h for h in hist if h[1] > seen):
+            if spans is None:                                                  # original legacy filing behavior
+                for c in (c for c, old in zip(cols, h[3:]) if old is None and c in vals):
+                    self.db.execute(f'UPDATE "{table}" SET "{c}"=? WHERE row_id=?', (vals[c], h[0]))
+                    self.db.execute("INSERT OR IGNORE INTO quotes VALUES(?,?,?)", (h[0], c, quotes[c]))
+                continue
+            # A late filing can change inherited values/attestations. Stop a cell
+            # at the next explicit assertion; never infer what an untracked older
+            # row supplied, nor rewrite it on the strength of later evidence.
+            target = self._cell_bindings(h[0])
+            if not target:
+                break
+            old_values = dict(zip(cols,h[3:]))
+            modified = False
+            for c in list(flow):
+                old = target.get(c)
+                if (old is not None and old.mode != "inherited") or (old is None and old_values[c] is not None):
+                    flow.remove(c)
+                    continue
+                inherited = bind[c]._replace(mode="inherited")
+                if old == inherited and old_values[c] == vals[c]:
+                    continue
+                self.db.execute(f'UPDATE "{table}" SET "{c}"=? WHERE row_id=?',(vals[c],h[0]))
+                if c in quotes:
+                    self.db.execute("INSERT OR REPLACE INTO quotes VALUES(?,?,?)",(h[0],c,quotes[c]))
+                else:  # legacy carried value with no represented quote
+                    self.db.execute("DELETE FROM quotes WHERE row_id=? AND col=?",(h[0],c))
+                self.db.execute("INSERT OR REPLACE INTO cell_sources_v1 VALUES(?,?,?,?,?,?,?,?,?,?,?,?)",(h[0],c,*inherited))
+                modified = True
+            if modified:
+                self._reopen(h[0])
         if prev:
             self.db.execute(f'UPDATE "{table}" SET known_until=? WHERE row_id=?', (seen, prev[0]))
             self._reopen(prev[0])

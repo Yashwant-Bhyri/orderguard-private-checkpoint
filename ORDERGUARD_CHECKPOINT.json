@@ -1,9 +1,9 @@
 {
-  "captured_utc": "2026-12-09T17:18:08+00:00",
+  "captured_utc": "2026-12-09T17:27:46+00:00",
   "source_base_commit": "28714a04d755740e80d2ffd954a5454ef9a927d9",
   "scope": "Current Git-visible tracked and nonignored worktree files; clean snapshot without original Git history.",
-  "included_files": 24463,
-  "included_bytes": 330027528,
+  "included_files": 24516,
+  "included_bytes": 330593372,
   "omitted_by_reason": {
     "credential URL": 1,
     "credential-bearing filename": 3,

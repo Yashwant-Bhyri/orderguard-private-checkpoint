@@ -1,0 +1,91 @@
+{
+  "omitted": {
+    "image_sha256": "54c16201e3983ffb41a937a9128396ff065d54b2c90aafd93a1cb2c375da1ca9",
+    "card": {
+      "scope": "paper/estuary",
+      "snapshot_sha256": "54c16201e3983ffb41a937a9128396ff065d54b2c90aafd93a1cb2c375da1ca9",
+      "closed_source_log_through_n": 2,
+      "row_as_of_seen_at": "2026-04-02T00:00:00Z",
+      "actual_filing_commit_time": null,
+      "business_effective_time": null,
+      "table": "bills",
+      "row_id": 2,
+      "column": "amount",
+      "native_supplier_receipt": {
+        "mode": "inherited",
+        "attesting_row_id": 1,
+        "source_id": "invoice/01",
+        "source_n": 1,
+        "source_log_hash": "874dc32c12afc7287f2e0a8b205570f7514ebfffd8d4e0bb5f04ae39d9a12f4d",
+        "span_status": "exact"
+      },
+      "world_fact_verified": false,
+      "proof": {
+        "source_id": "invoice/01",
+        "source_seen_at": "2026-04-01T00:00:00Z",
+        "field": "body",
+        "field_sha256": "c28189aebb5f4a6cd9bcf522acccf10ae3035daa0e9bcd4ff25fbba34bcb3bd3",
+        "utf8_bytes": [
+          26,
+          36
+        ],
+        "quote_sha256": "550f5ec439ae3ae4a8fb37113cb8d14c2327916c525f418429e90da7e54c3f18"
+      },
+      "row_version_source": "amendment/02",
+      "row_version_seen_from": "2026-04-02T00:00:00Z",
+      "value": 680.0,
+      "stored_cell_quote": "USD 680.00",
+      "status": "RECORDED_CELL_SOURCE_EXACT"
+    }
+  },
+  "reasserted": {
+    "image_sha256": "29354ade5f1a44c3c65781311b1bf30a5037a0793b7322fe63cd1cb5d21773b9",
+    "card": {
+      "scope": "paper/estuary",
+      "snapshot_sha256": "29354ade5f1a44c3c65781311b1bf30a5037a0793b7322fe63cd1cb5d21773b9",
+      "closed_source_log_through_n": 2,
+      "row_as_of_seen_at": "2026-04-02T00:00:00Z",
+      "actual_filing_commit_time": null,
+      "business_effective_time": null,
+      "table": "bills",
+      "row_id": 2,
+      "column": "amount",
+      "native_supplier_receipt": {
+        "mode": "reattested",
+        "attesting_row_id": 2,
+        "source_id": "amendment/02",
+        "source_n": 2,
+        "source_log_hash": "b9cea3a83bd10aecc7d3ac276022aeb9bfc4cf459d91d3fc13bb429b3cdf9d6d",
+        "span_status": "exact"
+      },
+      "world_fact_verified": false,
+      "proof": {
+        "source_id": "amendment/02",
+        "source_seen_at": "2026-04-02T00:00:00Z",
+        "field": "body",
+        "field_sha256": "e3931e303333ed5cedd28ab8a6120ee0735b8d73a350da94e8a8e6f777f81fc0",
+        "utf8_bytes": [
+          62,
+          72
+        ],
+        "quote_sha256": "550f5ec439ae3ae4a8fb37113cb8d14c2327916c525f418429e90da7e54c3f18"
+      },
+      "row_version_source": "amendment/02",
+      "row_version_seen_from": "2026-04-02T00:00:00Z",
+      "value": 680.0,
+      "stored_cell_quote": "USD 680.00",
+      "status": "RECORDED_CELL_SOURCE_EXACT"
+    }
+  },
+  "normalized_only": {
+    "proof": null,
+    "native_supplier_receipt": {
+      "mode": "inherited",
+      "attesting_row_id": 1,
+      "source_id": "invoice/01",
+      "source_n": 1,
+      "source_log_hash": "a0d72e9f80d7062cac6202dd0d668140eb877a4cf6bbfabd8f9971d695cbf7e3",
+      "span_status": "normalized_only"
+    }
+  }
+}

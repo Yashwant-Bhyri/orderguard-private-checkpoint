@@ -9,6 +9,7 @@ import re
 from typing import Callable, Iterable
 
 from .store import Memory, Rejected, SchemaError
+from .cell_explanation import explain_cell
 
 Ask = Callable[[str], str]
 CAP = 9000
@@ -57,6 +58,8 @@ Numbers in whole units (1.5 million is 1500000), percentages as printed. You hav
 SQL = """{"sql": "SELECT ..."}                    one read-only SQLite query over the tables below. Each table shows what stood at that time;
                                          <table>_history also has replaced rows, with known_from and known_until.
                                          Rows were filed by a model and some items may have been missed: check with search if a result looks thin.
+{"explain_cell": {"row_id": 1, "column": "amount"}}  check which document supplied a filed value. A row's source may only have changed another column.
+                                         For a table-cell citation use the verified supplier; if unknown, do not guess.
 """
 
 
@@ -177,6 +180,14 @@ def answer(ask: Ask, mem: Memory, question: str, as_of: str, turns: int = 6, use
         if a.get("sql") and use_tables:
             r = mem.query(str(a["sql"]), as_of)
             res = json.dumps(r, ensure_ascii=False)[:6000]
+        elif "explain_cell" in a and use_tables:
+            sel = a["explain_cell"]
+            if isinstance(sel, dict) and set(sel) == {"row_id","column"}:
+                card = explain_cell(mem,sel["row_id"],sel["column"],as_of=as_of)
+                res = json.dumps(card,ensure_ascii=False)
+                if len(res)>6000: res = "Cell evidence exceeds this turn's display limit; no citation returned."
+            else:
+                res = "Use only row_id and column to explain a filed cell."
         elif a.get("search"):
             res = "\n\n".join(show(d, 900) for d in mem.search(str(a["search"]), 8, as_of)) or "nothing found"
         elif a.get("open"):

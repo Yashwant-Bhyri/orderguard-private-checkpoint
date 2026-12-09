@@ -1,0 +1,20 @@
+{
+  "carried": {
+    "sha256": "2c0cdc3dafdf6d60c9030e71a1653c46692f5ea32bdf8e4169f3a7609b788caa",
+    "scope": "paper/estuary",
+    "closed_single_book": true,
+    "through_n": 2
+  },
+  "ambiguous": {
+    "sha256": "300db44cd20ef822ae6887e3566edd740f085addb6969143d0c21bd46ff699e8",
+    "scope": "paper/estuary",
+    "closed_single_book": true,
+    "through_n": 2
+  },
+  "normalized": {
+    "sha256": "07d8fbdc79a29e65c467030b7e569c58ca83c8c42527709ec25296c3f7380009",
+    "scope": "paper/estuary",
+    "closed_single_book": true,
+    "through_n": 2
+  }
+}

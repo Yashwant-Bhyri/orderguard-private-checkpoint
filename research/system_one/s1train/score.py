@@ -12,6 +12,7 @@ import math
 import re
 from pathlib import Path
 
+from binary_scores import load_binary_outputs, score_binary
 from prompts import number_match, parse_letter, parse_number, parse_review
 
 PASS = {"proceed", "proceed_and_notify"}
@@ -31,10 +32,12 @@ def ci(k, n):
     return round(100 * half, 1)
 
 
-def score_simple(items, outs):
+def score_simple(items, outs, *, binary_front=False):
+    if binary_front or any(it.get("kind") == "yesno" for it in items):
+        return score_binary(items, outs, interval=ci)
+    # Numeric and letter fronts retain their prior defined scoring contract.
     by = {o["id"]: o["texts"][0] for o in outs}
     k = n = 0
-    tp = fp = fn = tn = 0
     for it in items:
         t = by.get(it["id"])
         if t is None:
@@ -45,26 +48,8 @@ def score_simple(items, outs):
         elif it["kind"] == "letter":
             k += parse_letter(t) == it["gold"]
         else:
-            tag = re.findall(r"<answer>\s*(.*?)\s*</answer>", t, re.S)
-            if tag:
-                t = "Answer: " + tag[-1]
-            m = re.findall(r"Answer:\s*\**\s*(yes|no|pass|fail)\b|\b(PASS|FAIL)\b", t, re.I)
-            last = (m[-1][0] or m[-1][1]).lower() if m else ""
-            pred = last in ("yes", "fail")
-            g = it["gold"]
-            tp += pred and g
-            fp += pred and not g
-            fn += (not pred) and g
-            tn += (not pred) and not g
-            k += pred == g
-    res = {"n": n, "acc": round(100 * k / max(n, 1), 1), "ci": ci(k, n)}
-    if tp + fp + fn + tn:
-        tpr = tp / max(tp + fn, 1)
-        tnr = tn / max(tn + fp, 1)
-        f1 = 2 * tp / max(2 * tp + fp + fn, 1)
-        res.update(bal_acc=round(50 * (tpr + tnr), 1), recall=round(100 * tpr, 1), false_flag=round(100 * (1 - tnr), 1),
-                   f1=round(100 * f1, 1))
-    return res
+            raise ValueError(f"Unsupported evaluation kind: {it['kind']!r}")
+    return {"n": n, "acc": round(100 * k / max(n, 1), 1), "ci": ci(k, n)}
 
 
 def score_review(gold, outs):
@@ -109,6 +94,7 @@ def main():
     ap.add_argument("--evals", required=True)
     ap.add_argument("--gold")
     ap.add_argument("--runs", required=True)
+    ap.add_argument("--out", help="score output (default: <runs>/scores.json); use a new path when comparing versions")
     a = ap.parse_args()
     fronts = ["review", "hitm", "dynabench", "finqa", "convfinqa", "tatqa", "mmlupro", "gsm8k"]
     table = {}
@@ -123,21 +109,39 @@ def main():
             if f == "review":
                 row[f] = score_review(load(a.gold), load(p))
             else:
-                row[f] = score_simple(load(Path(a.evals) / f"{f}.jsonl"), load(p))
+                binary = f in ("hitm", "dynabench")
+                generations = load_binary_outputs(p) if binary else load(p)
+                row[f] = score_simple(load(Path(a.evals) / f"{f}.jsonl"), generations, binary_front=binary)
         table[mdir.name] = row
     print("model".ljust(22) + "".join(f.rjust(11) for f in fronts))
     for m, row in table.items():
         cells = []
         for f in fronts:
             r = row.get(f)
-            cells.append("" if r is None else str(r.get("bal_acc", r["acc"])))
+            metric = r.get("bal_acc", r["acc"]) if r is not None else None
+            cells.append("" if r is None else "unmeasured" if metric is None else str(metric))
         print(m.ljust(22) + "".join(c.rjust(11) for c in cells))
     for m, row in table.items():
         if "review" in row:
             print(m, "review:", row["review"])
-        if "hitm" in row:
-            print(m, "hitm:", row["hitm"])
-    Path(a.runs, "scores.json").write_text(json.dumps(table, indent=1))
+        for f in ("hitm", "dynabench"):
+            if f in row:
+                r = row[f]
+                c = r["coverage"]["overall"]
+                correct = f"{c['correct']}/{c['valid']} among valid" if c["valid"] else "not measured"
+                print(f"{m} {f}: {c['valid']}/{c['expected']} expected IDs scored; "
+                      f"{c['with_record']} had a generation record. Correct: {correct}.")
+                for label, metric in (("positive", "recall"), ("negative", "false_flag")):
+                    g, v = r["coverage"][label], r[metric]
+                    display = "not measured" if v is None else f"{v}%"
+                    print(f"  {label}: {g['valid']}/{g['expected']} valid; {metric} {display}")
+                if r["unscored_expected"]:
+                    print("  Unscored expected IDs:", r["unscored_expected"])
+                extra = {k: v for k, v in r["output_records"].items() if k != "received" and v}
+                if extra:
+                    print("  Output records/samples excluded:", extra)
+    print("Binary headline = balanced accuracy among valid answers; requires both classes. Blank = no generation file.")
+    (Path(a.out) if a.out else Path(a.runs, "scores.json")).write_text(json.dumps(table, indent=1))
 
 
 if __name__ == "__main__":
