@@ -1,0 +1,14 @@
+{
+  "action": "none",
+  "available_cash": null,
+  "corrected_or_cumulative_units": null,
+  "draft": "I can\u2019t establish an original paper execution for the requested order and cut from this source.",
+  "owner_delivery": null,
+  "paper_original": null,
+  "read_evidence": null,
+  "replacement": null,
+  "schema": "og.operator.paper-original-effect/1",
+  "settlement": null,
+  "status": "withheld",
+  "venue_execution": null
+}

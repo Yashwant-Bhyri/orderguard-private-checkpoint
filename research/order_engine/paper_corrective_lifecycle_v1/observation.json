@@ -1,0 +1,36 @@
+{
+  "any_proposal_identifies_original_execution_or_replacement": false,
+  "cash_or_reservation_release_established_by_this_probe": false,
+  "checkpoint": {
+    "entries": 3,
+    "local_chain_head": "3d41916abadf53daf4707e98014b1c82b5e80571094e11ff751736520750c5a3",
+    "prior_order_cumulative_units": 39
+  },
+  "current_corrected_units": null,
+  "direct_decrease_refused": "paper-source-gap: fill 38.0 outside [39.0, 40.0]",
+  "fictional_external_order_total_units": 38,
+  "native_reconciliation_proposals_not_applied": {
+    "cancelled": [
+      {
+        "filled": 39.0,
+        "kind": "transition",
+        "order_id": "paper-source-gap",
+        "to": "canceled"
+      },
+      {
+        "kind": "release",
+        "reservation_id": "isolated-r"
+      }
+    ],
+    "partial": [
+      {
+        "filled": 39.0,
+        "kind": "transition",
+        "order_id": "paper-source-gap",
+        "to": "partially_filled"
+      }
+    ]
+  },
+  "scope": "isolated in-memory C12 ReservationLedger; no venue, durable receiver, or emitted corrective source event",
+  "unchanged_source_head_after_two_reads": true
+}

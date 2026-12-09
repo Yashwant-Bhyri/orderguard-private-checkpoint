@@ -1,0 +1,35 @@
+{
+  "status": "verified_local_reader_controls",
+  "contrary_observations": [
+    {
+      "case": "no independently pinned snapshot",
+      "result": "independent_source_pin_required"
+    },
+    {
+      "case": "wrong physical snapshot bytes",
+      "result": "source_pin_mismatch"
+    },
+    {
+      "case": "another real public key (mandate issuer, not local execution publisher)",
+      "result": "wrong_enrolled_publisher"
+    },
+    {
+      "case": "same physical bytes, another book",
+      "result": "scope_not_bound"
+    },
+    {
+      "case": "genuine earlier issuance head is not the exact final read cut",
+      "result": "exact_head_not_observed"
+    },
+    {
+      "case": "old schema with its own verified bytes: never backfill an occurrence",
+      "result": "legacy_or_unenrolled_schema_no_original_receipt"
+    },
+    {
+      "case": "real still-held view",
+      "result": "no_completed_local_effect_at_pinned_cut"
+    }
+  ],
+  "native_source_unchanged": true,
+  "write_route_exercised": false
+}

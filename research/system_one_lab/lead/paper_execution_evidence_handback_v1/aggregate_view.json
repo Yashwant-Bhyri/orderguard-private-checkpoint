@@ -1,0 +1,44 @@
+{
+  "available_cash": null,
+  "corrected_execution_total": null,
+  "current_local_order_receipt": null,
+  "current_working_units": null,
+  "dispatch_allowed": false,
+  "draft": "The in-memory paper ledger recorded 39 units at its earlier cut. The test then supplied 38 as a hypothetical cumulative total. No accepted record links it to a particular execution. The corrected total is unknown; the test applied no change or release.",
+  "evidence": {
+    "advisory": {
+      "advice": null,
+      "status": "not_run"
+    },
+    "charge_or_trade_authority": false,
+    "checked": {
+      "claim_limit": "Distinct local source only; no current venue state, cash, permission or delivered report.",
+      "effective_at": "named local cut only",
+      "evidence_receipts": [
+        "508068c030f0b9f5f0d1d3495d05c817b1babec97161dddde61457a2aa9d8f1e"
+      ],
+      "known_at": "3d41916abadf53daf4707e98014b1c82b5e80571094e11ff751736520750c5a3",
+      "scope": "isolated C12 rehearsal",
+      "source_kind": "C12 in-memory checkpoint and hypothetical reconciliation input",
+      "status": "observed",
+      "subject": "paper-source-gap",
+      "unit": "paper asset units",
+      "values": {
+        "business_execution_revision_id": null,
+        "hypothetical_input_cumulative_units": 38,
+        "original_execution_id": null,
+        "prior_local_order_cumulative_units": 39,
+        "report_from_venue": null
+      }
+    },
+    "outcome": "no action",
+    "schema": "og.checked-advisory-view/1"
+  },
+  "owner_delivery": null,
+  "reader_applied_events": false,
+  "schema": "og.operator.paper-execution-evidence/1",
+  "scope": "isolated C12 rehearsal",
+  "status": "observed_bounded_source",
+  "venue_outcome": null,
+  "verified_execution_replacement": null
+}

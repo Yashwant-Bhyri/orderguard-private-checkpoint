@@ -1,0 +1,88 @@
+{
+  "schema": "og.independent-original-effect-processes/1",
+  "shared_campaign_manifest_sha256": "e8f73de7fcec8c0bbde9464c5201b29d6ffd3785d2b8db1f84470c8438b9ad96",
+  "reader_script_sha256": "721285d0e4351f21b74f3769a5e0cea29395b1200a2d4b7dd8890ab086e41ee5",
+  "source_reader_sha256": "4f5413f85dd063600afe6a61b42ed4c7fcba30f5aa3a34242bcaed5ec8b5d105",
+  "builder_observed_writer": {
+    "native_decision": "filled",
+    "native_approval_B": "owner_passkey_approved",
+    "initial_failed_SQL_error": "observed_sourced_event_before_order_write",
+    "original_A_method_replay_same_event": true,
+    "independent_writer_run": false
+  },
+  "independently_reran_only_reads": {
+    "native_reader_processes": [
+      {
+        "query": "original",
+        "pid": 69014,
+        "status": "verified_local_original"
+      },
+      {
+        "query": "held",
+        "pid": 69016,
+        "status": "no_original_observed"
+      },
+      {
+        "query": "approved",
+        "pid": 69018,
+        "status": "verified_local_original"
+      },
+      {
+        "query": "original",
+        "pid": 69020,
+        "status": "verified_local_original"
+      }
+    ],
+    "A": {
+      "status": "verified_local_original",
+      "local_occurrence_id": "f20e4ffd8ada6f83cca6ac3bc1afd8da",
+      "revision": 1,
+      "order_id": "og_1ae68f0d0edacee6",
+      "source": "L8_local_full_at_trusted_price",
+      "executed_local_only": {
+        "units": 40,
+        "unit": "instrument_units",
+        "priceUsdPerUnit": "10",
+        "notionalUsdCents": 40000
+      },
+      "native_event_seq": 1,
+      "native_event_type": "filled",
+      "event_sha256": "a50b390b0a061b7e4a28e904023aef8d350c29a842532f4bcd0b1a2bb216bfbb",
+      "signature_text_sha256": "8bd2573c0ff7d13ab731d6d0cd3144ee817a18b3a57825e420c70645022100b8",
+      "venue_ack": null,
+      "correction": null,
+      "action_authority": false
+    },
+    "held_B_at_previous_cut": {
+      "status": "no_original_observed",
+      "receipt": null
+    },
+    "after_approval_B": {
+      "status": "verified_local_original",
+      "local_occurrence_id": "28c6acdeab282895dc509f4513129713",
+      "revision": 1,
+      "order_id": "og_2d3f08020b9d0386",
+      "source": "L8_local_full_at_trusted_price",
+      "executed_local_only": {
+        "units": 60,
+        "unit": "instrument_units",
+        "priceUsdPerUnit": "10",
+        "notionalUsdCents": 60000
+      },
+      "native_event_seq": 3,
+      "native_event_type": "approved",
+      "event_sha256": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256",
+      "signature_text_sha256": "f8e1c2fb1372b83b354d420c71da9d5be635e74afc6ab79a186d80610f0bfb3b",
+      "venue_ack": null,
+      "correction": null,
+      "action_authority": false
+    },
+    "original_A_return_equal_after_fresh_process": true,
+    "source_files_bytes_and_native_events_unchanged": true,
+    "after_failed_SQL_native_orders": 0,
+    "after_failed_SQL_native_events": 0,
+    "legacy_fill_in_closed_file": true,
+    "legacy_signed_original_found": false
+  },
+  "limits": "One shared synthetic native writer run; independent new reader processes reopened staged copies, not the underlying OS after a power failure. Local simulated originals only; no second proposal, private signing material, venue claim, customer delivery, signed correction or release."
+}

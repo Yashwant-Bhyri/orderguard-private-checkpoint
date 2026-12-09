@@ -1,0 +1,26 @@
+{
+  "corrected_execution_quantity": null,
+  "custody_sha256": "85106791bd8819a0e8c8676ba3c6fb1ca8db68b5d8c4291a1990f1f38038bf3d",
+  "linked_revision_in_this_cut": null,
+  "original_local_occurrence": {
+    "creation_events": 1,
+    "event_sequence": 1,
+    "event_sha256": "42402389d6e5a7c67abc612afe17c10c1b8d10f94da5ac3f2f3698b9d8834ba3",
+    "local_simulated_fill_price": 10,
+    "native_status": "filled",
+    "order_rows": 1,
+    "order_units": 40,
+    "price_unit": "USD_per_SYN_unit",
+    "unit": "SYN_units"
+  },
+  "read_path": "existing native closed.mjs (verified physical cut); no writes",
+  "released_funds_on_correction": null,
+  "second_order_across_a_real_correction_observed": false,
+  "source": {
+    "role": "existing_authoritative_paper_order_writer",
+    "supports_linked_revisions": false
+  },
+  "source_cut_sha256": "d4bd8a69001a389059ee23c46a7029325965cebb6018f40327663e933cad90b2",
+  "source_limit": "Bounded native order and full-fill creation. No scoped correction producer or active predecessor on this path.",
+  "untrusted_input_presented_to_actual_mutating_path": false
+}

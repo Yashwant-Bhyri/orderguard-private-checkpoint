@@ -1,0 +1,12 @@
+# Verify a publisher-issued local original against the actual order at an exact cut
+
+The local paper execution source now provides something that the earlier schema could not: a prospective original occurrence, signed by a distinct local publisher. This independent Python reader verifies the actual bytes in the receiver event; it does not call the TypeScript reader, import the issuer, call a transport or inspect/generate signing secrets. This is not an execution by a venue, a corrected execution, or authority to move money.
+
+- `original.json`: original buy of 40 SYN at USD 10/each, 40,000 cents. One native fill at event 1, read at exact native head 3.
+- `approved.json`: distinct original buy of 60 SYN. Order creation/hold at event 2, original execution issued on approval event 3. It is not a replacement of the first order.
+- `held.json`: same approval-bound order at the earlier held cut, no completed local occurrence.
+- `controls.json`: lack of an independent hash, wrong bytes, a distinct genuine mandate public key, wrong book, genuine but wrong head and a separately pinned legacy image all withhold the occurrence. The old file never acquires an execution ID by inference.
+
+The trusted local-custodian input is manifest `e8f73de7fcec8c0bbde9464c5201b29d6ffd3785d2b8db1f84470c8438b9ad96`, including separate public-key PEM, operator-enrolled scope and material order selector. The reader opens an immutable closed SQLite file, verifies physical digest on both ends, native schema/scope/ledger generation, exact head and hash chain, immutable order creation and fill/approval links, scoped native order/action IDs, exact quantity/price/notional against both row and event, uniqueness of the signed occurrence, then independently validates the canonical Ed25519 message. Its time is a *publisher-reported simulator clock*; the event sequence is its known-by record, not independently authenticated wall time. This consumer deliberately declines prices finer than a USD cent (not a general financial decoder). No historical correction owner or venue service is enrolled.
+
+Run from this directory: `../../../.venv/bin/python -B verify_source.py original` (alternatives: `approved`, `held`); `../../../.venv/bin/python -B controls.py`. The delivered outputs were generated with process writes/network denied. The three named displays are frozen: if their wire ever changes, use new filenames rather than replacing bytes.

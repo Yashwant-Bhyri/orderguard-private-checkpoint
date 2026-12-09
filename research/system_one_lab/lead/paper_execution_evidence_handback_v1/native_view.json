@@ -1,0 +1,55 @@
+{
+  "available_cash": null,
+  "corrected_execution_total": null,
+  "current_local_order_receipt": {
+    "kind": "local_paper_filled_order_at_cut",
+    "local_order_id": "og_569e6956ab6b62fa",
+    "local_receiver_event_hash": "42402389d6e5a7c67abc612afe17c10c1b8d10f94da5ac3f2f3698b9d8834ba3",
+    "local_receiver_event_seq": 1,
+    "original": "paper-original",
+    "quantity": 40,
+    "unit": "SYN"
+  },
+  "current_working_units": null,
+  "dispatch_allowed": false,
+  "draft": "The enrolled paper receiver recorded a full 40-unit SYN fill and the local SDK received that reply. This is an order-level record at the displayed cut, not a venue confirmation or a receipt replacing an earlier execution.",
+  "evidence": {
+    "advisory": {
+      "advice": null,
+      "status": "not_run"
+    },
+    "charge_or_trade_authority": false,
+    "checked": {
+      "claim_limit": "Distinct local source only; no current venue state, cash, permission or delivered report.",
+      "effective_at": "named local cut only",
+      "evidence_receipts": [
+        "435ed304e8b6512919700c036d8c62eec65a3948e69ab3422e36cc448bdbef80",
+        "d4bd8a69001a389059ee23c46a7029325965cebb6018f40327663e933cad90b2",
+        "ac20b126f194f2ad323b11710a9bde5a47532b40b4a6fc72a32170fd9afe33ed"
+      ],
+      "known_at": "42402389d6e5a7c67abc612afe17c10c1b8d10f94da5ac3f2f3698b9d8834ba3",
+      "scope": "native-policy:2085a27349bbb77ba2e5d964b3cefc58/book/A",
+      "source_kind": "closed local paper order and matching retained SDK return",
+      "status": "observed",
+      "subject": "paper-original",
+      "unit": "paper asset units",
+      "values": {
+        "bounded_paper_filled_qty": 40,
+        "business_execution_revision_id": null,
+        "local_order_status": "filled",
+        "local_sdk_observed_reply": true,
+        "original_execution_id": null,
+        "original_order_qty": 40
+      }
+    },
+    "outcome": "no action",
+    "schema": "og.checked-advisory-view/1"
+  },
+  "owner_delivery": null,
+  "reader_applied_events": false,
+  "schema": "og.operator.paper-execution-evidence/1",
+  "scope": "native-policy:2085a27349bbb77ba2e5d964b3cefc58/book/A",
+  "status": "observed_bounded_source",
+  "venue_outcome": null,
+  "verified_execution_replacement": null
+}

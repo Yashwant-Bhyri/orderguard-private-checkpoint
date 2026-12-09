@@ -1,0 +1,25 @@
+# What actually filled in this paper ledger?
+
+New opt-in L8 paper ledgers can issue and later prove an original local simulated execution. “Held” is not evidence of a fill; a paper fill is not a venue execution or a cash settlement.
+
+**Frozen example.** The first original filled immediately for 40 SYN at the simulator's trusted USD 10.00 per unit. The second original requested 60 SYN. An independent read of its earlier closed ledger found no original execution. The real synthetic-owner passkey and signed approval then completed, and that same original acquired a distinct signed 60-unit execution receipt. Replayed deliveries did not create another occurrence. The independent readbacks are [original](original-v1/verified-original.json), [while held](original-v1/verified-held.json), and [after approval](original-v1/verified-approved.json). [Captured file hashes](original-v1/pins.json). Two distinct orders, **not** a 40→60 revision.
+
+```sh
+D=research/order_engine/paper_corrective_lifecycle_v1
+export NODE_PATH="$PWD/../orderguard/node_modules" TSX_DISABLE_CACHE=1 NODE_NO_WARNINGS=1
+/usr/bin/sandbox-exec -p '(version 1)(allow default)(deny network*)(deny file-write*)' \
+  node "$D/read.cjs" "$D/original-v1" approved  # also original or held
+# Fresh disposable fixture, refuses existing directory. Generates ephemeral synthetic keys; no credentials needed.
+NEW="$(mktemp -d)/paper"
+/usr/bin/sandbox-exec -p '(version 1)(allow default)(deny network*)' node "$D/original.cjs" "$NEW"
+```
+
+**Actual seams.** [CoreOptions.paperExecutionSourceV1](../../../receiver/core/receiver-core.ts) is a local boot configuration, not a caller grant, API route or environment toggle. Creation requires a new file, a verified signed parent, normal serialized writes and a locally provisioned Ed25519 execution-source key. It binds the signed policy's native randomly generated ledger ID, mandate/parent identity, operator-supplied tenant/book and public-key fingerprint. This does not authenticate an external customer. Resuming needs the same key and scope plus the exact ledger ID. The new disk format is 2; old/default processes do not open it, and existing v1 ledgers cannot be enrolled retroactively. No private key is persisted in the fixture.
+
+The simulator signs exactly once on a real new execution, either the `filled` event of initial admission or the `approved` event for an already-held order. `paperExecutionOriginalV1` is carried **inside the native event payload**, not in a second economic ledger. Its signed claims identify the unique original occurrence, source/scope, exact material order hash, instrument, side, executed units, USD per unit (decimal string of the native trusted price), total USD cents, and local reported time. Its observed cut is the native event sequence and preceding hash. A later signature check cannot give earlier source knowledge; these clocks are local simulation facts only.
+
+[readPaperExecutionOriginal](../../../receiver/core/paper-execution-original.ts) reads the original from a single SQLite read transaction. The operator supplies the public source key, exact latest head, scope, native order and original material binding **from separate trusted custody**. It verifies the native chain and full latest head, checks the order row and event type, and validates the payload and Ed25519 signature. The normal generic chain verifier alone is **not** an execution-source signature check. The fixture's separate local files simulate provisioning and pinning; a copied mutable receipt plus a public key it supplied itself is not independent custody. A valid older head against a later DB is rejected; use the retained earlier closed snapshot for an earlier cut. A scope/key/integrity mismatch or legacy image is unavailable, not a zero trade.
+
+**Failure evidence.** A test-only SQLite trigger aborted the native order-row insertion only when its signed execution event was already visible inside the transaction. A fresh connection found both events and orders at zero ([retained physical cut](original-v1/after-fault.sqlite)); replaying the original in the same process after the test fault was removed produced exactly the first valid committed event at sequence 1. No public fault endpoint or production failure was introduced. Successful WebAuthn, held, replay, mismatched-generation and no-source cases were exercised, not simply planned.
+
+**Limits.** No linked correction is issued or accepted; no backfill, default bridge/HTTP hook, venue feed, late fill, cash movement, margin change, released reservation or owner notification. Existing economic projections remain unchanged. V2 is a development candidate, not a deployment migration; use the retained physical source images plus custody, not an unverified legacy export/restore path. If corrections are proposed later, separately review the exact predecessor rule and all position/reservation/admission/read consumers before changing quantities. The earlier [aggregate discrepancy](README.md) is unresolved by originals alone.

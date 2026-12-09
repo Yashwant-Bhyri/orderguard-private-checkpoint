@@ -1,0 +1,17 @@
+{
+  "after-fault.sqlite": "478bf97de85aa8a1bcc0e1dd69f1338d49b2064046fb25dbc454e251ddf216ba",
+  "held-cut.sqlite": "dfdbf53c9f1de70ca5c1fe4b79e3e61796902d8ea3e8573f1c89317c387cb0e5",
+  "legacy.sqlite": "9d46ba450d95433297355e90b59fadda490db20348540d0f4277d46f285c266c",
+  "mandate-signer.pem": "ffdb2de2285329f90c60b640d5e53cadc871253568f488fba67370761c583fe6",
+  "observed.json": "ce6fd72ceeaf4fdc3f45c45776eddf32557c0803fcbeca2b8e3d1d2c5d85d4f5",
+  "paper.sqlite": "01dc9ce87c7c992adb3d2a293dc81348177ff210450f5bd334fabc45f7607a0a",
+  "parent.json": "e68c0d3ec4234fd4d54be28774b09ed5db38a26866e246d7553f725a0fe9b9c8",
+  "read-approved.json": "baa12037dfec820cd63db947884b980a355726f67004b885894658c73403326e",
+  "read-held.json": "dae772322ee64fd151850942c7861238d65a9e6abf8efb935c2e63b850e4f081",
+  "read-original.json": "7ed6f81ff3ba7493d1311a9cd464e933552d8dfde6181d2dc80f508dde7103b2",
+  "scope.json": "74a6c4761e07244168b2258336e4a08bf74de6f2bc21ac354577acb50b9880d2",
+  "source-public.pem": "718070ead83c0f01caf8ec9e40643b0be859dba98ccb802c6ae25634873f8757",
+  "verified-approved.json": "6f7be4f7713312ee5e062e4af9c8e545bd8f5517c07bb6c68d964dce99eb72c6",
+  "verified-held.json": "8a63f000551a74adc559d2004cd53d75e90de7d08b6bffb916d46dd7adaa7d90",
+  "verified-original.json": "275e6747a6fbcae6c5e3401ae141088a2ca8969344b4f834f2faf97ff9eeae53"
+}

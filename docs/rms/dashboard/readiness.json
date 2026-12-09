@@ -1,6 +1,6 @@
 {
   "schema": "orderguard.readiness.v1",
-  "as_of": "2026-12-09T18:15:26+00:00",
+  "as_of": "2026-12-09T18:21:37+00:00",
   "mvp_score": 59.5,
   "mvp_max": 100,
   "production_target": 150,
@@ -43,9 +43,9 @@
       "weight": 10,
       "tier": 2,
       "earned": 5.0,
-      "works": "Paper replay distinguishes held, observed partial execution, confirmed cancellation, corrected fill and unknown.",
-      "next": "Join authoritative intent and outcome in one paper receiver flow; prove corrections and out-of-order receipts don't release capacity early.",
-      "evidence": "Nine-cut paper lifecycle and exact lookup; external execution evidence still simulated"
+      "works": "A newly enrolled paper ledger can issue a signed receipt for each original fill; a held order has no such receipt until it fills.",
+      "next": "Verify a linked replacement as a separate read-only revision; it must not rewrite the earlier report or release budget.",
+      "evidence": "Independent fresh read after approval; original receipt absent while held or after a rolled-back fill."
     },
     {
       "id": "C06",
@@ -224,9 +224,9 @@
     }
   ],
   "next_checkpoint": {
-    "title": "Give each new paper fill a receipt that can be verified",
-    "why": "A total dropping from 39 to 38 does not say which earlier execution changed. A correction needs an exact original to point to.",
-    "proof": "Have the existing paper ledger issue an original receipt in the same transaction as the fill, then verify that exact receipt independently after restart. This step does not yet admit corrections."
+    "title": "Verify a proposed correction without changing the booked order",
+    "why": "OrderGuard can now identify the exact original execution. A lower cumulative total still cannot say what, if anything, was corrected.",
+    "proof": "Use a newly enrolled paper source to sign a replacement naming its exact original. Verify the before and after reports while leaving the order, positions and budget unchanged."
   },
   "scope_note": "Rough engineering estimate from verified local C02–C16 PRD artifacts, not percent complete, effort spent, a release certificate, or permission to trade. Points move only when the stated evidence improves. A full MVP means all declared capabilities work together at a named supported scope. Beyond 100, only confirmed production-grade hardening earns the additional 50. Local partial hardening may be useful without yet earning release credit."
 }

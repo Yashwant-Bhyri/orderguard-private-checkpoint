@@ -1,0 +1,33 @@
+{
+  "scope": {
+    "tenant": "DEMO",
+    "book": "A",
+    "mandate_id": "622cf05c84f4e1b4",
+    "receiver_epoch": "native-policy:2085a27349bbb77ba2e5d964b3cefc58"
+  },
+  "original": {
+    "client_order_id": "paper-original",
+    "native_order_id": "og_569e6956ab6b62fa"
+  },
+  "source": {
+    "physical_sha256": "d4bd8a69001a389059ee23c46a7029325965cebb6018f40327663e933cad90b2",
+    "native_head": {
+      "seq": 1,
+      "hash": "42402389d6e5a7c67abc612afe17c10c1b8d10f94da5ac3f2f3698b9d8834ba3"
+    },
+    "local_event_type": "filled",
+    "native_event_seq": 1,
+    "native_event_hash": "42402389d6e5a7c67abc612afe17c10c1b8d10f94da5ac3f2f3698b9d8834ba3"
+  },
+  "local_simulated_full_fill": {
+    "units": 40,
+    "unit": "SYN_units",
+    "price": 10,
+    "price_unit": "USD_per_SYN_unit"
+  },
+  "venue_execution_id": null,
+  "active_execution_revision": null,
+  "replacement_or_bust": null,
+  "external_outcome": null,
+  "accounting_adjustment": null
+}

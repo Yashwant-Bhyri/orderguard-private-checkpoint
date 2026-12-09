@@ -1,25 +1,25 @@
 {
   "updated_at": "2026-12-09T18:15:26+00:00",
-  "headline": "Two fictional requests fit the $100 budget separately. Only the one that still fit at commitment was charged.",
-  "founder_ask": "No decision needed. This was a single-host paper test, not a live venue or production sign-off. Six Astra workers were active at the roster check.",
-  "next_checkpoint": "Give a new paper execution an exact receipt. A later correction must name that execution, not merely change a total.",
+  "headline": "New paper fills now carry a signed original receipt. A held order does not get one until it actually fills in the paper ledger.",
+  "founder_ask": "No input needed. The roster below is a point-in-time assignment report, not a live worker meter.",
+  "next_checkpoint": "Verify a separate proposed correction that names the exact original. Keep bookings, positions and budgets untouched.",
   "lanes": [
     {
       "id": "harness",
       "name": "Build and explain execution receipts",
       "state": "Two builders",
-      "summary": "The builder is adding a narrowly opted-in paper receipt to the existing ledger. The report builder distinguishes an original fill from a lower total with no verified correction.",
-      "next": "Show the exact receipt survives a fresh read. Do not change amounts based on a correction yet.",
+      "summary": "The original receipt has passed independent verification. The team is now designing a separate, read-only way to verify a proposed replacement.",
+      "next": "Keep the actual booking, signed original and earlier reports unchanged.",
       "agents": [
         {
           "name": "1 · Order-engine builder",
           "role": "Builds the paper order path",
-          "state": "Building same-transaction original paper receipts"
+          "state": "Building isolated paper replacement verification"
         },
         {
           "name": "2 · Owner-report builder",
           "role": "Builds the readout; also prepares separate System One comparisons",
-          "state": "Checking that a lower cumulative total is not reported as a correction"
+          "state": "Preparing a report that separates booked and proposed quantities"
         }
       ]
     },
@@ -27,18 +27,18 @@
       "id": "risk",
       "name": "Check order evidence and accounting",
       "state": "One accounting checker, one researcher",
-      "summary": "The shared-budget race passed. One worker reads the paper ledger independently; the other defines the tests a minted execution receipt must pass.",
-      "next": "Compare signed receipt scope, amount and ledger cut; reject the wrong owner, source or order.",
+      "summary": "One worker verifies actual ledger evidence; another defines what qualifies as a linked correction.",
+      "next": "A matching signature is not enough: check the original, source, scope and revision.",
       "agents": [
         {
           "name": "3 · Ledger checker",
           "role": "Independent accounting and source verification",
-          "state": "Verifying what the existing ledger can prove"
+          "state": "Verified default SDK and MCP read compatibility"
         },
         {
           "name": "4 · Evidence and test researcher",
           "role": "Studies existing accounting and designs a test it can fail",
-          "state": "Defining receipt and correction acceptance tests"
+          "state": "Correction acceptance rules are frozen"
         }
       ]
     },
@@ -46,18 +46,18 @@
       "id": "program",
       "name": "Prove the results and decide what is ready",
       "state": "Two independent checks",
-      "summary": "The independent tester just proved the shared-budget race. The coordinator reviews the exact evidence and the next implementation boundary.",
-      "next": "Run clean and rollback cases against the actual receiver before awarding any original-receipt credit.",
+      "summary": "Independent reads reproduced the signed receipt after restart. Review is now focused on what the new replacement proof can and cannot say.",
+      "next": "Test replay and unrelated orders independently before calling a replacement verified.",
       "agents": [
         {
           "name": "5 · Independent tester",
           "role": "Runs the failure and normal cases",
-          "state": "Completed independent shared-budget replay; next is original receipts"
+          "state": "Preparing independent correction replay"
         },
         {
           "name": "6 · Coordinator and reviewer",
           "role": "Challenges conclusions, checks handoffs and applies readiness criteria",
-          "state": "Accepted shared-budget result; reviewing original-receipt boundary"
+          "state": "Accepted original receipts and reviewing the new proof"
         }
       ]
     }

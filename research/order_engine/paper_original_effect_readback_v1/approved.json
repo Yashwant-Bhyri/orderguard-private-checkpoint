@@ -1,0 +1,51 @@
+{
+  "schema": "og.read-local-original-occurrence/1",
+  "status": "verified_local_original_occurrence",
+  "reason": null,
+  "scope": {
+    "tenantId": "isolated-tenant",
+    "bookId": "paper-book",
+    "ledgerId": "1df121f076fc362f144dfdad2500e1d2",
+    "parentId": "849c53d10430723a",
+    "mandateId": "849c53d10430723a",
+    "sourceKeySha256": "169112d787a96d92acc2cad9646f2b2c756b49718504780bccea58dfc49dd40b"
+  },
+  "original": {
+    "id": "og_2d3f08020b9d0386",
+    "clientId": "paper-sim-approval",
+    "actionHash": "c60a1a855cd74a2f86cbac3ed9fb1a157ecf8463bccdf9ab6ae5dfc890808cce",
+    "symbol": "SYN",
+    "side": "buy"
+  },
+  "source_cut": {
+    "physical_sha256": "01dc9ce87c7c992adb3d2a293dc81348177ff210450f5bd334fabc45f7607a0a",
+    "native_head": {
+      "seq": 3,
+      "hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256"
+    },
+    "order_creation_seq": 2,
+    "order_creation_hash": "9e99563454ba3b6b1a8f96f57580241f2445df48bba5a547e0301d384eb8d500"
+  },
+  "occurrence": {
+    "id": "28c6acdeab282895dc509f4513129713",
+    "revision": 1,
+    "source_event_type": "approved",
+    "source_event_seq": 3,
+    "source_event_hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256",
+    "executed": {
+      "units": 60,
+      "unit": "instrument_units",
+      "priceUsdPerUnit": "10",
+      "notionalUsdCents": 60000
+    },
+    "source_reported_at_ms": 1896264000000,
+    "signed_body_sha256": "af954565ba5bdef50ecd2d1bc89d09be44571c7ffa821e6b821f73fd6144905a",
+    "publisher_public_key_spki_sha256": "169112d787a96d92acc2cad9646f2b2c756b49718504780bccea58dfc49dd40b",
+    "signature_verified": true
+  },
+  "execution_correction": null,
+  "venue_ack": null,
+  "settlement": null,
+  "reserved_capacity_change": null,
+  "may_act": false
+}

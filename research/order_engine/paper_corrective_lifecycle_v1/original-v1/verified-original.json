@@ -1,0 +1,43 @@
+{
+  "status": "verified_local_original",
+  "receipt": {
+    "body": {
+      "type": "orderguard.local-paper.original-execution.v1",
+      "source": "L8_local_full_at_trusted_price",
+      "scope": {
+        "tenantId": "isolated-tenant",
+        "bookId": "paper-book",
+        "ledgerId": "1df121f076fc362f144dfdad2500e1d2",
+        "parentId": "849c53d10430723a",
+        "mandateId": "849c53d10430723a",
+        "sourceKeySha256": "169112d787a96d92acc2cad9646f2b2c756b49718504780bccea58dfc49dd40b"
+      },
+      "executionOccurrenceId": "f20e4ffd8ada6f83cca6ac3bc1afd8da",
+      "revision": 1,
+      "order": {
+        "id": "og_1ae68f0d0edacee6",
+        "clientId": "paper-sim-original",
+        "actionHash": "b62082c5324e708fbd6a6b2c191fce9dfb6b208eca888ff07bdc75896acfac20",
+        "symbol": "SYN",
+        "side": "buy"
+      },
+      "executed": {
+        "units": 40,
+        "unit": "instrument_units",
+        "priceUsdPerUnit": "10",
+        "notionalUsdCents": 40000
+      },
+      "sourceReportedAtMs": 1896264000000,
+      "knownBy": {
+        "eventType": "filled",
+        "seq": 1,
+        "previousHash": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    "signature": "vwGrTft-GKE2ur3i1yeUpTKHoeNrlvZruYIFjv2uqtdCxwrJM6kN7Q56aJ5BMr3f5HvnZcF2n1jbPOV1lrAzCQ",
+    "eventHash": "a50b390b0a061b7e4a28e904023aef8d350c29a842532f4bcd0b1a2bb216bfbb"
+  },
+  "venueAck": null,
+  "correction": null,
+  "actionAuthority": false
+}

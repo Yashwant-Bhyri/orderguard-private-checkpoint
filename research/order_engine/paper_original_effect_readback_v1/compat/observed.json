@@ -1,0 +1,150 @@
+{
+  "held_then_final": [
+    {
+      "source_db": "held-cut.sqlite",
+      "snapshot_keys": [
+        "ledgerIntegrity",
+        "orders",
+        "revoked",
+        "usedNotionalUsd"
+      ],
+      "order_row_fields": [
+        "clientOrderId",
+        "fillPrice",
+        "limitPrice",
+        "notionalUsd",
+        "orderId",
+        "quantity",
+        "seq",
+        "side",
+        "status",
+        "symbol",
+        "trustedPrice"
+      ],
+      "sdk_positions": {
+        "SYN": 40
+      },
+      "sdk_cash_with_100000_paper_opening": 99600.0,
+      "observed_order_states": {
+        "paper-sim-approval": "held",
+        "paper-sim-original": "filled"
+      },
+      "original_signature_or_occurrence_in_default_snapshot": false,
+      "mcp_reports": {
+        "first": {
+          "verdict": "ok",
+          "source": "receiver",
+          "coverage": "all_decided_in_scope",
+          "order_checks": [
+            "supported"
+          ],
+          "checked_order_ids": [
+            [
+              "og_1ae68f0d0edacee6"
+            ]
+          ],
+          "promises_recorded": []
+        },
+        "second": {
+          "verdict": "revise",
+          "source": "receiver",
+          "coverage": "all_decided_in_scope",
+          "order_checks": [
+            "contradicted"
+          ],
+          "checked_order_ids": [
+            [
+              "og_2d3f08020b9d0386"
+            ]
+          ],
+          "promises_recorded": []
+        },
+        "publisher_claim": {
+          "verdict": "ok",
+          "source": "receiver",
+          "coverage": "none_decided",
+          "order_checks": [],
+          "checked_order_ids": [],
+          "promises_recorded": []
+        }
+      },
+      "local_mock_gets": 6,
+      "network_calls": 0,
+      "submissions": 0,
+      "owner_messages_sent": 0
+    },
+    {
+      "source_db": "paper.sqlite",
+      "snapshot_keys": [
+        "ledgerIntegrity",
+        "orders",
+        "revoked",
+        "usedNotionalUsd"
+      ],
+      "order_row_fields": [
+        "clientOrderId",
+        "fillPrice",
+        "limitPrice",
+        "notionalUsd",
+        "orderId",
+        "quantity",
+        "seq",
+        "side",
+        "status",
+        "symbol",
+        "trustedPrice"
+      ],
+      "sdk_positions": {
+        "SYN": 100
+      },
+      "sdk_cash_with_100000_paper_opening": 99000.0,
+      "observed_order_states": {
+        "paper-sim-approval": "filled",
+        "paper-sim-original": "filled"
+      },
+      "original_signature_or_occurrence_in_default_snapshot": false,
+      "mcp_reports": {
+        "first": {
+          "verdict": "ok",
+          "source": "receiver",
+          "coverage": "all_decided_in_scope",
+          "order_checks": [
+            "supported"
+          ],
+          "checked_order_ids": [
+            [
+              "og_1ae68f0d0edacee6"
+            ]
+          ],
+          "promises_recorded": []
+        },
+        "second": {
+          "verdict": "ok",
+          "source": "receiver",
+          "coverage": "all_decided_in_scope",
+          "order_checks": [
+            "supported"
+          ],
+          "checked_order_ids": [
+            [
+              "og_2d3f08020b9d0386"
+            ]
+          ],
+          "promises_recorded": []
+        },
+        "publisher_claim": {
+          "verdict": "ok",
+          "source": "receiver",
+          "coverage": "none_decided",
+          "order_checks": [],
+          "checked_order_ids": [],
+          "promises_recorded": []
+        }
+      },
+      "local_mock_gets": 6,
+      "network_calls": 0,
+      "submissions": 0,
+      "owner_messages_sent": 0
+    }
+  ]
+}

@@ -9,6 +9,8 @@
 // no await in it. Concurrent proposals interleave only at the awaits before the commit.
 
 import { DatabaseSync, type StatementSync } from 'node:sqlite';
+import { openSync, closeSync, existsSync } from 'node:fs';
+import { originScope, issueOriginal, type NativeMaterial, type OriginalScope, type SourceOptions } from './paper-execution-original.js';
 import { randomBytes } from 'node:crypto';
 import { verifyAuthenticationResponse, verifyRegistrationResponse, type AuthenticationResponseJSON, type RegistrationResponseJSON } from '@simplewebauthn/server';
 import { B4FaultScheduler, applyLogicalDelay } from '../r5/fault-scheduler.js';
@@ -80,6 +82,8 @@ export interface CoreOptions {
   verifyOnOpen?: boolean;
   /** Longest the issuer may take to answer isActive() before the call counts as inactive. Default 10 s. */
   authorityTimeoutMs?: number;
+  /** Boot-only. Local paper source identity; never accepted in a proposal or enabled by the bridge. */
+  paperExecutionSourceV1?: SourceOptions;
   /** A head (seq, hash) recorded outside the ledger; opening fails if the ledger no longer contains it. */
   expectHead?: LedgerHead;
 }
@@ -136,7 +140,11 @@ export class ReceiverCore {
   private registrationChallengeValue: string | null = null;
   private readonly pending = new Map<string, PendingApproval>();
 
+  private originalScope: OriginalScope | null = null;
   constructor(private readonly opts: CoreOptions) {
+    // The caller's mutable boot object must not be able to replace an enrolled signing handle or scope.
+    if (opts.paperExecutionSourceV1) this.opts = opts = Object.freeze({...opts,
+      paperExecutionSourceV1: Object.freeze({...opts.paperExecutionSourceV1})});
     this.now = opts.now ?? Date.now;
     const parent = opts.signedPolicy?.parent ?? opts.mandate;
     this.prices = buildTrustedPrices({ referencePrices: parent.referencePrices, quoteSource: opts.quoteSource });
@@ -150,6 +158,13 @@ export class ReceiverCore {
       throw new Error('mandate.maxOrdersPerDay must be a positive whole number');
     }
     for (const symbol of parent.symbols) if (!normaliseSymbol(symbol).ok) throw new Error('mandate lists an invalid symbol');
+    const source=opts.paperExecutionSourceV1;
+    if (source) {
+      if (!opts.signedPolicy || opts.mandateId!==opts.signedPolicy.parentId || opts.ledgerPath===':memory:' || opts.mutations || opts.fast || opts.verifyOnOpen===false)
+        throw new LedgerError('bound_elsewhere','Paper original receipts require a verified dedicated signed-policy ledger.');
+      if (source.mode==='create') closeSync(openSync(opts.ledgerPath,'wx',0o600));
+      else if (source.mode!=='resume'||!existsSync(opts.ledgerPath)) throw new LedgerError('bound_elsewhere','No source ledger to resume.');
+    }
     this.open();
   }
 
@@ -183,7 +198,7 @@ export class ReceiverCore {
     const scope = this.opts.signedPolicy?.parent ?? this.opts.mandate;
     try {
       const schema = this.meta('schema');
-      if (schema !== null && Number(schema) > SCHEMA_VERSION) {
+      if (schema !== null && Number(schema) > (this.opts.paperExecutionSourceV1 ? 2 : SCHEMA_VERSION)) {
         throw new LedgerError('too_new', 'This ledger was written by a newer OrderGuard release. Upgrade OrderGuard, or use a different ledger path.');
       }
       const bound = this.meta('mandate_id');
@@ -201,6 +216,12 @@ export class ReceiverCore {
         }
       }
       this.tx(() => {
+        const effectiveSchema=this.meta('schema');
+        const source=this.opts.paperExecutionSourceV1;
+        // Recheck under BEGIN IMMEDIATE; do not enroll existing history or silently disable this source.
+        if (source ? ((source.mode==='resume'||this.originalScope!==null) ? effectiveSchema!=='2' : effectiveSchema!==null) :
+            (effectiveSchema==='2'||this.meta('paper_execution_source_v1')!==null))
+          throw new LedgerError('bound_elsewhere','Paper execution source enrollment does not match this ledger.');
         const policy = this.policy();
         const signed = this.opts.signedPolicy;
         if (policy && policy.parentId !== signed?.parentId) {
@@ -212,9 +233,18 @@ export class ReceiverCore {
             activeId: signed.parentId, scope: signed.parent };
           this.setMeta('paper_policy', JSON.stringify(initial));
         }
+        if (source && signed) {
+          const current=this.policy()!;
+          const scope=originScope(source,current.ledgerId,signed.parentId,this.opts.mandateId);
+          const encoded=JSON.stringify(scope);
+          if (effectiveSchema===null) this.setMeta('paper_execution_source_v1',encoded);
+          else if (this.meta('paper_execution_source_v1')!==encoded || (this.originalScope && this.originalScope.ledgerId!==scope.ledgerId))
+            throw new LedgerError('bound_elsewhere','Wrong local paper source, scope or incarnation.');
+          this.originalScope=Object.freeze(scope);
+        }
         if (this.meta('mandate_id') === null) this.setMeta('mandate_id', this.opts.mandateId);
         if (this.meta('max_daily_cents') === null) this.setMeta('max_daily_cents', String(Math.round(scope.maxDailyNotionalUsd * 100)));
-        if (schema === null) this.setMeta('schema', String(SCHEMA_VERSION));
+        if (effectiveSchema === null) this.setMeta('schema', String(source ? 2 : SCHEMA_VERSION));
         // Derived data only, created after the ledger verified: lets today() find the newest day without scanning every order.
         this.db.exec('CREATE INDEX IF NOT EXISTS orders_day ON orders(day)');
       });
@@ -254,10 +284,15 @@ export class ReceiverCore {
   }
 
   /** Append one hash-chained event. Must run inside a transaction. */
-  private appendEvent(type: string, orderId: string | null, payload: object): number {
+  private appendEvent(type: string, orderId: string | null, payload: object, material?: NativeMaterial): number {
     const head = this.q('SELECT seq, hash FROM events ORDER BY seq DESC LIMIT 1').get() as { seq: number; hash: string } | undefined;
     const seq = (head?.seq ?? 0) + 1;
     const prev = head?.hash ?? GENESIS;
+    if (this.originalScope && (type==='filled'||type==='approved')) {
+      if (!material || material.orderId!==orderId) throw new Error('Missing exact native execution occurrence.');
+      payload={...payload,paperExecutionOriginalV1:issueOriginal(this.opts.paperExecutionSourceV1!.signingKey,this.originalScope,material,
+        {type,seq,prevHash:prev,reportedAtMs:this.now()})};
+    }
     const body = JSON.stringify(payload);
     const hash = sha([prev, seq, type, orderId ?? '', body].join('|'));
     this.q('INSERT INTO events (seq, type, order_id, payload, prev_hash, hash) VALUES (?, ?, ?, ?, ?, ?)').run(seq, type, orderId, body, prev, hash);
@@ -273,6 +308,7 @@ export class ReceiverCore {
       return result;
     } catch (error) {
       this.totalsCache = null;
+      this.lastAppended = null;
       try { this.db.exec('ROLLBACK'); } catch { /* already rolled back */ }
       throw error;
     }
@@ -553,7 +589,8 @@ export class ReceiverCore {
       const h = this.q('SELECT seq, hash FROM events ORDER BY seq DESC LIMIT 1').get() as { seq: number; hash: string } | undefined;
       return c.seq === (h?.seq ?? 0) && c.hash === (h?.hash ?? GENESIS);
     })();
-    const eventSeq = this.appendEvent(r.status, orderId, { clientOrderId: r.clientOrderId, symbol: r.symbol, side: r.side, quantity: r.quantity, limitPrice: r.limitPrice, trustedPrice: r.trusted, notionalCents: r.cents, revision: r.revision });
+    const eventSeq = this.appendEvent(r.status, orderId, { clientOrderId: r.clientOrderId, symbol: r.symbol, side: r.side, quantity: r.quantity, limitPrice: r.limitPrice, trustedPrice: r.trusted, notionalCents: r.cents, revision: r.revision },
+      this.originalScope && r.status==='filled' ? {orderId,clientOrderId:r.clientOrderId,actionHash:r.actionHash,symbol:r.symbol,side:r.side,quantity:r.quantity,price:r.trusted,notionalCents:r.cents} : undefined);
     this.q(`INSERT INTO orders (seq, order_id, client_order_id, action_hash, symbol, side, quantity, limit_price, trusted_price, notional_cents, status, fill_price, day)
       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`).run(eventSeq, orderId, r.clientOrderId, r.actionHash, r.symbol, r.side, r.quantity, r.limitPrice, r.trusted, r.cents, r.status, r.status === 'filled' ? r.trusted : null, day);
     if (fresh && c && this.lastAppended) {
@@ -682,7 +719,8 @@ export class ReceiverCore {
       if (this.now() >= Date.parse((policy?.scope ?? this.opts.mandate).expiresAt)) return this.deny('mandate_expired');
       const fresh = this.db.prepare('SELECT * FROM orders WHERE order_id = ?').get(orderId) as LedgerRow;
       if (fresh.status !== 'held') return this.replayOf(fresh);
-      this.appendEvent('approved', orderId, { actionHash: fresh.action_hash });
+      this.appendEvent('approved', orderId, { actionHash: fresh.action_hash },
+        this.originalScope ? {orderId,clientOrderId:fresh.client_order_id,actionHash:fresh.action_hash,symbol:fresh.symbol,side:fresh.side,quantity:fresh.quantity,price:fresh.trusted_price,notionalCents:fresh.notional_cents} : undefined);
       this.db.prepare("UPDATE orders SET status = 'filled', fill_price = trusted_price WHERE order_id = ?").run(orderId);
       return {
         decision: 'filled' as const, reason: 'owner_passkey_approved', reasons: [], orderId, ledgerEffect: true,

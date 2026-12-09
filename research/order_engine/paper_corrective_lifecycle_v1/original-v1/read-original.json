@@ -1,0 +1,17 @@
+{
+  "scope": {
+    "tenantId": "isolated-tenant",
+    "bookId": "paper-book",
+    "ledgerId": "1df121f076fc362f144dfdad2500e1d2",
+    "parentId": "849c53d10430723a",
+    "mandateId": "849c53d10430723a",
+    "sourceKeySha256": "169112d787a96d92acc2cad9646f2b2c756b49718504780bccea58dfc49dd40b"
+  },
+  "exactHead": {
+    "seq": 3,
+    "hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256"
+  },
+  "orderId": "og_1ae68f0d0edacee6",
+  "clientOrderId": "paper-sim-original",
+  "actionHash": "b62082c5324e708fbd6a6b2c191fce9dfb6b208eca888ff07bdc75896acfac20"
+}

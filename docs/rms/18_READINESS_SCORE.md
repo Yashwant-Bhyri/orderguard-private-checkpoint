@@ -20,3 +20,7 @@ A [separate independent paper run](../../research/order_engine/paper_revocation_
 ## From 57.00 to 59.50
 
 C12 alone moved from 1.25/5 to 3.75/5. In an [independent paper race](../../research/order_engine/paper_shared_capacity_acceptance_v1/witness.json), two live callers under distinct signed mandates reached one owner budget with $20 already used. Their requests for $60 and $55 each fit alone but exceeded the $100 cap together. The authoritative ledger admitted $60 once, refused $55 and ended at $80. A new $65 request under an unrelated owner succeeded without changing the first owner’s budget. This proves the opted-in, single-host paper path; it does not prove current authority can be revoked inside that same transaction, cross-host behavior, live settlement, or production readiness. Other components and hardening remain unchanged.
+
+## Original paper receipt verified; score remains 59.50
+
+The [separate fresh-process witness](../../research/order_engine/paper_original_effect_observation_v1/witness.json) verified an original receipt for a 40-unit local paper fill, no original while a separate order was held, and a new 60-unit original after approval. An aborted insertion left no order or receipt event. Existing SDK/MCP read logic was exercised with actual local native snapshot outputs and a local read-only transport double; the default snapshot does not expose or prove the signature, and this was not a booted default bridge. C05 remains tier 2: linked correction and its effect on positions, capacity and owner statements are separate evidence gates.

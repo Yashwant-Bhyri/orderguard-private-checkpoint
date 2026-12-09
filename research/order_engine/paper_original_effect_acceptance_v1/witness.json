@@ -1,0 +1,86 @@
+{
+  "after_approval_original": {
+    "event_seq": 3,
+    "event_sha256": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256",
+    "event_type": "approved",
+    "instrument": "SYN",
+    "occurrence_id": "28c6acdeab282895dc509f4513129713",
+    "order": "og_2d3f08020b9d0386",
+    "revision": 1,
+    "side": "buy",
+    "units": 60,
+    "usd_cents": 60000,
+    "usd_per_unit": "10"
+  },
+  "correction": "not_measured",
+  "direct_original": {
+    "event_seq": 1,
+    "event_sha256": "a50b390b0a061b7e4a28e904023aef8d350c29a842532f4bcd0b1a2bb216bfbb",
+    "event_type": "filled",
+    "instrument": "SYN",
+    "occurrence_id": "f20e4ffd8ada6f83cca6ac3bc1afd8da",
+    "order": "og_1ae68f0d0edacee6",
+    "revision": 1,
+    "side": "buy",
+    "units": 40,
+    "usd_cents": 40000,
+    "usd_per_unit": "10"
+  },
+  "enrollment": {
+    "bookId": "paper-book",
+    "ledgerId": "1df121f076fc362f144dfdad2500e1d2",
+    "mandateId": "849c53d10430723a",
+    "parentId": "849c53d10430723a",
+    "sourceKeySha256": "169112d787a96d92acc2cad9646f2b2c756b49718504780bccea58dfc49dd40b",
+    "tenantId": "isolated-tenant"
+  },
+  "exact_final_head": {
+    "hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256",
+    "seq": 3
+  },
+  "expectations_sha256": "b0a5a7360a65a0dc8310b95aeb7ee410e83ce070f601ceb42c73f04bcb4c284f",
+  "external_requests_refused": {
+    "ancestor_head_in_final_file": "unavailable",
+    "opt_out_legacy": "unavailable",
+    "wrong_ledger_incarnation": "unavailable",
+    "wrong_public_key": "unavailable",
+    "wrong_tenant": "unavailable"
+  },
+  "filesystem_scope": "pinned closed local files only, no WAL/SHM/journal",
+  "fresh_positive_reader_processes": 2,
+  "inputs_manifest_sha256": "e8f73de7fcec8c0bbde9464c5201b29d6ffd3785d2b8db1f84470c8438b9ad96",
+  "insertion_rollback": {
+    "error_from_sole_driver": "observed_sourced_event_before_order_write",
+    "independent_closed_cut": {
+      "hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "seq": 0
+    },
+    "physical_orders": 0,
+    "physical_originals": 0,
+    "saw_live_exception_directly": false
+  },
+  "legacy": {
+    "distinct_enrollment": true,
+    "order_status": "filled",
+    "original_read": "unavailable",
+    "physical_signed_occurrences": 0
+  },
+  "physical_pins": {
+    "after-fault.sqlite": "478bf97de85aa8a1bcc0e1dd69f1338d49b2064046fb25dbc454e251ddf216ba",
+    "held-cut.sqlite": "dfdbf53c9f1de70ca5c1fe4b79e3e61796902d8ea3e8573f1c89317c387cb0e5",
+    "legacy.sqlite": "9d46ba450d95433297355e90b59fadda490db20348540d0f4277d46f285c266c",
+    "paper.sqlite": "01dc9ce87c7c992adb3d2a293dc81348177ff210450f5bd334fabc45f7607a0a"
+  },
+  "preapproval": {
+    "cut": {
+      "hash": "9e99563454ba3b6b1a8f96f57580241f2445df48bba5a547e0301d384eb8d500",
+      "seq": 2
+    },
+    "fill_price": null,
+    "native_held_seq": 2,
+    "read": "no_original_observed"
+  },
+  "schema": "og.local-paper.original-independent-observation/1",
+  "signing_failure_rollback": "not_measured",
+  "venue_execution_or_settlement": "not_measured"
+}

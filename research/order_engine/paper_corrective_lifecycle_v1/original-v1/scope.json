@@ -1,0 +1,8 @@
+{
+  "tenantId": "isolated-tenant",
+  "bookId": "paper-book",
+  "ledgerId": "1df121f076fc362f144dfdad2500e1d2",
+  "parentId": "849c53d10430723a",
+  "mandateId": "849c53d10430723a",
+  "sourceKeySha256": "169112d787a96d92acc2cad9646f2b2c756b49718504780bccea58dfc49dd40b"
+}

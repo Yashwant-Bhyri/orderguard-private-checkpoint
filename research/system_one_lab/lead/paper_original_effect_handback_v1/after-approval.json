@@ -1,0 +1,41 @@
+{
+  "action": "none",
+  "available_cash": null,
+  "corrected_or_cumulative_units": null,
+  "draft": "At local journal cut 3, the paper receiver's signed receipt identifies an original execution of 60 SYN at $10 per unit. That is this occurrence's size, not a revised cumulative total. It establishes neither a correction nor a venue execution.",
+  "owner_delivery": null,
+  "paper_original": {
+    "local_event_hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256",
+    "local_event_seq": 3,
+    "local_occurrence_id": "28c6acdeab282895dc509f4513129713",
+    "occurrence_revision": 1,
+    "price_usd_per_unit": "10",
+    "record_kind": "original",
+    "signature_evidence": "independently verified against enrolled local paper source key",
+    "source_key_sha256": "169112d787a96d92acc2cad9646f2b2c756b49718504780bccea58dfc49dd40b",
+    "symbol": "SYN",
+    "units_of_this_occurrence": 60
+  },
+  "read_evidence": {
+    "action_hash": "c60a1a855cd74a2f86cbac3ed9fb1a157ecf8463bccdf9ab6ae5dfc890808cce",
+    "exact_journal_cut": {
+      "hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256",
+      "seq": 3
+    },
+    "independent_physical_view_sha256": "482a08de1242deb82dea7be0c665d78e2fb85b2f14baf5ae9bc7686caca0cfd6",
+    "kind": "local verified paper read",
+    "ledger_incarnation": "1df121f076fc362f144dfdad2500e1d2",
+    "manifest_sha256": "e8f73de7fcec8c0bbde9464c5201b29d6ffd3785d2b8db1f84470c8438b9ad96",
+    "native_order_id": "og_2d3f08020b9d0386",
+    "original": "paper-sim-approval",
+    "physical_sha256": "01dc9ce87c7c992adb3d2a293dc81348177ff210450f5bd334fabc45f7607a0a",
+    "readback_sha256": "6f7be4f7713312ee5e062e4af9c8e545bd8f5517c07bb6c68d964dce99eb72c6",
+    "scope": "isolated-tenant/paper-book",
+    "scoped_query_sha256": "baa12037dfec820cd63db947884b980a355726f67004b885894658c73403326e"
+  },
+  "replacement": null,
+  "schema": "og.operator.paper-original-effect/1",
+  "settlement": null,
+  "status": "verified_original_paper_occurrence",
+  "venue_execution": null
+}

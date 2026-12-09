@@ -1,0 +1,30 @@
+{
+  "action": "none",
+  "available_cash": null,
+  "corrected_or_cumulative_units": null,
+  "draft": "No original-execution receipt was observed for this paper order at local journal cut 2. That does not establish what happened later or at a venue.",
+  "owner_delivery": null,
+  "paper_original": null,
+  "read_evidence": {
+    "action_hash": "c60a1a855cd74a2f86cbac3ed9fb1a157ecf8463bccdf9ab6ae5dfc890808cce",
+    "exact_journal_cut": {
+      "hash": "9e99563454ba3b6b1a8f96f57580241f2445df48bba5a547e0301d384eb8d500",
+      "seq": 2
+    },
+    "independent_physical_view_sha256": "81fa42192d2bef78ea5066ea5ad501da27c7c0425e3b436618692029cfe640e0",
+    "kind": "local verified paper read",
+    "ledger_incarnation": "1df121f076fc362f144dfdad2500e1d2",
+    "manifest_sha256": "e8f73de7fcec8c0bbde9464c5201b29d6ffd3785d2b8db1f84470c8438b9ad96",
+    "native_order_id": "og_2d3f08020b9d0386",
+    "original": "paper-sim-approval",
+    "physical_sha256": "dfdbf53c9f1de70ca5c1fe4b79e3e61796902d8ea3e8573f1c89317c387cb0e5",
+    "readback_sha256": "8a63f000551a74adc559d2004cd53d75e90de7d08b6bffb916d46dd7adaa7d90",
+    "scope": "isolated-tenant/paper-book",
+    "scoped_query_sha256": "dae772322ee64fd151850942c7861238d65a9e6abf8efb935c2e63b850e4f081"
+  },
+  "replacement": null,
+  "schema": "og.operator.paper-original-effect/1",
+  "settlement": null,
+  "status": "no_original_observed_at_this_paper_cut",
+  "venue_execution": null
+}

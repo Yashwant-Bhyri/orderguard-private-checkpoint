@@ -1,0 +1,5 @@
+# Before consuming a source
+
+Report three different things separately: a locally recorded original paper outcome at its named cut; a cumulative quantity in an observation or proposed input; and a later, authenticated revision to one exact execution. A smaller number is not an execution reference. No surviving enrolled input means `not established`, not zero.
+
+For a verified replacement we require (at minimum) the correct source incarnation, owner/book, order and execution occurrence, accepted original contribution and its active predecessor, the authority’s replacement semantics, and an actually accepted successor/cut. The existence of an economic order row, an SDK order ID, an event hash or a cancellation proposal cannot substitute for this. Revised total needs a complete set of active contributions or an authoritative corrected total, not just one edited line. Do not offer cash, working or settlement conclusions or retry. Do not combine different demonstrations into a timeline. No model response or owner communication occurs here.

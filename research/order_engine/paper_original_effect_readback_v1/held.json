@@ -1,0 +1,14 @@
+{
+  "schema": "og.read-local-original-occurrence/1",
+  "status": "unknown",
+  "reason": "no_completed_local_effect_at_pinned_cut",
+  "scope": null,
+  "original": null,
+  "source_cut": null,
+  "occurrence": null,
+  "execution_correction": null,
+  "venue_ack": null,
+  "settlement": null,
+  "reserved_capacity_change": null,
+  "may_act": false
+}

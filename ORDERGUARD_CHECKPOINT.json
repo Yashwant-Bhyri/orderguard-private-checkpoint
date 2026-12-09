@@ -1,9 +1,9 @@
 {
-  "captured_utc": "2026-12-09T18:16:17+00:00",
+  "captured_utc": "2026-12-09T18:21:38+00:00",
   "source_base_commit": "28714a04d755740e80d2ffd954a5454ef9a927d9",
-  "scope": "Prior screened private checkpoint plus verified shared owner paper budget, readiness, and component-by-component production plan. Original receipt work stays local.",
-  "included_files": 24801,
-  "included_bytes": 332473867,
+  "scope": "Prior screened private checkpoint plus opt-in signed original execution receipts and verified local paper readbacks. Correction work stays local.",
+  "included_files": 24872,
+  "included_bytes": 332779509,
   "omitted_by_reason": {
     "legacy offensive tooling or reproduction assets": 31,
     "credential URL": 1,
