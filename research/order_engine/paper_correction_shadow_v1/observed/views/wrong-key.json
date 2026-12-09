@@ -1,0 +1,23 @@
+{
+  "status": "unavailable",
+  "scope": {
+    "tenantId": "shadow-lab-tenant",
+    "bookId": "one-paper-book",
+    "ledgerId": "50c5567f1fd6f15d0827a10c1347cde8",
+    "parentId": "b41a910bc65f2f93",
+    "mandateId": "b41a910bc65f2f93",
+    "sourceKeySha256": "24b2bfd6bcb535826542cfdc2e204c5f087e7fe9c2cc53c5bb0e1df3b18cbfe8"
+  },
+  "original": {
+    "occurrenceId": "f2d59b41230ea913741f03962bea918d",
+    "orderId": "og_fd466ef7b18cb55c",
+    "units": 16,
+    "unit": "instrument_units",
+    "receiptSha256": "6414ee02c6b757022b0f0e1ed137871b26cd2c87c5550530e1ab8207e5f3e98f",
+    "sourceReportedAtMs": 1930392000000
+  },
+  "sourceReportedReplacement": null,
+  "nativeBookedCorrection": null,
+  "actionAuthority": false,
+  "reason": "signature_not_verified"
+}

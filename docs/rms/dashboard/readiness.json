@@ -1,6 +1,6 @@
 {
   "schema": "orderguard.readiness.v1",
-  "as_of": "2026-12-09T18:21:37+00:00",
+  "as_of": "2026-12-09T18:25:09+00:00",
   "mvp_score": 59.5,
   "mvp_max": 100,
   "production_target": 150,
@@ -43,9 +43,9 @@
       "weight": 10,
       "tier": 2,
       "earned": 5.0,
-      "works": "A newly enrolled paper ledger can issue a signed receipt for each original fill; a held order has no such receipt until it fills.",
-      "next": "Verify a linked replacement as a separate read-only revision; it must not rewrite the earlier report or release budget.",
-      "evidence": "Independent fresh read after approval; original receipt absent while held or after a rolled-back fill."
+      "works": "A signed paper-source proposal can name a specific original execution without changing the booked order. Earlier reports remain unchanged.",
+      "next": "Prove safe application across booking, positions, budget and owner reports. Until then, distinguish proposal from booked correction.",
+      "evidence": "Independent actual paper source: 16 booked, later signed proposal for 15, 16 still booked; unrelated order unchanged."
     },
     {
       "id": "C06",
@@ -224,9 +224,9 @@
     }
   ],
   "next_checkpoint": {
-    "title": "Verify a proposed correction without changing the booked order",
-    "why": "OrderGuard can now identify the exact original execution. A lower cumulative total still cannot say what, if anything, was corrected.",
-    "proof": "Use a newly enrolled paper source to sign a replacement naming its exact original. Verify the before and after reports while leaving the order, positions and budget unchanged."
+    "title": "Tell the owner exactly which claims were checked",
+    "why": "A report can include a true statement about an order and an unsupported claim about its correction. No contradiction does not mean both were verified.",
+    "proof": "Make the report checker distinguish fully supported, partly supported, unsupported and contradicted drafts. Check this on the actual local interface without sending any messages."
   },
   "scope_note": "Rough engineering estimate from verified local C02–C16 PRD artifacts, not percent complete, effort spent, a release certificate, or permission to trade. Points move only when the stated evidence improves. A full MVP means all declared capabilities work together at a named supported scope. Beyond 100, only confirmed production-grade hardening earns the additional 50. Local partial hardening may be useful without yet earning release credit."
 }

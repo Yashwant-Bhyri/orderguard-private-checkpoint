@@ -1,0 +1,277 @@
+{
+  "schema": "og.independent-local-shadow-exposure/1",
+  "custody_file_sha256": "5aecb5ee7578103db2cd056721af6b2596cf18644d9e5f4e65752ceade6c1ffd",
+  "native_paper_sha256_before_and_after": "553844085c63b50d7ade8c6a57c9b0a8b871694fac4ee618c021bb2c26cbb5f5",
+  "verified_reader_sha256": "8e46045d767eb75a176f0ccdc185fb8ec078e8f27e3618d96903936cf22a575b",
+  "observed_by_producer_only": "One synthetic native source issued both originals; that same prospective source signed the submitted replacement. No independent issuance or new order.",
+  "four_direct_native_public_reads": {
+    "before_A_pid": 71177,
+    "after_A_pid": 71218,
+    "before_B_pid": 71188,
+    "after_B_pid": 71220,
+    "A_return_unchanged": true,
+    "B_return_unchanged": true,
+    "B_full_return_digest": "20449ee4699ac59263b2e187eabb9212e22f6724ca0f97f324d77fb203d5be30",
+    "A_and_B_are_distinct": true
+  },
+  "two_unchanged_native_paper_rows": [
+    {
+      "order_id": "og_fd466ef7b18cb55c",
+      "client_order_id": "isolated-original",
+      "symbol": "SYN",
+      "side": "buy",
+      "quantity": 16,
+      "status": "filled",
+      "fill_price": 10.0,
+      "notional_cents": 16000
+    },
+    {
+      "order_id": "og_1d416afc82170abb",
+      "client_order_id": "isolated-unrelated",
+      "symbol": "SYN",
+      "side": "buy",
+      "quantity": 3,
+      "status": "filled",
+      "fill_price": 10.0,
+      "notional_cents": 3000
+    }
+  ],
+  "native_head": {
+    "seq": 2,
+    "type": "filled",
+    "order_id": "og_1d416afc82170abb",
+    "hash": "250a2ad3e0e988961610e5f074f9eed8dbb3c473d024f7d708b9d2452f5251c6"
+  },
+  "independent_reader_controls": {
+    "bad_predecessor_only_changed_field": "previousDigest",
+    "foreign_only_changed_field": "scope.bookId",
+    "repeat_envelope_canonical_bytes_identical": true
+  },
+  "independent_enrolled_views": {
+    "before": {
+      "pid": 71190,
+      "exit": 0,
+      "status": "no_report_in_enrolled_cut",
+      "reason": null,
+      "original": {
+        "occurrenceId": "f2d59b41230ea913741f03962bea918d",
+        "orderId": "og_fd466ef7b18cb55c",
+        "units": 16,
+        "unit": "instrument_units",
+        "receiptSha256": "6414ee02c6b757022b0f0e1ed137871b26cd2c87c5550530e1ab8207e5f3e98f",
+        "sourceReportedAtMs": 1930392000000
+      },
+      "replacement": null,
+      "economic_correction": null,
+      "action_authority": false,
+      "review_cut": {
+        "asKnownAtMs": 1930392002000,
+        "throughSeq": 0,
+        "head": "92a1f4bc4f89d6956aa0b6678497eccdd7da9678f3545b786342da7dd3a7185f"
+      },
+      "envelopes_seen": null,
+      "duplicates_ignored": null
+    },
+    "later": {
+      "pid": 71192,
+      "exit": 0,
+      "status": "verified_shadow_report_only",
+      "reason": null,
+      "original": {
+        "occurrenceId": "f2d59b41230ea913741f03962bea918d",
+        "orderId": "og_fd466ef7b18cb55c",
+        "units": 16,
+        "unit": "instrument_units",
+        "receiptSha256": "6414ee02c6b757022b0f0e1ed137871b26cd2c87c5550530e1ab8207e5f3e98f",
+        "sourceReportedAtMs": 1930392000000
+      },
+      "replacement": {
+        "commandId": "source-review-1",
+        "units": 15,
+        "unit": "instrument_units",
+        "meaning": "proposed_absolute_replacement_not_booked",
+        "digest": "c95b3ec0530d24e03a68f81de15bfe8c8000f210843c30dd36ae44ba1d3da10d",
+        "precedingOriginal": "6414ee02c6b757022b0f0e1ed137871b26cd2c87c5550530e1ab8207e5f3e98f",
+        "revision": 2,
+        "effectiveAtMs": 1930392000000,
+        "sourceReportedAtMs": 1930392003000,
+        "firstObservedAtMs": 1930392004000,
+        "firstObservedSeq": 1
+      },
+      "economic_correction": null,
+      "action_authority": false,
+      "review_cut": {
+        "asKnownAtMs": 1930392004000,
+        "throughSeq": 1,
+        "head": "2520e87c6bc97d968e442e5f984498a1aed303dcb6dedbed8c5dcb1b9836a6bb"
+      },
+      "envelopes_seen": 1,
+      "duplicates_ignored": 0
+    },
+    "repeat": {
+      "pid": 71194,
+      "exit": 0,
+      "status": "verified_shadow_report_only",
+      "reason": null,
+      "original": {
+        "occurrenceId": "f2d59b41230ea913741f03962bea918d",
+        "orderId": "og_fd466ef7b18cb55c",
+        "units": 16,
+        "unit": "instrument_units",
+        "receiptSha256": "6414ee02c6b757022b0f0e1ed137871b26cd2c87c5550530e1ab8207e5f3e98f",
+        "sourceReportedAtMs": 1930392000000
+      },
+      "replacement": {
+        "commandId": "source-review-1",
+        "units": 15,
+        "unit": "instrument_units",
+        "meaning": "proposed_absolute_replacement_not_booked",
+        "digest": "c95b3ec0530d24e03a68f81de15bfe8c8000f210843c30dd36ae44ba1d3da10d",
+        "precedingOriginal": "6414ee02c6b757022b0f0e1ed137871b26cd2c87c5550530e1ab8207e5f3e98f",
+        "revision": 2,
+        "effectiveAtMs": 1930392000000,
+        "sourceReportedAtMs": 1930392003000,
+        "firstObservedAtMs": 1930392004000,
+        "firstObservedSeq": 1
+      },
+      "economic_correction": null,
+      "action_authority": false,
+      "review_cut": {
+        "asKnownAtMs": 1930392005000,
+        "throughSeq": 2,
+        "head": "36a0f174cc045c8f10d2869f4ee840b5b262d84f6b8e577807137343291df464"
+      },
+      "envelopes_seen": 2,
+      "duplicates_ignored": 1
+    },
+    "fork": {
+      "pid": 71197,
+      "exit": 2,
+      "status": "disputed",
+      "reason": "competing_successors_to_one_predecessor",
+      "original": {
+        "occurrenceId": "f2d59b41230ea913741f03962bea918d",
+        "orderId": "og_fd466ef7b18cb55c",
+        "units": 16,
+        "unit": "instrument_units",
+        "receiptSha256": "6414ee02c6b757022b0f0e1ed137871b26cd2c87c5550530e1ab8207e5f3e98f",
+        "sourceReportedAtMs": 1930392000000
+      },
+      "replacement": null,
+      "economic_correction": null,
+      "action_authority": false,
+      "review_cut": {
+        "asKnownAtMs": 1930392005000,
+        "throughSeq": 2,
+        "head": "91162f1e069a8ed7ec189541c789e7edd17ac7bf25a7d3dfcf5464faf91d2ad3"
+      },
+      "envelopes_seen": null,
+      "duplicates_ignored": null
+    },
+    "bad-predecessor": {
+      "pid": 71199,
+      "exit": 2,
+      "status": "unavailable",
+      "reason": "proposal_outside_enrolled_contract",
+      "original": {
+        "occurrenceId": "f2d59b41230ea913741f03962bea918d",
+        "orderId": "og_fd466ef7b18cb55c",
+        "units": 16,
+        "unit": "instrument_units",
+        "receiptSha256": "6414ee02c6b757022b0f0e1ed137871b26cd2c87c5550530e1ab8207e5f3e98f",
+        "sourceReportedAtMs": 1930392000000
+      },
+      "replacement": null,
+      "economic_correction": null,
+      "action_authority": false,
+      "review_cut": null,
+      "envelopes_seen": null,
+      "duplicates_ignored": null
+    },
+    "wrong-scope": {
+      "pid": 71201,
+      "exit": 2,
+      "status": "unavailable",
+      "reason": "proposal_outside_enrolled_contract",
+      "original": {
+        "occurrenceId": "f2d59b41230ea913741f03962bea918d",
+        "orderId": "og_fd466ef7b18cb55c",
+        "units": 16,
+        "unit": "instrument_units",
+        "receiptSha256": "6414ee02c6b757022b0f0e1ed137871b26cd2c87c5550530e1ab8207e5f3e98f",
+        "sourceReportedAtMs": 1930392000000
+      },
+      "replacement": null,
+      "economic_correction": null,
+      "action_authority": false,
+      "review_cut": null,
+      "envelopes_seen": null,
+      "duplicates_ignored": null
+    },
+    "wrong-key": {
+      "pid": 71203,
+      "exit": 2,
+      "status": "unavailable",
+      "reason": "signature_not_verified",
+      "original": {
+        "occurrenceId": "f2d59b41230ea913741f03962bea918d",
+        "orderId": "og_fd466ef7b18cb55c",
+        "units": 16,
+        "unit": "instrument_units",
+        "receiptSha256": "6414ee02c6b757022b0f0e1ed137871b26cd2c87c5550530e1ab8207e5f3e98f",
+        "sourceReportedAtMs": 1930392000000
+      },
+      "replacement": null,
+      "economic_correction": null,
+      "action_authority": false,
+      "review_cut": null,
+      "envelopes_seen": null,
+      "duplicates_ignored": null
+    },
+    "stale-epoch": {
+      "pid": 71205,
+      "exit": 2,
+      "status": "unavailable",
+      "reason": "proposal_outside_enrolled_contract",
+      "original": {
+        "occurrenceId": "f2d59b41230ea913741f03962bea918d",
+        "orderId": "og_fd466ef7b18cb55c",
+        "units": 16,
+        "unit": "instrument_units",
+        "receiptSha256": "6414ee02c6b757022b0f0e1ed137871b26cd2c87c5550530e1ab8207e5f3e98f",
+        "sourceReportedAtMs": 1930392000000
+      },
+      "replacement": null,
+      "economic_correction": null,
+      "action_authority": false,
+      "review_cut": null,
+      "envelopes_seen": null,
+      "duplicates_ignored": null
+    },
+    "before-again": {
+      "pid": 71216,
+      "exit": 0,
+      "status": "no_report_in_enrolled_cut",
+      "reason": null,
+      "original": {
+        "occurrenceId": "f2d59b41230ea913741f03962bea918d",
+        "orderId": "og_fd466ef7b18cb55c",
+        "units": 16,
+        "unit": "instrument_units",
+        "receiptSha256": "6414ee02c6b757022b0f0e1ed137871b26cd2c87c5550530e1ab8207e5f3e98f",
+        "sourceReportedAtMs": 1930392000000
+      },
+      "replacement": null,
+      "economic_correction": null,
+      "action_authority": false,
+      "review_cut": {
+        "asKnownAtMs": 1930392002000,
+        "throughSeq": 0,
+        "head": "92a1f4bc4f89d6956aa0b6678497eccdd7da9678f3545b786342da7dd3a7185f"
+      },
+      "envelopes_seen": null,
+      "duplicates_ignored": null
+    }
+  },
+  "boundary": "Separate file-only, custodian-enrolled, source-signed statement at finite named cut only; alternate negative cuts are not subsequent events. Preserve native units and paper economics. No evidence of a booked adjustment, new position/withdrawal, venue execution or authorisation; no independent key-custody, durable correction log or distributed freshness claim."
+}

@@ -1,0 +1,52 @@
+{
+  "action": "none",
+  "buying_power": null,
+  "cash_change": null,
+  "enrolled_source_custody_sha256": "5aecb5ee7578103db2cd056721af6b2596cf18644d9e5f4e65752ceade6c1ffd",
+  "explanation": "The native paper receipt records 16 SYN for this occurrence. The separately enrolled paper source proposed replacing that occurrence's size with 15 units. The native paper record still shows the original; no change to buying power or positions follows from this report.",
+  "original_at_cut": {
+    "named_order": "isolated-original",
+    "native_cut": {
+      "hash": "250a2ad3e0e988961610e5f074f9eed8dbb3c473d024f7d708b9d2452f5251c6",
+      "seq": 2
+    },
+    "native_order_id": "og_fd466ef7b18cb55c",
+    "occurrence_id": "f2d59b41230ea913741f03962bea918d",
+    "original_receipt_sha256": "6414ee02c6b757022b0f0e1ed137871b26cd2c87c5550530e1ab8207e5f3e98f",
+    "original_units": 16,
+    "scope": "shadow-lab-tenant/one-paper-book",
+    "source_event_hash": "ee3468978837bc870922938d7aed2c2a9bdfc60fb8ac1c2a03cedf36f9dfb136",
+    "source_event_seq": 1,
+    "source_generation": "50c5567f1fd6f15d0827a10c1347cde8",
+    "source_reported_at_ms": 1930392000000,
+    "symbol": "SYN"
+  },
+  "owner_delivery": null,
+  "position": null,
+  "replacement_at_cut": {
+    "duplicate_deliveries_ignored": 0,
+    "first_known_to_inbox_at_ms": 1930392004000,
+    "first_observed_sequence": 1,
+    "kind": "proposed_absolute_replacement_not_booked",
+    "original_occurrence_id": "f2d59b41230ea913741f03962bea918d",
+    "original_receipt_sha256": "6414ee02c6b757022b0f0e1ed137871b26cd2c87c5550530e1ab8207e5f3e98f",
+    "proposal_receipt_sha256": "c95b3ec0530d24e03a68f81de15bfe8c8000f210843c30dd36ae44ba1d3da10d",
+    "proposal_revision": 2,
+    "proposed_units": 15,
+    "source_reported_at_ms": 1930392003000,
+    "stated_effective_at_ms": 1930392000000,
+    "unit": "instrument_units"
+  },
+  "reservation_change": null,
+  "review_cut": {
+    "asKnownAtMs": 1930392004000,
+    "head": "2520e87c6bc97d968e442e5f984498a1aed303dcb6dedbed8c5dcb1b9836a6bb",
+    "throughSeq": 1
+  },
+  "review_domain": "finite named local-paper inbox for this occurrence",
+  "reviewed_output_sha256": "bff3f82bb90a58f8fd116e8b52a440aab26679a4d69f5a9b16964fa2a37b15c3",
+  "schema": "og.operator.paper-execution-shadow-history/1",
+  "status": "verified_source_proposal_only",
+  "updated_order_total": null,
+  "venue_state": null
+}

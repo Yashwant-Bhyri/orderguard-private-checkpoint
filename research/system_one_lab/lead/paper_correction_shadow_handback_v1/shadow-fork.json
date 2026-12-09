@@ -1,0 +1,39 @@
+{
+  "action": "none",
+  "buying_power": null,
+  "cash_change": null,
+  "enrolled_source_custody_sha256": "5aecb5ee7578103db2cd056721af6b2596cf18644d9e5f4e65752ceade6c1ffd",
+  "explanation": "The native paper receipt records 16 SYN for this occurrence. An alternative paper test cut contained conflicting source-signed submissions. No replacement quantity can be reported from that cut.",
+  "original_at_cut": {
+    "named_order": "isolated-original",
+    "native_cut": {
+      "hash": "250a2ad3e0e988961610e5f074f9eed8dbb3c473d024f7d708b9d2452f5251c6",
+      "seq": 2
+    },
+    "native_order_id": "og_fd466ef7b18cb55c",
+    "occurrence_id": "f2d59b41230ea913741f03962bea918d",
+    "original_receipt_sha256": "6414ee02c6b757022b0f0e1ed137871b26cd2c87c5550530e1ab8207e5f3e98f",
+    "original_units": 16,
+    "scope": "shadow-lab-tenant/one-paper-book",
+    "source_event_hash": "ee3468978837bc870922938d7aed2c2a9bdfc60fb8ac1c2a03cedf36f9dfb136",
+    "source_event_seq": 1,
+    "source_generation": "50c5567f1fd6f15d0827a10c1347cde8",
+    "source_reported_at_ms": 1930392000000,
+    "symbol": "SYN"
+  },
+  "owner_delivery": null,
+  "position": null,
+  "replacement_at_cut": null,
+  "reservation_change": null,
+  "review_cut": {
+    "asKnownAtMs": 1930392005000,
+    "head": "91162f1e069a8ed7ec189541c789e7edd17ac7bf25a7d3dfcf5464faf91d2ad3",
+    "throughSeq": 2
+  },
+  "review_domain": "finite named local-paper inbox for this occurrence",
+  "reviewed_output_sha256": "61a4e50fac97a5bef9f4a97074ca5214859c7c4b2bcf625d8124ffae2964045d",
+  "schema": "og.operator.paper-execution-shadow-history/1",
+  "status": "disputed_shadow_proposals",
+  "updated_order_total": null,
+  "venue_state": null
+}

@@ -1,0 +1,15 @@
+{
+  "action": "none",
+  "buying_power": null,
+  "cash_change": null,
+  "explanation": "The requested source does not establish an original and later replacement for this order.",
+  "original_at_cut": null,
+  "owner_delivery": null,
+  "position": null,
+  "replacement_at_cut": null,
+  "reservation_change": null,
+  "schema": "og.operator.paper-execution-shadow-history/1",
+  "status": "not_established",
+  "updated_order_total": null,
+  "venue_state": null
+}

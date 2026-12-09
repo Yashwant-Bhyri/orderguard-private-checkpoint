@@ -1,0 +1,32 @@
+{
+  "action": "none",
+  "buying_power": null,
+  "cash_change": null,
+  "explanation": "At local journal cut 3, the earlier paper source identified its original execution of 40 SYN at $10 per unit. This record establishes no subsequent replacement. A different paper run cannot change what this source showed.",
+  "original_at_cut": {
+    "cut": {
+      "hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256",
+      "seq": 3
+    },
+    "named_order": "paper-sim-original",
+    "native_order_id": "og_1ae68f0d0edacee6",
+    "occurrence_id": "f20e4ffd8ada6f83cca6ac3bc1afd8da",
+    "original_units": 40,
+    "price_usd_per_unit": "10",
+    "publisher_sha256": "169112d787a96d92acc2cad9646f2b2c756b49718504780bccea58dfc49dd40b",
+    "scope": "isolated-tenant/paper-book",
+    "source": "legacy isolated paper source; not joined to another campaign",
+    "source_event_hash": "a50b390b0a061b7e4a28e904023aef8d350c29a842532f4bcd0b1a2bb216bfbb",
+    "source_event_seq": 1,
+    "source_generation": "1df121f076fc362f144dfdad2500e1d2",
+    "symbol": "SYN"
+  },
+  "owner_delivery": null,
+  "position": null,
+  "replacement_at_cut": null,
+  "reservation_change": null,
+  "schema": "og.operator.paper-execution-shadow-history/1",
+  "status": "historical_original_without_a_verified_later_replacement",
+  "updated_order_total": null,
+  "venue_state": null
+}

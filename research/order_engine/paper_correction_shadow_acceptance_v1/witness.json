@@ -1,0 +1,133 @@
+{
+  "canonical_original_units": 16,
+  "custody_manifest_sha256": "5aecb5ee7578103db2cd056721af6b2596cf18644d9e5f4e65752ceade6c1ffd",
+  "independent_vs_native": {
+    "bad-predecessor": {
+      "adjudication": "unavailable",
+      "independently_verified_unique_command_bodies": 1,
+      "matched_native_cli": true,
+      "mismatching_fields": [
+        "previousDigest"
+      ],
+      "signed_frontier_seq": 1
+    },
+    "before": {
+      "adjudication": "no_report_in_enrolled_cut",
+      "independently_verified_unique_command_bodies": 0,
+      "matched_native_cli": true,
+      "mismatching_fields": [],
+      "signed_frontier_seq": 0
+    },
+    "fork": {
+      "adjudication": "disputed",
+      "independently_verified_unique_command_bodies": 2,
+      "matched_native_cli": true,
+      "mismatching_fields": [],
+      "signed_frontier_seq": 2
+    },
+    "later": {
+      "adjudication": "verified_shadow_report_only",
+      "independently_verified_unique_command_bodies": 1,
+      "matched_native_cli": true,
+      "mismatching_fields": [],
+      "signed_frontier_seq": 1
+    },
+    "repeat": {
+      "adjudication": "verified_shadow_report_only",
+      "independently_verified_unique_command_bodies": 1,
+      "matched_native_cli": true,
+      "mismatching_fields": [],
+      "signed_frontier_seq": 2
+    },
+    "same-id-conflict": {
+      "adjudication": "disputed",
+      "independently_verified_unique_command_bodies": 2,
+      "matched_native_cli": true,
+      "mismatching_fields": [],
+      "signed_frontier_seq": 2
+    },
+    "stale-epoch": {
+      "adjudication": "unavailable",
+      "independently_verified_unique_command_bodies": 1,
+      "matched_native_cli": true,
+      "mismatching_fields": [
+        "epoch"
+      ],
+      "signed_frontier_seq": 1
+    },
+    "wrong-key": {
+      "adjudication": "unavailable",
+      "independently_verified_unique_command_bodies": 0,
+      "matched_native_cli": true,
+      "mismatching_fields": [
+        "signature"
+      ],
+      "signed_frontier_seq": 1
+    },
+    "wrong-native-head": {
+      "adjudication": "unavailable",
+      "independently_verified_unique_command_bodies": 1,
+      "matched_native_cli": true,
+      "mismatching_fields": [
+        "nativeHead"
+      ],
+      "signed_frontier_seq": 1
+    },
+    "wrong-scope": {
+      "adjudication": "unavailable",
+      "independently_verified_unique_command_bodies": 1,
+      "matched_native_cli": true,
+      "mismatching_fields": [
+        "scope"
+      ],
+      "signed_frontier_seq": 1
+    }
+  },
+  "later_shadow_frontier": "2520e87c6bc97d968e442e5f984498a1aed303dcb6dedbed8c5dcb1b9836a6bb",
+  "native_head": {
+    "hash": "250a2ad3e0e988961610e5f074f9eed8dbb3c473d024f7d708b9d2452f5251c6",
+    "seq": 2
+  },
+  "new_claim": {
+    "effective_at_ms": 1930392000000,
+    "inbox_first_observed_at_ms": 1930392004000,
+    "issuer_reported_at_ms": 1930392003000,
+    "signed_envelope_digest": "c95b3ec0530d24e03a68f81de15bfe8c8000f210843c30dd36ae44ba1d3da10d",
+    "type": "signed_non_economic_absolute_unit_proposal",
+    "unit": "instrument_units",
+    "units": 15,
+    "version_step": [
+      1,
+      2
+    ]
+  },
+  "original_occurrence": "f2d59b41230ea913741f03962bea918d",
+  "original_receipt_digest": "6414ee02c6b757022b0f0e1ed137871b26cd2c87c5550530e1ab8207e5f3e98f",
+  "previous_shadow_frontier": "92a1f4bc4f89d6956aa0b6678497eccdd7da9678f3545b786342da7dd3a7185f",
+  "prior_spec_sha256": "8cd2180c9120654e9eecbf3cfeab005c8f2cb466ec331559d5c5f3a67a39533d",
+  "schema": "og.paper-correction-shadow.signed-source-acceptance/1",
+  "scope": {
+    "bookId": "one-paper-book",
+    "ledgerId": "50c5567f1fd6f15d0827a10c1347cde8",
+    "mandateId": "b41a910bc65f2f93",
+    "parentId": "b41a910bc65f2f93",
+    "sourceKeySha256": "24b2bfd6bcb535826542cfdc2e204c5f087e7fe9c2cc53c5bb0e1df3b18cbfe8",
+    "tenantId": "shadow-lab-tenant"
+  },
+  "shadow_enrollment_epoch": "shadow-epoch-1",
+  "trust_domain": "one local fixture; two distinct signing keys; operator-selected finite per-occurrence inbox",
+  "trust_refusals": {
+    "actual_source_key_as_trusted_custodian": "untrusted_custodian",
+    "later_signed_cut_for_earlier_question": "not_the_enrolled_review_head",
+    "old_signed_empty_cut_for_later_question": "not_the_enrolled_review_head",
+    "proposal_digest_instead_of_separate_grant": "not_enrolled_role"
+  },
+  "unmeasured": [
+    "second successor revision 2 to 3",
+    "missing-predecessor field or signed zero-unit proposal",
+    "surviving re-enrollment or off-host custody",
+    "global latest or completeness outside selected finite snapshot",
+    "corrected quantity booked, new price/cash, working quantity, settlement, spending authority",
+    "physical noninterference independently audited in another lane, not duplicated here"
+  ]
+}

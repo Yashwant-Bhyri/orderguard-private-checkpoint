@@ -1,0 +1,18 @@
+{
+  "cut": {
+    "b": {
+      "roleDigest": "b44c75b149615f668f9c42802f30feb61fc0f2dd49677d7f1ca59f550b17aa6a",
+      "nativeHead": {
+        "seq": 2,
+        "hash": "250a2ad3e0e988961610e5f074f9eed8dbb3c473d024f7d708b9d2452f5251c6"
+      },
+      "stream": "single-occurrence-shadow-inbox/1",
+      "epoch": "shadow-epoch-1",
+      "throughSeq": 0,
+      "asKnownAtMs": 1930392002000,
+      "entries": []
+    },
+    "s": "eMZHiZUtxgLRwFRzSaAMz3VUW8I7vZKB_dPy-pVjj34ADRAvov9Juj6TT9D2akZIZ4yCDjEXM3I5DSr7oroICw"
+  },
+  "deliveries": []
+}

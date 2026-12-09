@@ -1,0 +1,57 @@
+{
+  "cut": {
+    "b": {
+      "roleDigest": "b44c75b149615f668f9c42802f30feb61fc0f2dd49677d7f1ca59f550b17aa6a",
+      "nativeHead": {
+        "seq": 2,
+        "hash": "250a2ad3e0e988961610e5f074f9eed8dbb3c473d024f7d708b9d2452f5251c6"
+      },
+      "stream": "single-occurrence-shadow-inbox/1",
+      "epoch": "shadow-epoch-1",
+      "throughSeq": 1,
+      "asKnownAtMs": 1930392004000,
+      "entries": [
+        {
+          "seq": 1,
+          "observedAtMs": 1930392004000,
+          "envelopeSha256": "bd9b73bc9b49595d55a5a7317126fc95bfff1c85bf8953ef52f3a888d13b9158"
+        }
+      ]
+    },
+    "s": "TmXDjiyP6fc7ibXR1jEJhC5738eawDWbd3WUh6og8NdXhwzqW7Kv3BbI_4agM8ixhCsrx13dr7vFWc2E0_MGCg"
+  },
+  "deliveries": [
+    {
+      "b": {
+        "commandId": "source-review-1",
+        "roleDigest": "b44c75b149615f668f9c42802f30feb61fc0f2dd49677d7f1ca59f550b17aa6a",
+        "scope": {
+          "tenantId": "shadow-lab-tenant",
+          "bookId": "one-paper-book",
+          "ledgerId": "50c5567f1fd6f15d0827a10c1347cde8",
+          "parentId": "b41a910bc65f2f93",
+          "mandateId": "b41a910bc65f2f93",
+          "sourceKeySha256": "24b2bfd6bcb535826542cfdc2e204c5f087e7fe9c2cc53c5bb0e1df3b18cbfe8"
+        },
+        "epoch": "shadow-epoch-1",
+        "nativeHead": {
+          "seq": 2,
+          "hash": "250a2ad3e0e988961610e5f074f9eed8dbb3c473d024f7d708b9d2452f5251c6"
+        },
+        "orderId": "og_fd466ef7b18cb55c",
+        "clientOrderId": "isolated-original",
+        "actionHash": "03c2937ffec0e7a56de194f12a8e3dc350c626107f5a0c940482b4a7afa92dfd",
+        "occurrenceId": "f2d59b41230ea913741f03962bea918d",
+        "previousDigest": "6414ee02c6b757022b0f0e1ed137871b26cd2c87c5550530e1ab8207e5f3e98f",
+        "previousRevision": 1,
+        "revision": 2,
+        "replacementUnits": 15,
+        "unit": "instrument_units",
+        "effectiveAtMs": 1930392000000,
+        "reportedAtMs": 1930392003000,
+        "reason": "Scripted paper-source discrepancy for non-economic shadow review; not a venue observation."
+      },
+      "s": "dWpgl2VhwdKXK3cWba4aNYDrds8jVqi0XAh8WCaPNgvk6WW96tsRLUUcoYghtyNwnz9K03B3ThZynQUcZtizDA"
+    }
+  ]
+}

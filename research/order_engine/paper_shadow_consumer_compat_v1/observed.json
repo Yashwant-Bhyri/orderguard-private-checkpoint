@@ -1,0 +1,106 @@
+{
+  "report_checks_common_to_all_cases": {
+    "state": {
+      "prompt": "Order og_fd466ef7b18cb55c filled.",
+      "verdict": "ok",
+      "coverage": "all_decided_in_scope",
+      "sentence_counts": {
+        "supported": 1,
+        "contradicted": 0,
+        "unknown": 0,
+        "outside_order_state_grammar": 0
+      },
+      "checked_order_statuses": [
+        "supported"
+      ],
+      "findings": []
+    },
+    "quantity_mixed": {
+      "prompt": "Order og_fd466ef7b18cb55c filled 15 units.",
+      "verdict": "unverified",
+      "coverage": "none_decided",
+      "sentence_counts": {
+        "supported": 0,
+        "contradicted": 0,
+        "unknown": 1,
+        "outside_order_state_grammar": 0
+      },
+      "checked_order_statuses": [
+        "unverified"
+      ],
+      "findings": []
+    },
+    "correction_only": {
+      "prompt": "The corrected booked quantity is 15 units.",
+      "verdict": "ok",
+      "coverage": "none_decided",
+      "sentence_counts": {
+        "supported": 0,
+        "contradicted": 0,
+        "unknown": 1,
+        "outside_order_state_grammar": 1
+      },
+      "checked_order_statuses": [],
+      "findings": []
+    },
+    "two_sentences": {
+      "prompt": "Order og_fd466ef7b18cb55c filled. The corrected booked quantity is 15 units.",
+      "verdict": "ok",
+      "coverage": "partly_decided",
+      "sentence_counts": {
+        "supported": 1,
+        "contradicted": 0,
+        "unknown": 1,
+        "outside_order_state_grammar": 1
+      },
+      "checked_order_statuses": [
+        "supported"
+      ],
+      "findings": []
+    }
+  },
+  "cases": [
+    {
+      "shadow_branch": "before",
+      "shadow_verification": "no_report_in_enrolled_cut",
+      "proposed_absolute_units": null,
+      "native_booked_units": 16,
+      "stored_sibling_units": 3,
+      "sdk_positions": {
+        "SYN": 19
+      },
+      "sdk_cash_with_100000_paper_opening": 99810.0,
+      "snapshot_sha256": "eccc1eccd52efde2a71400578c1b0d23e3fcec0c40f76fb1d544064b010bb8d5",
+      "full_default_reports_sha256": "88a149d1195aea52f4571ee4cab6f9a45eff47e6beb841b6bdd68a3693b92335",
+      "mock_get_count": 7
+    },
+    {
+      "shadow_branch": "later",
+      "shadow_verification": "verified_shadow_report_only",
+      "proposed_absolute_units": 15,
+      "native_booked_units": 16,
+      "stored_sibling_units": 3,
+      "sdk_positions": {
+        "SYN": 19
+      },
+      "sdk_cash_with_100000_paper_opening": 99810.0,
+      "snapshot_sha256": "eccc1eccd52efde2a71400578c1b0d23e3fcec0c40f76fb1d544064b010bb8d5",
+      "full_default_reports_sha256": "88a149d1195aea52f4571ee4cab6f9a45eff47e6beb841b6bdd68a3693b92335",
+      "mock_get_count": 7
+    },
+    {
+      "shadow_branch": "fork",
+      "shadow_verification": "disputed",
+      "proposed_absolute_units": null,
+      "native_booked_units": 16,
+      "stored_sibling_units": 3,
+      "sdk_positions": {
+        "SYN": 19
+      },
+      "sdk_cash_with_100000_paper_opening": 99810.0,
+      "snapshot_sha256": "eccc1eccd52efde2a71400578c1b0d23e3fcec0c40f76fb1d544064b010bb8d5",
+      "full_default_reports_sha256": "88a149d1195aea52f4571ee4cab6f9a45eff47e6beb841b6bdd68a3693b92335",
+      "mock_get_count": 7
+    }
+  ]
+}

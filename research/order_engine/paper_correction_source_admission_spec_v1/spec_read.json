@@ -1,0 +1,52 @@
+{
+  "actual_accepted_corrections": null,
+  "actual_correction_capability": "unsupported_correction_authority",
+  "actual_original_receipt_digest": "2b9a3f52c37065b62ebd453c332915691bb7d55b8df0fcdb064fa6726f87ab9f",
+  "hypothetical_absolute_units": [
+    40,
+    39,
+    38
+  ],
+  "hypothetical_effective_days_of_proposals": [
+    0,
+    0
+  ],
+  "hypothetical_knowledge_days": [
+    0,
+    3,
+    5
+  ],
+  "native_position_cash_capacity_after_correction": "not_measured",
+  "production_fork_or_rollback_protection": "not_measured",
+  "real_noninterference_scope": {
+    "authority_writer_was_run": false,
+    "closed_native_file_sha256_before_and_after": "01dc9ce87c7c992adb3d2a293dc81348177ff210450f5bd334fabc45f7607a0a",
+    "separate_native_original_id_untouched": "28c6acdeab282895dc509f4513129713"
+  },
+  "reference_results": {
+    "absent_original": "original_unavailable",
+    "adjacent_1_to_2": "compatible_reference_only",
+    "adjacent_2_to_3": "compatible_reference_only",
+    "another_order_identity": "wrong_source_scope_or_target",
+    "changed_source_generation": "wrong_role_generation",
+    "changed_tenant_or_enrollment": "wrong_source_scope_or_target",
+    "concurrent_siblings_left": "competing_revision_unresolved",
+    "concurrent_siblings_right": "competing_revision_unresolved",
+    "conflict_against_accepted_predecessor": "competing_revision_unresolved",
+    "cut_coverage_unknown": "unknown_cut_coverage",
+    "different_unit": "unsupported_replacement_material",
+    "discontinuous_pinned_history": "incomplete_prior_history",
+    "earlier_as_known_even_if_same_effective_day": "not_known_or_unverified_at_cut",
+    "exact_replay": "duplicate_no_new_admission",
+    "future_effective_known_now": "known_future_effective_only",
+    "missing_independent_check": "not_known_or_unverified_at_cut",
+    "missing_predecessor": "missing_predecessor",
+    "original_only_source": "unsupported_correction_authority",
+    "other_native_occurrence": "wrong_source_scope_or_target",
+    "unclear_absolute_cents": "unsupported_replacement_material",
+    "version_skip": "nonadjacent_revision",
+    "wrong_native_cut": "wrong_native_head",
+    "wrong_predecessor": "wrong_predecessor"
+  },
+  "schema": "og.prospective-correction-spec/1"
+}

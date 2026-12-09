@@ -1,0 +1,20 @@
+{
+  "custodianSpki": "97d43d73aa1078e8c8dfd65b2581833bfcca17ae481c2fa5c582fc0cc380091d",
+  "roleDigest": "b44c75b149615f668f9c42802f30feb61fc0f2dd49677d7f1ca59f550b17aa6a",
+  "heads": {
+    "before": "92a1f4bc4f89d6956aa0b6678497eccdd7da9678f3545b786342da7dd3a7185f",
+    "later": "2520e87c6bc97d968e442e5f984498a1aed303dcb6dedbed8c5dcb1b9836a6bb",
+    "repeat": "36a0f174cc045c8f10d2869f4ee840b5b262d84f6b8e577807137343291df464",
+    "fork": "91162f1e069a8ed7ec189541c789e7edd17ac7bf25a7d3dfcf5464faf91d2ad3",
+    "same-id-conflict": "4697ed1984bb51fef29daeb91c3840a2cac8cfa9ee64783211f778a4aab3d559",
+    "bad-predecessor": "e5ae3b3352903cfe80219a98e9da5ba28226165a04919c4cda954ca07ce1de33",
+    "wrong-scope": "baee3a9ed034e8a07f0501aba45fff2315d02421b38ebf7ec1a6dda94e71b56d",
+    "wrong-key": "bfeae6e30cf73e603a5a3f901290669b4bd6211535a1fd69660fe4e579a1e884",
+    "stale-epoch": "6f67e66f6f22b3bbab02a34e9aa11390dbc95f2c316f17a64958f276aeeb2b89",
+    "wrong-native-head": "5932223ddc1cb6c4df33812ee9478eb548bd856df6d35480ce439763e38f0ef8"
+  },
+  "dbShaBefore": "553844085c63b50d7ade8c6a57c9b0a8b871694fac4ee618c021bb2c26cbb5f5",
+  "dbShaAfter": "553844085c63b50d7ade8c6a57c9b0a8b871694fac4ee618c021bb2c26cbb5f5",
+  "unrelatedOriginalDigest": "20449ee4699ac59263b2e187eabb9212e22f6724ca0f97f324d77fb203d5be30",
+  "claim": "fixture-custodian selected finite, separate observed stream; alternative forks are counterfactual branches, not events of the clean family"
+}
