@@ -1,0 +1,27 @@
+{
+  "caller": "caller-blue",
+  "charge_minor": 5500,
+  "charged_by_this_call_minor": 0,
+  "enrollment_hash": "5c325352fa9bfb63f42e3b9c5069f2f5976f350eebc1e19d56cf2c2e9173b970",
+  "intent_hash": "a8208800d5008bda6de2b5cbee8dce2c732439f28c0173328aff4b8def476d2c",
+  "mandate": "blue",
+  "native_kind": "budget-exceeded",
+  "native_limit_minor": 10000,
+  "original": "p-blue",
+  "preview": {
+    "child_used_minor": 0,
+    "individually_eligible": true,
+    "parent_used_minor": 2000
+  },
+  "reason": "shared_ceiling",
+  "scope": {
+    "account": "account-P",
+    "currency": "USD",
+    "day": "2031-03-04",
+    "epoch": "P-1",
+    "owner": "owner-P",
+    "pool": "pool-P"
+  },
+  "source": "local PaperLedgerStore.commit return",
+  "venue_ack": null
+}

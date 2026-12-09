@@ -1,0 +1,35 @@
+{
+  "pools": [
+    {
+      "cap_minor": 10000,
+      "pool_id": "pool-P",
+      "used_minor": 2000
+    },
+    {
+      "cap_minor": 8000,
+      "pool_id": "pool-Q",
+      "used_minor": 500
+    }
+  ],
+  "rows": [
+    {
+      "budget_key": "opt-in-paper-v1:d9c43d4db22ed3d051a57799d138a1579e426a3e107a075aba737d1b756bacaa",
+      "cents": 2000,
+      "intent_hash": "7e425e723d094cc9589d084a1db00419fec8cdaea919877e2886e41070da30c2",
+      "mandate_id": "p-opening",
+      "order_id": "paper:prior-P",
+      "original": "prior-P",
+      "pool_id": "pool-P"
+    },
+    {
+      "budget_key": "opt-in-paper-v1:f24e249687300daac607decc2eec8d7a78f55c1203c43fd0700fee98bcac56fa",
+      "cents": 500,
+      "intent_hash": "0b9f03dc42e4f7b760020872795793e6ed2352212350f36a93c887bc373bcbf4",
+      "mandate_id": "q-opening",
+      "order_id": "paper:prior-Q",
+      "original": "prior-Q",
+      "pool_id": "pool-Q"
+    }
+  ],
+  "source": "direct read-only of native R5 paper_orders"
+}

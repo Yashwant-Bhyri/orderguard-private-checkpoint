@@ -1,0 +1,18 @@
+{
+  "body": {
+    "original_id": "rollback",
+    "mandate_id": "green",
+    "caller_id": "caller-green",
+    "account_id": "account-Q",
+    "owner_id": "owner-Q",
+    "epoch": "Q-1",
+    "day": "2031-03-04",
+    "currency": "USD",
+    "symbol": "SYN",
+    "side": "buy",
+    "order_type": "limit",
+    "quantity": 1,
+    "price_minor": 10
+  },
+  "sig": "JtmiB+/zcd3PYtUYPG2bjr06vv8vJZEaiJrPS4ihYZf5gti+NkQbsthoDWHk/wIJ3ySrGywz8sOywH29yINCBQ=="
+}

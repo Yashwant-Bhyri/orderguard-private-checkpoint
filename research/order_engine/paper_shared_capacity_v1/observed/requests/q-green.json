@@ -1,0 +1,18 @@
+{
+  "body": {
+    "original_id": "q-green",
+    "mandate_id": "green",
+    "caller_id": "caller-green",
+    "account_id": "account-Q",
+    "owner_id": "owner-Q",
+    "epoch": "Q-1",
+    "day": "2031-03-04",
+    "currency": "USD",
+    "symbol": "SYN",
+    "side": "buy",
+    "order_type": "limit",
+    "quantity": 13,
+    "price_minor": 500
+  },
+  "sig": "vWaSw3X2dkF/rAHhYaVtkUmp2NKx0FJEGgzDx6qyxKhsYDUvb8xeB2VqAW2XJK/hUqkaTR/H+9VJEfeL9EcFBA=="
+}

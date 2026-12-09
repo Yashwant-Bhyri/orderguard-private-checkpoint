@@ -1,0 +1,18 @@
+{
+  "body": {
+    "original_id": "p-blue",
+    "mandate_id": "blue",
+    "caller_id": "caller-blue",
+    "account_id": "account-P",
+    "owner_id": "owner-P",
+    "epoch": "P-1",
+    "day": "2031-03-04",
+    "currency": "USD",
+    "symbol": "SYN",
+    "side": "buy",
+    "order_type": "limit",
+    "quantity": 11,
+    "price_minor": 500
+  },
+  "sig": "9U/Gsmpq25K7+j+L6JGSKEehgQ892V9sbo+PBdGJQMOC/CyqMVtK1Rp/nwfGTEQT+sbQ3E7nX5gKEQpRX/RaBw=="
+}

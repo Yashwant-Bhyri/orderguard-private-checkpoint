@@ -1,0 +1,14 @@
+[
+  {
+    "control": "not_enrolled_key",
+    "found_native_order": false,
+    "native_guard_refusal": "cap:enrollment",
+    "original": "p-blue"
+  },
+  {
+    "control": "not_enrolled_higher_parent_limit",
+    "found_native_order": false,
+    "native_guard_refusal": "cap:parent",
+    "original": "p-blue"
+  }
+]

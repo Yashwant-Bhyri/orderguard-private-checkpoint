@@ -1,0 +1,260 @@
+{
+  "cases": {
+    "concurrent_duplicate": {
+      "after": {
+        "child_cents": 6000,
+        "mandate_binding": "fbb076ee14428d036ce94e168341952a54ac2851af7d8129ef068cbd82cdea57",
+        "orders": 1,
+        "owner_binding": "b1a4163d94e11ff4e52d13139b6fa1a33289f71e3f5f2923594cd4ddec01570a",
+        "parent_cents": 8000,
+        "pool_binding": "3f0d8825b65d51ba6c99c33dccb9315c7ab79736d4df4047577642591ec1c8a0"
+      },
+      "before": {
+        "child_cents": 0,
+        "mandate_binding": "fbb076ee14428d036ce94e168341952a54ac2851af7d8129ef068cbd82cdea57",
+        "orders": 0,
+        "owner_binding": "b1a4163d94e11ff4e52d13139b6fa1a33289f71e3f5f2923594cd4ddec01570a",
+        "parent_cents": 2000,
+        "pool_binding": "3f0d8825b65d51ba6c99c33dccb9315c7ab79736d4df4047577642591ec1c8a0"
+      },
+      "both_ready_before_release": true,
+      "demand_cents": 6000,
+      "fresh_scoped_reads": true,
+      "native_connection_bindings": [
+        "1451e74c8b9f2f0fc26be1f6c387ad7757833bb54c56711b87eaaf45c695669b",
+        "a90c5084a98012c09f4f9c8409ad4beae48c62d77cd30a56c491fbf5395c9a17"
+      ],
+      "native_returns": [
+        {
+          "kind": "inserted",
+          "order_binding": "54b5e81da207b865c095e2a153aaf31156f1f5cf2e2a01e4b0fa0e4a271b142a"
+        },
+        {
+          "kind": "replay",
+          "order_binding": "54b5e81da207b865c095e2a153aaf31156f1f5cf2e2a01e4b0fa0e4a271b142a"
+        }
+      ],
+      "same_original_and_material": true,
+      "source_capture_sha256": "312f857cb6a4923c4931b12e9b243728577bc8e634c186e8b17a669757334804"
+    },
+    "rollback": {
+      "after": {
+        "child_cents": 0,
+        "mandate_binding": "1a453470c01818cc8bbc70373886d1119f5c95232aa5d230730d6b0a0ca9a2da",
+        "orders": 0,
+        "owner_binding": "6b5b97bbe77b3e09f8eb2248f01adae561e3ea82d491a7a433b8a0ee87bbe73e",
+        "parent_cents": 500,
+        "pool_binding": "4695ad2bd4987989826c4059b8495aedf3206fdd0c8932f1b303cfb63fddbedb"
+      },
+      "before": {
+        "child_cents": 0,
+        "mandate_binding": "1a453470c01818cc8bbc70373886d1119f5c95232aa5d230730d6b0a0ca9a2da",
+        "orders": 0,
+        "owner_binding": "6b5b97bbe77b3e09f8eb2248f01adae561e3ea82d491a7a433b8a0ee87bbe73e",
+        "parent_cents": 500,
+        "pool_binding": "4695ad2bd4987989826c4059b8495aedf3206fdd0c8932f1b303cfb63fddbedb"
+      },
+      "fault_boundary": "after_order_insert_before_sqlite_commit",
+      "fresh_scoped_reads": true,
+      "observed_exception": "injected_insertion_audit_failure",
+      "parent_effect_inside_observed_transaction": true,
+      "parent_gate_passed": true,
+      "source_capture_sha256": "3ebfaaeca8d58c7bc09b8786163aa6012125b64cd09fe9775f8845782e676240"
+    },
+    "separate_owner": {
+      "after": {
+        "child_cents": 6500,
+        "mandate_binding": "1a453470c01818cc8bbc70373886d1119f5c95232aa5d230730d6b0a0ca9a2da",
+        "orders": 1,
+        "owner_binding": "6b5b97bbe77b3e09f8eb2248f01adae561e3ea82d491a7a433b8a0ee87bbe73e",
+        "parent_cents": 7000,
+        "pool_binding": "4695ad2bd4987989826c4059b8495aedf3206fdd0c8932f1b303cfb63fddbedb"
+      },
+      "authority_current": true,
+      "before": {
+        "child_cents": 0,
+        "mandate_binding": "1a453470c01818cc8bbc70373886d1119f5c95232aa5d230730d6b0a0ca9a2da",
+        "orders": 0,
+        "owner_binding": "6b5b97bbe77b3e09f8eb2248f01adae561e3ea82d491a7a433b8a0ee87bbe73e",
+        "parent_cents": 500,
+        "pool_binding": "4695ad2bd4987989826c4059b8495aedf3206fdd0c8932f1b303cfb63fddbedb"
+      },
+      "demand_cents": 6500,
+      "fresh_scoped_reads": true,
+      "native_return": "inserted",
+      "new_original": true,
+      "other_after": {
+        "child_cents": 6000,
+        "mandate_binding": "fbb076ee14428d036ce94e168341952a54ac2851af7d8129ef068cbd82cdea57",
+        "orders": 1,
+        "owner_binding": "b1a4163d94e11ff4e52d13139b6fa1a33289f71e3f5f2923594cd4ddec01570a",
+        "parent_cents": 8000,
+        "pool_binding": "3f0d8825b65d51ba6c99c33dccb9315c7ab79736d4df4047577642591ec1c8a0"
+      },
+      "other_before": {
+        "child_cents": 6000,
+        "mandate_binding": "fbb076ee14428d036ce94e168341952a54ac2851af7d8129ef068cbd82cdea57",
+        "orders": 1,
+        "owner_binding": "b1a4163d94e11ff4e52d13139b6fa1a33289f71e3f5f2923594cd4ddec01570a",
+        "parent_cents": 8000,
+        "pool_binding": "3f0d8825b65d51ba6c99c33dccb9315c7ab79736d4df4047577642591ec1c8a0"
+      },
+      "source_capture_sha256": "ae4130a629a5960c48dcb147dcfcf389e10e9e1e28f41f96ebb18c6345328b3a"
+    },
+    "stale_epoch": {
+      "after": {
+        "child_cents": 0,
+        "mandate_binding": "1a453470c01818cc8bbc70373886d1119f5c95232aa5d230730d6b0a0ca9a2da",
+        "orders": 0,
+        "owner_binding": "6b5b97bbe77b3e09f8eb2248f01adae561e3ea82d491a7a433b8a0ee87bbe73e",
+        "parent_cents": 500,
+        "pool_binding": "4695ad2bd4987989826c4059b8495aedf3206fdd0c8932f1b303cfb63fddbedb"
+      },
+      "before": {
+        "child_cents": 0,
+        "mandate_binding": "1a453470c01818cc8bbc70373886d1119f5c95232aa5d230730d6b0a0ca9a2da",
+        "orders": 0,
+        "owner_binding": "6b5b97bbe77b3e09f8eb2248f01adae561e3ea82d491a7a433b8a0ee87bbe73e",
+        "parent_cents": 500,
+        "pool_binding": "4695ad2bd4987989826c4059b8495aedf3206fdd0c8932f1b303cfb63fddbedb"
+      },
+      "enrolled_epoch_binding": "8d9cb938858291a776fb56710040bfc288ae3d7d34b5454013ed6d93babf7129",
+      "fresh_scoped_reads": true,
+      "native_return": "stale_parent_epoch",
+      "new_original": true,
+      "source_capture_sha256": "d8b61061cb4e1a67e2f6d06ffaf31f46cdf22e3d9c11c6274515ba956d4cd5fa",
+      "supplied_epoch_binding": "2af8e4816f32c117b2c814bf8dd3092cae53539e816d5ed67fba8d951a7d39fc"
+    }
+  },
+  "expectations_sha256": "2e8a8f6a0490c5b594b1d203b19777a26e10aba7f0def17e8f7bdded594e8cec",
+  "implementation_sha256": {
+    "adapter.cjs": "dee034163e23b70ab1b0f96d66239568447437415e11a1091006f1ed6cbae8a6",
+    "fixture.cjs": "74c77e966be04faaed80538ac236e1db4315081c24d1418215cc750cc8a22095",
+    "install.sql": "1596ecec1cdb2588de208c06ef34967304784373d5e03057d465221a0eeeedf4"
+  },
+  "native_sha256": "b62911f27e6d24a536b3aa4624e001c521bc37a4f038f7794c8aece2cac76ca8",
+  "network": "OS-denied",
+  "schema": "og.paper-pool-failure-observations/1",
+  "source_observations": {
+    "concurrent_duplicate": {
+      "after": {
+        "child_cents": 6000,
+        "mandate_binding": "fbb076ee14428d036ce94e168341952a54ac2851af7d8129ef068cbd82cdea57",
+        "orders": 1,
+        "owner_binding": "b1a4163d94e11ff4e52d13139b6fa1a33289f71e3f5f2923594cd4ddec01570a",
+        "parent_cents": 8000,
+        "pool_binding": "3f0d8825b65d51ba6c99c33dccb9315c7ab79736d4df4047577642591ec1c8a0"
+      },
+      "at_barrier": {
+        "child_cents": 0,
+        "mandate_binding": "fbb076ee14428d036ce94e168341952a54ac2851af7d8129ef068cbd82cdea57",
+        "orders": 0,
+        "owner_binding": "b1a4163d94e11ff4e52d13139b6fa1a33289f71e3f5f2923594cd4ddec01570a",
+        "parent_cents": 2000,
+        "pool_binding": "3f0d8825b65d51ba6c99c33dccb9315c7ab79736d4df4047577642591ec1c8a0"
+      },
+      "before": {
+        "child_cents": 0,
+        "mandate_binding": "fbb076ee14428d036ce94e168341952a54ac2851af7d8129ef068cbd82cdea57",
+        "orders": 0,
+        "owner_binding": "b1a4163d94e11ff4e52d13139b6fa1a33289f71e3f5f2923594cd4ddec01570a",
+        "parent_cents": 2000,
+        "pool_binding": "3f0d8825b65d51ba6c99c33dccb9315c7ab79736d4df4047577642591ec1c8a0"
+      },
+      "bound_to_single_physical_original": true,
+      "distinct_live_precommit_processes": 2,
+      "order_binding_from_reopened_physical_row_not_from_receipt": "54b5e81da207b865c095e2a153aaf31156f1f5cf2e2a01e4b0fa0e4a271b142a",
+      "return_reported_delta": [
+        6000,
+        0
+      ],
+      "returned_kinds": [
+        "inserted",
+        "replay"
+      ]
+    },
+    "rollback": {
+      "after": {
+        "child_cents": 0,
+        "mandate_binding": "1a453470c01818cc8bbc70373886d1119f5c95232aa5d230730d6b0a0ca9a2da",
+        "orders": 0,
+        "owner_binding": "6b5b97bbe77b3e09f8eb2248f01adae561e3ea82d491a7a433b8a0ee87bbe73e",
+        "parent_cents": 500,
+        "pool_binding": "4695ad2bd4987989826c4059b8495aedf3206fdd0c8932f1b303cfb63fddbedb"
+      },
+      "amount": 10,
+      "before": {
+        "child_cents": 0,
+        "mandate_binding": "1a453470c01818cc8bbc70373886d1119f5c95232aa5d230730d6b0a0ca9a2da",
+        "orders": 0,
+        "owner_binding": "6b5b97bbe77b3e09f8eb2248f01adae561e3ea82d491a7a433b8a0ee87bbe73e",
+        "parent_cents": 500,
+        "pool_binding": "4695ad2bd4987989826c4059b8495aedf3206fdd0c8932f1b303cfb63fddbedb"
+      },
+      "eligible_preview": true,
+      "native_kind": "rolled_back_on_fault",
+      "source": "fault at native after-insert callback"
+    },
+    "separate_owner": {
+      "after": {
+        "child_cents": 6500,
+        "mandate_binding": "1a453470c01818cc8bbc70373886d1119f5c95232aa5d230730d6b0a0ca9a2da",
+        "orders": 1,
+        "owner_binding": "6b5b97bbe77b3e09f8eb2248f01adae561e3ea82d491a7a433b8a0ee87bbe73e",
+        "parent_cents": 7000,
+        "pool_binding": "4695ad2bd4987989826c4059b8495aedf3206fdd0c8932f1b303cfb63fddbedb"
+      },
+      "amount": 6500,
+      "before": {
+        "child_cents": 0,
+        "mandate_binding": "1a453470c01818cc8bbc70373886d1119f5c95232aa5d230730d6b0a0ca9a2da",
+        "orders": 0,
+        "owner_binding": "6b5b97bbe77b3e09f8eb2248f01adae561e3ea82d491a7a433b8a0ee87bbe73e",
+        "parent_cents": 500,
+        "pool_binding": "4695ad2bd4987989826c4059b8495aedf3206fdd0c8932f1b303cfb63fddbedb"
+      },
+      "native_kind": "inserted",
+      "other_after": {
+        "child_cents": 6000,
+        "mandate_binding": "fbb076ee14428d036ce94e168341952a54ac2851af7d8129ef068cbd82cdea57",
+        "orders": 1,
+        "owner_binding": "b1a4163d94e11ff4e52d13139b6fa1a33289f71e3f5f2923594cd4ddec01570a",
+        "parent_cents": 8000,
+        "pool_binding": "3f0d8825b65d51ba6c99c33dccb9315c7ab79736d4df4047577642591ec1c8a0"
+      },
+      "other_before": {
+        "child_cents": 6000,
+        "mandate_binding": "fbb076ee14428d036ce94e168341952a54ac2851af7d8129ef068cbd82cdea57",
+        "orders": 1,
+        "owner_binding": "b1a4163d94e11ff4e52d13139b6fa1a33289f71e3f5f2923594cd4ddec01570a",
+        "parent_cents": 8000,
+        "pool_binding": "3f0d8825b65d51ba6c99c33dccb9315c7ab79736d4df4047577642591ec1c8a0"
+      },
+      "signed_fixture_scope_only": true,
+      "source": "local PaperLedgerStore.commit return"
+    },
+    "stale_epoch": {
+      "actual_public_return": "ineligible_epoch",
+      "after": {
+        "child_cents": 0,
+        "mandate_binding": "1a453470c01818cc8bbc70373886d1119f5c95232aa5d230730d6b0a0ca9a2da",
+        "orders": 0,
+        "owner_binding": "6b5b97bbe77b3e09f8eb2248f01adae561e3ea82d491a7a433b8a0ee87bbe73e",
+        "parent_cents": 500,
+        "pool_binding": "4695ad2bd4987989826c4059b8495aedf3206fdd0c8932f1b303cfb63fddbedb"
+      },
+      "before": {
+        "child_cents": 0,
+        "mandate_binding": "1a453470c01818cc8bbc70373886d1119f5c95232aa5d230730d6b0a0ca9a2da",
+        "orders": 0,
+        "owner_binding": "6b5b97bbe77b3e09f8eb2248f01adae561e3ea82d491a7a433b8a0ee87bbe73e",
+        "parent_cents": 500,
+        "pool_binding": "4695ad2bd4987989826c4059b8495aedf3206fdd0c8932f1b303cfb63fddbedb"
+      },
+      "enrolled_epoch_digest": "8d9cb938858291a776fb56710040bfc288ae3d7d34b5454013ed6d93babf7129",
+      "native_commit_called": false,
+      "original_not_previously_submitted_in_campaign": true,
+      "requested_epoch_digest": "2af8e4816f32c117b2c814bf8dd3092cae53539e816d5ed67fba8d951a7d39fc"
+    }
+  }
+}

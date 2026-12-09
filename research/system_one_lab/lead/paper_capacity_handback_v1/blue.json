@@ -1,0 +1,18 @@
+{
+  "actions": [],
+  "available_cash": null,
+  "draft": "Your paper request fit the limits at its earlier check. That was not a final commitment. The local ledger returned a capacity refusal for this request. No charge for your request was recorded at the verified cut. This is not a cash balance, a venue execution, or permission to retry.",
+  "draft_sent": false,
+  "earlier_check": "individually_eligible",
+  "local_amount_charged_at_cut": {
+    "currency": "USD",
+    "minor_units": 0
+  },
+  "may_retry": false,
+  "observed_final_reply": "denied_by_capacity",
+  "permission": false,
+  "schema": "og.owner.paper-capacity-handback/1",
+  "source_verified": true,
+  "status": "observed_scoped_paper_charge",
+  "venue_outcome": null
+}

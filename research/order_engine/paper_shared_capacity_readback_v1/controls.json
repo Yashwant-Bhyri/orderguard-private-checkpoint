@@ -1,0 +1,7 @@
+{
+  "verified": "signed pool, child delegation, signed original, native row/cut and separate typed return",
+  "missing_return_means_no_decision": true,
+  "unrelated_return_rejected": true,
+  "swapped_source_pin_rejected": true,
+  "contents_restricted_to_selected_pool": true
+}

@@ -1,0 +1,143 @@
+{
+  "schema": "og.independent-paper-shared-capacity/1",
+  "scope": "opt-in same-file R5 PaperLedgerStore, synthetic signed delegated child+request intake, USD cents at one UTC day, no production two-human-mandate enrollment or broker call",
+  "pinned_builder_sources": {
+    "fixture.cjs": "74c77e966be04faaed80538ac236e1db4315081c24d1418215cc750cc8a22095",
+    "adapter.cjs": "c228c8e99ee34ab9fe491f17bca49902c08faf656fbdb1ab11ad08c887cd5c59",
+    "install.sql": "1596ecec1cdb2588de208c06ef34967304784373d5e03057d465221a0eeeedf4"
+  },
+  "units": "USD cents, native local charge, not cash settlement or executed quantity",
+  "fixture_signatures_verified": true,
+  "barrier": {
+    "parties": [
+      "red",
+      "blue"
+    ],
+    "distinct_pids": [
+      67400,
+      67401
+    ],
+    "both_ready_and_alive_before_release": true,
+    "both_replied_to_post_arrival_challenge": true,
+    "observed_while_both_blocked": {
+      "actual_parent_charge_cents": {
+        "pool-P": 2000,
+        "pool-Q": 500
+      },
+      "economic_row_ids": [
+        "prior-P",
+        "prior-Q"
+      ],
+      "both_signed_intakes_present": true,
+      "no_contender_economic_rows_yet": true
+    },
+    "protocol_scope": "test-only pre-transaction rendezvous, not transaction overlap or a performance metric"
+  },
+  "both_staged_in_same_scope": {
+    "owner": "owner-P",
+    "account": "account-P",
+    "pool": "pool-P",
+    "epoch": "P-1",
+    "day": "2031-03-04",
+    "currency": "USD"
+  },
+  "independent_funding_scopes_at_open": [
+    {
+      "pool_id": "pool-P",
+      "owner_id": "owner-P",
+      "account_id": "account-P",
+      "epoch": "P-1",
+      "day": "2031-03-04",
+      "currency": "USD",
+      "cap_minor": 10000,
+      "budget_key": "opt-in-paper-v1:d9c43d4db22ed3d051a57799d138a1579e426a3e107a075aba737d1b756bacaa"
+    },
+    {
+      "pool_id": "pool-Q",
+      "owner_id": "owner-Q",
+      "account_id": "account-Q",
+      "epoch": "Q-1",
+      "day": "2031-03-04",
+      "currency": "USD",
+      "cap_minor": 8000,
+      "budget_key": "opt-in-paper-v1:f24e249687300daac607decc2eec8d7a78f55c1203c43fd0700fee98bcac56fa"
+    }
+  ],
+  "native_contender_outcomes": {
+    "red": {
+      "original": "p-red",
+      "caller": "caller-red",
+      "child_mandate": "red",
+      "intent_sha256": "f9de6280de575838036b441b17ac49b7980f60c2cc95310c66c5b84f2bb5439e",
+      "proposed_cents": 6000,
+      "locally_reported": "inserted",
+      "reason": null,
+      "new_cents": 6000
+    },
+    "blue": {
+      "original": "p-blue",
+      "caller": "caller-blue",
+      "child_mandate": "blue",
+      "intent_sha256": "a8208800d5008bda6de2b5cbee8dce2c732439f28c0173328aff4b8def476d2c",
+      "proposed_cents": 5500,
+      "locally_reported": "budget-exceeded",
+      "reason": "shared_ceiling",
+      "new_cents": 0
+    }
+  },
+  "winner": "red",
+  "loser": "blue",
+  "P_after_race_cents": 8000,
+  "Q_after_race_cents": 500,
+  "independent_Q_control": {
+    "submitted_after_pair": true,
+    "original": "q-green",
+    "new_cents": 6500,
+    "native_return": "inserted",
+    "previous_P_rows_identical_after_Q": true
+  },
+  "final_physical_charges": {
+    "pool-P": 8000,
+    "pool-Q": 7000
+  },
+  "final_physical_rows": [
+    {
+      "original": "p-red",
+      "cents": 6000,
+      "budget_key": "opt-in-paper-v1:d9c43d4db22ed3d051a57799d138a1579e426a3e107a075aba737d1b756bacaa",
+      "intent_hash": "f9de6280de575838036b441b17ac49b7980f60c2cc95310c66c5b84f2bb5439e",
+      "cancelled": 0,
+      "mandate_id": "red"
+    },
+    {
+      "original": "prior-P",
+      "cents": 2000,
+      "budget_key": "opt-in-paper-v1:d9c43d4db22ed3d051a57799d138a1579e426a3e107a075aba737d1b756bacaa",
+      "intent_hash": "7e425e723d094cc9589d084a1db00419fec8cdaea919877e2886e41070da30c2",
+      "cancelled": 0,
+      "mandate_id": "p-opening"
+    },
+    {
+      "original": "prior-Q",
+      "cents": 500,
+      "budget_key": "opt-in-paper-v1:f24e249687300daac607decc2eec8d7a78f55c1203c43fd0700fee98bcac56fa",
+      "intent_hash": "0b9f03dc42e4f7b760020872795793e6ed2352212350f36a93c887bc373bcbf4",
+      "cancelled": 0,
+      "mandate_id": "q-opening"
+    },
+    {
+      "original": "q-green",
+      "cents": 6500,
+      "budget_key": "opt-in-paper-v1:f24e249687300daac607decc2eec8d7a78f55c1203c43fd0700fee98bcac56fa",
+      "intent_hash": "b534c0c70eb68e17b4743e86a6befee7b5050bff2a5c2c58991543e24de29d6d",
+      "cancelled": 0,
+      "mandate_id": "green"
+    }
+  ],
+  "loser_intake_does_not_record_native_refusal": true,
+  "unestablished": [
+    "simultaneous final database writes (the native transaction may serialize)",
+    "general multi-host concurrency, crashes/response delivery or campaign win frequencies",
+    "live multi-human enrollment, external execution, owner delivery or authority to release"
+  ]
+}

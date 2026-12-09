@@ -1,0 +1,49 @@
+{
+  "closed_cohort": true,
+  "currency": "USD",
+  "day_utc": "2031-03-04",
+  "decisions": [
+    {
+      "charged_cents": 6000,
+      "mandate": "red",
+      "outcome": "paper_charged",
+      "pool": "pool-P",
+      "proposal": "p-red"
+    },
+    {
+      "charged_cents": 0,
+      "mandate": "blue",
+      "outcome": "shared_cap_denial_observed",
+      "pool": "pool-P",
+      "proposal": "p-blue"
+    },
+    {
+      "charged_cents": 6500,
+      "mandate": "green",
+      "outcome": "paper_charged",
+      "pool": "pool-Q",
+      "proposal": "q-green"
+    }
+  ],
+  "no_other_decision_causes": true,
+  "schema": "og.paper-shared-capacity-observation/1",
+  "scopes": {
+    "pool-P": {
+      "account": "account-P",
+      "ceiling": 10000,
+      "closing_charge": 8000,
+      "epoch": "P-1",
+      "opening_charge": 2000,
+      "owner": "owner-P"
+    },
+    "pool-Q": {
+      "account": "account-Q",
+      "ceiling": 8000,
+      "closing_charge": 7000,
+      "epoch": "Q-1",
+      "opening_charge": 500,
+      "owner": "owner-Q"
+    }
+  },
+  "unit": "cents"
+}

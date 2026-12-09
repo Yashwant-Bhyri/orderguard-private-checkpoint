@@ -1,0 +1,110 @@
+{
+  "body": {
+    "issuer": "isolated-paper-v1",
+    "pools": [
+      {
+        "pool_id": "pool-P",
+        "owner_id": "owner-P",
+        "account_id": "account-P",
+        "epoch": "P-1",
+        "day": "2031-03-04",
+        "currency": "USD",
+        "cap_minor": 10000,
+        "symbol": "SYN"
+      },
+      {
+        "pool_id": "pool-Q",
+        "owner_id": "owner-Q",
+        "account_id": "account-Q",
+        "epoch": "Q-1",
+        "day": "2031-03-04",
+        "currency": "USD",
+        "cap_minor": 8000,
+        "symbol": "SYN"
+      }
+    ],
+    "children": [
+      {
+        "body": {
+          "mandate_id": "red",
+          "caller_id": "caller-red",
+          "pool_id": "pool-P",
+          "owner_id": "owner-P",
+          "account_id": "account-P",
+          "epoch": "P-1",
+          "day": "2031-03-04",
+          "currency": "USD",
+          "child_cap_minor": 6500,
+          "order_cap_minor": 6500,
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEARr3GtweSurIhIDQBUAcmFxUzJi7jmtg1ZJufFrcA3j4=\n-----END PUBLIC KEY-----\n"
+        },
+        "sig": "BbRaVtdDdYbiG+CMZrGAPXmlMWTYwSfvLg4SBZuy76T0GSMQTyKTpiN5ckkTNSBFg/4ZgzAEW68AdtXkKnb1AA=="
+      },
+      {
+        "body": {
+          "mandate_id": "blue",
+          "caller_id": "caller-blue",
+          "pool_id": "pool-P",
+          "owner_id": "owner-P",
+          "account_id": "account-P",
+          "epoch": "P-1",
+          "day": "2031-03-04",
+          "currency": "USD",
+          "child_cap_minor": 6500,
+          "order_cap_minor": 6500,
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA9KTDGa5+VYMF0InolLpTjQshgi+X00t6UDTmzqS81L4=\n-----END PUBLIC KEY-----\n"
+        },
+        "sig": "uEzMBz2kiNrLGBKsVP94PLnM/LcWt3zpw1aHCTNIU/Cx/oqXcQ/wFt6MnjkpxyihNUqPy0vYsU8W82ePHGQsDA=="
+      },
+      {
+        "body": {
+          "mandate_id": "green",
+          "caller_id": "caller-green",
+          "pool_id": "pool-Q",
+          "owner_id": "owner-Q",
+          "account_id": "account-Q",
+          "epoch": "Q-1",
+          "day": "2031-03-04",
+          "currency": "USD",
+          "child_cap_minor": 6600,
+          "order_cap_minor": 6500,
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAZ4esEAdBAk2/4Ee2MRns/gpG/ukdZcc5knGmelamOkE=\n-----END PUBLIC KEY-----\n"
+        },
+        "sig": "KYg9k4eGoucNExb+b34LGzwqgK0srn0797XEfZNBDECmoUmUH+r3gXnxwEPiZpEoYI4ihW3ZQ5HI9XmgXthDAg=="
+      },
+      {
+        "body": {
+          "mandate_id": "p-opening",
+          "caller_id": "caller-p-opening",
+          "pool_id": "pool-P",
+          "owner_id": "owner-P",
+          "account_id": "account-P",
+          "epoch": "P-1",
+          "day": "2031-03-04",
+          "currency": "USD",
+          "child_cap_minor": 6500,
+          "order_cap_minor": 6500,
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAwzS9JMcHKe3XIXovJ91XUlD7OSzRXzMfyvAQ/CeclFA=\n-----END PUBLIC KEY-----\n"
+        },
+        "sig": "Oz9xe5rUo2fUjATdsc16uXHda+ltoHdXfrmUuiAJdyqJP/jLdhPjgLtRGuYhfF+4JMVciiJscSCC2j93bzW+Ag=="
+      },
+      {
+        "body": {
+          "mandate_id": "q-opening",
+          "caller_id": "caller-q-opening",
+          "pool_id": "pool-Q",
+          "owner_id": "owner-Q",
+          "account_id": "account-Q",
+          "epoch": "Q-1",
+          "day": "2031-03-04",
+          "currency": "USD",
+          "child_cap_minor": 6500,
+          "order_cap_minor": 6500,
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAU2ObScDbm60DKjDFHNQuHboFRclq4OsXHnIBSJhM9xA=\n-----END PUBLIC KEY-----\n"
+        },
+        "sig": "Qs7JwtCQ9ua94F4IqltzLFA2OGco2YaTlEMyR9v/4efiAVIv/qXZJ28wNK1QT5S4MJtqb4/4G9oT2h0xCKPbCg=="
+      }
+    ]
+  },
+  "sig": "QCYUmhKMJoMD80cIqQX3KzFslrnin2dIorUepKJLvZPnwC6e/6Gqoo4Dg746g9S14ixV3BZhyULG/E0vdxBYAA=="
+}

@@ -1,0 +1,27 @@
+{
+  "caller": "caller-green",
+  "charge_minor": 6500,
+  "charged_by_this_call_minor": 6500,
+  "enrollment_hash": "5c325352fa9bfb63f42e3b9c5069f2f5976f350eebc1e19d56cf2c2e9173b970",
+  "intent_hash": "b534c0c70eb68e17b4743e86a6befee7b5050bff2a5c2c58991543e24de29d6d",
+  "mandate": "green",
+  "native_kind": "inserted",
+  "native_limit_minor": null,
+  "original": "q-green",
+  "preview": {
+    "child_used_minor": 0,
+    "individually_eligible": true,
+    "parent_used_minor": 500
+  },
+  "reason": null,
+  "scope": {
+    "account": "account-Q",
+    "currency": "USD",
+    "day": "2031-03-04",
+    "epoch": "Q-1",
+    "owner": "owner-Q",
+    "pool": "pool-Q"
+  },
+  "source": "local PaperLedgerStore.commit return",
+  "venue_ack": null
+}

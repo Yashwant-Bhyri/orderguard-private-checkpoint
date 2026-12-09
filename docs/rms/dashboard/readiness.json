@@ -1,7 +1,7 @@
 {
   "schema": "orderguard.readiness.v1",
-  "as_of": "2026-12-09T17:59:16+00:00",
-  "mvp_score": 57.0,
+  "as_of": "2026-12-09T18:15:26+00:00",
+  "mvp_score": 59.5,
   "mvp_max": 100,
   "production_target": 150,
   "hardening_earned": 0,
@@ -111,11 +111,11 @@
       "id": "C12",
       "name": "Many agents and shared exposure",
       "weight": 5,
-      "tier": 1,
-      "earned": 1.25,
-      "works": "The scoped paper view counts shared pending exposure and retains unresolved reservations.",
-      "next": "Prove simultaneous intents cannot exceed a genuinely shared cap at the authoritative commit point.",
-      "evidence": "Two-agent shared exposure; unknown acknowledgments included"
+      "tier": 3,
+      "earned": 3.75,
+      "works": "Two independent paper requests each fit one shared budget alone. When they competed, the ledger admitted only what fit; a different owner could still proceed.",
+      "next": "Extend the same invariant to pending exposure across the wider workflow and prove linked corrections, owner changes and restart do not free budget early.",
+      "evidence": "Independent two-process paper race: one admitted, one refused; unrelated owner's new request accepted."
     },
     {
       "id": "C13",
@@ -224,9 +224,9 @@
     }
   ],
   "next_checkpoint": {
-    "title": "Make two paper orders share one owner budget",
-    "why": "Two orders can each fit their own mandate but still cost more than the owner allows in total.",
-    "proof": "Release two orders under different mandates against the same enrolled budget at once. Verify the actual ledger admits only what fits, and that an unrelated owner can still place an eligible paper order."
+    "title": "Give each new paper fill a receipt that can be verified",
+    "why": "A total dropping from 39 to 38 does not say which earlier execution changed. A correction needs an exact original to point to.",
+    "proof": "Have the existing paper ledger issue an original receipt in the same transaction as the fill, then verify that exact receipt independently after restart. This step does not yet admit corrections."
   },
   "scope_note": "Rough engineering estimate from verified local C02–C16 PRD artifacts, not percent complete, effort spent, a release certificate, or permission to trade. Points move only when the stated evidence improves. A full MVP means all declared capabilities work together at a named supported scope. Beyond 100, only confirmed production-grade hardening earns the additional 50. Local partial hardening may be useful without yet earning release credit."
 }

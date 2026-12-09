@@ -1,0 +1,17 @@
+{
+  "schema": "og.local-capacity-display-versions/1",
+  "source_manifest_sha256": "0fdf2a030dcf174575a31fb6eaa1bde3d716e63d5eecd2c878a9d893280907a6",
+  "default": "v1, original file paths and byte shape",
+  "v2_opt_in": "--with-capacity-arithmetic; only adds fits_individually_at_opening_by_capacity_arithmetic_only and all_requests_fit_jointly_at_opening",
+  "timeline": "v1 originally shipped; an intermediate unversioned additive v2 changed displayed byte pins; v1 restored byte-for-byte, v2 preserved as separate immutable artifacts. No native or issuer inputs changed.",
+  "artifacts": {
+    "pool-P-physical.json": "fe1db063856f058657074536aa4e05ac577e15391cb15a3f8fce088b0086a6b4",
+    "pool-P-physical.v2.json": "b166367d55dc046c675aaea9e27e2eaa3a73ceea1f4d238ea6a9a9dbe22e23c1",
+    "pool-P-with-returns.json": "f4a7e2e0bba669d03d0e811f75e025c94bd5fcc71931425aa1527e460114fad3",
+    "pool-P-with-returns.v2.json": "206548073e8b268ac9647c4191c38e4fe1284d8026c5882370a4af09e12993ad",
+    "pool-Q-physical.json": "ea7ee614785941b264e77d4d39f05328668e01224a3b951ad90f94754f97f72d",
+    "pool-Q-physical.v2.json": "9848b8d7e327bc1548f2cba733f5c4787c73a961093b9153f0d5fd57a7a4bb7b",
+    "pool-Q-with-returns.json": "3b9ba53fcb9015719a7a80c9d688e32d5947480df6913ce5f20b78a11d286d6a",
+    "pool-Q-with-returns.v2.json": "834263e9b4ec47a017009d0a28cfe2bc72167b728d74b489cd51816b2fa0c812"
+  }
+}

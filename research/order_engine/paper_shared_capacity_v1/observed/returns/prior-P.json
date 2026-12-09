@@ -1,0 +1,27 @@
+{
+  "caller": "caller-p-opening",
+  "charge_minor": 2000,
+  "charged_by_this_call_minor": 2000,
+  "enrollment_hash": "5c325352fa9bfb63f42e3b9c5069f2f5976f350eebc1e19d56cf2c2e9173b970",
+  "intent_hash": "7e425e723d094cc9589d084a1db00419fec8cdaea919877e2886e41070da30c2",
+  "mandate": "p-opening",
+  "native_kind": "inserted",
+  "native_limit_minor": null,
+  "original": "prior-P",
+  "preview": {
+    "child_used_minor": 0,
+    "individually_eligible": true,
+    "parent_used_minor": 0
+  },
+  "reason": null,
+  "scope": {
+    "account": "account-P",
+    "currency": "USD",
+    "day": "2031-03-04",
+    "epoch": "P-1",
+    "owner": "owner-P",
+    "pool": "pool-P"
+  },
+  "source": "local PaperLedgerStore.commit return",
+  "venue_ack": null
+}

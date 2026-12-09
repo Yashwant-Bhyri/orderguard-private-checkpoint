@@ -1,0 +1,24 @@
+{
+  "caller": "caller-green",
+  "charge_minor": 10,
+  "charged_by_this_call_minor": null,
+  "enrollment_hash": "5c325352fa9bfb63f42e3b9c5069f2f5976f350eebc1e19d56cf2c2e9173b970",
+  "intent_hash": "2c79ca0c06118737ea6c2f8809c29e7086b09c9b4454897a3ba1fe340a50f423",
+  "mandate": "green",
+  "native_kind": "rolled_back_on_fault",
+  "original": "rollback",
+  "preview": {
+    "child_used_minor": 6500,
+    "individually_eligible": true,
+    "parent_used_minor": 7000
+  },
+  "scope": {
+    "account": "account-Q",
+    "currency": "USD",
+    "day": "2031-03-04",
+    "epoch": "Q-1",
+    "owner": "owner-Q",
+    "pool": "pool-Q"
+  },
+  "source": "fault at native after-insert callback"
+}

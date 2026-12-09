@@ -1,0 +1,59 @@
+{
+  "both_fresh_challenge_acks_before_release": true,
+  "boundary": "before native BEGIN IMMEDIATE, not overlapping SQLite writers",
+  "opening_rows_unchanged_while_blocked": true,
+  "ready": [
+    {
+      "epoch": "dd18691700aa13e31f613654399d049c",
+      "fields": {
+        "caller": "caller-red",
+        "charge_minor": 6000,
+        "enrollment_hash": "5c325352fa9bfb63f42e3b9c5069f2f5976f350eebc1e19d56cf2c2e9173b970",
+        "intent_hash": "f9de6280de575838036b441b17ac49b7980f60c2cc95310c66c5b84f2bb5439e",
+        "mandate": "red",
+        "original": "p-red",
+        "preview": {
+          "child_used_minor": 0,
+          "individually_eligible": true,
+          "parent_used_minor": 2000
+        },
+        "scope": {
+          "account": "account-P",
+          "currency": "USD",
+          "day": "2031-03-04",
+          "epoch": "P-1",
+          "owner": "owner-P",
+          "pool": "pool-P"
+        }
+      },
+      "party": "red",
+      "pid": 64459
+    },
+    {
+      "epoch": "dd18691700aa13e31f613654399d049c",
+      "fields": {
+        "caller": "caller-blue",
+        "charge_minor": 5500,
+        "enrollment_hash": "5c325352fa9bfb63f42e3b9c5069f2f5976f350eebc1e19d56cf2c2e9173b970",
+        "intent_hash": "a8208800d5008bda6de2b5cbee8dce2c732439f28c0173328aff4b8def476d2c",
+        "mandate": "blue",
+        "original": "p-blue",
+        "preview": {
+          "child_used_minor": 0,
+          "individually_eligible": true,
+          "parent_used_minor": 2000
+        },
+        "scope": {
+          "account": "account-P",
+          "currency": "USD",
+          "day": "2031-03-04",
+          "epoch": "P-1",
+          "owner": "owner-P",
+          "pool": "pool-P"
+        }
+      },
+      "party": "blue",
+      "pid": 64460
+    }
+  ]
+}

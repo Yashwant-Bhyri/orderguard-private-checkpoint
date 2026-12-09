@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-12-09T18:03:05+00:00",
-  "headline": "A paper order passed its first check, but the owner's revocation stopped it before commitment. No order or reservation was recorded.",
-  "founder_ask": "No decision needed right now. Each roster shows what that worker owns; this is a verified snapshot, not a live meter.",
-  "next_checkpoint": "Two orders under different mandates can each look affordable. Next, prove that their combined cost cannot exceed one owner-wide cap.",
+  "updated_at": "2026-12-09T18:15:26+00:00",
+  "headline": "Two fictional requests fit the $100 budget separately. Only the one that still fit at commitment was charged.",
+  "founder_ask": "No decision needed. This was a single-host paper test, not a live venue or production sign-off. Six Astra workers were active at the roster check.",
+  "next_checkpoint": "Give a new paper execution an exact receipt. A later correction must name that execution, not merely change a total.",
   "lanes": [
     {
       "id": "harness",
-      "name": "Build the order path and the owner report",
+      "name": "Build and explain execution receipts",
       "state": "Two builders",
-      "summary": "The first builder connects the actual order checks. The second makes the report say exactly what those checks prove.",
-      "next": "Connect the revocation result to the owner report. A missing reply and a known denial must look different.",
+      "summary": "The builder is adding a narrowly opted-in paper receipt to the existing ledger. The report builder distinguishes an original fill from a lower total with no verified correction.",
+      "next": "Show the exact receipt survives a fresh read. Do not change amounts based on a correction yet.",
       "agents": [
         {
           "name": "1 · Order-engine builder",
           "role": "Builds the paper order path",
-          "state": "Connecting revocation to the final check"
+          "state": "Building same-transaction original paper receipts"
         },
         {
           "name": "2 · Owner-report builder",
           "role": "Builds the readout; also prepares separate System One comparisons",
-          "state": "Binding the report to verified evidence"
+          "state": "Checking that a lower cumulative total is not reported as a correction"
         }
       ]
     },
     {
       "id": "risk",
-      "name": "Protect reservations and shared budgets",
+      "name": "Check order evidence and accounting",
       "state": "One accounting checker, one researcher",
-      "summary": "One worker reads the actual ledger for effects; the other defines how to expose the cross-order budget gap. Per-mandate caps are not proof of one shared owner budget.",
-      "next": "Hand the builder the exact shared-budget test; keep it separate from the revocation test.",
+      "summary": "The shared-budget race passed. One worker reads the paper ledger independently; the other defines the tests a minted execution receipt must pass.",
+      "next": "Compare signed receipt scope, amount and ledger cut; reject the wrong owner, source or order.",
       "agents": [
         {
           "name": "3 · Ledger checker",
           "role": "Independent accounting and source verification",
-          "state": "Checking for an order or reservation after revocation"
+          "state": "Verifying what the existing ledger can prove"
         },
         {
-          "name": "4 · Shared-budget researcher",
+          "name": "4 · Evidence and test researcher",
           "role": "Studies existing accounting and designs a test it can fail",
-          "state": "Designing the two-orders, one-budget test"
+          "state": "Defining receipt and correction acceptance tests"
         }
       ]
     },
@@ -46,18 +46,18 @@
       "id": "program",
       "name": "Prove the results and decide what is ready",
       "state": "Two independent checks",
-      "summary": "The tester watches the paper flow, then reads the resulting ledger without trusting the builder’s report. The reviewer decides what the evidence supports.",
-      "next": "Give the founder the verified result, the remaining gap, and any score change.",
+      "summary": "The independent tester just proved the shared-budget race. The coordinator reviews the exact evidence and the next implementation boundary.",
+      "next": "Run clean and rollback cases against the actual receiver before awarding any original-receipt credit.",
       "agents": [
         {
           "name": "5 · Independent tester",
           "role": "Runs the failure and normal cases",
-          "state": "Preparing a separate replay of the revocation test"
+          "state": "Completed independent shared-budget replay; next is original receipts"
         },
         {
           "name": "6 · Coordinator and reviewer",
           "role": "Challenges conclusions, checks handoffs and applies readiness criteria",
-          "state": "Reviewing evidence; no score change until earned"
+          "state": "Accepted shared-budget result; reviewing original-receipt boundary"
         }
       ]
     }

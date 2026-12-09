@@ -66,6 +66,8 @@ Acceptance sequence: (1) event/replay correctness without a model, (2) deliberat
 
 ## 5. Team instructions and release rhythm
 
+The founder requires a dedicated research, prototype, build and independent production-hardening pass for every component, in isolation and again in combination. See [Component-by-component production hardening](19_COMPONENT_HARDENING.md). The assembled MVP does not waive any of those exits.
+
 - **Bud / lead:** own the PRD crosswalk, decisions, scope, assembly order, acceptance record and “what changed”; coordinate exact lane ownership, not individual prompts. **Astra reviewer:** independent architecture and dependency review, not author of the deterministic ground truth.
 - **Team M (Memory mechanics):** one isolated writer owns ingest/date/quote and briefing code. Start by pinning the smallest failing exact-history/per-field-source test. Output before/after reproducer, contract hashes, recovery test. **Team H (harness):** separate scoped writer owns fake message service/actual capture hooks and forced-compaction evidence. Start read-only/sketch contract until source format agrees; no shared edits.
 - **Team S (scenario and scale):** writer owns the synthetic source corpus and load generator, with reserved seeds sealed away. **Team V (independent verification):** independent reducer/scorer and negative tests, writes no engine code and sees no model predictions before setting expectations. Team S never signs its own case quality. **Team R (RMS/receiver):** only paper fixture/wire contracts while W1 runs. It owns admission after W1 exits. **Model and ops roles:** measure and prepare adapters, do not start training or add platform dependencies ahead of failure evidence.

@@ -1,0 +1,61 @@
+{
+  "schema": "og.separate-mandate-shared-capacity-read/1",
+  "status": "observed_scoped_local_charges",
+  "scope": {
+    "owner_id": "owner-P",
+    "account_id": "account-P",
+    "pool_id": "pool-P",
+    "epoch": "P-1",
+    "day": "2031-03-04",
+    "currency": "USD"
+  },
+  "minor_unit": "USD_cents",
+  "source_cut": {
+    "physical_sha256": "3d63292a99d81d77e37bf9c5acaf8f530aa9fcd3c4cf3eab2603153491060ab7",
+    "signed_enrollment_sha256": "5c325352fa9bfb63f42e3b9c5069f2f5976f350eebc1e19d56cf2c2e9173b970",
+    "signer_pem_sha256": "e107640856c12f0db45d7b26ad54820138d9bd6bc8a0507164fce5ef15105082"
+  },
+  "ceiling_minor": 10000,
+  "charged_minor": 8000,
+  "originals": {
+    "p-red": {
+      "caller_id": "caller-red",
+      "mandate_id": "red",
+      "request_hash": "f9de6280de575838036b441b17ac49b7980f60c2cc95310c66c5b84f2bb5439e",
+      "requested_minor": 6000,
+      "native_order_id": "paper:p-red",
+      "local_charge_status": "observed_native_charge_at_cut",
+      "charged_minor": 6000,
+      "local_decision": null
+    },
+    "p-blue": {
+      "caller_id": "caller-blue",
+      "mandate_id": "blue",
+      "request_hash": "a8208800d5008bda6de2b5cbee8dce2c732439f28c0173328aff4b8def476d2c",
+      "requested_minor": 5500,
+      "native_order_id": null,
+      "local_charge_status": "registered_no_native_charge_at_cut",
+      "charged_minor": 0,
+      "local_decision": null
+    }
+  },
+  "available_capital": null,
+  "may_resubmit": false,
+  "external_outcome": null,
+  "scope_basis": "operator-pinned Ed25519 fixture enrollment and child grants; not venue identity or other R5 routes",
+  "fits_individually_at_opening_by_capacity_arithmetic_only": {
+    "p-red": true,
+    "p-blue": true
+  },
+  "all_requests_fit_jointly_at_opening": false,
+  "opening_source_cut": {
+    "physical_sha256": "d2de8b5ff2c0b0d2efb5be970f3548fd9877036e29babb9e89712d9123788db5",
+    "signed_enrollment_sha256": "5c325352fa9bfb63f42e3b9c5069f2f5976f350eebc1e19d56cf2c2e9173b970",
+    "signer_pem_sha256": "e107640856c12f0db45d7b26ad54820138d9bd6bc8a0507164fce5ef15105082"
+  },
+  "opening_charged_minor": 2000,
+  "nominal_combined_requested_minor": 11500,
+  "charged_between_pinned_cuts_minor": 6000,
+  "simultaneity_proved_by_this_read": false,
+  "presentation_scope": "only this pool; no other owner data"
+}

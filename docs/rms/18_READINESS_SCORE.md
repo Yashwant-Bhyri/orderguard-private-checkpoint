@@ -16,3 +16,7 @@ Next: connect that held order to capacity accounting through late or corrected e
 ## Revocation proof; score held at 57.00
 
 A [separate independent paper run](../../research/order_engine/paper_revocation_acceptance_v1/witness.json) verified that a signed precheck accepted a request, but a mandate revocation before commitment stopped it with no order and no reservation. The direct local reply proves the refusal; a later ledger-only view cannot prove the reply. C02 stays at tier 2 until a concurrent test covers two distinct mandates under one explicitly enrolled, atomic owner budget. No production hardening points were earned.
+
+## From 57.00 to 59.50
+
+C12 alone moved from 1.25/5 to 3.75/5. In an [independent paper race](../../research/order_engine/paper_shared_capacity_acceptance_v1/witness.json), two live callers under distinct signed mandates reached one owner budget with $20 already used. Their requests for $60 and $55 each fit alone but exceeded the $100 cap together. The authoritative ledger admitted $60 once, refused $55 and ended at $80. A new $65 request under an unrelated owner succeeded without changing the first owner’s budget. This proves the opted-in, single-host paper path; it does not prove current authority can be revoked inside that same transaction, cross-host behavior, live settlement, or production readiness. Other components and hardening remain unchanged.
