@@ -1,0 +1,52 @@
+{
+  "current": {
+    "source": "fresh_readonly_native_verifyLedgerDb",
+    "snapshot_sha256": "d9a7d2bb9931837bd6a5838c0c91d72ed44293fcc3ca402e65238961c1deb7ac",
+    "scope": "g1a-synthetic-A",
+    "verify": {
+      "ok": true,
+      "problems": [],
+      "events": 2,
+      "orders": 1,
+      "head": {
+        "seq": 2,
+        "hash": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1"
+      },
+      "revoked": true
+    },
+    "coveredPin": true,
+    "result": "MATCHES_PINNED_FRONTIER",
+    "expected_scope": "g1a-synthetic-A",
+    "expected_head": {
+      "seq": 2,
+      "hash": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1"
+    },
+    "production_completeness": "NOT_ESTABLISHED"
+  },
+  "older": {
+    "source": "archived_native_verify_result_not_a_fresh_physical_restore",
+    "phase": "native_seed",
+    "scope": "g1a-synthetic-A",
+    "verify": {
+      "ok": true,
+      "problems": [],
+      "events": 1,
+      "orders": 1,
+      "head": {
+        "seq": 1,
+        "hash": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c"
+      },
+      "revoked": false
+    },
+    "result": "INTACT_BUT_STALE",
+    "older_physical_sqlite": "NOT_RETAINED_IN_NOMINATED_FIXTURES",
+    "production_completeness": "NOT_ESTABLISHED"
+  },
+  "controls": {
+    "foreign_physically_valid": "WRONG_MANDATE",
+    "earlier_with_no_pinned_ancestor": "SHORTER_ANCESTRY_UNPROVED",
+    "physical_db_ahead_of_earlier_pin": "EXTENDS_PINNED_FRONTIER_TAIL_UNATTESTED",
+    "untrusted_checkpoint_digest": "REJECTED"
+  },
+  "latest_external_production_ack": "NOT_AVAILABLE"
+}

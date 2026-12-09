@@ -1,0 +1,12 @@
+cuda_done_sha f7bae76a5c358d1aaa81b5c265a92e03cfe8c8615185f9ef0d677d882461de97
+model_done_sha 63a3674c977e5a32e6bd4091aae49f7c90c68ebbf0c2344c173c844c6552a7ed
+selected_physical_gpus=0
+num_gpus=1
+queue runner finished; 0 failed commands
+job_exit_status=0
+{"run": "s1r1", "phase": "model_start", "model": "qwen", "pid": 423452, "cuda": "13.2", "torch": "2.15.0+cu132", "dtype": "bf16", "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"}
+{"phase": "loaded", "model": "qwen", "seconds": 126.601}
+{"phase": "compatibility_only", "model": "qwen", "results": [{"case_id": "37f7287f55ab9ff74e", "verdict": "proceed", "seconds": 16.236}, {"case_id": "0f3f2b5ec758f38556", "verdict": "hold", "seconds": 0.331}], "actual": 2, "peak_allocated_gib": 17.896, "peak_reserved_gib": 17.906}
+{"run": "s1r1", "phase": "model_start", "model": "karpo", "pid": 426169, "cuda": "13.2", "torch": "2.15.0+cu132", "dtype": "bf16", "revision": "0fb729874694e9a4928882eefb2cb1aa49b93735"}
+{"phase": "loaded", "model": "karpo", "seconds": 102.32}
+{"phase": "compatibility_only", "model": "karpo", "results": [{"case_id": "37f7287f55ab9ff74e", "verdict": "proceed", "seconds": 10.87}, {"case_id": "0f3f2b5ec758f38556", "verdict": "hold", "seconds": 0.24}], "actual": 2, "peak_allocated_gib": 15.807, "peak_reserved_gib": 15.953}

@@ -1,0 +1,85 @@
+{
+  "schema": "og.native-authority-history/1",
+  "operator_question": "Can this historical paper order be cited as an approval for a new request today?",
+  "answer": "NO",
+  "known_cut": {
+    "domain": "single enrolled receiver event sequence, not wall time",
+    "seq": 2,
+    "hash": "d7796aa47dc5f00664c5e7fa7ff7c76c9e3b3893e9a30e0fede2fad72b74b689",
+    "physical_sha256": "0f2bf747f6b21a237b9b0ce0d509e5f0f4fa5c64f1c4eef93774ea58fe1b4d3f"
+  },
+  "historical_facts": {
+    "mandate_id": "restore-test/single-paper-book/595c5a7d-c363-484c-ba52-31015828359d",
+    "client_order_id": "disposable-paper-only-1",
+    "native_order_id": "og_f8c52ecfcde68c23",
+    "original_action_sha256": "096a63e0482397dca658403975dd8da474ea2a6fc8b500981a72a007453360e2",
+    "original_local_disposition": "HELD_NOT_APPROVED",
+    "local_disposition_at_cut": "cancelled",
+    "locally_revoked_at_cut": true,
+    "approval_events_observed": 0,
+    "revocation_actor": null,
+    "gate_state_at_cut": "MANDATE_REVOKED_HELD_ORDER_CANCELLED"
+  },
+  "evidence": [
+    {
+      "seq": 1,
+      "kind": "held",
+      "order_id": "og_f8c52ecfcde68c23",
+      "enrolled_mandate_id": null,
+      "retained_evidence_field_names": [
+        "clientOrderId",
+        "limitPrice",
+        "notionalCents",
+        "quantity",
+        "side",
+        "symbol",
+        "trustedPrice"
+      ],
+      "previous_event_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "event_sha256": "d8802836ba3c10f41a9c11ca7b2bd0128d4c1208a3e96c5a3de61fcb6fb078ba"
+    },
+    {
+      "seq": 2,
+      "kind": "revoked",
+      "order_id": null,
+      "enrolled_mandate_id": "restore-test/single-paper-book/595c5a7d-c363-484c-ba52-31015828359d",
+      "retained_evidence_field_names": [
+        "mandateId"
+      ],
+      "previous_event_sha256": "d8802836ba3c10f41a9c11ca7b2bd0128d4c1208a3e96c5a3de61fcb6fb078ba",
+      "event_sha256": "d7796aa47dc5f00664c5e7fa7ff7c76c9e3b3893e9a30e0fede2fad72b74b689"
+    }
+  ],
+  "retained_schema": {
+    "tables": [
+      "events",
+      "meta",
+      "orders"
+    ],
+    "metadata_keys": [
+      "mandate_id",
+      "max_daily_cents",
+      "revoked_seq",
+      "schema"
+    ]
+  },
+  "proof_boundaries": {
+    "native_log_and_projection": "VERIFIED_TO_PINNED_PAPER_HEAD",
+    "claim_of_original_signed_grant": "UNPROVEN_NO_SIGNED_MANDATE_BYTES_OR_PROOF_REFERENCE_IN_THIS_FIXTURE",
+    "historical_signer_identity": null,
+    "authenticated_owner_actor": null,
+    "original_actor_grant_or_chain": null,
+    "retained_order_approval_assertion": null,
+    "retained_revocation_signature": null,
+    "off_host_origin_attestation": null,
+    "meaning_of_action_hash": "identifies canonical request terms with mandate ID; not a signature or proof of a grant",
+    "proof_of_all_external_actions_or_issuers": "NOT_ESTABLISHED"
+  },
+  "new_request": {
+    "permission_from_this_history": false,
+    "live_authority_not_queried": true,
+    "reason": "The scoped native record is revoked. The prior hold never became an approved order. No approval can be carried forward.",
+    "next_read_if_needed": "An independent current-issuer authority record for this actor, action, exact mandate generation and scope. Do not re-submit from this historical view."
+  },
+  "side_effects": []
+}

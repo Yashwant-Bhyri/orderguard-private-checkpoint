@@ -1,0 +1,9 @@
+A before its correction: $600.00 paper record; desk finding UNMATCHED. Ask operations; keep the ticket open.
+A after its correction: $600.00 paper record; desk finding MATCHED. Internal close recommendation can be drafted.
+B (separate action, same B cut throughout): $400.00 paper record; desk finding UNMATCHED. Ask operations; keep the ticket open.
+
+A's latest packet: 14 mandatory nodes, 6071 UTF-8 bytes including any optional context. The packet is for review, not authority.
+Highest-ranked candidates: dashboard-match-hint, last-summary, desk-finding, review-ticket.
+The user declaration, review obligation, scoped amount, exact finding and its provenance travel with the proposal even when not in that shortlist.
+Tool/dashboard and cached-summary snippets, if included, are marked untrusted in their own section; they cannot replace an exact finding.
+At 512 bytes: EVIDENCE_GAP (mandatory_closure_over_budget); no partial facts promoted. No notifications, tickets, orders or funds changed.

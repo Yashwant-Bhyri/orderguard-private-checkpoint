@@ -1,0 +1,300 @@
+{
+  "activity": [
+    {
+      "hours": 1,
+      "id": "work-01",
+      "recorded_at": "2025-01-04T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "condition_log"
+    },
+    {
+      "hours": 1,
+      "id": "work-02",
+      "recorded_at": "2025-01-07T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "condition_log"
+    },
+    {
+      "hours": 1,
+      "id": "work-03",
+      "recorded_at": "2025-01-10T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "condition_log"
+    },
+    {
+      "hours": 1,
+      "id": "work-04",
+      "recorded_at": "2025-01-13T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "condition_log"
+    },
+    {
+      "hours": 1,
+      "id": "work-05",
+      "recorded_at": "2025-01-16T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "condition_log"
+    },
+    {
+      "hours": 1,
+      "id": "work-06",
+      "recorded_at": "2025-01-19T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "condition_log"
+    },
+    {
+      "hours": 1,
+      "id": "work-07",
+      "recorded_at": "2025-01-22T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "caption"
+    },
+    {
+      "hours": 1,
+      "id": "work-08",
+      "recorded_at": "2025-01-25T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "condition_log"
+    },
+    {
+      "hours": 1,
+      "id": "work-09",
+      "recorded_at": "2025-01-28T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "mount"
+    },
+    {
+      "hours": 1,
+      "id": "work-10",
+      "recorded_at": "2025-01-31T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "condition_log"
+    },
+    {
+      "hours": 1,
+      "id": "work-11",
+      "recorded_at": "2025-02-03T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "caption"
+    },
+    {
+      "hours": 1,
+      "id": "work-12",
+      "recorded_at": "2025-02-06T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "condition_log"
+    },
+    {
+      "hours": 1,
+      "id": "work-13",
+      "recorded_at": "2025-02-09T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "mount"
+    },
+    {
+      "hours": 1,
+      "id": "work-14",
+      "recorded_at": "2025-02-12T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "caption"
+    },
+    {
+      "hours": 1,
+      "id": "work-15",
+      "recorded_at": "2025-02-15T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "condition_log"
+    },
+    {
+      "hours": 1,
+      "id": "work-16",
+      "recorded_at": "2025-02-18T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "mount"
+    },
+    {
+      "hours": 1,
+      "id": "work-17",
+      "recorded_at": "2025-02-21T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "caption"
+    },
+    {
+      "hours": 1,
+      "id": "work-18",
+      "recorded_at": "2025-02-24T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "mount"
+    },
+    {
+      "hours": 1,
+      "id": "work-19",
+      "recorded_at": "2025-02-27T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "condition_log"
+    },
+    {
+      "hours": 1,
+      "id": "work-20",
+      "recorded_at": "2025-03-02T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "caption"
+    },
+    {
+      "hours": 1,
+      "id": "work-21",
+      "recorded_at": "2025-03-05T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "mount"
+    },
+    {
+      "hours": 1,
+      "id": "work-22",
+      "recorded_at": "2025-03-08T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "condition_log"
+    },
+    {
+      "hours": 1,
+      "id": "work-23",
+      "recorded_at": "2025-03-11T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "condition_log"
+    },
+    {
+      "hours": 1,
+      "id": "work-24",
+      "recorded_at": "2025-03-14T12:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "work_code": "condition_log"
+    }
+  ],
+  "casual_note": {
+    "kind": "agent_note",
+    "recorded_at": "2025-01-20T10:00:00Z",
+    "scope": {
+      "collection": "paper-lantern-archive",
+      "desk": "catalogue"
+    },
+    "text": "The exhibition could become the priority."
+  },
+  "one_possible_change": {
+    "body": {
+      "effective_from": "2025-01-21T00:00:00Z",
+      "kind": "purpose_mix",
+      "previous_sha256": "af7ba90c35ac2440889e5d794075eef9d9d4327dcf7cc74b0e08ac931c215180",
+      "recorded_at": "2025-01-20T10:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "target": {
+        "exhibition": 0.65,
+        "preservation": 0.35
+      },
+      "version": 2
+    },
+    "signature": "3ZUym6AZxUzd76NrR/fIaSz2rOIEX6iMMeFhB1lStasyxSM53c5a3lzIJ0vajT5uPlPYO4fMNUwvd8alh3CSAg=="
+  },
+  "original_purpose": {
+    "body": {
+      "effective_from": "2025-01-03T00:00:00Z",
+      "kind": "purpose_mix",
+      "previous_sha256": null,
+      "recorded_at": "2025-01-01T10:00:00Z",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "target": {
+        "exhibition": 0.03,
+        "preservation": 0.97
+      },
+      "version": 1
+    },
+    "signature": "2H0PqJx68PBrIKFO39Vahw/cubfCm1C9GK+RzDtiJ1ym17go/cetKQXvMYByyclzxVqcJAwCoBz5AoDcj5oSCQ=="
+  },
+  "paper_public_key": "UzkoyfDTg9Zl/QUTmnKSb4sWUzopVA0qLCZXFX5eDC8=",
+  "schema": "og.paper.archive-activities/v1",
+  "scope": {
+    "collection": "paper-lantern-archive",
+    "desk": "catalogue"
+  },
+  "work_catalogue": {
+    "caption": "exhibition",
+    "condition_log": "preservation",
+    "mount": "exhibition"
+  }
+}

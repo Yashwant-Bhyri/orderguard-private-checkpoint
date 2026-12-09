@@ -1,0 +1,7 @@
+# Bounded read-only evaluation contract
+
+The lab runner used the approved one-card foreground control with an isolated queue; code and input pins are in upload.sha256. No other project queue entries are consumed. Qwen/Qwen3.5-9B c202236235762e1c871ad0ccb60c8ee5ba337b9a is local-only, BF16, batch 1, deterministic decoding; 300 new tokens max/4,096 input tokens. Both code and data are local. Source files in this directory make no orders and do not create rights. The time gate checks what was knowable. It does not verify which owner or registrar has authority or guarantee that a cited sentence entails the decision.
+
+After a run finishes and its done/failed markers and wrapper exit are reconciled, hash the complete records.jsonl stream before looking at outcomes. seal_predictions.py takes that digest and emits an immutable-sealed pair of JSONL views, the raw decision/explanation and the validated/fallback paper result. Invalid or missing records are included in the denominator and retain explicit statuses. The independent assessor can join those views by case_id and grade both, plus the abstention floor, against the pre-existing independently sealed interpretations. Keep alternate interpretations and quote sufficiency separate from verdict correctness. No retuning on those 18 results; any subsequent iteration uses new cases.
+
+If a wrapper fails before producing any model row, record 0 returned rather than fabricating scores. A fabricated zero-length file is not a submitted model prediction.

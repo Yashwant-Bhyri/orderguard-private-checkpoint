@@ -1,0 +1,176 @@
+{
+  "cli_calls": 21,
+  "not_proven": 14,
+  "results": [
+    {
+      "actual": "verified_complete",
+      "case": "01-complete",
+      "expected_count": 3,
+      "on_hand": 144,
+      "reason": null,
+      "returned_count": 3
+    },
+    {
+      "actual": "not_proven",
+      "case": "02-missing-interior",
+      "expected_count": 3,
+      "on_hand": null,
+      "reason": "membership_mismatch",
+      "returned_count": 2
+    },
+    {
+      "actual": "not_proven",
+      "case": "03-equal-count-wrong-scope-same-id-and-quantity",
+      "expected_count": 3,
+      "on_hand": null,
+      "reason": "inadmissible_posting",
+      "returned_count": 3
+    },
+    {
+      "actual": "not_proven",
+      "case": "04-equal-count-duplicate-replaces-interior",
+      "expected_count": 3,
+      "on_hand": null,
+      "reason": "duplicate_returned_posting",
+      "returned_count": 3
+    },
+    {
+      "actual": "not_proven",
+      "case": "05-equal-count-different-id",
+      "expected_count": 3,
+      "on_hand": null,
+      "reason": "membership_mismatch",
+      "returned_count": 3
+    },
+    {
+      "actual": "verified_complete",
+      "case": "06-after-revision-complete",
+      "expected_count": 3,
+      "on_hand": 140,
+      "reason": null,
+      "returned_count": 3
+    },
+    {
+      "actual": "not_proven",
+      "case": "07-equal-count-old-revision",
+      "expected_count": 3,
+      "on_hand": null,
+      "reason": "incompatible_posting_revision",
+      "returned_count": 3
+    },
+    {
+      "actual": "verified_complete",
+      "case": "08-late-arrival-now-known",
+      "expected_count": 4,
+      "on_hand": 136,
+      "reason": null,
+      "returned_count": 4
+    },
+    {
+      "actual": "verified_complete",
+      "case": "09-effective-cut-narrow",
+      "expected_count": 1,
+      "on_hand": 148,
+      "reason": null,
+      "returned_count": 1
+    },
+    {
+      "actual": "verified_complete",
+      "case": "10-certified-empty-posting-set",
+      "expected_count": 0,
+      "on_hand": 140,
+      "reason": null,
+      "returned_count": 0
+    },
+    {
+      "actual": "not_proven",
+      "case": "11-no-receipt-empty-response",
+      "expected_count": 0,
+      "on_hand": null,
+      "reason": "missing_trusted_receipt",
+      "returned_count": 0
+    },
+    {
+      "actual": "not_proven",
+      "case": "12-different-opening-same-value",
+      "expected_count": 3,
+      "on_hand": null,
+      "reason": "wrong_or_missing_opening",
+      "returned_count": 3
+    },
+    {
+      "actual": "not_proven",
+      "case": "13-equal-count-mixed-unit",
+      "expected_count": 3,
+      "on_hand": null,
+      "reason": "inadmissible_posting",
+      "returned_count": 3
+    },
+    {
+      "actual": "not_proven",
+      "case": "14-original-receipt-for-later-known-cut",
+      "expected_count": 3,
+      "on_hand": null,
+      "reason": "requested_scope_or_cut_mismatch",
+      "returned_count": 3
+    },
+    {
+      "actual": "not_proven",
+      "case": "15-original-receipt-for-earlier-effective-cut",
+      "expected_count": 3,
+      "on_hand": null,
+      "reason": "requested_scope_or_cut_mismatch",
+      "returned_count": 3
+    },
+    {
+      "actual": "not_proven",
+      "case": "16-same-revision-altered-qty",
+      "expected_count": 3,
+      "on_hand": null,
+      "reason": "posting_digest_mismatch",
+      "returned_count": 3
+    },
+    {
+      "actual": "not_proven",
+      "case": "17-shortened-receipt-compared-to-caller-pin",
+      "expected_count": 3,
+      "on_hand": null,
+      "reason": "receipt_pin_mismatch",
+      "returned_count": 2
+    },
+    {
+      "actual": "not_proven",
+      "case": "18-pinned-but-unknown-schema",
+      "expected_count": 3,
+      "on_hand": null,
+      "reason": "unsupported_receipt_version",
+      "returned_count": 3
+    },
+    {
+      "actual": "not_proven",
+      "case": "19-no-opening",
+      "expected_count": 3,
+      "on_hand": null,
+      "reason": "wrong_or_missing_opening",
+      "returned_count": 3
+    },
+    {
+      "actual": "verified_complete",
+      "case": "20-clean-other-room",
+      "expected_count": 1,
+      "on_hand": 123,
+      "reason": null,
+      "returned_count": 1
+    },
+    {
+      "actual": "verified_complete",
+      "case": "21-clean-other-unit",
+      "expected_count": 1,
+      "on_hand": 18,
+      "reason": null,
+      "returned_count": 1
+    }
+  ],
+  "scope": "nonfinancial synthetic stockroom; previously pinned owner enumeration, not source truth or a source-processing watermark",
+  "verified_complete": 7
+}

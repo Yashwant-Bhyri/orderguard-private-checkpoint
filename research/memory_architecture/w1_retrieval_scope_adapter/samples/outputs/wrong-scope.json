@@ -1,0 +1,10 @@
+{
+  "authorizes_action": false,
+  "candidate_refs": [],
+  "corpus_completeness": "NOT_ESTABLISHED",
+  "proves_operative_version": false,
+  "role_binding": "caller_supplied_ingress_not_verified_by_adapter",
+  "schema": "orderguard.scoped-link-candidates/v1",
+  "scope": null,
+  "status": "DEPENDENCY_SCOPE_MISMATCH"
+}

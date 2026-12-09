@@ -1,0 +1,12 @@
+{
+  "actual_returned": 3,
+  "input_digest": "6d3a13cf915f6de2425e9e4b6b13572897d8f499a6df3592e6c95c6f705e17b6",
+  "planned": 3,
+  "raw_sha256": "fa956dff5cc774bc1ef9c5b09b5a92e0faaa2b7e1281ac3784f757382de7aaea",
+  "record_digest": "33838f840d2a26196c56ea93b5dc18558431f06ba30e6e82fd832b27945880f5",
+  "scope": "3 paper cases, no key; missing and unparseable are not successful responses",
+  "status": {
+    "valid": 3
+  },
+  "validated_sha256": "4c14c9f9948d145d63c00097266ddc35cef76fbd591a783b3eee1182a62d78f6"
+}

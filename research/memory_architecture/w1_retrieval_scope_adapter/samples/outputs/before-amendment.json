@@ -1,0 +1,55 @@
+{
+  "authorizes_action": false,
+  "candidate_refs": [
+    {
+      "known_from": {
+        "clock": "fixture-knowledge-cut",
+        "tick": 3
+      },
+      "occurrence": {
+        "scope": "fictional/room-0",
+        "source_id": "bulletin-0",
+        "source_sha256": "8e27eb4cf4e300b25f1839cc1be14b027fd6fe71cb06b62506fc3a545d6fff96"
+      },
+      "origin_role": "issuer-register",
+      "path_from_dependency": [
+        {
+          "scope": "fictional/room-0",
+          "source_id": "bulletin-0",
+          "source_sha256": "8e27eb4cf4e300b25f1839cc1be14b027fd6fe71cb06b62506fc3a545d6fff96"
+        }
+      ],
+      "quote": "[two bells]",
+      "revises": null,
+      "scope": "fictional/room-0",
+      "source_span": [
+        "bulletin-0",
+        "8e27eb4cf4e300b25f1839cc1be14b027fd6fe71cb06b62506fc3a545d6fff96",
+        97,
+        108,
+        "71edde70d023565ee925306e042d8d76569e00956f76ce580e1515d0437c42c7"
+      ],
+      "valid_interval": {
+        "clock": "fixture-valid-day",
+        "half_open": [
+          2,
+          100
+        ]
+      }
+    }
+  ],
+  "corpus_completeness": "NOT_ESTABLISHED",
+  "known_cut": {
+    "clock": "fixture-knowledge-cut",
+    "tick": 12
+  },
+  "proves_operative_version": false,
+  "role_binding": "caller_supplied_ingress_not_verified_by_adapter",
+  "schema": "orderguard.scoped-link-candidates/v1",
+  "scope": "fictional/room-0",
+  "status": "OBSERVED_CANDIDATE",
+  "valid_at": {
+    "clock": "fixture-valid-day",
+    "tick": 12
+  }
+}

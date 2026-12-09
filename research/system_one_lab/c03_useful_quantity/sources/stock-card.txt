@@ -1,0 +1,5 @@
+Scope: museum-kitchen/lunch/2026-03-02..06
+Issuer: paper kitchen storekeeper
+Known at: 2026-03-01T15:00:00Z
+Prepared onions already on hand, allocated and usable for the stated week.
+usable_stock: 6 kg

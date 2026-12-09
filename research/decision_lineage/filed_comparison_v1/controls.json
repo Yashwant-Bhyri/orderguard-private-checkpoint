@@ -1,0 +1,37 @@
+{
+  "checkout_cached_receipt": "sha256:2477af310907a5c0ec5a4b7fb3f6de1cc3bbdc4765567fdd3731e2dab7eab535",
+  "known_day": "2024-11-01",
+  "amount_USD": 7750000000,
+  "contrary_controls": {
+    "stale_operand": {
+      "result": "REFUSED",
+      "reason": "operand ID does not match actual version bytes",
+      "value_major_USD": null
+    },
+    "equal_numeric_run_rate_as_operand": {
+      "result": "REFUSED",
+      "reason": "operand semantic type or dimension mismatch",
+      "value_major_USD": null
+    },
+    "recomputed_receipt_on_inauthentic_cached_amount": {
+      "result": "REFUSED",
+      "reason": "CACHE_DOES_NOT_MATCH_ENROLLED_SOURCE_VERSIONS_OR_CUT",
+      "value_major_USD": null
+    },
+    "different_output_meaning_actual": {
+      "result": "REFUSED",
+      "reason": "reported number is not the requested measure",
+      "value_major_USD": null
+    },
+    "different_output_meaning_rate": {
+      "result": "REFUSED",
+      "reason": "reported number is not the requested measure",
+      "value_major_USD": null
+    },
+    "before_publication": {
+      "result": "REFUSED",
+      "reason": "NO_VISIBLE_FY2024_REPORTED_FIGURE",
+      "value_major_USD": null
+    }
+  }
+}

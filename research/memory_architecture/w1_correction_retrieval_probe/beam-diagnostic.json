@@ -1,0 +1,37 @@
+{
+  "multi": {
+    "examples": [
+      {
+        "omitted": [
+          "dev0-0/a/0402"
+        ],
+        "query": "dev0-0/as_known_mid"
+      },
+      {
+        "omitted": [
+          "dev0-0/a/0402",
+          "dev0-0/a/0602"
+        ],
+        "query": "dev0-0/before_fix"
+      },
+      {
+        "omitted": [
+          "dev0-0/a/0202",
+          "dev0-0/a/0602"
+        ],
+        "query": "dev0-0/after_fix"
+      }
+    ],
+    "full_chain_in_selected_leaf_pool_before_final_ranking": 0,
+    "gold_occurrences_in_pool": 103,
+    "gold_occurrences_total": 228,
+    "max_leaf_pool_size": 32
+  },
+  "multi_registered": {
+    "examples": [],
+    "full_chain_in_selected_leaf_pool_before_final_ranking": 60,
+    "gold_occurrences_in_pool": 228,
+    "gold_occurrences_total": 228,
+    "max_leaf_pool_size": 18
+  }
+}

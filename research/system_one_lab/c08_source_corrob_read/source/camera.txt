@@ -1,0 +1,2 @@
+Overhead frame 0900, checked by imaging staff. The silhouette map contains four occupied tray positions.
+{"metric":"occupied_trays","observed_at":"2025-02-06T09:00:00Z","scope":"museum-nursery/room-R2","unit":"trays","value":4}

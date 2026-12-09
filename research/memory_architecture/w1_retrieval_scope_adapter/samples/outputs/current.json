@@ -1,0 +1,64 @@
+{
+  "authorizes_action": false,
+  "candidate_refs": [
+    {
+      "known_from": {
+        "clock": "fixture-knowledge-cut",
+        "tick": 15
+      },
+      "occurrence": {
+        "scope": "fictional/room-0",
+        "source_id": "folio-7",
+        "source_sha256": "00315e02a7407d7b8fc3cdeaa99dc7428c34c91c8a5428e7769eed1e2907473d"
+      },
+      "origin_role": "issuer-register",
+      "path_from_dependency": [
+        {
+          "scope": "fictional/room-0",
+          "source_id": "bulletin-0",
+          "source_sha256": "8e27eb4cf4e300b25f1839cc1be14b027fd6fe71cb06b62506fc3a545d6fff96"
+        },
+        {
+          "scope": "fictional/room-0",
+          "source_id": "folio-7",
+          "source_sha256": "00315e02a7407d7b8fc3cdeaa99dc7428c34c91c8a5428e7769eed1e2907473d"
+        }
+      ],
+      "quote": "[four bells]",
+      "revises": {
+        "scope": "fictional/room-0",
+        "source_id": "bulletin-0",
+        "source_sha256": "8e27eb4cf4e300b25f1839cc1be14b027fd6fe71cb06b62506fc3a545d6fff96"
+      },
+      "scope": "fictional/room-0",
+      "source_span": [
+        "folio-7",
+        "00315e02a7407d7b8fc3cdeaa99dc7428c34c91c8a5428e7769eed1e2907473d",
+        39,
+        51,
+        "3ffadda4f16b417c1110010210cb571a2c8586bc74aff7c02c78f76e9cf0d3fc"
+      ],
+      "valid_interval": {
+        "clock": "fixture-valid-day",
+        "half_open": [
+          10,
+          100
+        ]
+      }
+    }
+  ],
+  "corpus_completeness": "NOT_ESTABLISHED",
+  "known_cut": {
+    "clock": "fixture-knowledge-cut",
+    "tick": 18
+  },
+  "proves_operative_version": false,
+  "role_binding": "caller_supplied_ingress_not_verified_by_adapter",
+  "schema": "orderguard.scoped-link-candidates/v1",
+  "scope": "fictional/room-0",
+  "status": "OBSERVED_CANDIDATE",
+  "valid_at": {
+    "clock": "fixture-valid-day",
+    "tick": 12
+  }
+}

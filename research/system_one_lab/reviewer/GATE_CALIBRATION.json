@@ -1,0 +1,16 @@
+{
+  "scope": "statistical design only; no model or evidence of independence",
+  "upper95_zero_errors": {
+    "16": 0.17074972298248092,
+    "32": 0.08936819898626477,
+    "128": 0.02313240525174675,
+    "298": 0.010002432437677695,
+    "299": 0.00996914679289927
+  },
+  "approx_eligible_roots_for_5pp_lift_80pct_power": {
+    "0.1": 312,
+    "0.25": 783,
+    "0.5": 1568
+  },
+  "assumptions": "iid root each with one predeclared binary score, fixed N, fixed candidate, two-sided 5% alpha; separate holdout for high-impact cases"
+}

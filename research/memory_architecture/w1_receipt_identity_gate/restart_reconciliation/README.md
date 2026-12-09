@@ -1,0 +1,17 @@
+# Reconcile by looking up the original effect, not sending the command again
+
+**13/13 synthetic cases matched their frozen expected outcomes.** One exact terminal observation confirmed the previously uncertain request exactly once. Twelve deliberately missing, stale, tampered, nonfinal or mismatched cases remained uncertain. The control that returned “not found” still had a real row in the mock receiver’s effect ledger. That is a concrete example of why an unscoped absence cannot justify a retry or a release.
+
+The fixture seeded one applied A effect while discarding its acknowledgement and persisting caller uncertainty. After a clean process exit, recovery read a lookup snapshot. A second fresh process performed the same lookup. Both PIDs were distinct from the seed process. A read-only, independently implemented scorer queried separate caller/receiver SQLite files before and after both runs. No recovery wrote an additional A send or caused an economic effect, and both queries left the 2,000-cent reservation untouched. The separately enrolled B book with its own fixture reservation submitted once afterwards in all thirteen cases. The mock receiver deliberately *does not* deduplicate submissions; an accidental redispatch would appear as another row. A's original effect rows were re-read in full, not inferred from its local status.
+
+**Required links:** exact scoped source/receiver, query challenge, required source cut, tenant/book, order incarnation, reservation ID and generation, stable client request key, canonical command digest, cumulative quantity/notional/fees/currency, final status and a source-namespace effect reference. The stored local confirmation points to the exact source receipt hash and effect reference, not just “some fill happened.” Re-reading the same immutable receipt appends another observation but not another confirmation.
+
+**Trust boundary:** setup_fixture.py pins the byte digest of each controlled source document into the local test database *before* delivery, independently of the file later given to recovery.py. The variant containing modified bytes fails against this pin. This is **not** a deployed source trust mechanism, proof of issuer truth, real-time source completeness, key enrollment or a cryptographic exchange signature. Mock receipt truth comes from setup's locally inspectable receiver; the recovery consumer does not open the receiver database, submit requests, release a reservation, negotiate scope, or make trading decisions. A real adapter must authenticate source, challenge/cut and scope independently; knowing a digest for a caller-chosen document is not enough. Source cut is deliberately a fixed independent fixture precondition, not a claim that freshness can generally be checked by integer comparison. This suite does not cover changing evidence after a confirmation, lookup/cancel races or distributed process crashes.
+
+**Inspect:** examples/exact/ and examples/missing/ retain raw caller.db and receiver.db, delivered.json and a read-only inspection export. expected.json was hashed before the consumer implementation; no independent human/agent sign-off is implied. results.json matched across two complete executions. No real credentials, network, provider, GPU, exchange or prior candidate changes.
+
+```sh
+shasum -a 256 -c EXPECTED.sha256
+python3 -B verify.py | cmp - results.json
+shasum -a 256 -c EVIDENCE.sha256
+```

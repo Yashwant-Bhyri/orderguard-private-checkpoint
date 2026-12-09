@@ -1,0 +1,35 @@
+{
+  "scope": "offline standalone read-only native module; not production /propose or /approve",
+  "verified_cases": 18,
+  "pass": true,
+  "cases": [
+    "original created HELD event by actual native identity",
+    "now locally CANCELLED; not rewritten as original denial",
+    "legacy producer transcript comparison (not evidence of original delivery)",
+    "disjoint existing locally filled evidence",
+    "missing read association",
+    "wrong scope map",
+    "untrusted tenant claim",
+    "action conflict",
+    "O2 had a legacy refusal in producer transcript, not recoverable from ledger absence",
+    "historical source cut + external acknowledged frontier not invented",
+    "mark freshness stays unavailable",
+    "bad digest fails before any publish",
+    "duplicate JSON keys refused, not silently last-wins",
+    "action carrying extra caller authority refused",
+    "even sidecar with matching main db digest refuses",
+    "even a repinned edited copy fails real native ledger replay",
+    "original A/B file bytes and raw consulted rows fully unchanged",
+    "reader left zero journal/WAL/SHM files"
+  ],
+  "legacy_fixtures_sha256": [
+    "d9a7d2bb9931837bd6a5838c0c91d72ed44293fcc3ca402e65238961c1deb7ac",
+    "bcdb70c1e170c5a387f191af9ea74b9c847364a80941383ac3f7dd2a2046a20b"
+  ],
+  "module_sha256": {
+    "receiver/core/paper-v2-shadow.ts": "76b015e0404eb16ad1d4d9fe60179210c9a2615cd0703c3318804b78a29fe2ea",
+    "receiver/bridge/paper-v2-shadow.mjs": "ac04a0724deb4f5226b28f0961700e795939c0e0eb8949f6ec73e31da4e6cd53",
+    "receiver/core/ledger-verify.ts": "5e9904cc483f7122ad0b4bd24b06fd69b0bf28bc2e2574df1f54b5f584e0a8fa",
+    "receiver/core/valuation.ts": "dddb8f8bfb9fbd5ccb69aa36a406f85caa60a9ced2d7de978dde891e6d94f044"
+  }
+}

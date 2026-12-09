@@ -1,0 +1,28 @@
+{
+  "rules": "Single-transport attempts only; bind exact scope, canonical command and stable client key before dispatch. No outcomes settle or release funds. Latched ambiguity does not clear without a separately verified receipt. No text parsing.",
+  "case_columns": ["name","stimulus","typed_status","transport_attempts"],
+  "cases": [
+    ["not_sent_single","connect","not_sent",1],
+    ["lost_response_single","read","may_have_applied",1],
+    ["server_error_after_send","503","may_have_applied",1],
+    ["non_json_after_send","invalid_json","may_have_applied",1],
+    ["invalid_state_after_send","bad_state","may_have_applied",1],
+    ["incomplete_success_after_send","missing_order","may_have_applied",1],
+    ["valid_local_reply_not_settlement","filled","reply_observed",1],
+    ["bad_request_zero_qty","zero_quantity","invalid_request",0],
+    ["bad_request_blank_client_key","blank_key","invalid_request",0],
+    ["connection_failed_after_prior_ambiguity","read_then_connect","may_have_applied",2],
+    ["claimed_reply_after_ambiguity","read_then_filled","may_have_applied",2],
+    ["changed_payload_same_key","altered_quantity","correlation_blocked",0],
+    ["changed_book","other_book","correlation_blocked",0],
+    ["changed_client_key","other_key","correlation_blocked",0],
+    ["changed_reservation_generation","other_reservation_generation","correlation_blocked",0],
+    ["opaque_native_retry_configuration","native_retries_on","opaque_retries_blocked",0]
+  ],
+  "fixed": {"ledger_effect":"none","reservation_action":"retain","forbidden_message":"nothing was placed"},
+  "comparators": [
+    "Native malformed JSON returns outcome_unknown false despite receiving a response: never infer not_sent from that flag alone.",
+    "Native implicit read timeout then connect error ends with outcome_unknown false: an earlier ambiguous attempt must not be forgotten.",
+    "Legacy broker transient Reject without original attempt evidence is unclassifiable."
+  ]
+}

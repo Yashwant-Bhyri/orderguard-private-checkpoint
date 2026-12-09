@@ -1,0 +1,56 @@
+{
+  "authorizes_action": false,
+  "basis": "externally_pinned_catalog_and_memory_source_bytes",
+  "catalog_authenticity": "trusted_caller_pin_not_signature_verification",
+  "catalog_sha256": "fd2854f5c7d6588186fdf6b2c6a2e1aea947db6964cf0ec55cf2ab8e34c70ff9",
+  "known_cut": 20,
+  "native_bitemporal_coverage": "NOT_REPRESENTED",
+  "preview_evidence_ready": true,
+  "proofs": [
+    {
+      "dependencies": [],
+      "encoding": "UTF-8",
+      "end": 33,
+      "key": "probe",
+      "known_from": 15,
+      "quote": "450",
+      "revision": "v2",
+      "source_field": "body",
+      "source_id": "sensor-2",
+      "source_sha256": "4f23d7690e5cb743fc6bf5382484a9a3726ab586bba6795a43c79a66cf7777b7",
+      "span_sha256": "83151157c10d85af7c84657c71c3e3603d955160f0526fce672481da83a2e090",
+      "start": 30,
+      "valid_from": 0,
+      "valid_until": 100
+    },
+    {
+      "dependencies": [
+        {
+          "key": "probe",
+          "revision": "v2"
+        }
+      ],
+      "encoding": "UTF-8",
+      "end": 33,
+      "key": "brief",
+      "known_from": 16,
+      "quote": "用更正读数",
+      "revision": "b2",
+      "source_field": "body",
+      "source_id": "brief-2",
+      "source_sha256": "108b1d82de7cc496369ae1e6ad4764a3b217452a247fc152579698c018d33ea5",
+      "span_sha256": "039128ace78cea08aa8a655401ab58f328d164765b6c7729901b0e4b7f353cd8",
+      "start": 18,
+      "valid_from": 0,
+      "valid_until": 100
+    }
+  ],
+  "requested": [
+    "brief"
+  ],
+  "schema": "orderguard.memory.evidence-bundle/v1",
+  "scope": "fictional/tenant-A/book-A",
+  "snapshot_sha256": "3e8ff4685185d0877fa07789092a7f54de811ec46b990735017e31d67b9297a9",
+  "status": "EVIDENCE_RESOLVED",
+  "valid_at": 50
+}

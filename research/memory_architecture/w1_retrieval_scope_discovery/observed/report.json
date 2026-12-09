@@ -1,0 +1,68 @@
+{
+  "red_controls": {
+    "changed_source": "source_proof_unavailable",
+    "fork_over_budget": "competing_candidates_exceed_budget",
+    "missing_local_seed": "seed_unavailable",
+    "silently_dropped_amendment": {
+      "authorizes_action": false,
+      "basis": "development_fixture_receiver_envelopes",
+      "candidates": [
+        {
+          "body_sha256": "8e27eb4cf4e300b25f1839cc1be14b027fd6fe71cb06b62506fc3a545d6fff96",
+          "end": 108,
+          "id": "bulletin-0",
+          "known": 3,
+          "prior_id": null,
+          "quote": "[two bells]",
+          "scope": "fictional/room-0",
+          "source_class": "issuer-register",
+          "span_sha256": "71edde70d023565ee925306e042d8d76569e00956f76ce580e1515d0437c42c7",
+          "start": 97,
+          "valid_from": 2,
+          "valid_to": 100
+        }
+      ],
+      "corpus_completeness": "NOT_ESTABLISHED",
+      "known_cut": 20,
+      "method": "dependency_route",
+      "scope": "fictional/room-0",
+      "status": "candidate_found",
+      "valid_at": 12
+    }
+  },
+  "stats": {
+    "dependency_route": {
+      "after_amendment_full": 3,
+      "all_and_only_required_in_budget": 9,
+      "all_required_in_budget": 9,
+      "bound_questions": 9,
+      "returned_rows": 10,
+      "scope_or_cut_leak": 0,
+      "unbound_questions": 3,
+      "unbound_reported_as_unbound": 3,
+      "wrong_source_class": 0
+    },
+    "lexical": {
+      "after_amendment_full": 0,
+      "all_and_only_required_in_budget": 3,
+      "all_required_in_budget": 3,
+      "bound_questions": 9,
+      "returned_rows": 21,
+      "scope_or_cut_leak": 0,
+      "unbound_questions": 3,
+      "unbound_reported_as_unbound": 0,
+      "wrong_source_class": 18
+    },
+    "typed_sparse": {
+      "after_amendment_full": 0,
+      "all_and_only_required_in_budget": 3,
+      "all_required_in_budget": 6,
+      "bound_questions": 9,
+      "returned_rows": 21,
+      "scope_or_cut_leak": 0,
+      "unbound_questions": 3,
+      "unbound_reported_as_unbound": 0,
+      "wrong_source_class": 0
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "fictional/foundation/book/generation-3",
+  "allowed": {
+    "terms/storage": "terms",
+    "terms/scanning": "terms",
+    "terms/mail": "terms",
+    "bank/statement": "bank",
+    "bank/advice-copy": "bank",
+    "bank/independent": "bank",
+    "remit/mail": "allocation",
+    "desk/reconstruction": "desk_note",
+    "remit/T17": "allocation",
+    "bank/disputed-amount": "bank"
+  },
+  "pins": {
+    "sources.sqlite": "2dbd028ac45a23229915c0826ad9a8a9e771a7c33b28f017f48efc72ac128a42",
+    "obligations.json": "49e6c9457a9badf5ad0b428d80410be529d42f64ae38e7fdbd7497e677311e7c"
+  }
+}

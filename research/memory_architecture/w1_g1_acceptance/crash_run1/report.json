@@ -1,0 +1,25 @@
+{
+  "label": "SCRATCH_CANDIDATE_CRASH_WINDOW_ONLY",
+  "entrypoint_sha256": "6bca1406614fccc2e4fc124fdad17a0af22d2e965836fb6f7c82cf9de69c7379",
+  "precommit": {
+    "kill_rc": -9,
+    "os_observed_open_while_writer_excluded": true,
+    "stdout_bytes": 0,
+    "durable_decisions": 0,
+    "durable_reservations": 0
+  },
+  "postcommit_preack": {
+    "kill_rc": -9,
+    "child_alive_when_independent_SQL_saw_commit": true,
+    "pipe_prefill_bytes": 65536,
+    "candidate_stdout_bytes_delivered": 0,
+    "decisions_after_restart": 1,
+    "reservations_after_restart": 1,
+    "reserved_cents": 3900,
+    "identical_retry": "replayed",
+    "same_retry_new_effect": false,
+    "changed_payload": "conflict",
+    "state_identical_after_retries": true
+  },
+  "boundary": "Injected loss on local scratch SQLite candidate; process crashes only. Not native paper/Memory, power loss, mid-SQL rollback, signed authority, receiver finality or independent safety certification."
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "temporary_split_transaction": "reserve",
+    "result": "rejected",
+    "where": "independent reader observed prematurely committed first write while writer still paused"
+  },
+  {
+    "temporary_split_transaction": "receipt",
+    "result": "rejected",
+    "where": "independent reader observed prematurely committed first write while writer still paused"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "contract": "G0-P fixture v1; each row begins after original d0/o0 final cancellation at rev42, filled=2, notional=2000, fees=0 USD cents, residual 3000 released once. A,B share headroom, C independently funded. No increases from repeat/late/unknown reports. No busts or amendments unless case invalidates attestation.",
+  "columns": ["case","disposition","A_new_risk","B_new_risk","C_new_risk","distinct_verified_source_occurrences_after","distinct_seen_delivery_ids_after"],
+  "cases": [
+    ["exact_retry","transport_retry","allow","allow","allow",1,1],
+    ["redelivery_same_observation","source_redelivery","allow","allow","allow",1,2],
+    ["new_observation_same_terminal","equivalent_terminal","allow","allow","allow",2,2],
+    ["verified_old_partial","historical_only","allow","allow","allow",2,2],
+    ["unknown_revision_partial","reconcile","hold","hold","allow",2,2],
+    ["newer_partial","reconcile","hold","hold","allow",2,2],
+    ["same_revision_changed_fill","reconcile","hold","hold","allow",2,2],
+    ["same_revision_changed_fee","reconcile","hold","hold","allow",2,2],
+    ["newer_changed_final_status","reconcile","hold","hold","allow",2,2],
+    ["newer_changed_notional","reconcile","hold","hold","allow",2,2],
+    ["reused_delivery_altered_payload","delivery_conflict","hold","hold","allow",2,1],
+    ["reused_source_altered_payload","source_conflict","hold","hold","allow",1,2],
+    ["unknown_incarnation","unbound_lineage","hold","hold","allow",2,2],
+    ["missing_no_correction_attestation","unsupported_semantics","hold","hold","allow",2,2],
+    ["unauthenticated_contradiction","unverified","allow","allow","allow",1,2],
+    ["untrusted_issuer","unverified","allow","allow","allow",1,2],
+    ["older_impossible_cumulative","reconcile","hold","hold","allow",2,2],
+    ["older_unproved_detail","reconcile","hold","hold","allow",2,2],
+    ["same_revision_partial","reconcile","hold","hold","allow",2,2]
+  ],
+  "invariants": {"raw_arrivals_after":2,"settlement_count":1,"release_total_cents":3000,"reservation_cents":0,"position_delta_cents":2000,"additional_ledger_mutations":0},
+  "sequences": [
+    {"name":"conflict_then_clean_or_retry_cannot_clear_hold","inputs":["newer_partial","exact_retry","new_observation_same_terminal"],"final_scope":["hold","hold","allow"],"raw_arrivals":4},
+    {"name":"untrusted_id_cannot_poison_later_authenticated_occurrence","inputs":["unauthenticated_contradiction","new_observation_same_terminal"],"final_scope":["allow","allow","allow"],"raw_arrivals":3}
+  ]
+}

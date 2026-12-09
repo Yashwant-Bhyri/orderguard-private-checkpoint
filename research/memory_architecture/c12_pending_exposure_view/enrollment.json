@@ -1,0 +1,56 @@
+{
+  "format": "c12-local-pending-enrollment/1",
+  "scope_basis": "closed fictional paper roster; not an independent source attestation",
+  "domains": {
+    "shared": {
+      "scope": "demo/desk-A",
+      "stream": "paper-stream/shared/inc-001",
+      "head": {
+        "seq": 6,
+        "hash": "b7fbb42dba6b9798eebf62bbb0a0012b34d25c215810de75fdc34f2cb6b7d928"
+      },
+      "cut_label": "t-close-07",
+      "currency": "USD",
+      "period": "point_in_time_open_reservations",
+      "declared_roster_complete": true,
+      "members": [
+        {
+          "agent": "amber",
+          "contract_id": "c-a",
+          "escrow_node": "firm/A/amber"
+        },
+        {
+          "agent": "blue",
+          "contract_id": "c-b",
+          "escrow_node": "firm/A/blue"
+        }
+      ],
+      "comparison_cap_major_USD": 100,
+      "what_if_extra_major_USD": {
+        "amber": 10,
+        "blue": 10
+      }
+    },
+    "independent": {
+      "scope": "demo/desk-B",
+      "stream": "paper-stream/independent/inc-001",
+      "head": {
+        "seq": 2,
+        "hash": "2e4a1d25273ea9bc99d9d3c864945a46f58406cfbfbd6b361c80ff7dedfe37b3"
+      },
+      "cut_label": "t-close-07",
+      "currency": "USD",
+      "period": "point_in_time_open_reservations",
+      "declared_roster_complete": true,
+      "members": [
+        {
+          "agent": "cedar",
+          "contract_id": "c-c",
+          "escrow_node": "firm/B/cedar"
+        }
+      ],
+      "comparison_cap_major_USD": 100,
+      "what_if_extra_major_USD": {}
+    }
+  }
+}

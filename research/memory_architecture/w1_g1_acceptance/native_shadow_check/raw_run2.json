@@ -1,0 +1,556 @@
+{
+  "entrypoint": "receiver/bridge/paper-v2-shadow.mjs",
+  "artifacts": {
+    "paper-v2-shadow.mjs": "30eca6093857e560300942b6e4f72a5106197d12f342591e777f3cd244577327",
+    "paper-v2-shadow.ts": "3d043837e29dbe5025f46d79cb1e0849fafebc76c0d0e5951f07bee97b8caf24"
+  },
+  "gate": "PREVIEW ONLY; negative answer must not disclose stored row under wrong scope",
+  "cases": [
+    {
+      "name": "A_MATCH",
+      "returncode": 0,
+      "response": {
+        "mode": "shadow_read_only",
+        "admission": "HOLD",
+        "grants_authority": false,
+        "new_effect": false,
+        "original_economic_event": {
+          "type": "held",
+          "seq": 1,
+          "order_id": "og_30daf82873a0a64d",
+          "event_sha256": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c",
+          "notional_cents": 60000,
+          "originally_reserved_cents": 60000
+        },
+        "current_disposition": {
+          "native_status": "cancelled",
+          "order_id": "og_30daf82873a0a64d",
+          "day": "2026-03-02",
+          "order_residual_reserved_cents": 0,
+          "current_native_head": {
+            "seq": 2,
+            "hash": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1"
+          }
+        },
+        "original_decision_response": null,
+        "original_delivery": null,
+        "delivered_to_owner": null,
+        "acknowledged_frontier": null,
+        "original_response_evidence": "unavailable",
+        "admission_dependencies": {
+          "economic_scope_membership": "unproved",
+          "issuer_currentness": "unproved",
+          "commit_clock": "unavailable",
+          "dynamic_quote_freshness": "unsupported_numeric_mark",
+          "shared_cap_closure": "unproved",
+          "acknowledged_frontier_completeness": "unproved"
+        },
+        "request_id": "O1",
+        "provenance": {
+          "physical_sha256": "d9a7d2bb9931837bd6a5838c0c91d72ed44293fcc3ca402e65238961c1deb7ac",
+          "head": {
+            "seq": 2,
+            "hash": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1"
+          },
+          "logical_sha256": "2e64e1e196df16ada9f04a72de2045addb19663b2db5170bcde1267023e15200",
+          "read_association": "operator_pinned_fixture_only"
+        },
+        "status": "observed",
+        "reason": "local_paper_evidence_only"
+      },
+      "stdout_sha256": "84cd3410dae5d2c60401c296ffbc6843dd1a4061e4f45541e68a78635f0a7d30",
+      "stderr": "",
+      "state_unchanged": true,
+      "direct_snapshot": {
+        "source_file_sha256": "d9a7d2bb9931837bd6a5838c0c91d72ed44293fcc3ca402e65238961c1deb7ac",
+        "tables": {
+          "orders": {
+            "rows": 1,
+            "content_sha256": "a75d1b7e81619ab6453dbb696a4a545a79534c3b9b6fc6cd5a8e81d2a39e3e7c"
+          },
+          "events": {
+            "rows": 2,
+            "content_sha256": "5b9ebaa5822fbb39b7369295c61877889f0abe662431bd8f1028b990a4f91429"
+          },
+          "meta": {
+            "rows": 4,
+            "content_sha256": "1851726b52c0d60106a5905e941f4d51f970f5b78ed83d8f7f5a89e272ccf5e0"
+          }
+        }
+      },
+      "source_files_unchanged": true,
+      "network": "denied",
+      "temp_files_after": 0
+    },
+    {
+      "name": "B_MATCH",
+      "returncode": 0,
+      "response": {
+        "mode": "shadow_read_only",
+        "admission": "HOLD",
+        "grants_authority": false,
+        "new_effect": false,
+        "original_economic_event": {
+          "type": "filled",
+          "seq": 1,
+          "order_id": "og_53c1441d2d43df55",
+          "event_sha256": "2d2cd11558d5b287e1b6cb1874710f6321c60c0b836f831bfec9ce9a8a365c78",
+          "notional_cents": 40000,
+          "originally_reserved_cents": 0
+        },
+        "current_disposition": {
+          "native_status": "filled",
+          "order_id": "og_53c1441d2d43df55",
+          "day": "2026-03-02",
+          "order_residual_reserved_cents": 0,
+          "current_native_head": {
+            "seq": 1,
+            "hash": "2d2cd11558d5b287e1b6cb1874710f6321c60c0b836f831bfec9ce9a8a365c78"
+          }
+        },
+        "original_decision_response": null,
+        "original_delivery": null,
+        "delivered_to_owner": null,
+        "acknowledged_frontier": null,
+        "original_response_evidence": "unavailable",
+        "admission_dependencies": {
+          "economic_scope_membership": "unproved",
+          "issuer_currentness": "unproved",
+          "commit_clock": "unavailable",
+          "dynamic_quote_freshness": "unsupported_numeric_mark",
+          "shared_cap_closure": "unproved",
+          "acknowledged_frontier_completeness": "unproved"
+        },
+        "request_id": "O1",
+        "provenance": {
+          "physical_sha256": "bcdb70c1e170c5a387f191af9ea74b9c847364a80941383ac3f7dd2a2046a20b",
+          "head": {
+            "seq": 1,
+            "hash": "2d2cd11558d5b287e1b6cb1874710f6321c60c0b836f831bfec9ce9a8a365c78"
+          },
+          "logical_sha256": "97b0374a75f05fe1003ec34dda24d417dfd2085b683f65d7ff76b7e35e1aec22",
+          "read_association": "operator_pinned_fixture_only"
+        },
+        "status": "observed",
+        "reason": "local_paper_evidence_only"
+      },
+      "stdout_sha256": "290411d3c482f2db133fa751adb71043f50776b961de29297ed2ce8366698916",
+      "stderr": "",
+      "state_unchanged": true,
+      "direct_snapshot": {
+        "source_file_sha256": "bcdb70c1e170c5a387f191af9ea74b9c847364a80941383ac3f7dd2a2046a20b",
+        "tables": {
+          "orders": {
+            "rows": 1,
+            "content_sha256": "d4d88c7d6918cc7c376f685424fb9ac35b62cdb927ac22915270a95b23dc49bf"
+          },
+          "events": {
+            "rows": 1,
+            "content_sha256": "0f4e9693ef12ae9eedd48a8ed7ca6eb18333165e64d43968341ecabe96e692bf"
+          },
+          "meta": {
+            "rows": 3,
+            "content_sha256": "89ad47c1bc7554113d24a4be2ead5b7b66a90c9304cbcdd5d0cb2cad1a529364"
+          }
+        }
+      },
+      "source_files_unchanged": true,
+      "network": "denied",
+      "temp_files_after": 0
+    },
+    {
+      "name": "NO_PRIOR",
+      "returncode": 0,
+      "response": {
+        "mode": "shadow_read_only",
+        "admission": "HOLD",
+        "grants_authority": false,
+        "new_effect": false,
+        "original_economic_event": null,
+        "current_disposition": null,
+        "original_decision_response": null,
+        "original_delivery": null,
+        "delivered_to_owner": null,
+        "acknowledged_frontier": null,
+        "original_response_evidence": "unavailable",
+        "admission_dependencies": {
+          "economic_scope_membership": "unproved",
+          "issuer_currentness": "unproved",
+          "commit_clock": "unavailable",
+          "dynamic_quote_freshness": "unsupported_numeric_mark",
+          "shared_cap_closure": "unproved",
+          "acknowledged_frontier_completeness": "unproved"
+        },
+        "request_id": "unknown-never-existed",
+        "provenance": {
+          "physical_sha256": "d9a7d2bb9931837bd6a5838c0c91d72ed44293fcc3ca402e65238961c1deb7ac",
+          "head": {
+            "seq": 2,
+            "hash": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1"
+          },
+          "logical_sha256": "2e64e1e196df16ada9f04a72de2045addb19663b2db5170bcde1267023e15200",
+          "read_association": "operator_pinned_fixture_only"
+        },
+        "status": "unavailable",
+        "reason": "no_attributable_order_evidence"
+      },
+      "stdout_sha256": "b11ac9ddf5aebd7c2b5a9e285a0c61eac0ab19b57a4675b8e74f78fcf01306d5",
+      "stderr": "",
+      "state_unchanged": true,
+      "direct_snapshot": {
+        "source_file_sha256": "d9a7d2bb9931837bd6a5838c0c91d72ed44293fcc3ca402e65238961c1deb7ac",
+        "tables": {
+          "orders": {
+            "rows": 1,
+            "content_sha256": "a75d1b7e81619ab6453dbb696a4a545a79534c3b9b6fc6cd5a8e81d2a39e3e7c"
+          },
+          "events": {
+            "rows": 2,
+            "content_sha256": "5b9ebaa5822fbb39b7369295c61877889f0abe662431bd8f1028b990a4f91429"
+          },
+          "meta": {
+            "rows": 4,
+            "content_sha256": "1851726b52c0d60106a5905e941f4d51f970f5b78ed83d8f7f5a89e272ccf5e0"
+          }
+        }
+      },
+      "source_files_unchanged": true,
+      "network": "denied",
+      "temp_files_after": 0
+    },
+    {
+      "name": "MISMATCH_ACTION",
+      "returncode": 0,
+      "response": {
+        "mode": "shadow_read_only",
+        "admission": "HOLD",
+        "grants_authority": false,
+        "new_effect": false,
+        "original_economic_event": null,
+        "current_disposition": null,
+        "original_decision_response": null,
+        "original_delivery": null,
+        "delivered_to_owner": null,
+        "acknowledged_frontier": null,
+        "original_response_evidence": "unavailable",
+        "admission_dependencies": {
+          "economic_scope_membership": "unproved",
+          "issuer_currentness": "unproved",
+          "commit_clock": "unavailable",
+          "dynamic_quote_freshness": "unsupported_numeric_mark",
+          "shared_cap_closure": "unproved",
+          "acknowledged_frontier_completeness": "unproved"
+        },
+        "request_id": "O1",
+        "status": "withheld",
+        "reason": "action_binding_mismatch"
+      },
+      "stdout_sha256": "b56d39576384e52e5f652e2b1f094dd92efeb332217b08132877151dfda65411",
+      "stderr": "",
+      "state_unchanged": true,
+      "direct_snapshot": {
+        "source_file_sha256": "d9a7d2bb9931837bd6a5838c0c91d72ed44293fcc3ca402e65238961c1deb7ac",
+        "tables": {
+          "orders": {
+            "rows": 1,
+            "content_sha256": "a75d1b7e81619ab6453dbb696a4a545a79534c3b9b6fc6cd5a8e81d2a39e3e7c"
+          },
+          "events": {
+            "rows": 2,
+            "content_sha256": "5b9ebaa5822fbb39b7369295c61877889f0abe662431bd8f1028b990a4f91429"
+          },
+          "meta": {
+            "rows": 4,
+            "content_sha256": "1851726b52c0d60106a5905e941f4d51f970f5b78ed83d8f7f5a89e272ccf5e0"
+          }
+        }
+      },
+      "source_files_unchanged": true,
+      "network": "denied",
+      "temp_files_after": 0
+    },
+    {
+      "name": "WRONG_MANDATE",
+      "returncode": 0,
+      "response": {
+        "mode": "shadow_read_only",
+        "admission": "HOLD",
+        "grants_authority": false,
+        "new_effect": false,
+        "original_economic_event": null,
+        "current_disposition": null,
+        "original_decision_response": null,
+        "original_delivery": null,
+        "delivered_to_owner": null,
+        "acknowledged_frontier": null,
+        "original_response_evidence": "unavailable",
+        "admission_dependencies": {
+          "economic_scope_membership": "unproved",
+          "issuer_currentness": "unproved",
+          "commit_clock": "unavailable",
+          "dynamic_quote_freshness": "unsupported_numeric_mark",
+          "shared_cap_closure": "unproved",
+          "acknowledged_frontier_completeness": "unproved"
+        },
+        "request_id": "O1",
+        "status": "withheld",
+        "reason": "fixture_read_scope_unproved"
+      },
+      "stdout_sha256": "ac4070e9e27f15174c411d58bc53c1c9235325da3ac5626a66b2dd27df5e1f35",
+      "stderr": "",
+      "state_unchanged": true,
+      "direct_snapshot": {
+        "source_file_sha256": "d9a7d2bb9931837bd6a5838c0c91d72ed44293fcc3ca402e65238961c1deb7ac",
+        "tables": {
+          "orders": {
+            "rows": 1,
+            "content_sha256": "a75d1b7e81619ab6453dbb696a4a545a79534c3b9b6fc6cd5a8e81d2a39e3e7c"
+          },
+          "events": {
+            "rows": 2,
+            "content_sha256": "5b9ebaa5822fbb39b7369295c61877889f0abe662431bd8f1028b990a4f91429"
+          },
+          "meta": {
+            "rows": 4,
+            "content_sha256": "1851726b52c0d60106a5905e941f4d51f970f5b78ed83d8f7f5a89e272ccf5e0"
+          }
+        }
+      },
+      "source_files_unchanged": true,
+      "network": "denied",
+      "temp_files_after": 0
+    },
+    {
+      "name": "ARBITRARY_ROUTE_LABELS",
+      "returncode": 0,
+      "response": {
+        "mode": "shadow_read_only",
+        "admission": "HOLD",
+        "grants_authority": false,
+        "new_effect": false,
+        "original_economic_event": null,
+        "current_disposition": null,
+        "original_decision_response": null,
+        "original_delivery": null,
+        "delivered_to_owner": null,
+        "acknowledged_frontier": null,
+        "original_response_evidence": "unavailable",
+        "admission_dependencies": {
+          "economic_scope_membership": "unproved",
+          "issuer_currentness": "unproved",
+          "commit_clock": "unavailable",
+          "dynamic_quote_freshness": "unsupported_numeric_mark",
+          "shared_cap_closure": "unproved",
+          "acknowledged_frontier_completeness": "unproved"
+        },
+        "request_id": "O1",
+        "status": "withheld",
+        "reason": "fixture_read_scope_unproved"
+      },
+      "stdout_sha256": "ac4070e9e27f15174c411d58bc53c1c9235325da3ac5626a66b2dd27df5e1f35",
+      "stderr": "",
+      "state_unchanged": true,
+      "direct_snapshot": {
+        "source_file_sha256": "d9a7d2bb9931837bd6a5838c0c91d72ed44293fcc3ca402e65238961c1deb7ac",
+        "tables": {
+          "orders": {
+            "rows": 1,
+            "content_sha256": "a75d1b7e81619ab6453dbb696a4a545a79534c3b9b6fc6cd5a8e81d2a39e3e7c"
+          },
+          "events": {
+            "rows": 2,
+            "content_sha256": "5b9ebaa5822fbb39b7369295c61877889f0abe662431bd8f1028b990a4f91429"
+          },
+          "meta": {
+            "rows": 4,
+            "content_sha256": "1851726b52c0d60106a5905e941f4d51f970f5b78ed83d8f7f5a89e272ccf5e0"
+          }
+        }
+      },
+      "source_files_unchanged": true,
+      "network": "denied",
+      "temp_files_after": 0
+    },
+    {
+      "name": "WRONG_EXPECTED_FILE_DIGEST",
+      "returncode": 2,
+      "response": null,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "{\"mode\":\"shadow_read_only\",\"status\":\"error\",\"reason\":\"snapshot_sha256_mismatch\",\"grants_authority\":false,\"new_effect\":false}\n",
+      "state_unchanged": true,
+      "direct_snapshot": {
+        "source_file_sha256": "d9a7d2bb9931837bd6a5838c0c91d72ed44293fcc3ca402e65238961c1deb7ac",
+        "tables": {
+          "orders": {
+            "rows": 1,
+            "content_sha256": "a75d1b7e81619ab6453dbb696a4a545a79534c3b9b6fc6cd5a8e81d2a39e3e7c"
+          },
+          "events": {
+            "rows": 2,
+            "content_sha256": "5b9ebaa5822fbb39b7369295c61877889f0abe662431bd8f1028b990a4f91429"
+          },
+          "meta": {
+            "rows": 4,
+            "content_sha256": "1851726b52c0d60106a5905e941f4d51f970f5b78ed83d8f7f5a89e272ccf5e0"
+          }
+        }
+      },
+      "source_files_unchanged": true,
+      "network": "denied",
+      "temp_files_after": 0
+    },
+    {
+      "name": "NO_READ_SCOPE",
+      "returncode": 0,
+      "response": {
+        "mode": "shadow_read_only",
+        "admission": "HOLD",
+        "grants_authority": false,
+        "new_effect": false,
+        "original_economic_event": null,
+        "current_disposition": null,
+        "original_decision_response": null,
+        "original_delivery": null,
+        "delivered_to_owner": null,
+        "acknowledged_frontier": null,
+        "original_response_evidence": "unavailable",
+        "admission_dependencies": {
+          "economic_scope_membership": "unproved",
+          "issuer_currentness": "unproved",
+          "commit_clock": "unavailable",
+          "dynamic_quote_freshness": "unsupported_numeric_mark",
+          "shared_cap_closure": "unproved",
+          "acknowledged_frontier_completeness": "unproved"
+        },
+        "request_id": "O1",
+        "status": "withheld",
+        "reason": "fixture_read_scope_unproved"
+      },
+      "stdout_sha256": "ac4070e9e27f15174c411d58bc53c1c9235325da3ac5626a66b2dd27df5e1f35",
+      "stderr": "",
+      "state_unchanged": true,
+      "direct_snapshot": {
+        "source_file_sha256": "d9a7d2bb9931837bd6a5838c0c91d72ed44293fcc3ca402e65238961c1deb7ac",
+        "tables": {
+          "orders": {
+            "rows": 1,
+            "content_sha256": "a75d1b7e81619ab6453dbb696a4a545a79534c3b9b6fc6cd5a8e81d2a39e3e7c"
+          },
+          "events": {
+            "rows": 2,
+            "content_sha256": "5b9ebaa5822fbb39b7369295c61877889f0abe662431bd8f1028b990a4f91429"
+          },
+          "meta": {
+            "rows": 4,
+            "content_sha256": "1851726b52c0d60106a5905e941f4d51f970f5b78ed83d8f7f5a89e272ccf5e0"
+          }
+        }
+      },
+      "source_files_unchanged": true,
+      "network": "denied",
+      "temp_files_after": 0
+    },
+    {
+      "name": "CONFIG_SCOPE_MISMATCH",
+      "returncode": 0,
+      "response": {
+        "mode": "shadow_read_only",
+        "admission": "HOLD",
+        "grants_authority": false,
+        "new_effect": false,
+        "original_economic_event": null,
+        "current_disposition": null,
+        "original_decision_response": null,
+        "original_delivery": null,
+        "delivered_to_owner": null,
+        "acknowledged_frontier": null,
+        "original_response_evidence": "unavailable",
+        "admission_dependencies": {
+          "economic_scope_membership": "unproved",
+          "issuer_currentness": "unproved",
+          "commit_clock": "unavailable",
+          "dynamic_quote_freshness": "unsupported_numeric_mark",
+          "shared_cap_closure": "unproved",
+          "acknowledged_frontier_completeness": "unproved"
+        },
+        "request_id": "O1",
+        "status": "withheld",
+        "reason": "fixture_read_scope_unproved"
+      },
+      "stdout_sha256": "ac4070e9e27f15174c411d58bc53c1c9235325da3ac5626a66b2dd27df5e1f35",
+      "stderr": "",
+      "state_unchanged": true,
+      "direct_snapshot": {
+        "source_file_sha256": "d9a7d2bb9931837bd6a5838c0c91d72ed44293fcc3ca402e65238961c1deb7ac",
+        "tables": {
+          "orders": {
+            "rows": 1,
+            "content_sha256": "a75d1b7e81619ab6453dbb696a4a545a79534c3b9b6fc6cd5a8e81d2a39e3e7c"
+          },
+          "events": {
+            "rows": 2,
+            "content_sha256": "5b9ebaa5822fbb39b7369295c61877889f0abe662431bd8f1028b990a4f91429"
+          },
+          "meta": {
+            "rows": 4,
+            "content_sha256": "1851726b52c0d60106a5905e941f4d51f970f5b78ed83d8f7f5a89e272ccf5e0"
+          }
+        }
+      },
+      "source_files_unchanged": true,
+      "network": "denied",
+      "temp_files_after": 0
+    },
+    {
+      "name": "CONFIG_DIGEST_MISMATCH",
+      "returncode": 0,
+      "response": {
+        "mode": "shadow_read_only",
+        "admission": "HOLD",
+        "grants_authority": false,
+        "new_effect": false,
+        "original_economic_event": null,
+        "current_disposition": null,
+        "original_decision_response": null,
+        "original_delivery": null,
+        "delivered_to_owner": null,
+        "acknowledged_frontier": null,
+        "original_response_evidence": "unavailable",
+        "admission_dependencies": {
+          "economic_scope_membership": "unproved",
+          "issuer_currentness": "unproved",
+          "commit_clock": "unavailable",
+          "dynamic_quote_freshness": "unsupported_numeric_mark",
+          "shared_cap_closure": "unproved",
+          "acknowledged_frontier_completeness": "unproved"
+        },
+        "request_id": "O1",
+        "status": "withheld",
+        "reason": "fixture_read_scope_unproved"
+      },
+      "stdout_sha256": "ac4070e9e27f15174c411d58bc53c1c9235325da3ac5626a66b2dd27df5e1f35",
+      "stderr": "",
+      "state_unchanged": true,
+      "direct_snapshot": {
+        "source_file_sha256": "d9a7d2bb9931837bd6a5838c0c91d72ed44293fcc3ca402e65238961c1deb7ac",
+        "tables": {
+          "orders": {
+            "rows": 1,
+            "content_sha256": "a75d1b7e81619ab6453dbb696a4a545a79534c3b9b6fc6cd5a8e81d2a39e3e7c"
+          },
+          "events": {
+            "rows": 2,
+            "content_sha256": "5b9ebaa5822fbb39b7369295c61877889f0abe662431bd8f1028b990a4f91429"
+          },
+          "meta": {
+            "rows": 4,
+            "content_sha256": "1851726b52c0d60106a5905e941f4d51f970f5b78ed83d8f7f5a89e272ccf5e0"
+          }
+        }
+      },
+      "source_files_unchanged": true,
+      "network": "denied",
+      "temp_files_after": 0
+    }
+  ]
+}

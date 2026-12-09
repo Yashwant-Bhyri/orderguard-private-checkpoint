@@ -1,0 +1,182 @@
+{
+  "precommit_after_kill": {
+    "integrity": "ok",
+    "file_identity": [
+      16777234,
+      155734604
+    ],
+    "data": {
+      "decisions": [],
+      "reservations": [],
+      "scopes": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "incarnation": "crash-fixture",
+          "cap_cents": 8900,
+          "position_cents": 2400,
+          "reserved_cents": 0,
+          "now_ms": 1000,
+          "active": 1,
+          "authority_gen": 7,
+          "pending_gen": 0,
+          "quote_gen": 1,
+          "price_cents": 100,
+          "asof_ms": 900,
+          "max_age_ms": 100,
+          "quote_sha256": "cc22cfa3e98c125f8f8c6bea24100c054ef6ecb83bf1020f6f6bc5a5e3f544d6"
+        }
+      ]
+    }
+  },
+  "postcommit_before_kill": {
+    "integrity": "ok",
+    "file_identity": [
+      16777234,
+      155734604
+    ],
+    "data": {
+      "decisions": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "kill-after-commit",
+          "request_sha256": "98614bd3674aac4ba701c4882b017eaa4100d83a03ee34a415e607f0ada96280",
+          "verdict": "ALLOW",
+          "reason": "within_cap_reserved",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"crash-fixture\",\"pending_gen\":0,\"quote_sha256\":\"cc22cfa3e98c125f8f8c6bea24100c054ef6ecb83bf1020f6f6bc5a5e3f544d6\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":3900,\"evidence_is_authority\":false,\"evidence_ref\":\"synthetic-pointer-not-an-authority\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"crash-fixture\",\"pending_gen\":0,\"quote_sha256\":\"cc22cfa3e98c125f8f8c6bea24100c054ef6ecb83bf1020f6f6bc5a5e3f544d6\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":1,\"pre_position_cents\":2400,\"pre_reserved_cents\":0,\"reason\":\"within_cap_reserved\",\"receipt_sha256\":\"8d5fbf8a58fcf560f340e4751071b2c6d6c61770fb01086c959458ea2aa2ff9c\",\"request_id\":\"kill-after-commit\",\"request_sha256\":\"98614bd3674aac4ba701c4882b017eaa4100d83a03ee34a415e607f0ada96280\",\"tenant\":\"G1-T\",\"units\":39,\"verdict\":\"ALLOW\"}"
+        }
+      ],
+      "reservations": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "kill-after-commit",
+          "units": 39,
+          "price_cents": 100,
+          "cents": 3900,
+          "pending_gen": 1
+        }
+      ],
+      "scopes": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "incarnation": "crash-fixture",
+          "cap_cents": 8900,
+          "position_cents": 2400,
+          "reserved_cents": 3900,
+          "now_ms": 1000,
+          "active": 1,
+          "authority_gen": 7,
+          "pending_gen": 1,
+          "quote_gen": 1,
+          "price_cents": 100,
+          "asof_ms": 900,
+          "max_age_ms": 100,
+          "quote_sha256": "cc22cfa3e98c125f8f8c6bea24100c054ef6ecb83bf1020f6f6bc5a5e3f544d6"
+        }
+      ]
+    }
+  },
+  "after_restart": {
+    "integrity": "ok",
+    "file_identity": [
+      16777234,
+      155734604
+    ],
+    "data": {
+      "decisions": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "kill-after-commit",
+          "request_sha256": "98614bd3674aac4ba701c4882b017eaa4100d83a03ee34a415e607f0ada96280",
+          "verdict": "ALLOW",
+          "reason": "within_cap_reserved",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"crash-fixture\",\"pending_gen\":0,\"quote_sha256\":\"cc22cfa3e98c125f8f8c6bea24100c054ef6ecb83bf1020f6f6bc5a5e3f544d6\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":3900,\"evidence_is_authority\":false,\"evidence_ref\":\"synthetic-pointer-not-an-authority\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"crash-fixture\",\"pending_gen\":0,\"quote_sha256\":\"cc22cfa3e98c125f8f8c6bea24100c054ef6ecb83bf1020f6f6bc5a5e3f544d6\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":1,\"pre_position_cents\":2400,\"pre_reserved_cents\":0,\"reason\":\"within_cap_reserved\",\"receipt_sha256\":\"8d5fbf8a58fcf560f340e4751071b2c6d6c61770fb01086c959458ea2aa2ff9c\",\"request_id\":\"kill-after-commit\",\"request_sha256\":\"98614bd3674aac4ba701c4882b017eaa4100d83a03ee34a415e607f0ada96280\",\"tenant\":\"G1-T\",\"units\":39,\"verdict\":\"ALLOW\"}"
+        }
+      ],
+      "reservations": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "kill-after-commit",
+          "units": 39,
+          "price_cents": 100,
+          "cents": 3900,
+          "pending_gen": 1
+        }
+      ],
+      "scopes": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "incarnation": "crash-fixture",
+          "cap_cents": 8900,
+          "position_cents": 2400,
+          "reserved_cents": 3900,
+          "now_ms": 1000,
+          "active": 1,
+          "authority_gen": 7,
+          "pending_gen": 1,
+          "quote_gen": 1,
+          "price_cents": 100,
+          "asof_ms": 900,
+          "max_age_ms": 100,
+          "quote_sha256": "cc22cfa3e98c125f8f8c6bea24100c054ef6ecb83bf1020f6f6bc5a5e3f544d6"
+        }
+      ]
+    }
+  },
+  "after_retries": {
+    "integrity": "ok",
+    "file_identity": [
+      16777234,
+      155734604
+    ],
+    "data": {
+      "decisions": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "kill-after-commit",
+          "request_sha256": "98614bd3674aac4ba701c4882b017eaa4100d83a03ee34a415e607f0ada96280",
+          "verdict": "ALLOW",
+          "reason": "within_cap_reserved",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"crash-fixture\",\"pending_gen\":0,\"quote_sha256\":\"cc22cfa3e98c125f8f8c6bea24100c054ef6ecb83bf1020f6f6bc5a5e3f544d6\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":3900,\"evidence_is_authority\":false,\"evidence_ref\":\"synthetic-pointer-not-an-authority\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"crash-fixture\",\"pending_gen\":0,\"quote_sha256\":\"cc22cfa3e98c125f8f8c6bea24100c054ef6ecb83bf1020f6f6bc5a5e3f544d6\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":1,\"pre_position_cents\":2400,\"pre_reserved_cents\":0,\"reason\":\"within_cap_reserved\",\"receipt_sha256\":\"8d5fbf8a58fcf560f340e4751071b2c6d6c61770fb01086c959458ea2aa2ff9c\",\"request_id\":\"kill-after-commit\",\"request_sha256\":\"98614bd3674aac4ba701c4882b017eaa4100d83a03ee34a415e607f0ada96280\",\"tenant\":\"G1-T\",\"units\":39,\"verdict\":\"ALLOW\"}"
+        }
+      ],
+      "reservations": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "kill-after-commit",
+          "units": 39,
+          "price_cents": 100,
+          "cents": 3900,
+          "pending_gen": 1
+        }
+      ],
+      "scopes": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "incarnation": "crash-fixture",
+          "cap_cents": 8900,
+          "position_cents": 2400,
+          "reserved_cents": 3900,
+          "now_ms": 1000,
+          "active": 1,
+          "authority_gen": 7,
+          "pending_gen": 1,
+          "quote_gen": 1,
+          "price_cents": 100,
+          "asof_ms": 900,
+          "max_age_ms": 100,
+          "quote_sha256": "cc22cfa3e98c125f8f8c6bea24100c054ef6ecb83bf1020f6f6bc5a5e3f544d6"
+        }
+      ]
+    }
+  }
+}

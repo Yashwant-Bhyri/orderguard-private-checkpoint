@@ -1,0 +1,46 @@
+{
+  "checks": {
+    "partial": {
+      "application": "UNCLASSIFIED_REMAINDER",
+      "executed_cancelled_unclassified": [
+        39,
+        null,
+        1
+      ],
+      "native_held_cents": 40000,
+      "free_to_spend": null
+    },
+    "cancel-confirmed": {
+      "application": "ACCOUNTED_BY_FILLS_AND_CANCELLATION",
+      "executed_cancelled_unclassified": [
+        39,
+        1,
+        0
+      ],
+      "native_held_cents": 40000,
+      "free_to_spend": null
+    },
+    "corrected": {
+      "application": "CORRECTION_REOPENS_RESIDUAL_RECONCILIATION",
+      "executed_cancelled_unclassified": [
+        38,
+        1,
+        1
+      ],
+      "native_held_cents": 40000,
+      "free_to_spend": null
+    },
+    "conflict": {
+      "application": "RECONCILE_CONFLICT",
+      "executed_cancelled_unclassified": [
+        null,
+        1,
+        null
+      ],
+      "native_held_cents": 40000,
+      "free_to_spend": null
+    }
+  },
+  "wrong_generation": "SIDECAR_REQUESTED_INCARNATION_MISMATCH",
+  "native_snapshot_sidecar_and_c12_bytes_unchanged": true
+}

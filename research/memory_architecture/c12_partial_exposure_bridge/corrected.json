@@ -1,0 +1,103 @@
+{
+  "schema": "c12.partial-exposure-read/1",
+  "cut": "corrected",
+  "native_local_owner": {
+    "authority": "native receiver, only its own closed paper ledger at its verified event head",
+    "scope": {
+      "tenant": "DEMO",
+      "book": "A",
+      "mandate": "demo-lifecycle-A"
+    },
+    "order_id": "og_b5a44ed73b365a23",
+    "client_key": "paper-40",
+    "action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+    "creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+    "snapshot_sha256": "6f8a7ecd2da55d44e108cd9a0a4724cb81f900f7f6bb098c51198b96fb078f34",
+    "owner_event_head": {
+      "seq": 1,
+      "hash": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0"
+    },
+    "status": "held",
+    "owner_reported_held_USD_cents": 40000,
+    "actual_original_acknowledgement": null
+  },
+  "sidecar_display_binding": "MATCHED_FOR_OBSERVATION_ONLY",
+  "sidecar_observation": {
+    "receiver": "execution-sim/R1",
+    "fixture_order_incarnation": "sim-order/1",
+    "tape_sha256": "7a2d403ffc2e23090280cfbac8e6ac090e5eb297bd8e0ca7654d7e09e1d60658",
+    "enrollment": "fictional reports explicitly bind native action/creation hashes and scoped order; not a venue authentication",
+    "known_seq": 8,
+    "evidence": {
+      "occurrence": "obs-08",
+      "known_seq": 8,
+      "source": "execution_register",
+      "effective_tick": 13,
+      "event_id": "FIX-E2",
+      "kind": "fill_corrected",
+      "bytes": [
+        3973,
+        4570
+      ],
+      "sha256": "09e065bfd1d2c061179af0f9dffa93f4d709bd2aa0f910a06b1e11a6b983e910"
+    },
+    "state": "CORRECTION_REOPENS_RESIDUAL_RECONCILIATION",
+    "accepted_units": 40,
+    "executed_units": 38,
+    "cancelled_units": 1,
+    "unclassified_units": 1,
+    "venue_executed_units": null,
+    "settlement": "UNVERIFIED"
+  },
+  "separate_c12_owner": {
+    "owner": "Autonomy state replay of separately enrolled synthetic C12 stream",
+    "scope": "demo/desk-A",
+    "head": {
+      "fixture_clock": "t-close-07",
+      "enrolled_stream": "paper-stream/shared/inc-001",
+      "seq": 6,
+      "hash": "b7fbb42dba6b9798eebf62bbb0a0012b34d25c215810de75fdc34f2cb6b7d928"
+    },
+    "order": [
+      "paper-stream/shared/inc-001",
+      "O2"
+    ],
+    "reservation_id": "firm/A/blue#1:O2",
+    "original_key": "original/O2",
+    "escrow_node": "firm/A/blue",
+    "native_state": "acknowledged",
+    "reported_reserved_USD_major": 40,
+    "remaining_order_units": 40.0,
+    "relation": "NOT_AN_OWNER_OF_THE_RECEIVER_ROW; do not add, subtract or transfer these recorded amounts"
+  },
+  "join": {
+    "status": "NO_OWNER_BACKED_RESERVATION_EFFECT_BINDING",
+    "amount_releasable_USD_cents": null,
+    "shared_cap_headroom_USD_cents": null,
+    "applied_reservation_effect": null,
+    "may_admit_new_exposure": false,
+    "why": "receiver has no matching C12 original order key/reservation domain/incarnation and no owner-committed applied effect or revision; a fixture execution link is not that record"
+  },
+  "checked_native_record_types": {
+    "WorkingOrder": [
+      "order_id",
+      "agent",
+      "contract_id",
+      "symbol",
+      "side",
+      "quantity",
+      "filled",
+      "limit_price",
+      "state",
+      "idempotency_key",
+      "venue"
+    ],
+    "Reservation": [
+      "reservation_id",
+      "order_id",
+      "domain",
+      "notional_usd",
+      "risk_units"
+    ]
+  }
+}

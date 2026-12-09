@@ -1,0 +1,18 @@
+{
+  "control": "renamed case + renamed source IDs + reordered exact same public evidence",
+  "decision": {
+    "decision": "REJECT_KNOWN_DEVELOPMENT",
+    "matches": [
+      {
+        "known_case_id": "c259c72e1e6c01",
+        "matched_fields": [
+          "evidence_content_sha256"
+        ]
+      }
+    ]
+  },
+  "unmatched_control": {
+    "decision": "NO_KNOWN_EXACT_MATCH_NOT_HOLDOUT_CLEARANCE",
+    "matches": []
+  }
+}

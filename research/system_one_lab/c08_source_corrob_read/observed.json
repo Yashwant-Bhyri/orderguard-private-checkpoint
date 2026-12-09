@@ -1,0 +1,164 @@
+{
+  "cards": [
+    {
+      "as_known_at": "2025-02-06T09:20:00Z",
+      "case": "syndicated",
+      "citation_ids": [
+        "0649024d60a6de32953f3615d103614ffe1e84e68d4d4fd4da61fc1ba9856946",
+        "967eb4cbb63be8136e1260e9256a867a4f6e4dc42d15999f9b1829c4311779f1"
+      ],
+      "claim": {
+        "metric": "occupied_trays",
+        "observed_at": "2025-02-06T09:00:00Z",
+        "scope": "museum-nursery/room-R2",
+        "unit": "trays",
+        "value": 4
+      },
+      "distinct_citing_texts": 2,
+      "distinct_outlet_count": 2,
+      "effect": "none",
+      "independent_claim_supporting_root_count": 1,
+      "native_claim_flags": [],
+      "native_evidence_store": {
+        "independent_origins": 1,
+        "ok": false,
+        "problems": [
+          "1 independent origin(s); the contract asks for 2"
+        ],
+        "roots": [
+          "863c9eebcbfa9fab8983a4f06d4a6fee10da372732114409bc835280cb53b09e"
+        ]
+      },
+      "operator_next": "Request a second directly observed, relevant primary record; another rewrite is not confirmation.",
+      "registered_citing_outlets": [
+        "morning-brief",
+        "catalogue-desk"
+      ],
+      "registry_pin": "fe19ea1516ece946c8650afdaccf81e20ff03166daed9266743cf4222a318061",
+      "schema": "og.paper.claim-corroboration/v1",
+      "scope": "museum-nursery/room-R2",
+      "status": "insufficient_independent_support",
+      "supporting_primary_spans": [
+        {
+          "body_sha256": "b04e56e64969eb872656fb55c1285dfe551df014977c9fabede6d7468d470cc7",
+          "id": "manual",
+          "known_at": "2025-02-06T09:05:00Z",
+          "mechanism": "physical-hand-count",
+          "semantic_basis": "typed primary observation equals requested scope, measurement instant, metric, quantity and unit",
+          "supporting_bytes": [
+            79,
+            201
+          ]
+        }
+      ],
+      "unresolved_ancestry": [],
+      "verified_enrolled_root_count": 1
+    },
+    {
+      "as_known_at": "2025-02-06T09:20:00Z",
+      "case": "awaiting_original",
+      "citation_ids": [
+        "0211e18981f77100cd947ba5fb5587a3edf33b9fb67d33b8827c87c04f69a8d3"
+      ],
+      "claim": {
+        "metric": "occupied_trays",
+        "observed_at": "2025-02-06T09:00:00Z",
+        "scope": "museum-nursery/room-R2",
+        "unit": "trays",
+        "value": 4
+      },
+      "distinct_citing_texts": 1,
+      "distinct_outlet_count": 1,
+      "effect": "none",
+      "independent_claim_supporting_root_count": 0,
+      "native_claim_flags": [],
+      "native_evidence_store": {
+        "independent_origins": 1,
+        "ok": false,
+        "problems": [
+          "1 independent origin(s); the contract asks for 2"
+        ],
+        "roots": [
+          "0211e18981f77100cd947ba5fb5587a3edf33b9fb67d33b8827c87c04f69a8d3"
+        ]
+      },
+      "operator_next": "Obtain the referenced original and its intake record before counting the digest.",
+      "registered_citing_outlets": [
+        "image-desk-digest"
+      ],
+      "registry_pin": "fe19ea1516ece946c8650afdaccf81e20ff03166daed9266743cf4222a318061",
+      "schema": "og.paper.claim-corroboration/v1",
+      "scope": "museum-nursery/room-R2",
+      "status": "unknown_ancestry",
+      "supporting_primary_spans": [],
+      "unresolved_ancestry": [
+        "camera"
+      ],
+      "verified_enrolled_root_count": 0
+    },
+    {
+      "as_known_at": "2025-02-06T09:30:00Z",
+      "case": "two_primaries",
+      "citation_ids": [
+        "0649024d60a6de32953f3615d103614ffe1e84e68d4d4fd4da61fc1ba9856946",
+        "0211e18981f77100cd947ba5fb5587a3edf33b9fb67d33b8827c87c04f69a8d3"
+      ],
+      "claim": {
+        "metric": "occupied_trays",
+        "observed_at": "2025-02-06T09:00:00Z",
+        "scope": "museum-nursery/room-R2",
+        "unit": "trays",
+        "value": 4
+      },
+      "distinct_citing_texts": 2,
+      "distinct_outlet_count": 2,
+      "effect": "none",
+      "independent_claim_supporting_root_count": 2,
+      "native_claim_flags": [],
+      "native_evidence_store": {
+        "independent_origins": 2,
+        "ok": true,
+        "problems": [],
+        "roots": [
+          "6e689a5caf5aea5364c12e35281ddd7c66f374e270b8e62e1330c003e26f319c",
+          "863c9eebcbfa9fab8983a4f06d4a6fee10da372732114409bc835280cb53b09e"
+        ]
+      },
+      "operator_next": "Report the measured quantity, time, scope and both primary sources. Do not generalize to other properties.",
+      "registered_citing_outlets": [
+        "morning-brief",
+        "image-desk-digest"
+      ],
+      "registry_pin": "fe19ea1516ece946c8650afdaccf81e20ff03166daed9266743cf4222a318061",
+      "schema": "og.paper.claim-corroboration/v1",
+      "scope": "museum-nursery/room-R2",
+      "status": "corroborated_within_paper_registry",
+      "supporting_primary_spans": [
+        {
+          "body_sha256": "2156fe67672aaed935c9cb61e69ad5a9bdae3acfe74e48d228c1e105471e125e",
+          "id": "camera",
+          "known_at": "2025-02-06T09:24:00Z",
+          "mechanism": "independent-overhead-image",
+          "semantic_basis": "typed primary observation equals requested scope, measurement instant, metric, quantity and unit",
+          "supporting_bytes": [
+            105,
+            227
+          ]
+        },
+        {
+          "body_sha256": "b04e56e64969eb872656fb55c1285dfe551df014977c9fabede6d7468d470cc7",
+          "id": "manual",
+          "known_at": "2025-02-06T09:05:00Z",
+          "mechanism": "physical-hand-count",
+          "semantic_basis": "typed primary observation equals requested scope, measurement instant, metric, quantity and unit",
+          "supporting_bytes": [
+            79,
+            201
+          ]
+        }
+      ],
+      "unresolved_ancestry": [],
+      "verified_enrolled_root_count": 2
+    }
+  ]
+}

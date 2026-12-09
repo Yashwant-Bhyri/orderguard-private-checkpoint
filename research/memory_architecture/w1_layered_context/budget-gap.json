@@ -1,0 +1,1 @@
+{"action":"review-ticket","blocked_key":"review-ticket","execution_authority":false,"known_cut":20,"min_required_packet_bytes":4772,"reason":"mandatory_closure_over_budget","schema":"og.layered-context/1","scope":"T/A","status":"EVIDENCE_GAP","usable_for_review":false,"valid_at":50}

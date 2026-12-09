@@ -1,0 +1,63 @@
+{
+  "comparison": {
+    "full": {
+      "byte_identical_after_case_key_removed": false,
+      "changed_source_digests": 1,
+      "common_ids": 139,
+      "ids_only_in_one_arm": 0,
+      "relative_id_order_same": true
+    },
+    "lexical": {
+      "byte_identical_after_case_key_removed": true,
+      "changed_source_digests": 0,
+      "common_ids": 12,
+      "ids_only_in_one_arm": 0,
+      "relative_id_order_same": true
+    }
+  },
+  "model_calls": 0,
+  "outputs": [
+    {
+      "case_id": "c259c72e1e6c01",
+      "eligible_source_versions_read": 139,
+      "keyless_payload_sha256": "88d28d4bb308acf701313e6c81cfb443059c2b98af0f375f5700d89e56632b9e",
+      "packet_bytes": 66473,
+      "packet_sha256": "3c3294945ab90185282c97f047ddb1a0e3a9db9425f2368a953446373464ddd3",
+      "selected": 139,
+      "source_bytes_read": 22152,
+      "tier": "full"
+    },
+    {
+      "case_id": "96d9a16a997400",
+      "eligible_source_versions_read": 139,
+      "keyless_payload_sha256": "873892f91ef6e077708e94b76c6bfdf12f3cdf591aa47665c7eb328202b25949",
+      "packet_bytes": 66485,
+      "packet_sha256": "b2ee62132398de9db628871d11fc06782abcc7d406bc12ecf0e768725f569998",
+      "selected": 139,
+      "source_bytes_read": 22164,
+      "tier": "full"
+    },
+    {
+      "case_id": "c259c72e1e6c01",
+      "eligible_source_versions_read": 139,
+      "keyless_payload_sha256": "4ecc3f695ddf5fef3c37fd32d4c9e779ac05b65a50e0d17e63826c1523c634e2",
+      "packet_bytes": 6313,
+      "packet_sha256": "65af8489ea111a0dc9115936d391270a720e2dd79f70cf235bddfe9ac483484f",
+      "selected": 12,
+      "source_bytes_read": 22152,
+      "tier": "lexical"
+    },
+    {
+      "case_id": "96d9a16a997400",
+      "eligible_source_versions_read": 139,
+      "keyless_payload_sha256": "4ecc3f695ddf5fef3c37fd32d4c9e779ac05b65a50e0d17e63826c1523c634e2",
+      "packet_bytes": 6313,
+      "packet_sha256": "29b85a213be658b4d3104901fdc3e266dc85b6c87aed9a31eda8cc6ed5ca0a76",
+      "selected": 12,
+      "source_bytes_read": 22164,
+      "tier": "lexical"
+    }
+  ],
+  "r2_compiler_sha256": "b6355e36c7a24690564d0807de8a09fcfdc9528e68a8f1a9da30f02f7e8b4dc5",
+  "request_controls_match": true
+}

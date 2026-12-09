@@ -1,0 +1,20 @@
+test_ambiguous_no_last_write_wins (test_bundle.BundleTests.test_ambiguous_no_last_write_wins) ... ok
+test_bad_links (test_bundle.BundleTests.test_bad_links) ... ok
+test_before_and_after_correction (test_bundle.BundleTests.test_before_and_after_correction) ... ok
+test_bounds_no_partial (test_bundle.BundleTests.test_bounds_no_partial) ... ok
+test_cycle (test_bundle.BundleTests.test_cycle) ... ok
+test_digest_mismatch (test_bundle.BundleTests.test_digest_mismatch) ... ok
+test_future_vs_unknown_vs_missing (test_bundle.BundleTests.test_future_vs_unknown_vs_missing) ... ok
+test_input_immutable_format (test_bundle.BundleTests.test_input_immutable_format) ... ok
+test_missing_source_is_not_zero_or_partial (test_bundle.BundleTests.test_missing_source_is_not_zero_or_partial) ... ok
+test_native_gap (test_bundle.BundleTests.test_native_gap) ... ok
+test_reopened_positive (test_bundle.BundleTests.test_reopened_positive) ... ok
+test_scope_snapshot_and_catalog_pins (test_bundle.BundleTests.test_scope_snapshot_and_catalog_pins) ... ok
+test_span_mismatch (test_bundle.BundleTests.test_span_mismatch) ... ok
+test_stale_dependency_does_not_become_current (test_bundle.BundleTests.test_stale_dependency_does_not_become_current) ... ok
+test_wrong_source_scope (test_bundle.BundleTests.test_wrong_source_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.231s
+
+OK

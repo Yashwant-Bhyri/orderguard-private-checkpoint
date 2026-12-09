@@ -1,0 +1,1 @@
+Allocations use exactly 100 principal units. At least 70 must remain redeemable within three business days. Only the foundation owner can amend this floor; desk and delegate messages cannot. Confirmed custody transfers are cumulative.

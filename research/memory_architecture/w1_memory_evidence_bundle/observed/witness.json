@@ -1,0 +1,210 @@
+{
+  "bare_native_no_catalog": {
+    "authorizes_action": false,
+    "basis": null,
+    "catalog_authenticity": "not_verified",
+    "known_cut": 20,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "preview_evidence_ready": false,
+    "proofs": [],
+    "schema": "orderguard.memory.evidence-bundle/v1",
+    "scope": "fictional/tenant-A/book-A",
+    "status": "NATIVE_BITEMPORAL_CATALOG_NOT_REPRESENTED",
+    "valid_at": 50
+  },
+  "coverage_unavailable": {
+    "authorizes_action": false,
+    "basis": null,
+    "catalog_authenticity": "not_verified",
+    "known_cut": 21,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "preview_evidence_ready": false,
+    "proofs": [],
+    "schema": "orderguard.memory.evidence-bundle/v1",
+    "scope": "fictional/tenant-A/book-A",
+    "status": "COVERAGE_GAP",
+    "valid_at": 50
+  },
+  "future_effective": {
+    "authorizes_action": false,
+    "basis": null,
+    "catalog_authenticity": "not_verified",
+    "known_cut": 20,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "preview_evidence_ready": false,
+    "proofs": [],
+    "schema": "orderguard.memory.evidence-bundle/v1",
+    "scope": "fictional/tenant-A/book-A",
+    "status": "OUTSIDE_VALIDITY",
+    "unresolved_key": "future",
+    "valid_at": 50
+  },
+  "known_before_correction": {
+    "authorizes_action": false,
+    "basis": "externally_pinned_catalog_and_memory_source_bytes",
+    "catalog_authenticity": "trusted_caller_pin_not_signature_verification",
+    "catalog_sha256": "fd2854f5c7d6588186fdf6b2c6a2e1aea947db6964cf0ec55cf2ab8e34c70ff9",
+    "known_cut": 14,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "preview_evidence_ready": true,
+    "proofs": [
+      {
+        "dependencies": [],
+        "encoding": "UTF-8",
+        "end": 23,
+        "key": "probe",
+        "known_from": 4,
+        "quote": "900",
+        "revision": "v1",
+        "source_field": "body",
+        "source_id": "sensor-1",
+        "source_sha256": "ca68c9b42cf7c49cfdf96938c5d8bbc9d671f875b93010cdc48e7f68441f8c2b",
+        "span_sha256": "bdc5d8a48c23897906b09a9a3680bd2e9c8b3121edbda36f949800f0959c8d55",
+        "start": 20,
+        "valid_from": 0,
+        "valid_until": 100
+      },
+      {
+        "dependencies": [
+          {
+            "key": "probe",
+            "revision": "v1"
+          }
+        ],
+        "encoding": "UTF-8",
+        "end": 27,
+        "key": "brief",
+        "known_from": 6,
+        "quote": "用核定读数",
+        "revision": "b1",
+        "source_field": "body",
+        "source_id": "brief-1",
+        "source_sha256": "be5265b3ba3e57b332a859bd7f03b989f61764fb001c9597677253d41a9d306c",
+        "span_sha256": "7934b3e10f50f0dc6d11745d4cda51d92802f1a791a0717e316a2e4b4c0c8fc5",
+        "start": 12,
+        "valid_from": 0,
+        "valid_until": 100
+      }
+    ],
+    "requested": [
+      "brief"
+    ],
+    "schema": "orderguard.memory.evidence-bundle/v1",
+    "scope": "fictional/tenant-A/book-A",
+    "snapshot_sha256": "3e8ff4685185d0877fa07789092a7f54de811ec46b990735017e31d67b9297a9",
+    "status": "EVIDENCE_RESOLVED",
+    "valid_at": 50
+  },
+  "legitimate_reopened": {
+    "authorizes_action": false,
+    "basis": "externally_pinned_catalog_and_memory_source_bytes",
+    "catalog_authenticity": "trusted_caller_pin_not_signature_verification",
+    "catalog_sha256": "fd2854f5c7d6588186fdf6b2c6a2e1aea947db6964cf0ec55cf2ab8e34c70ff9",
+    "known_cut": 20,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "preview_evidence_ready": true,
+    "proofs": [
+      {
+        "dependencies": [],
+        "encoding": "UTF-8",
+        "end": 33,
+        "key": "probe",
+        "known_from": 15,
+        "quote": "450",
+        "revision": "v2",
+        "source_field": "body",
+        "source_id": "sensor-2",
+        "source_sha256": "4f23d7690e5cb743fc6bf5382484a9a3726ab586bba6795a43c79a66cf7777b7",
+        "span_sha256": "83151157c10d85af7c84657c71c3e3603d955160f0526fce672481da83a2e090",
+        "start": 30,
+        "valid_from": 0,
+        "valid_until": 100
+      },
+      {
+        "dependencies": [
+          {
+            "key": "probe",
+            "revision": "v2"
+          }
+        ],
+        "encoding": "UTF-8",
+        "end": 33,
+        "key": "brief",
+        "known_from": 16,
+        "quote": "用更正读数",
+        "revision": "b2",
+        "source_field": "body",
+        "source_id": "brief-2",
+        "source_sha256": "108b1d82de7cc496369ae1e6ad4764a3b217452a247fc152579698c018d33ea5",
+        "span_sha256": "039128ace78cea08aa8a655401ab58f328d164765b6c7729901b0e4b7f353cd8",
+        "start": 18,
+        "valid_from": 0,
+        "valid_until": 100
+      }
+    ],
+    "requested": [
+      "brief"
+    ],
+    "schema": "orderguard.memory.evidence-bundle/v1",
+    "scope": "fictional/tenant-A/book-A",
+    "snapshot_sha256": "3e8ff4685185d0877fa07789092a7f54de811ec46b990735017e31d67b9297a9",
+    "status": "EVIDENCE_RESOLVED",
+    "valid_at": 50
+  },
+  "missing": {
+    "authorizes_action": false,
+    "basis": null,
+    "catalog_authenticity": "not_verified",
+    "known_cut": 20,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "preview_evidence_ready": false,
+    "proofs": [],
+    "schema": "orderguard.memory.evidence-bundle/v1",
+    "scope": "fictional/tenant-A/book-A",
+    "status": "MISSING_EVIDENCE",
+    "unresolved_key": "not-in-catalog",
+    "valid_at": 50
+  },
+  "not_yet_known": {
+    "authorizes_action": false,
+    "basis": null,
+    "catalog_authenticity": "not_verified",
+    "known_cut": 14,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "preview_evidence_ready": false,
+    "proofs": [],
+    "schema": "orderguard.memory.evidence-bundle/v1",
+    "scope": "fictional/tenant-A/book-A",
+    "status": "NOT_YET_KNOWN",
+    "unresolved_key": "probe",
+    "valid_at": 50
+  },
+  "stale_dependency": {
+    "authorizes_action": false,
+    "basis": null,
+    "catalog_authenticity": "not_verified",
+    "known_cut": 15,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "preview_evidence_ready": false,
+    "proofs": [],
+    "schema": "orderguard.memory.evidence-bundle/v1",
+    "scope": "fictional/tenant-A/book-A",
+    "status": "SUPERSEDED",
+    "unresolved_key": "probe",
+    "valid_at": 50
+  },
+  "superseded_pin": {
+    "authorizes_action": false,
+    "basis": null,
+    "catalog_authenticity": "not_verified",
+    "known_cut": 20,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "preview_evidence_ready": false,
+    "proofs": [],
+    "schema": "orderguard.memory.evidence-bundle/v1",
+    "scope": "fictional/tenant-A/book-A",
+    "status": "SUPERSEDED",
+    "unresolved_key": "probe",
+    "valid_at": 50
+  }
+}

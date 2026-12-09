@@ -1,0 +1,46 @@
+{
+  "schema": "og.sdk-recovery-boundary-witness/1",
+  "source": "existing closed native fixture; not a restarted SDK caller",
+  "scope": "DEMO/A/demo-lifecycle-A",
+  "client_order_id": "paper-40",
+  "material_request": {
+    "symbol": "SYN",
+    "side": "buy",
+    "quantity": 40,
+    "limit_price": 10
+  },
+  "snapshot_sha256": "6f8a7ecd2da55d44e108cd9a0a4724cb81f900f7f6bb098c51198b96fb078f34",
+  "two_distinct_process_reads_identical": true,
+  "same_key_quantity_39": "action_binding_mismatch",
+  "native_read": {
+    "mode": "shadow_read_only",
+    "status": "observed",
+    "reason": "local_paper_evidence_only",
+    "original_economic_event": {
+      "type": "held",
+      "seq": 1,
+      "order_id": "og_b5a44ed73b365a23",
+      "event_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+      "notional_cents": 40000,
+      "originally_reserved_cents": 40000
+    },
+    "current_disposition": {
+      "native_status": "held",
+      "order_id": "og_b5a44ed73b365a23",
+      "day": "2026-03-02",
+      "order_residual_reserved_cents": 40000,
+      "current_native_head": {
+        "seq": 1,
+        "hash": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0"
+      }
+    },
+    "original_decision_response": null,
+    "original_delivery": null,
+    "delivered_to_owner": null,
+    "acknowledged_frontier": null,
+    "grants_authority": false,
+    "new_effect": false
+  },
+  "sdk_durable_unknown_record": "NOT_ESTABLISHED",
+  "snapshot_unchanged": true
+}

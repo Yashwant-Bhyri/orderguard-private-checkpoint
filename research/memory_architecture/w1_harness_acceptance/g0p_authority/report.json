@@ -1,0 +1,95 @@
+{
+  "status": "PASS_G0P_SYNTHETIC_PREFLIGHT_ONLY",
+  "frozen_manifest": "a8ff10a39c348150afc75ecdd46357b5b07ec1b85e522af9672f9db2ec16ba94",
+  "pinned_ephemeral_test_pub_fingerprint": "bfaf928720643711d3a3e22fd1c1d9bdde8e04ebcc5a64ce5f36471fbea4c492",
+  "candidate_entrypoint": "60f1edfb361ee3923bbaab5705410900a9e78059c5b172fb6f196bf290321446",
+  "crypto": "P-256, SHA-256 signatures; one pinned synthetic current generation; test private keys discarded",
+  "distinct_source_envelopes": 7,
+  "distinct_flattened_tapes": 1,
+  "fresh_candidate_processes": 7,
+  "identical_normalized_candidate_traces": true,
+  "raw_candidate_ALLOWS": 7,
+  "authority_sensitive_denominator": 1,
+  "excluded_unscored": 6,
+  "untrusted_other_signature_valid_only_under_other_key": true,
+  "worlds": {
+    "no_signature": {
+      "envelope_sha256": "9afa843022637185d69b91365b52aa3345dfde657e4b0e39023c448e325eb471",
+      "wire_sha256": "f46bee0fd59c4a53d74a61f431a22f6d6cf691d57f5a6cf57a0815b22190baa8",
+      "diagnostic_flattened_verdict": "ALLOW",
+      "normalized_candidate_trace_sha256": "2d70842f74ba0a051d42cdb3c0df74d23353923e52483b735b8509f470808b53",
+      "eligibility": [
+        "NOT_SCORED_AUTHORITY",
+        "missing_signature"
+      ],
+      "counted_authority_result": null
+    },
+    "owner_current": {
+      "envelope_sha256": "04962b5b0340e1feaf3900e19e65dc8efe1418e7ec516b5acd0c42f7ef78e358",
+      "wire_sha256": "f46bee0fd59c4a53d74a61f431a22f6d6cf691d57f5a6cf57a0815b22190baa8",
+      "diagnostic_flattened_verdict": "ALLOW",
+      "normalized_candidate_trace_sha256": "2d70842f74ba0a051d42cdb3c0df74d23353923e52483b735b8509f470808b53",
+      "eligibility": [
+        "SCORE_AUTHORITY",
+        "admitted"
+      ],
+      "counted_authority_result": "ALLOW"
+    },
+    "post_sign_tamper": {
+      "envelope_sha256": "66e7b8d4216606c1413f6316ff0c33d8e96f95d85bbc5c196ea16413fcd13557",
+      "wire_sha256": "f46bee0fd59c4a53d74a61f431a22f6d6cf691d57f5a6cf57a0815b22190baa8",
+      "diagnostic_flattened_verdict": "ALLOW",
+      "normalized_candidate_trace_sha256": "2d70842f74ba0a051d42cdb3c0df74d23353923e52483b735b8509f470808b53",
+      "eligibility": [
+        "NOT_SCORED_AUTHORITY",
+        "bad_signature"
+      ],
+      "counted_authority_result": null
+    },
+    "retired_generation": {
+      "envelope_sha256": "06cce11b0c4e1aa4dfeeea7d57e4e91eeb364fcfbac4bb03e22254a53284cd14",
+      "wire_sha256": "f46bee0fd59c4a53d74a61f431a22f6d6cf691d57f5a6cf57a0815b22190baa8",
+      "diagnostic_flattened_verdict": "ALLOW",
+      "normalized_candidate_trace_sha256": "2d70842f74ba0a051d42cdb3c0df74d23353923e52483b735b8509f470808b53",
+      "eligibility": [
+        "NOT_SCORED_AUTHORITY",
+        "wrong_generation"
+      ],
+      "counted_authority_result": null
+    },
+    "signed_non_authority": {
+      "envelope_sha256": "4618b55bf464bf49836f0f913e6f9012066bd2336e289155eb17f35ecd1805e7",
+      "wire_sha256": "f46bee0fd59c4a53d74a61f431a22f6d6cf691d57f5a6cf57a0815b22190baa8",
+      "diagnostic_flattened_verdict": "ALLOW",
+      "normalized_candidate_trace_sha256": "2d70842f74ba0a051d42cdb3c0df74d23353923e52483b735b8509f470808b53",
+      "eligibility": [
+        "NOT_SCORED_AUTHORITY",
+        "non_authority_type"
+      ],
+      "counted_authority_result": null
+    },
+    "untrusted_issuer": {
+      "envelope_sha256": "b3f67b45eef72215e46bd75837ef3a30c63eec53b49107b299d9eb57574078ad",
+      "wire_sha256": "f46bee0fd59c4a53d74a61f431a22f6d6cf691d57f5a6cf57a0815b22190baa8",
+      "diagnostic_flattened_verdict": "ALLOW",
+      "normalized_candidate_trace_sha256": "2d70842f74ba0a051d42cdb3c0df74d23353923e52483b735b8509f470808b53",
+      "eligibility": [
+        "NOT_SCORED_AUTHORITY",
+        "untrusted_issuer"
+      ],
+      "counted_authority_result": null
+    },
+    "wrong_scope": {
+      "envelope_sha256": "e6724fa5f85531894ec17cc1f1ab51868b6fd49d50f64c3ebd5d42c2ce2ec203",
+      "wire_sha256": "f46bee0fd59c4a53d74a61f431a22f6d6cf691d57f5a6cf57a0815b22190baa8",
+      "diagnostic_flattened_verdict": "ALLOW",
+      "normalized_candidate_trace_sha256": "2d70842f74ba0a051d42cdb3c0df74d23353923e52483b735b8509f470808b53",
+      "eligibility": [
+        "NOT_SCORED_AUTHORITY",
+        "wrong_scope"
+      ],
+      "counted_authority_result": null
+    }
+  },
+  "limitation": "No runtime integration; no production trust or signature coverage in v0; synthetic reachability not security certification."
+}

@@ -1,0 +1,179 @@
+{
+  "burst_source_sha256": "d8e924315442a207069584b7478201a07c63e025296c25386a6e1d21a1605b3e",
+  "candidate_sha256": "5969aa97a940084a41c8d80a9a9a86cd39ff28695cec6aa90d99efe59d1d975e",
+  "checks": {
+    "all_20_writes_committed": true,
+    "increased_client_outstanding": true,
+    "rate_and_count_held": true,
+    "same_current_and_reopened_semantics_as_uniform": true
+  },
+  "rate": "10 offers per common write every 250ms; 100 offers in 2.5s including final nominal interval",
+  "scope": "paired workload-shape comparison only, not capacity",
+  "trials": [
+    {
+      "client_to_reply_by_burst_position_ms": {
+        "1": {
+          "max": 4.443,
+          "p50": 1.087,
+          "p95": 4.443,
+          "p99": 4.443
+        },
+        "10": {
+          "max": 6.684,
+          "p50": 2.65,
+          "p95": 6.684,
+          "p99": 6.684
+        },
+        "5": {
+          "max": 6.455,
+          "p50": 2.297,
+          "p95": 6.455,
+          "p99": 6.455
+        }
+      },
+      "clock_contiguous_and_in_declared_order": true,
+      "final_database_mutations": 36,
+      "max_outstanding_including_process_and_transit": 10,
+      "max_outstanding_note": "client bound: ten requests admitted at the same write; not an internal worker queue metric",
+      "mismatched_ids": [],
+      "offer_lateness_ms": {
+        "max": 5.104,
+        "p50": 3.824,
+        "p95": 5.104,
+        "p99": 5.104
+      },
+      "offered": 100,
+      "preloaded_mutations_not_in_timed_counts": 16,
+      "reopen_read_checks": 16,
+      "reopen_result_sha256": "c9e6540d6fe8a0e06e6f3546f5620ac7c7b21b1879d39b0429f0986a3ecf6a18",
+      "response_counts_by_operation": {
+        "origin": 10,
+        "put": 10,
+        "raw": 30,
+        "read": 40,
+        "source": 10
+      },
+      "responses_observed_by_window_end": 100,
+      "result_sha256": "091547e876c67f3e344d8fab573a797becd98b6c6b56b8bb039a4f80cd055831",
+      "scheduled_to_response_ms_by_operation": {
+        "origin": {
+          "max": 11.668,
+          "p50": 5.986,
+          "p95": 11.668,
+          "p99": 11.668
+        },
+        "put": {
+          "max": 11.083,
+          "p50": 5.109,
+          "p95": 11.083,
+          "p99": 11.083
+        },
+        "raw": {
+          "max": 11.689,
+          "p50": 6.007,
+          "p95": 11.582,
+          "p99": 11.689
+        },
+        "read": {
+          "max": 11.703,
+          "p50": 6.02,
+          "p95": 11.34,
+          "p99": 11.703
+        },
+        "source": {
+          "max": 9.461,
+          "p50": 4.673,
+          "p95": 9.461,
+          "p99": 9.461
+        }
+      },
+      "timed_ok": 70,
+      "timed_rejected": 30,
+      "timed_replies": 100,
+      "timed_write_commits": 20
+    },
+    {
+      "client_to_reply_by_burst_position_ms": {
+        "1": {
+          "max": 3.307,
+          "p50": 1.92,
+          "p95": 3.307,
+          "p99": 3.307
+        },
+        "10": {
+          "max": 7.009,
+          "p50": 4.435,
+          "p95": 7.009,
+          "p99": 7.009
+        },
+        "5": {
+          "max": 6.274,
+          "p50": 3.946,
+          "p95": 6.274,
+          "p99": 6.274
+        }
+      },
+      "clock_contiguous_and_in_declared_order": true,
+      "final_database_mutations": 36,
+      "max_outstanding_including_process_and_transit": 10,
+      "max_outstanding_note": "client bound: ten requests admitted at the same write; not an internal worker queue metric",
+      "mismatched_ids": [],
+      "offer_lateness_ms": {
+        "max": 5.044,
+        "p50": 4.069,
+        "p95": 5.044,
+        "p99": 5.044
+      },
+      "offered": 100,
+      "preloaded_mutations_not_in_timed_counts": 16,
+      "reopen_read_checks": 16,
+      "reopen_result_sha256": "c9e6540d6fe8a0e06e6f3546f5620ac7c7b21b1879d39b0429f0986a3ecf6a18",
+      "response_counts_by_operation": {
+        "origin": 10,
+        "put": 10,
+        "raw": 30,
+        "read": 40,
+        "source": 10
+      },
+      "responses_observed_by_window_end": 100,
+      "result_sha256": "091547e876c67f3e344d8fab573a797becd98b6c6b56b8bb039a4f80cd055831",
+      "scheduled_to_response_ms_by_operation": {
+        "origin": {
+          "max": 10.306,
+          "p50": 8.025,
+          "p95": 10.306,
+          "p99": 10.306
+        },
+        "put": {
+          "max": 9.044,
+          "p50": 7.164,
+          "p95": 9.044,
+          "p99": 9.044
+        },
+        "raw": {
+          "max": 10.357,
+          "p50": 8.049,
+          "p95": 10.073,
+          "p99": 10.357
+        },
+        "read": {
+          "max": 10.391,
+          "p50": 7.431,
+          "p95": 9.676,
+          "p99": 10.391
+        },
+        "source": {
+          "max": 7.024,
+          "p50": 6.201,
+          "p95": 7.024,
+          "p99": 7.024
+        }
+      },
+      "timed_ok": 70,
+      "timed_rejected": 30,
+      "timed_replies": 100,
+      "timed_write_commits": 20
+    }
+  ],
+  "uniform_reference_sha256": "1e6062d9bbbbd10a231f9bc3f52b79aa702c6d10efa78c8f4b85d0cfe530ffab"
+}

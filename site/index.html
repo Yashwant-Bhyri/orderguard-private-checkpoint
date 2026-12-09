@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrderGuard · Let AI agents trade, keep control of every order</title>
+<meta name="description" content="Give agents the freedom to trade. Keep the authority to decide. OrderGuard sits between AI agents and your broker: every order is checked against what you signed, the facts it relied on, and what all your agents are doing together, before it reaches the market.">
+<meta name="color-scheme" content="light dark">
+<meta name="og-repo" content="">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5 17 4v5.5c0 4.2-2.8 7.3-7 9-4.2-1.7-7-4.8-7-9V4z' fill='%233355E6'/%3E%3Cpath d='m6.8 10 2.4 2.4L13.4 8' fill='none' stroke='white' stroke-width='1.8'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem("og-site-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}document.documentElement.classList.add("js");</script>
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="launch">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar" id="top">
+  <div class="wrap bar-in">
+    <a class="brand" href="#top" aria-label="OrderGuard, back to top">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5 17 4v5.5c0 4.2-2.8 7.3-7 9-4.2-1.7-7-4.8-7-9V4z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m6.8 10 2.4 2.4L13.4 8" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      <span>OrderGuard</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#story">The problem</a>
+      <a href="#system">How it works</a>
+      <a href="#scale">At scale</a>
+      <a href="#start">Developers</a>
+      <a href="vision.html">Vision</a>
+    </nav>
+    <span class="grow"></span>
+    <a class="bar-link" data-repo-link href="#">GitHub</a>
+    <button type="button" class="theme" id="theme" aria-label="Colour theme: follow the system. Activate to change.">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 3.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg>
+      <span id="theme-label">System</span>
+    </button>
+    <a class="btn primary sm" href="#start">Run the sandbox</a>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ===================================================================== what it is -->
+<section class="x-hero" aria-labelledby="h-hero">
+  <div class="wrap">
+    <div class="x-hero-copy">
+      <p class="eyebrow">Pre-trade control for AI agents <span class="preview">Preview</span></p>
+      <h1 id="h-hero" data-check="readme.promise">Give agents the freedom to trade. <br>Keep the authority to decide</h1>
+      <p class="lead">OrderGuard sits between your AI agents and your broker. Before any order reaches the market, it checks three things.</p>
+      <p class="ctas"><a class="btn primary" href="#start">Run the sandbox</a><button type="button" class="btn" id="film-open"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7.5-4.5z" fill="currentColor"/></svg>Watch the film</button></p>
+    </div>
+
+    <figure class="thesis" id="thesis" aria-label="Orders from AI agents pass through OrderGuard's three checks before reaching the broker">
+      <div class="th-col th-agents">
+        <p class="th-k">Your agents</p>
+        <div class="th-agent" data-a="chat"><i class="ic ic-chat"></i><span><b>Chat assistant</b><small>with broker tools over MCP</small></span></div>
+        <div class="th-agent" data-a="research"><i class="ic ic-team"></i><span><b>Research agents</b><small>reading filings and news</small></span></div>
+        <div class="th-agent" data-a="bot"><i class="ic ic-bot"></i><span><b>Your own bots</b><small>through the SDK or HTTP</small></span></div>
+      </div>
+      <div class="th-core">
+        <p class="th-k th-brand"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5 17 4v5.5c0 4.2-2.8 7.3-7 9-4.2-1.7-7-4.8-7-9V4z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>OrderGuard</p>
+        <div class="gate" data-g="signed"><span class="gate-n">Signed</span><span class="gate-d">Against the mandate you signed</span>
+          <ul class="gate-l"><li>Only actions you signed for</li><li>Only names on your list</li><li>Under the per-order limit</li><li>Inside today's budget, all agents together</li><li>Signature valid and not expired</li></ul><i class="gate-track"></i></div>
+        <div class="gate" data-g="checked"><span class="gate-n">Checked</span><span class="gate-d">Against sources the agent can't touch</span>
+          <ul class="gate-l"><li>Price against OrderGuard's own feed</li><li>Figures against the SEC filing</li><li>News confirmed by a second outlet</li><li>Hidden instructions screened out</li><li>Limit price near the real market</li></ul><i class="gate-track"></i></div>
+        <div class="gate" data-g="together"><span class="gate-n">Seen together</span><span class="gate-d">Across every agent you run</span>
+          <ul class="gate-l"><li>Swarm risk model on every order</li><li>Fits what the agent was asked to do</li><li>Crowding and runaway loops slowed</li><li>Large orders sent to a person</li><li>Every decision sealed with its reason</li></ul><i class="gate-track"></i></div>
+        <div class="th-ledger" aria-hidden="true"><span class="th-ledger-k">Sealed record</span><span class="th-blocks" id="th-blocks"></span></div>
+      </div>
+      <div class="th-col th-broker">
+        <p class="th-k">Your broker</p>
+        <div class="th-quote"><span class="th-sym">AAPL</span><span class="th-px" id="th-px"></span><svg class="th-spark" id="th-spark" viewBox="0 0 200 56" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+        <div class="th-fills" id="th-fills" aria-hidden="true"></div>
+        <div class="th-person"><i class="ic ic-person"></i><span><b>A person</b><small>approves what's held</small></span><span class="th-held" id="th-held"></span></div>
+      </div>
+      <div class="th-tokens" id="th-tokens" aria-hidden="true"></div>
+    </figure>
+  </div>
+</section>
+
+<!-- ===================================================================== the story: a thousand agents, then one, then the cascade -->
+<section class="story" id="story" aria-labelledby="h-story">
+  <div class="story-intro wrap">
+    <p class="eyebrow">Why it exists</p>
+    <h2 id="h-story">One request, six ways it goes wrong</h2>
+  </div>
+  <div class="pin" id="pin">
+    <div class="stage" id="stage" data-phase="swarm">
+      <div class="st-head">
+        <p class="st-phase" id="st-phase"></p>
+        <p class="st-say" id="st-say" aria-live="polite"></p>
+      </div>
+      <div class="st-main">
+        <canvas class="st-swarm" id="st-swarm" aria-hidden="true"></canvas>
+        <div class="st-card" id="st-card"></div>
+        <figure class="st-film" id="st-film">
+          <video id="st-video" muted playsinline preload="none"></video>
+          <figcaption id="st-film-cap"></figcaption>
+          <button type="button" class="st-film-x" id="st-film-x">Watch with sound</button>
+        </figure>
+        <div class="st-side">
+          <p class="st-k">Portfolio <small>shape only</small></p>
+          <svg class="st-pnl" id="st-pnl" viewBox="0 0 240 90" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <ol class="st-tally" id="st-tally"></ol>
+        </div>
+      </div>
+      <ol class="chain" id="chain" aria-label="Six steps of the cascade"></ol>
+      <div class="st-ctl"><button type="button" class="st-play" id="st-play" aria-label="Pause"><i></i></button><ol class="st-segs" id="st-segs" aria-label="Story steps"></ol></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================================== the system, one part at a time -->
+<section class="sys" id="system" aria-labelledby="h-system">
+  <div class="wrap">
+    <header class="sys-head">
+      <p class="eyebrow">How it works</p>
+      <h2 id="h-system">Plain code decides. Models can only make it stricter</h2>
+    </header>
+
+    <article class="part" id="p-mandate" aria-labelledby="h-mandate">
+      <div class="part-say">
+        <p class="part-n">The signed mandate</p>
+        <h3 id="h-mandate"><span data-hl="sign">You sign</span> what your agents may do, once. They work <span data-hl="inside">inside that envelope</span>, and <span data-hl="key">never hold the key</span>.</h3>
+        <ul class="part-facts" id="mandate-rows"></ul>
+      </div>
+      <figure class="part-fig envelope depth" id="envelope" aria-label="Agents working inside the signed mandate"></figure>
+    </article>
+
+    <article class="part flip" id="p-data" aria-labelledby="h-data">
+      <div class="part-say">
+        <p class="part-n">Trusted data</p>
+        <h3 id="h-data">Every <span data-hl="price">price</span>, <span data-hl="figure">figure</span> and <span data-hl="news">news story</span> an order relies on is checked against a source the agent can't touch.</h3>
+        <p class="part-stat" id="data-stat">In the recorded run, all <b data-f="launch.news.orders"></b> orders placed on one-source news, <b data-f="launch.news.usd"></b> in all, waited for a second source.</p>
+      </div>
+      <figure class="part-fig lanes depth" id="lanes" aria-label="Three inputs checked against trusted sources"></figure>
+    </article>
+
+    <article class="part launchpart" id="p-risk" aria-labelledby="h-risk">
+      <div class="part-say">
+        <p class="part-n">Introducing the swarm risk model</p>
+        <h3 id="h-risk">Limits see one order at a time. Harm in a swarm is <span data-hl="spread">spread across many</span>. So we trained our own model <span data-hl="whole">on the whole swarm</span>.</h3>
+        <dl class="spec" id="risk-spec">
+          <div><dt>Trained on</dt><dd><b data-f="launch.risk.corpus"></b><small>labelled agent orders</small></dd></div>
+          <div><dt>From</dt><dd><b><span data-f="launch.risk.runs"></span> recorded swarm runs</b><small><span data-f="launch.risk.size_lo"></span> to <span data-f="launch.risk.size_hi"></span> agents each</small></dd></div>
+          <div><dt>Reads</dt><dd><b><span data-f="launch.risk.features"></span> behavioural signals</b><small>what agents do, never what they say</small></dd></div>
+          <div><dt>On runs it never saw</dt><dd><b data-f="launch.risk.recall"></b><small>of harmful dollars stopped</small></dd></div>
+          <div><dt>Built from</dt><dd><b><span data-f="launch.families.trees"></span> boosted trees</b><small>plus <span data-f="launch.families.detectors"></span> detectors that set a floor training can't erase</small></dd></div>
+          <div><dt>Against colluders that adapt</dt><dd><b data-f="launch.families.adaptive"></b><small>of harmful dollars stopped when size, timing and names are randomised</small></dd></div>
+          <div><dt>Honest orders held</dt><dd><b data-f="launch.risk.honest_hold"></b><small>about one in <span data-f="launch.risk.honest_one_in"></span></small></dd></div>
+          <div><dt>Authority</dt><dd><b>Can hold</b><small>can never approve</small></dd></div>
+        </dl>
+      </div>
+      <figure class="part-fig swarmfig depth" id="swarmfig" aria-label="The risk model finds five agents acting as one"></figure>
+    </article>
+
+    <article class="part flip launchpart" id="p-adapter" aria-labelledby="h-adapter">
+      <div class="part-say">
+        <p class="part-n">And a decision adapter</p>
+        <h3 id="h-adapter">Before an agent gets any authority, it says what it needs. The adapter checks that <span data-hl="asks">what it asks for</span> serves <span data-hl="asked">what it was asked to do</span>.</h3>
+        <dl class="spec" id="adapter-spec">
+          <div><dt>Built as</dt><dd><b>A decision adapter</b><small>post-trained on an underlying decision model</small></dd></div>
+          <div><dt>It catches</dt><dd><b>Too much, the wrong thing, or a weaker safeguard</b><small>asked for quietly, inside your limits</small></dd></div>
+          <div><dt>Drafts that didn't fit their purpose</dt><dd><b><span data-f="launch.adapter.caught"></span> of <span data-f="launch.adapter.bad_n"></span></b><small>flagged</small></dd></div>
+          <div><dt>Drafts that did</dt><dd><b><span data-f="launch.adapter.ok_flag"></span> of <span data-f="launch.adapter.ok_n"></span></b><small>flagged</small></dd></div>
+          <div><dt>Cost</dt><dd><b data-f="launch.adapter2.cost"></b><small>per thousand drafts reviewed</small></dd></div>
+          <div><dt>Authority</dt><dd><b>Can add a hold</b><small>can never approve</small></dd></div>
+        </dl>
+      </div>
+      <figure class="part-fig adapter depth" id="adapter" aria-label="A draft order compared with its stated purpose"></figure>
+    </article>
+
+    <article class="part" id="p-super" aria-labelledby="h-super">
+      <div class="part-say">
+        <p class="part-n">Supervision</p>
+        <h3 id="h-super">When agents <span data-hl="crowd">crowd into the same trade</span>, their buying moves the price, and the rising price looks like proof. OrderGuard <span data-hl="slow">slows the crowd</span> before it feeds on itself.</h3>
+        <p class="part-stat" id="super-stat"></p>
+      </div>
+      <figure class="part-fig spiral depth" id="spiral" aria-label="A crowded trade, unsupervised and supervised"></figure>
+    </article>
+
+    <article class="part flip" id="p-queue" aria-labelledby="h-queue">
+      <div class="part-say">
+        <p class="part-n">The review queue</p>
+        <h3 id="h-queue">Held orders wait for a person, <span data-hl="rank">most money at stake first</span>, so <span data-hl="time">their time goes where the risk is</span>.</h3>
+        <p class="part-stat" id="queue-stat">In a queue of <b data-f="launch.queue.orders"></b> flagged orders, reviewing the most money at stake first found nine-tenths of the bad dollars in <b class="good" data-f="launch.queue.model"></b> reviews. First come, first served took <b class="bad" data-f="launch.queue.fifo"></b>.</p>
+      </div>
+      <figure class="part-fig queue depth" id="queue" aria-label="Held orders ranked by money at stake"></figure>
+    </article>
+
+    <article class="part" id="p-ledger" aria-labelledby="h-ledger">
+      <div class="part-say">
+        <p class="part-n">The ledger</p>
+        <h3 id="h-ledger">Every decision is <span data-hl="seal">sealed with its reason</span> into the one before it. <span data-hl="edit">Change any of them</span> and everything after it shows the break.</h3>
+      </div>
+      <figure class="part-fig ledger depth" id="ledger" aria-label="Decisions sealed into a chain"></figure>
+    </article>
+  </div>
+</section>
+
+<!-- ===================================================================== how it comes together -->
+<section class="together" id="together" aria-labelledby="h-together">
+  <div class="wrap">
+    <header class="sys-head">
+      <p class="eyebrow">How it comes together</p>
+      <h2 id="h-together">Code at the centre. Intelligence around it</h2>
+    </header>
+    <div class="tg-stage" id="tg-stage">
+      <figure class="tg-rings" id="tg-rings" aria-label="The parts of OrderGuard as rings around a core of plain code"></figure>
+      <figure class="tg-film" id="tg-film">
+        <video id="tg-video" muted playsinline preload="none"></video>
+        <figcaption>From the film: how it fits. Click to play it again.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================================== at scale -->
+<section class="scale" id="scale" aria-labelledby="h-scale">
+  <div class="wrap">
+    <header class="sys-head">
+      <p class="eyebrow">At scale</p>
+      <h2 id="h-scale">From one agent to a million</h2>
+    </header>
+  </div>
+  <div class="zoom" id="zoom">
+    <canvas class="zm-cv" id="zm-cv" aria-hidden="true"></canvas>
+    <ol class="zm-ruler" id="zm-ruler" aria-hidden="true"></ol>
+    <div class="zm-panel" id="zm-panel" aria-live="polite"></div>
+    <div class="st-ctl"><button type="button" class="st-play" id="zm-play" aria-label="Pause"><i></i></button><ol class="st-segs" id="zm-segs" aria-label="Scale steps"></ol></div>
+  </div>
+  <p class="center more"><a class="arrow" href="evidence.html">Every result, its files and how to rerun it</a></p>
+</section>
+
+<!-- ===================================================================== developers -->
+<section class="sec" id="start" aria-labelledby="h-start">
+  <div class="wrap split">
+    <header class="sec-head">
+      <p class="eyebrow">For developers</p>
+      <h2 id="h-start" data-t="readme.try_heading"></h2>
+      <p data-seg="readme.try_needs"></p>
+      <dl class="paths">
+        <div><dt>Sandbox</dt><dd>A signed mandate, the dashboard and recorded markets, offline</dd></div>
+        <div><dt>MCP</dt><dd>Guarded trading tools for any chat agent</dd></div>
+        <div><dt>Python</dt><dd>Wrap your agent loop</dd></div>
+        <div><dt>HTTP API</dt><dd>Check each proposed order</dd></div>
+      </dl>
+      <p class="ctas"><a class="btn primary" data-doc="docs/SANDBOX.md">Sandbox guide</a><a class="btn" data-doc="docs/QUICKSTART.md">Quickstart</a><a class="btn" data-doc="docs/API.md">API reference</a></p>
+    </header>
+    <div class="code depth" id="code">
+      <div class="code-tabs" role="tablist" aria-label="Integration">
+        <button type="button" role="tab" aria-selected="true" data-k="sandbox">Sandbox</button>
+        <button type="button" role="tab" aria-selected="false" data-k="mcp">MCP</button>
+        <button type="button" role="tab" aria-selected="false" data-k="python">Python</button>
+        <button type="button" role="tab" aria-selected="false" data-k="http">HTTP</button>
+      </div>
+      <button type="button" class="code-copy" id="code-copy">Copy</button>
+      <pre><code id="code-body"></code></pre>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================================== close -->
+<section class="close" aria-labelledby="h-close">
+  <div class="wrap">
+    <h2 id="h-close">OrderGuard is the runtime your trading agents run inside</h2>
+    <p class="close-sub">Agents get the freedom to act. You keep the signature, the record and the final say.</p>
+    <p class="ctas center"><a class="btn primary" href="#start">Run the sandbox</a><a class="btn" href="vision.html">Where it goes next</a></p>
+  </div>
+</section>
+
+</main>
+
+<dialog class="film-dlg" id="film-dlg" aria-label="OrderGuard film">
+  <div class="film">
+    <video id="film-v" controls playsinline preload="none" aria-describedby="film-now"></video>
+    <div class="film-bar">
+      <ol class="chapters" id="chapters" aria-label="Chapters">
+        <li><button type="button" data-clip="problem" aria-current="true"><i></i>The problem</button></li>
+        <li><button type="button" data-clip="what"><i></i>What it is</button></li>
+        <li><button type="button" data-clip="fits"><i></i>How it fits</button></li>
+        <li><button type="button" data-clip="order"><i></i>One order</button></li>
+        <li><button type="button" data-clip="attack"><i></i>Under attack</button></li>
+      </ol>
+      <button type="button" class="link" id="film-close">Close</button>
+    </div>
+    <p class="sr" id="film-now" aria-live="polite"></p>
+  </div>
+</dialog>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="brand-sm">OrderGuard</p>
+      <p class="hint">Pre-trade control for AI agents. <a href="evidence.html">Evidence</a> · <a href="vision.html">Vision</a></p>
+      <p class="hint" data-seg="readme.licence"></p>
+    </div>
+    <nav aria-label="Documentation"><ul class="learn" id="learn"></ul></nav>
+  </div>
+</footer>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<noscript><p class="noscript">This page draws its numbers and demos from data.json with JavaScript. The same numbers are in the repository's README and docs.</p></noscript>
+<script src="site.js" defer></script>
+</body>
+</html>

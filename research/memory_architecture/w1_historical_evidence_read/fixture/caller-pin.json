@@ -1,0 +1,33 @@
+{
+  "scope": "A",
+  "through_n": 25,
+  "through_hash": "35a6c4f881bd4b1d2442797732b20ffb6a598b3133238df7ba2c113048868d64",
+  "as_of": "2026-03-02T00:00:00Z",
+  "membership": {
+    "covenant-notice": "A",
+    "reserve-0": "A",
+    "reserve-1": "A",
+    "reserve-2": "A",
+    "reserve-3": "A",
+    "reserve-4": "A",
+    "reserve-5": "A",
+    "reserve-6": "A",
+    "reserve-7": "A",
+    "calendar-0": "A",
+    "calendar-1": "A",
+    "calendar-2": "A",
+    "calendar-3": "A",
+    "calendar-4": "A",
+    "calendar-5": "A",
+    "calendar-6": "A",
+    "calendar-7": "A",
+    "calendar-8": "A",
+    "calendar-9": "A",
+    "calendar-10": "A",
+    "calendar-11": "A",
+    "calendar-12": "A",
+    "owner-A": "A",
+    "owner-B": "B",
+    "sealed-later-date": "A"
+  }
+}

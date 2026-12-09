@@ -1,0 +1,12 @@
+# March changed. Which planning figure moves?
+
+Run `python3 -B research/decision_lineage/nonorder_plan_v1/review.py` from the worktree root. Add `--json` for the receipts (also saved in [observed.json](observed.json)). Reads five exact [fictional source records](sources.jsonl); no external data, production C07 ingestion, model or financial action.
+
+The originally filed March 2025 recognized revenue is **$100,000**; a later filing corrects the same month to **$90,000**. The planning policy explicitly assumes twelve months repeat March at constant pace. Its **annualized run rate**, not forecast or actual FY2025 recognized revenue, moves from **$1.20m to $1.08m**, so only the $1.10m planning review flag is reevaluated. The independently filed FY2024 recognized revenue is $1.20m. It shares neither the March measurement period nor its calculation, despite matching the original run rate numerically. FY2025 actual remains unknown in the enrolled records.
+
+## Receipt reuse, not one universal formula
+
+- Imports the actual stable receipt identifier and canonical serialization, bounded-integer predicate, and transitive dependency walker from `research/order_engine/decision_lineage_v1/lineage.py`. Actual calls to the planning consumer are recorded at separate knowledge cuts.
+- Does **not** pass money to the order engine's share subtraction. A small new finance-specific rule checks type, entity, ISO currency, minor-unit exponent, specific half-open month, constant-pace period and scale. Exact integer multiplication by 12 returns an annualized **rate** with no recognized fiscal period. The plan compares only annualized-rate operands aligned to the same source month/policy basis. Dates are filing-knowledge days plus effective accounting periods; no venue-style clock or daily precision claim.
+- Inputs, versioned operator/assumption, used references, filing and correction times, text byte ranges/hashes and planning result are exposed. The two results are actually replayed, not an assertion that an earlier plan was sent. File authentication and fiscal completeness are **not** established; this is an explicitly enrolled source grammar. Native C07 financial truth records would need their own semantics-preserving adapter; this increment does not infer a monthly measure from an annual filing.
+- `python3 -B research/decision_lineage/nonorder_plan_v1/check.py` verifies the entry point, source bytes/cut, selective plan calls, exact preserved prior year and currency/period/measure/assumption refusals.

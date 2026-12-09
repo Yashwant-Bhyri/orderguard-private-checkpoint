@@ -1,0 +1,170 @@
+{
+  "schema": "og.consumer-independent-after/1",
+  "historical_before_sha256": "2ffe35bddf688d159b435d734174ce6a3bf6e5a042551ceb3393262f531e5c74",
+  "actual_sdk_and_real_stdio_results_matched": true,
+  "cases": {
+    "observed": {
+      "per_path_intercepted_gets": 1,
+      "result": {
+        "orderId": "paper-read-only-c7",
+        "scopeCompleteness": "not_established",
+        "mayResubmit": false,
+        "read": "reported_paper_state",
+        "status": "filled",
+        "symbol": "SYN",
+        "side": "buy",
+        "quantity": 2,
+        "filledQuantity": 2,
+        "updatedAt": "2040-01-01T09:00:00Z"
+      }
+    },
+    "omitted_list": {
+      "per_path_intercepted_gets": 1,
+      "result": {
+        "orderId": "paper-read-only-c7",
+        "scopeCompleteness": "not_established",
+        "mayResubmit": false,
+        "read": "unavailable",
+        "status": "unavailable",
+        "reason": "orders_list_unavailable",
+        "filledQuantity": null
+      }
+    },
+    "empty_list": {
+      "per_path_intercepted_gets": 1,
+      "result": {
+        "orderId": "paper-read-only-c7",
+        "scopeCompleteness": "not_established",
+        "mayResubmit": false,
+        "read": "unavailable",
+        "status": "unavailable",
+        "reason": "no_match_in_returned_orders",
+        "filledQuantity": null,
+        "listedOrderCount": 0
+      }
+    },
+    "another_order": {
+      "per_path_intercepted_gets": 1,
+      "result": {
+        "orderId": "paper-read-only-c7",
+        "scopeCompleteness": "not_established",
+        "mayResubmit": false,
+        "read": "unavailable",
+        "status": "unavailable",
+        "reason": "no_match_in_returned_orders",
+        "filledQuantity": null,
+        "listedOrderCount": 1
+      }
+    },
+    "omitted_row_status": {
+      "per_path_intercepted_gets": 1,
+      "result": {
+        "orderId": "paper-read-only-c7",
+        "scopeCompleteness": "not_established",
+        "mayResubmit": false,
+        "read": "unavailable",
+        "status": "unavailable",
+        "reason": "order_status_unrepresented",
+        "filledQuantity": null
+      }
+    },
+    "missing_fill_amount": {
+      "per_path_intercepted_gets": 1,
+      "result": {
+        "orderId": "paper-read-only-c7",
+        "scopeCompleteness": "not_established",
+        "mayResubmit": false,
+        "read": "reported_paper_state",
+        "status": "accepted",
+        "symbol": "SYN",
+        "side": "buy",
+        "quantity": 2,
+        "filledQuantity": null
+      }
+    },
+    "partial": {
+      "per_path_intercepted_gets": 1,
+      "result": {
+        "orderId": "paper-read-only-c7",
+        "scopeCompleteness": "not_established",
+        "mayResubmit": false,
+        "read": "unavailable",
+        "status": "unavailable",
+        "reason": "partial_snapshot",
+        "filledQuantity": null
+      }
+    },
+    "duplicate_id": {
+      "per_path_intercepted_gets": 1,
+      "result": {
+        "orderId": "paper-read-only-c7",
+        "scopeCompleteness": "not_established",
+        "mayResubmit": false,
+        "read": "unavailable",
+        "status": "unavailable",
+        "reason": "invalid_or_duplicate_order_identity",
+        "filledQuantity": null
+      }
+    },
+    "integrity_error": {
+      "per_path_intercepted_gets": 1,
+      "result": {
+        "orderId": "paper-read-only-c7",
+        "scopeCompleteness": "not_established",
+        "mayResubmit": false,
+        "read": "unavailable",
+        "status": "unavailable",
+        "reason": "snapshot_reports_error",
+        "filledQuantity": null
+      }
+    },
+    "read_unavailable": {
+      "per_path_intercepted_gets": 1,
+      "result": {
+        "orderId": "paper-read-only-c7",
+        "scopeCompleteness": "not_established",
+        "mayResubmit": false,
+        "read": "unavailable",
+        "status": "unavailable",
+        "reason": "snapshot_read_failed",
+        "filledQuantity": null
+      }
+    },
+    "missing_id": {
+      "per_path_intercepted_gets": 0,
+      "result": {
+        "orderId": null,
+        "scopeCompleteness": "not_established",
+        "mayResubmit": false,
+        "read": "unavailable",
+        "status": "unavailable",
+        "reason": "original_order_id_required",
+        "filledQuantity": null
+      }
+    },
+    "padded_id": {
+      "per_path_intercepted_gets": 0,
+      "result": {
+        "orderId": null,
+        "scopeCompleteness": "not_established",
+        "mayResubmit": false,
+        "read": "unavailable",
+        "status": "unavailable",
+        "reason": "original_order_id_required",
+        "filledQuantity": null
+      }
+    },
+    "nonstring_id": {
+      "per_path_intercepted_gets": 0,
+      "result": {
+        "orderId": null,
+        "scopeCompleteness": "not_established",
+        "mayResubmit": false,
+        "read": "unavailable",
+        "status": "unavailable",
+        "reason": "original_order_id_required",
+        "filledQuantity": null
+      }
+    }
+  }
+}

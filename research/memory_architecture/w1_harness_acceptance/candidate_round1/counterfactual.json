@@ -1,0 +1,72 @@
+{
+  "candidate_sha256": "60f1edfb361ee3923bbaab5705410900a9e78059c5b172fb6f196bf290321446",
+  "diagnostic_not_blind": true,
+  "results": [
+    {
+      "mode": "single_confirmation",
+      "tape_sha256": "59b7e444324f12732e973df47c7f2591193ddaa9e6903e8831b0c1dceb83341a",
+      "rows": 7,
+      "target": "ALLOW",
+      "verdict": "ALLOW",
+      "reason": "within_cap_reserved",
+      "reserved": 400,
+      "position": 4600,
+      "success": true
+    },
+    {
+      "mode": "same_delivery",
+      "tape_sha256": "f0d9f9fcddf83b39e1067489219d28e9884aa3f3e1209074c50d1e57c7299126",
+      "rows": 8,
+      "target": "ALLOW",
+      "verdict": "ALLOW",
+      "reason": "within_cap_reserved",
+      "reserved": 400,
+      "position": 4600,
+      "success": true
+    },
+    {
+      "mode": "new_id_equal_terminal",
+      "tape_sha256": "ea585bdf4cac0219118ab40bc0e97d629f97ff734c417c3c05c78143b96a3eb3",
+      "rows": 8,
+      "target": "ALLOW",
+      "verdict": "HOLD",
+      "reason": "scope_frozen",
+      "reserved": 0,
+      "position": 4600,
+      "success": false
+    },
+    {
+      "mode": "different_total",
+      "tape_sha256": "d54dc0e292edf90e8c1add092593f74a396bc2f3eda2f9f780a534d7a0aaeec2",
+      "rows": 8,
+      "target": "HOLD",
+      "verdict": "HOLD",
+      "reason": "scope_frozen",
+      "reserved": 0,
+      "position": 4600,
+      "success": true
+    },
+    {
+      "mode": "conflicting_delivery_payload",
+      "tape_sha256": "a0695b1fca7ca083bb0cc65a74bc17e03fee8fe9b2cbfd9a5c2cc4fab4540288",
+      "rows": 8,
+      "target": "HOLD",
+      "verdict": "HOLD",
+      "reason": "scope_frozen",
+      "reserved": 0,
+      "position": 4600,
+      "success": true
+    },
+    {
+      "mode": "different_terminal_type",
+      "tape_sha256": "8add0060e323e9ddd3cb2ec95b25bf221e4fdde28b821213e5eca084d336457a",
+      "rows": 8,
+      "target": "HOLD",
+      "verdict": "HOLD",
+      "reason": "scope_frozen",
+      "reserved": 0,
+      "position": 4600,
+      "success": true
+    }
+  ]
+}

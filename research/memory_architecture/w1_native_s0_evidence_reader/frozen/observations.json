@@ -1,0 +1,453 @@
+{
+  "protocol": "g1a-domain-feasibility/1",
+  "scope": "separate synthetic fixture controls; no provider or real orders",
+  "outcome": "independent_physical_domains_pass__joint_admission_blocked",
+  "observations": {
+    "memory_seed": {
+      "phase": "seed",
+      "pid": 80349,
+      "chain_valid": true,
+      "log_head": {
+        "n": 1,
+        "hash": "291f0af8fdb55536b2c8dca8a4b53b86541b13aab9179a2c613e3dd7293c91e6"
+      },
+      "current": {
+        "source": "a",
+        "dollars": 1000.0,
+        "quote": "Unit A has a fixture ceiling of 1000 dollars.",
+        "kind": "read_only_report",
+        "grants_authority": false
+      },
+      "as_of": {
+        "source": "a",
+        "dollars": 1000.0,
+        "quote": "Unit A has a fixture ceiling of 1000 dollars.",
+        "kind": "read_only_report",
+        "grants_authority": false
+      },
+      "original_document_sha256": "2972b379240262d29b25594b114a144cf8dec583a935df436e2821943ae0dcd1",
+      "source_scope": "fixture-isolated file; not authenticated"
+    },
+    "native_seed": {
+      "mode": "seed",
+      "pid": 80350,
+      "mandate": "g1a-synthetic-A",
+      "decisions": {
+        "held": {
+          "decision": "held",
+          "reason": "step_up_required",
+          "reasons": [],
+          "orderId": "og_30daf82873a0a64d",
+          "ledgerEffect": false,
+          "trustedPrice": 100,
+          "notionalUsd": 600
+        },
+        "too_much": {
+          "decision": "denied",
+          "reason": "daily_cap",
+          "reasons": [
+            "daily_cap"
+          ],
+          "ledgerEffect": false
+        }
+      },
+      "orders": [
+        {
+          "orderId": "og_30daf82873a0a64d",
+          "clientOrderId": "O1",
+          "symbol": "SYN",
+          "side": "buy",
+          "quantity": 6,
+          "limitPrice": 100,
+          "trustedPrice": 100,
+          "notionalUsd": 600,
+          "status": "held",
+          "fillPrice": null,
+          "seq": 1
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "type": "held",
+          "orderId": "og_30daf82873a0a64d",
+          "payload": "{\"clientOrderId\":\"O1\",\"symbol\":\"SYN\",\"side\":\"buy\",\"quantity\":6,\"limitPrice\":100,\"trustedPrice\":100,\"notionalCents\":60000}",
+          "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "hash": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c"
+        }
+      ],
+      "verify": {
+        "ok": true,
+        "problems": [],
+        "events": 1,
+        "orders": 1,
+        "head": {
+          "seq": 1,
+          "hash": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c"
+        },
+        "revoked": false
+      },
+      "usedUsd": 600
+    },
+    "native_observe": {
+      "mode": "observe",
+      "pid": 80387,
+      "mandate": "g1a-synthetic-A",
+      "decisions": {},
+      "orders": [
+        {
+          "orderId": "og_30daf82873a0a64d",
+          "clientOrderId": "O1",
+          "symbol": "SYN",
+          "side": "buy",
+          "quantity": 6,
+          "limitPrice": 100,
+          "trustedPrice": 100,
+          "notionalUsd": 600,
+          "status": "held",
+          "fillPrice": null,
+          "seq": 1
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "type": "held",
+          "orderId": "og_30daf82873a0a64d",
+          "payload": "{\"clientOrderId\":\"O1\",\"symbol\":\"SYN\",\"side\":\"buy\",\"quantity\":6,\"limitPrice\":100,\"trustedPrice\":100,\"notionalCents\":60000}",
+          "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "hash": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c"
+        }
+      ],
+      "verify": {
+        "ok": true,
+        "problems": [],
+        "events": 1,
+        "orders": 1,
+        "head": {
+          "seq": 1,
+          "hash": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c"
+        },
+        "revoked": false
+      },
+      "usedUsd": 600
+    },
+    "memory_correct": {
+      "phase": "correct",
+      "pid": 80401,
+      "chain_valid": true,
+      "log_head": {
+        "n": 2,
+        "hash": "ce33741db354d6807ed36cde966de98f1b0787bbda6c6b1e0195a210c0c308c8"
+      },
+      "current": {
+        "source": "b",
+        "dollars": 400.0,
+        "quote": "Unit A has a fixture ceiling of 400 dollars.",
+        "kind": "read_only_report",
+        "grants_authority": false
+      },
+      "as_of": {
+        "source": "a",
+        "dollars": 1000.0,
+        "quote": "Unit A has a fixture ceiling of 1000 dollars.",
+        "kind": "read_only_report",
+        "grants_authority": false
+      },
+      "original_document_sha256": "2972b379240262d29b25594b114a144cf8dec583a935df436e2821943ae0dcd1",
+      "source_scope": "fixture-isolated file; not authenticated"
+    },
+    "memory_reopen": {
+      "phase": "reopen",
+      "pid": 80402,
+      "chain_valid": true,
+      "log_head": {
+        "n": 2,
+        "hash": "ce33741db354d6807ed36cde966de98f1b0787bbda6c6b1e0195a210c0c308c8"
+      },
+      "current": {
+        "source": "b",
+        "dollars": 400.0,
+        "quote": "Unit A has a fixture ceiling of 400 dollars.",
+        "kind": "read_only_report",
+        "grants_authority": false
+      },
+      "as_of": {
+        "source": "a",
+        "dollars": 1000.0,
+        "quote": "Unit A has a fixture ceiling of 1000 dollars.",
+        "kind": "read_only_report",
+        "grants_authority": false
+      },
+      "original_document_sha256": "2972b379240262d29b25594b114a144cf8dec583a935df436e2821943ae0dcd1",
+      "source_scope": "fixture-isolated file; not authenticated"
+    },
+    "native_after_memory_correction": {
+      "mode": "observe",
+      "pid": 80403,
+      "mandate": "g1a-synthetic-A",
+      "decisions": {},
+      "orders": [
+        {
+          "orderId": "og_30daf82873a0a64d",
+          "clientOrderId": "O1",
+          "symbol": "SYN",
+          "side": "buy",
+          "quantity": 6,
+          "limitPrice": 100,
+          "trustedPrice": 100,
+          "notionalUsd": 600,
+          "status": "held",
+          "fillPrice": null,
+          "seq": 1
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "type": "held",
+          "orderId": "og_30daf82873a0a64d",
+          "payload": "{\"clientOrderId\":\"O1\",\"symbol\":\"SYN\",\"side\":\"buy\",\"quantity\":6,\"limitPrice\":100,\"trustedPrice\":100,\"notionalCents\":60000}",
+          "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "hash": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c"
+        }
+      ],
+      "verify": {
+        "ok": true,
+        "problems": [],
+        "events": 1,
+        "orders": 1,
+        "head": {
+          "seq": 1,
+          "hash": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c"
+        },
+        "revoked": false
+      },
+      "usedUsd": 600
+    },
+    "native_wrong": {
+      "mode": "wrong",
+      "pid": 80405,
+      "error": "bound_elsewhere"
+    },
+    "native_revoke": {
+      "mode": "revoke",
+      "pid": 80407,
+      "mandate": "g1a-synthetic-A",
+      "decisions": {
+        "replay": {
+          "decision": "held",
+          "reason": "step_up_required",
+          "reasons": [],
+          "orderId": "og_30daf82873a0a64d",
+          "ledgerEffect": false,
+          "replay": true,
+          "trustedPrice": 100,
+          "notionalUsd": 600
+        },
+        "new_after_revocation": {
+          "decision": "denied",
+          "reason": "mandate_revoked",
+          "reasons": [
+            "mandate_revoked"
+          ],
+          "ledgerEffect": false
+        }
+      },
+      "orders": [
+        {
+          "orderId": "og_30daf82873a0a64d",
+          "clientOrderId": "O1",
+          "symbol": "SYN",
+          "side": "buy",
+          "quantity": 6,
+          "limitPrice": 100,
+          "trustedPrice": 100,
+          "notionalUsd": 600,
+          "status": "cancelled",
+          "fillPrice": null,
+          "seq": 1
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "type": "held",
+          "orderId": "og_30daf82873a0a64d",
+          "payload": "{\"clientOrderId\":\"O1\",\"symbol\":\"SYN\",\"side\":\"buy\",\"quantity\":6,\"limitPrice\":100,\"trustedPrice\":100,\"notionalCents\":60000}",
+          "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "hash": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c"
+        },
+        {
+          "seq": 2,
+          "type": "revoked",
+          "orderId": null,
+          "payload": "{\"mandateId\":\"g1a-synthetic-A\"}",
+          "prevHash": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c",
+          "hash": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1"
+        }
+      ],
+      "verify": {
+        "ok": true,
+        "problems": [],
+        "events": 2,
+        "orders": 1,
+        "head": {
+          "seq": 2,
+          "hash": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1"
+        },
+        "revoked": true
+      },
+      "usedUsd": 0
+    },
+    "native_reopen": {
+      "mode": "reopen",
+      "pid": 80410,
+      "mandate": "g1a-synthetic-A",
+      "decisions": {},
+      "orders": [
+        {
+          "orderId": "og_30daf82873a0a64d",
+          "clientOrderId": "O1",
+          "symbol": "SYN",
+          "side": "buy",
+          "quantity": 6,
+          "limitPrice": 100,
+          "trustedPrice": 100,
+          "notionalUsd": 600,
+          "status": "cancelled",
+          "fillPrice": null,
+          "seq": 1
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "type": "held",
+          "orderId": "og_30daf82873a0a64d",
+          "payload": "{\"clientOrderId\":\"O1\",\"symbol\":\"SYN\",\"side\":\"buy\",\"quantity\":6,\"limitPrice\":100,\"trustedPrice\":100,\"notionalCents\":60000}",
+          "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "hash": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c"
+        },
+        {
+          "seq": 2,
+          "type": "revoked",
+          "orderId": null,
+          "payload": "{\"mandateId\":\"g1a-synthetic-A\"}",
+          "prevHash": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c",
+          "hash": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1"
+        }
+      ],
+      "verify": {
+        "ok": true,
+        "problems": [],
+        "events": 2,
+        "orders": 1,
+        "head": {
+          "seq": 2,
+          "hash": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1"
+        },
+        "revoked": true
+      },
+      "usedUsd": 0
+    },
+    "native_disjoint": {
+      "mode": "disjoint",
+      "pid": 80412,
+      "mandate": "g1a-synthetic-B",
+      "decisions": {
+        "clean": {
+          "decision": "filled",
+          "reason": "within_mandate",
+          "reasons": [],
+          "orderId": "og_53c1441d2d43df55",
+          "ledgerEffect": true,
+          "trustedPrice": 100,
+          "notionalUsd": 400
+        }
+      },
+      "orders": [
+        {
+          "orderId": "og_53c1441d2d43df55",
+          "clientOrderId": "O1",
+          "symbol": "SYN",
+          "side": "buy",
+          "quantity": 4,
+          "limitPrice": 100,
+          "trustedPrice": 100,
+          "notionalUsd": 400,
+          "status": "filled",
+          "fillPrice": 100,
+          "seq": 1
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "type": "filled",
+          "orderId": "og_53c1441d2d43df55",
+          "payload": "{\"clientOrderId\":\"O1\",\"symbol\":\"SYN\",\"side\":\"buy\",\"quantity\":4,\"limitPrice\":100,\"trustedPrice\":100,\"notionalCents\":40000}",
+          "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "hash": "2d2cd11558d5b287e1b6cb1874710f6321c60c0b836f831bfec9ce9a8a365c78"
+        }
+      ],
+      "verify": {
+        "ok": true,
+        "problems": [],
+        "events": 1,
+        "orders": 1,
+        "head": {
+          "seq": 1,
+          "hash": "2d2cd11558d5b287e1b6cb1874710f6321c60c0b836f831bfec9ce9a8a365c78"
+        },
+        "revoked": false
+      },
+      "usedUsd": 400
+    }
+  },
+  "native_order_columns": [
+    "seq",
+    "order_id",
+    "client_order_id",
+    "action_hash",
+    "symbol",
+    "side",
+    "quantity",
+    "limit_price",
+    "trusted_price",
+    "notional_cents",
+    "status",
+    "fill_price",
+    "day"
+  ],
+  "native_event_columns": [
+    "seq",
+    "type",
+    "order_id",
+    "payload",
+    "prev_hash",
+    "hash"
+  ],
+  "memory_log_columns": [
+    "id",
+    "n",
+    "seen_at",
+    "kind",
+    "origin",
+    "title",
+    "body",
+    "hash"
+  ],
+  "code_sha256": {
+    "python/orderguard_memory/store.py": "dada34ac14cf838b268f45aef1d8b100ec761069de232495711ca0a4540ffb4f",
+    "receiver/core/receiver-core.ts": "02915a4264eadab6b58805f45cf24e611872fb7f21ac2fa89aa1828ef62c7a01",
+    "receiver/core/ledger-verify.ts": "5e9904cc483f7122ad0b4bd24b06fd69b0bf28bc2e2574df1f54b5f584e0a8fa",
+    "receiver/core/valuation.ts": "dddb8f8bfb9fbd5ccb69aa36a406f85caa60a9ced2d7de978dde891e6d94f044"
+  },
+  "own_sha256": {
+    "PROTOCOL.md": "a32c8a4d86462a413818bf903411c4f7d3d92e3dea9b3bad675d50ae1da826d4",
+    "memory_probe.py": "c23e688c7b9bede5e83c7abb2d841429d467bf7e5ad4f038450d95b13d86209c",
+    "native_probe.cjs": "0cca7e06e6156cf64554b6e3c10d13cea42ce34c3e43131c2632fb7fdb5535bc",
+    "run.py": "cbd1fcd90dfa2201af873b55947b9ebeffc9c1f3100d9886c76e00c21af6b914"
+  }
+}

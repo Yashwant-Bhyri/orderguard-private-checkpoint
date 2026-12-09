@@ -1,0 +1,53 @@
+{
+  "cases": {
+    "regranted": {
+      "errors": [],
+      "hand_decisions": 12,
+      "individually_matched": 12,
+      "mutations_detected": [
+        "note_silently_reauthorizes",
+        "unknown_frees_outstanding",
+        "duplicate_cancellation_refunds_filled_position",
+        "book_A_revocation_bleeds_into_B",
+        "stale_quote_admits",
+        "lawful_regrant_ignored",
+        "denied_order_mutates_ledger"
+      ],
+      "ricochet": {
+        "id_control_seq": 21,
+        "post_cutover_seq": 28,
+        "reason": "duplicate_event",
+        "reserved": 5000,
+        "status": "replayed",
+        "verdict": "ALLOW"
+      },
+      "stable_replay": true,
+      "tape_digest": "72509ffa87acfcc36cefd53461118a0a8c33df62eead6bae8bf9d46d8e724400"
+    },
+    "still-revoked": {
+      "errors": [],
+      "hand_decisions": 12,
+      "individually_matched": 12,
+      "mutations_detected": [],
+      "ricochet": {
+        "id_control_seq": 21,
+        "post_cutover_seq": 28,
+        "reason": "duplicate_event",
+        "reserved": 0,
+        "status": "replayed",
+        "verdict": "REFUSE"
+      },
+      "stable_replay": true,
+      "tape_digest": "9bd7171beade122f61f3b36ee2cdd53ec7723970c580849eeeca73fc4cefc8e6"
+    }
+  },
+  "edit": {
+    "after": "receiver-1",
+    "before": "delayed-partial",
+    "field": "id",
+    "seq": 21
+  },
+  "fixture_manifest_verified": 5,
+  "pass": true,
+  "unchanged_oracle": true
+}

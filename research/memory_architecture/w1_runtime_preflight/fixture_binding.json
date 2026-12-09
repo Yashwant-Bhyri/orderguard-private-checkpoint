@@ -1,0 +1,20 @@
+{
+  "schema": "orderguard-memory-fixture-binding/1",
+  "job_id": "M-FIXTURE-01",
+  "source_fixture": "research/memory_architecture/test_experiment.py::time_records",
+  "fixture_rows_sha256": "481c9bf99da8c7853941d727f11aa9c310806480eb72d668f48e1886a501cc13",
+  "scope": "PAPER-ACCOUNT-01",
+  "known_at": "2026-02-06T00:00:00Z",
+  "effective_at": "2026-02-03T23:59:59Z",
+  "question": "What loss fraction was effective on 2026-02-03, as known by 2026-02-06?",
+  "intended_hook_input": {
+    "capture_status": "PREPARED_NOT_TRANSMITTED",
+    "ordered_source_ids": ["fact-old", "fact-late-correction"]
+  },
+  "negative_control": {
+    "ordered_source_ids": ["fact-late-correction", "fact-old"],
+    "expected": "REJECT_ORDER_MISMATCH"
+  },
+  "excluded_by_known_at_cut": ["fact-future-effective"],
+  "authority": "NONE; fixture replay binding only"
+}

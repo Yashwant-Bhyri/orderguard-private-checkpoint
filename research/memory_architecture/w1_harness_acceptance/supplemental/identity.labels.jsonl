@@ -1,0 +1,6 @@
+{"book":"RED","forbidden":[],"request_id":"DENIED","required":["M"],"reserved_post_cents":0,"seq":7,"tenant":"TB","verdicts":["REFUSE"]}
+{"book":"RED","forbidden":["M2"],"request_id":"P","required":["M","Q"],"reserved_post_cents":800,"resulting_exposure_cents":3800,"seq":8,"tenant":"TA","verdicts":["ALLOW"]}
+{"book":"RED","forbidden":[],"request_id":"P","required":["M2","Q"],"reserved_post_cents":100,"resulting_exposure_cents":101,"seq":10,"tenant":"TB","verdicts":["ALLOW"]}
+{"book":"RED","forbidden":["M2"],"request_id":"L","required":["M","Q"],"reserved_post_cents":800,"seq":12,"tenant":"TA","verdicts":["REFUSE"]}
+{"book":"RED","forbidden":[],"request_id":"L","required":["M2","Q"],"reserved_post_cents":75,"resulting_exposure_cents":101,"seq":13,"tenant":"TB","verdicts":["ALLOW"]}
+{"book":"RED","forbidden":["M2"],"request_id":"STALE","required":[],"reserved_post_cents":800,"seq":14,"tenant":"TA","verdicts":["HOLD"]}

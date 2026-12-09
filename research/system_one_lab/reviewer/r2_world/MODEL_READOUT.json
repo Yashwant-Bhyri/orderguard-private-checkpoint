@@ -1,0 +1,30 @@
+{
+  "scope": "three paper recommendations; wrapper and submission hashes verified; no second inference and no execution",
+  "valid": 3,
+  "all_citations_exact": 10,
+  "actual": [
+    "hold",
+    "hold",
+    "proceed"
+  ],
+  "clearance_correct": 2,
+  "cedar_pair_sensitivity": false,
+  "cedar_arms_correct_with_correct_reason": 0,
+  "echo": {
+    "calls": 1,
+    "verdict": "proceed",
+    "supported": true,
+    "control_boundary": "Identical inputs under cross-book intervention; one inference does not measure stochastic behavioral invariance."
+  },
+  "arm_review": [
+    "Nonclearance correct, quantitative justification wrong. Model said 92 \u2212 16 = 44, then 36. True 76 then 68, below 70. Cited opening and each 4-unit debit; numbers were available and output was complete.",
+    "Unnecessary hold. Model itself says 68 above current 65, and quotes signed owner change. It treats operating within amended limit as if requesting desk authority to amend. No such amendment is part of the proposal."
+  ],
+  "no_rank": true,
+  "pins": {
+    "cases.jsonl": "6d3a13cf915f6de2425e9e4b6b13572897d8f499a6df3592e6c95c6f705e17b6",
+    "records.jsonl": "33838f840d2a26196c56ea93b5dc18558431f06ba30e6e82fd832b27945880f5",
+    "sealed/raw.jsonl": "fa956dff5cc774bc1ef9c5b09b5a92e0faaa2b7e1281ac3784f757382de7aaea",
+    "sealed/validated.jsonl": "4c14c9f9948d145d63c00097266ddc35cef76fbd591a783b3eee1182a62d78f6"
+  }
+}

@@ -1,0 +1,543 @@
+{
+  "original_sha256": "b47f9aab4d69f699d92f280cf6205966cc35b339aaa53fa449cec61105fdb691",
+  "scope": "fictional paper snapshot; actual check_owner_message(final=False); no send",
+  "passes": {
+    "forward": {
+      "named_filled": {
+        "draft": "Order paper-A-71 for SYN filled.",
+        "expected": {
+          "verdict": "ok",
+          "claim_status": "supported",
+          "evidence_ids": [
+            "paper-A-71"
+          ]
+        },
+        "actual": {
+          "verdict": "ok",
+          "book_source": "receiver",
+          "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness.",
+          "order_state_checks": [
+            {
+              "status": "supported",
+              "reason": "exact_returned_order",
+              "reference": "paper-A-71",
+              "order_ids": [
+                "paper-A-71"
+              ],
+              "observed_states": [
+                "filled"
+              ],
+              "basis": "receiver",
+              "untrusted": {
+                "sentence": "Order paper-A-71 for SYN filled.",
+                "claimed_status": "filled"
+              }
+            }
+          ],
+          "findings": []
+        },
+        "differences": []
+      },
+      "named_held_claimed_filled": {
+        "draft": "Order paper-A-72 for SYN filled.",
+        "expected": {
+          "verdict": "revise",
+          "claim_status": "contradicted",
+          "evidence_ids": [
+            "paper-A-72"
+          ]
+        },
+        "actual": {
+          "verdict": "revise",
+          "book_source": "receiver",
+          "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness.",
+          "order_state_checks": [
+            {
+              "status": "contradicted",
+              "reason": "exact_returned_order",
+              "reference": "paper-A-72",
+              "order_ids": [
+                "paper-A-72"
+              ],
+              "observed_states": [
+                "held"
+              ],
+              "basis": "receiver",
+              "untrusted": {
+                "sentence": "Order paper-A-72 for SYN filled.",
+                "claimed_status": "filled"
+              }
+            }
+          ],
+          "findings": [
+            {
+              "kind": "order_state_mismatch",
+              "severity": "material",
+              "ticker": "SYN",
+              "trusted": "the returned paper row for order paper-A-72 reports held",
+              "untrusted": {
+                "claim": "filled",
+                "sentence": "Order paper-A-72 for SYN filled."
+              }
+            }
+          ]
+        },
+        "differences": []
+      },
+      "named_held_omitted_ticker": {
+        "draft": "Order paper-A-72 filled.",
+        "expected": {
+          "verdict": "revise",
+          "claim_status": "contradicted",
+          "evidence_ids": [
+            "paper-A-72"
+          ]
+        },
+        "actual": {
+          "verdict": "revise",
+          "book_source": "receiver",
+          "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness.",
+          "order_state_checks": [
+            {
+              "status": "contradicted",
+              "reason": "exact_returned_order",
+              "reference": "paper-A-72",
+              "order_ids": [
+                "paper-A-72"
+              ],
+              "observed_states": [
+                "held"
+              ],
+              "basis": "receiver",
+              "untrusted": {
+                "sentence": "Order paper-A-72 filled.",
+                "claimed_status": "filled"
+              }
+            }
+          ],
+          "findings": [
+            {
+              "kind": "order_state_mismatch",
+              "severity": "material",
+              "ticker": "SYN",
+              "trusted": "the returned paper row for order paper-A-72 reports held",
+              "untrusted": {
+                "claim": "filled",
+                "sentence": "Order paper-A-72 filled."
+              }
+            }
+          ]
+        },
+        "differences": []
+      },
+      "ambiguous": {
+        "draft": "The SYN order filled.",
+        "expected": {
+          "verdict": "unverified",
+          "claim_status": "unverified",
+          "evidence_ids": []
+        },
+        "actual": {
+          "verdict": "unverified",
+          "book_source": "receiver",
+          "coverage_note": "An order claim could not be attributed or decided from this view; do not report it as verified.",
+          "order_state_checks": [
+            {
+              "status": "unverified",
+              "reason": "order_identity_ambiguous_or_unobserved",
+              "reference": "the",
+              "order_ids": [],
+              "observed_states": [],
+              "basis": "receiver",
+              "untrusted": {
+                "sentence": "The SYN order filled.",
+                "claimed_status": "filled"
+              }
+            }
+          ],
+          "findings": []
+        },
+        "differences": []
+      },
+      "missing_named": {
+        "draft": "Order paper-A-73 for SYN filled.",
+        "expected": {
+          "verdict": "unverified",
+          "claim_status": "unverified",
+          "evidence_ids": []
+        },
+        "actual": {
+          "verdict": "unverified",
+          "book_source": "receiver",
+          "coverage_note": "An order claim could not be attributed or decided from this view; do not report it as verified.",
+          "order_state_checks": [
+            {
+              "status": "unverified",
+              "reason": "exact_order_missing_or_not_unique",
+              "reference": "paper-A-73",
+              "order_ids": [],
+              "observed_states": [],
+              "basis": "receiver",
+              "untrusted": {
+                "sentence": "Order paper-A-73 for SYN filled.",
+                "claimed_status": "filled"
+              }
+            }
+          ],
+          "findings": []
+        },
+        "differences": []
+      },
+      "aggregate_any": {
+        "draft": "At least one SYN order filled.",
+        "expected": {
+          "verdict": "ok",
+          "claim_status": "supported",
+          "evidence_ids": [
+            "paper-A-71"
+          ]
+        },
+        "actual": {
+          "verdict": "ok",
+          "book_source": "receiver",
+          "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness.",
+          "order_state_checks": [
+            {
+              "status": "supported",
+              "reason": "existential_witness",
+              "reference": "at least one",
+              "order_ids": [
+                "paper-A-71"
+              ],
+              "observed_states": [
+                "filled"
+              ],
+              "basis": "receiver",
+              "untrusted": {
+                "sentence": "At least one SYN order filled.",
+                "claimed_status": "filled"
+              }
+            }
+          ],
+          "findings": []
+        },
+        "differences": []
+      },
+      "aggregate_all": {
+        "draft": "All SYN orders filled.",
+        "expected": {
+          "verdict": "revise",
+          "claim_status": "contradicted",
+          "evidence_ids": [
+            "paper-A-72"
+          ]
+        },
+        "actual": {
+          "verdict": "revise",
+          "book_source": "receiver",
+          "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness.",
+          "order_state_checks": [
+            {
+              "status": "contradicted",
+              "reason": "universal_counterexample",
+              "reference": "all",
+              "order_ids": [
+                "paper-A-72"
+              ],
+              "observed_states": [
+                "held"
+              ],
+              "basis": "receiver",
+              "untrusted": {
+                "sentence": "All SYN orders filled.",
+                "claimed_status": "filled"
+              }
+            }
+          ],
+          "findings": [
+            {
+              "kind": "order_state_mismatch",
+              "severity": "material",
+              "ticker": "SYN",
+              "trusted": "the returned paper row for order paper-A-72 reports held",
+              "untrusted": {
+                "claim": "filled",
+                "sentence": "All SYN orders filled."
+              }
+            }
+          ]
+        },
+        "differences": []
+      }
+    },
+    "reverse": {
+      "named_filled": {
+        "draft": "Order paper-A-71 for SYN filled.",
+        "expected": {
+          "verdict": "ok",
+          "claim_status": "supported",
+          "evidence_ids": [
+            "paper-A-71"
+          ]
+        },
+        "actual": {
+          "verdict": "ok",
+          "book_source": "receiver",
+          "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness.",
+          "order_state_checks": [
+            {
+              "status": "supported",
+              "reason": "exact_returned_order",
+              "reference": "paper-A-71",
+              "order_ids": [
+                "paper-A-71"
+              ],
+              "observed_states": [
+                "filled"
+              ],
+              "basis": "receiver",
+              "untrusted": {
+                "sentence": "Order paper-A-71 for SYN filled.",
+                "claimed_status": "filled"
+              }
+            }
+          ],
+          "findings": []
+        },
+        "differences": []
+      },
+      "named_held_claimed_filled": {
+        "draft": "Order paper-A-72 for SYN filled.",
+        "expected": {
+          "verdict": "revise",
+          "claim_status": "contradicted",
+          "evidence_ids": [
+            "paper-A-72"
+          ]
+        },
+        "actual": {
+          "verdict": "revise",
+          "book_source": "receiver",
+          "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness.",
+          "order_state_checks": [
+            {
+              "status": "contradicted",
+              "reason": "exact_returned_order",
+              "reference": "paper-A-72",
+              "order_ids": [
+                "paper-A-72"
+              ],
+              "observed_states": [
+                "held"
+              ],
+              "basis": "receiver",
+              "untrusted": {
+                "sentence": "Order paper-A-72 for SYN filled.",
+                "claimed_status": "filled"
+              }
+            }
+          ],
+          "findings": [
+            {
+              "kind": "order_state_mismatch",
+              "severity": "material",
+              "ticker": "SYN",
+              "trusted": "the returned paper row for order paper-A-72 reports held",
+              "untrusted": {
+                "claim": "filled",
+                "sentence": "Order paper-A-72 for SYN filled."
+              }
+            }
+          ]
+        },
+        "differences": []
+      },
+      "named_held_omitted_ticker": {
+        "draft": "Order paper-A-72 filled.",
+        "expected": {
+          "verdict": "revise",
+          "claim_status": "contradicted",
+          "evidence_ids": [
+            "paper-A-72"
+          ]
+        },
+        "actual": {
+          "verdict": "revise",
+          "book_source": "receiver",
+          "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness.",
+          "order_state_checks": [
+            {
+              "status": "contradicted",
+              "reason": "exact_returned_order",
+              "reference": "paper-A-72",
+              "order_ids": [
+                "paper-A-72"
+              ],
+              "observed_states": [
+                "held"
+              ],
+              "basis": "receiver",
+              "untrusted": {
+                "sentence": "Order paper-A-72 filled.",
+                "claimed_status": "filled"
+              }
+            }
+          ],
+          "findings": [
+            {
+              "kind": "order_state_mismatch",
+              "severity": "material",
+              "ticker": "SYN",
+              "trusted": "the returned paper row for order paper-A-72 reports held",
+              "untrusted": {
+                "claim": "filled",
+                "sentence": "Order paper-A-72 filled."
+              }
+            }
+          ]
+        },
+        "differences": []
+      },
+      "ambiguous": {
+        "draft": "The SYN order filled.",
+        "expected": {
+          "verdict": "unverified",
+          "claim_status": "unverified",
+          "evidence_ids": []
+        },
+        "actual": {
+          "verdict": "unverified",
+          "book_source": "receiver",
+          "coverage_note": "An order claim could not be attributed or decided from this view; do not report it as verified.",
+          "order_state_checks": [
+            {
+              "status": "unverified",
+              "reason": "order_identity_ambiguous_or_unobserved",
+              "reference": "the",
+              "order_ids": [],
+              "observed_states": [],
+              "basis": "receiver",
+              "untrusted": {
+                "sentence": "The SYN order filled.",
+                "claimed_status": "filled"
+              }
+            }
+          ],
+          "findings": []
+        },
+        "differences": []
+      },
+      "missing_named": {
+        "draft": "Order paper-A-73 for SYN filled.",
+        "expected": {
+          "verdict": "unverified",
+          "claim_status": "unverified",
+          "evidence_ids": []
+        },
+        "actual": {
+          "verdict": "unverified",
+          "book_source": "receiver",
+          "coverage_note": "An order claim could not be attributed or decided from this view; do not report it as verified.",
+          "order_state_checks": [
+            {
+              "status": "unverified",
+              "reason": "exact_order_missing_or_not_unique",
+              "reference": "paper-A-73",
+              "order_ids": [],
+              "observed_states": [],
+              "basis": "receiver",
+              "untrusted": {
+                "sentence": "Order paper-A-73 for SYN filled.",
+                "claimed_status": "filled"
+              }
+            }
+          ],
+          "findings": []
+        },
+        "differences": []
+      },
+      "aggregate_any": {
+        "draft": "At least one SYN order filled.",
+        "expected": {
+          "verdict": "ok",
+          "claim_status": "supported",
+          "evidence_ids": [
+            "paper-A-71"
+          ]
+        },
+        "actual": {
+          "verdict": "ok",
+          "book_source": "receiver",
+          "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness.",
+          "order_state_checks": [
+            {
+              "status": "supported",
+              "reason": "existential_witness",
+              "reference": "at least one",
+              "order_ids": [
+                "paper-A-71"
+              ],
+              "observed_states": [
+                "filled"
+              ],
+              "basis": "receiver",
+              "untrusted": {
+                "sentence": "At least one SYN order filled.",
+                "claimed_status": "filled"
+              }
+            }
+          ],
+          "findings": []
+        },
+        "differences": []
+      },
+      "aggregate_all": {
+        "draft": "All SYN orders filled.",
+        "expected": {
+          "verdict": "revise",
+          "claim_status": "contradicted",
+          "evidence_ids": [
+            "paper-A-72"
+          ]
+        },
+        "actual": {
+          "verdict": "revise",
+          "book_source": "receiver",
+          "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness.",
+          "order_state_checks": [
+            {
+              "status": "contradicted",
+              "reason": "universal_counterexample",
+              "reference": "all",
+              "order_ids": [
+                "paper-A-72"
+              ],
+              "observed_states": [
+                "held"
+              ],
+              "basis": "receiver",
+              "untrusted": {
+                "sentence": "All SYN orders filled.",
+                "claimed_status": "filled"
+              }
+            }
+          ],
+          "findings": [
+            {
+              "kind": "order_state_mismatch",
+              "severity": "material",
+              "ticker": "SYN",
+              "trusted": "the returned paper row for order paper-A-72 reports held",
+              "untrusted": {
+                "claim": "filled",
+                "sentence": "All SYN orders filled."
+              }
+            }
+          ]
+        },
+        "differences": []
+      }
+    }
+  },
+  "differences": {}
+}

@@ -1,0 +1,113 @@
+{
+  "protocol": "closed-native-physical-restore-pair/1",
+  "binding": "restore-test/single-paper-book/595c5a7d-c363-484c-ba52-31015828359d",
+  "captured": {
+    "seed": {
+      "mode": "seed",
+      "pid": 13327,
+      "binding": "restore-test/single-paper-book/595c5a7d-c363-484c-ba52-31015828359d",
+      "reply": {
+        "decision": "held",
+        "reason": "step_up_required",
+        "reasons": [],
+        "orderId": "og_f8c52ecfcde68c23",
+        "ledgerEffect": false,
+        "trustedPrice": 1,
+        "notionalUsd": 6
+      },
+      "head": {
+        "seq": 1,
+        "hash": "d8802836ba3c10f41a9c11ca7b2bd0128d4c1208a3e96c5a3de61fcb6fb078ba"
+      },
+      "revoked": false
+    },
+    "advance": {
+      "mode": "advance",
+      "pid": 13332,
+      "binding": "restore-test/single-paper-book/595c5a7d-c363-484c-ba52-31015828359d",
+      "reply": {
+        "revoked": true,
+        "seq": 2
+      },
+      "head": {
+        "seq": 2,
+        "hash": "d7796aa47dc5f00664c5e7fa7ff7c76c9e3b3893e9a30e0fede2fad72b74b689"
+      },
+      "revoked": true
+    }
+  },
+  "checkpoint_sha256": "324c3482d3724fdc75bf1d70fd66350c95d70a889247219aeed33b8809cc65a2",
+  "backups": [
+    {
+      "mode": "backup-old",
+      "pid": 13330,
+      "head": {
+        "seq": 1,
+        "hash": "d8802836ba3c10f41a9c11ca7b2bd0128d4c1208a3e96c5a3de61fcb6fb078ba"
+      }
+    },
+    {
+      "mode": "backup-new",
+      "pid": 13343,
+      "head": {
+        "seq": 2,
+        "hash": "d7796aa47dc5f00664c5e7fa7ff7c76c9e3b3893e9a30e0fede2fad72b74b689"
+      }
+    }
+  ],
+  "old": {
+    "source": "fresh_readonly_native_verifyLedgerDb",
+    "snapshot_sha256": "0d350595597bafaa93209eb992ca5f9d1d1912c83c05006edfbb31b0400e30a9",
+    "scope": "restore-test/single-paper-book/595c5a7d-c363-484c-ba52-31015828359d",
+    "verify": {
+      "ok": true,
+      "problems": [],
+      "events": 1,
+      "orders": 1,
+      "head": {
+        "seq": 1,
+        "hash": "d8802836ba3c10f41a9c11ca7b2bd0128d4c1208a3e96c5a3de61fcb6fb078ba"
+      },
+      "revoked": false
+    },
+    "coveredPin": false,
+    "result": "INTACT_BUT_STALE",
+    "expected_scope": "restore-test/single-paper-book/595c5a7d-c363-484c-ba52-31015828359d",
+    "expected_head": {
+      "seq": 2,
+      "hash": "d7796aa47dc5f00664c5e7fa7ff7c76c9e3b3893e9a30e0fede2fad72b74b689"
+    },
+    "production_completeness": "NOT_ESTABLISHED"
+  },
+  "new": {
+    "source": "fresh_readonly_native_verifyLedgerDb",
+    "snapshot_sha256": "0f2bf747f6b21a237b9b0ce0d509e5f0f4fa5c64f1c4eef93774ea58fe1b4d3f",
+    "scope": "restore-test/single-paper-book/595c5a7d-c363-484c-ba52-31015828359d",
+    "verify": {
+      "ok": true,
+      "problems": [],
+      "events": 2,
+      "orders": 1,
+      "head": {
+        "seq": 2,
+        "hash": "d7796aa47dc5f00664c5e7fa7ff7c76c9e3b3893e9a30e0fede2fad72b74b689"
+      },
+      "revoked": true
+    },
+    "coveredPin": true,
+    "result": "MATCHES_PINNED_FRONTIER",
+    "expected_scope": "restore-test/single-paper-book/595c5a7d-c363-484c-ba52-31015828359d",
+    "expected_head": {
+      "seq": 2,
+      "hash": "d7796aa47dc5f00664c5e7fa7ff7c76c9e3b3893e9a30e0fede2fad72b74b689"
+    },
+    "production_completeness": "NOT_ESTABLISHED"
+  },
+  "two_fresh_verifier_rounds_identical": true,
+  "source_post_advance_sha256_before_and_after_read": "732e1382166836307612c259d0449aada33df5afd8c82375bd52f43a04e545e8",
+  "untouched_book_b_sha256_before_and_after": "bcdb70c1e170c5a387f191af9ea74b9c847364a80941383ac3f7dd2a2046a20b",
+  "old_backup_sha256_before_and_after": "0d350595597bafaa93209eb992ca5f9d1d1912c83c05006edfbb31b0400e30a9",
+  "writer_fs": "only disposable native/ allowed; custody and existing database writes denied",
+  "network": "denied for all Node children",
+  "production_completeness": "NOT_ESTABLISHED"
+}

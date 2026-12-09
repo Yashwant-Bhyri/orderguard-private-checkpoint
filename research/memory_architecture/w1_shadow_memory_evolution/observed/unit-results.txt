@@ -1,0 +1,19 @@
+test_actual (test_experiment.Lab) ... ok
+test_any_old_answer_change_blocks_promotion_even_if_utility_improves (test_experiment.Lab) ... ok
+test_copied_notice_and_dangling_basis_never_become_new_facts (test_experiment.Lab) ... ok
+test_declaration_is_an_attributed_statement (test_experiment.Lab) ... ok
+test_dropped_fact_is_rejected (test_experiment.Lab) ... ok
+test_forged_promoted_role_is_rejected (test_experiment.Lab) ... ok
+test_future_withdrawal_does_not_update_old_cut (test_experiment.Lab) ... ok
+test_mutating_archived_bytes_blocks_even_when_no_queried_value_changes (test_experiment.Lab) ... ok
+test_no_cross_scope_override (test_experiment.Lab) ... ok
+test_no_winner_on_unlinked_disagreement (test_experiment.Lab) ... ok
+test_refers_to_proven_span_not_summary (test_experiment.Lab) ... ok
+test_shifted_multibyte_span_fails (test_experiment.Lab) ... ok
+test_tag_elevation_fails_even_if_quote_matches (test_experiment.Lab) ... ok
+test_wait_for_new_form (test_experiment.Lab) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.005s
+
+OK

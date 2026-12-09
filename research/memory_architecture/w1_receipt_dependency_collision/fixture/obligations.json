@@ -1,0 +1,37 @@
+{
+ "items": [
+  {
+   "id": "B1",
+   "kind": "obligation",
+   "text": "Reconcile the fictional storage invoice",
+   "due": "2026-05-01",
+   "source": "terms/storage",
+   "auto": false,
+   "opened": "2026-04-28",
+   "status": "open"
+  },
+  {
+   "id": "B2",
+   "kind": "obligation",
+   "text": "Reconcile the fictional scanning invoice",
+   "due": "2026-05-01",
+   "source": "terms/scanning",
+   "auto": false,
+   "opened": "2026-04-28",
+   "status": "open"
+  },
+  {
+   "id": "B3",
+   "kind": "obligation",
+   "text": "Reconcile the fictional mail invoice",
+   "due": "2026-05-01",
+   "source": "terms/mail",
+   "auto": false,
+   "opened": "2026-04-28",
+   "status": "open"
+  }
+ ],
+ "constraints": {},
+ "seq": 3,
+ "over": []
+}

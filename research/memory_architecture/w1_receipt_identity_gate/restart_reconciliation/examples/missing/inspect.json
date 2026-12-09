@@ -1,0 +1,57 @@
+{
+  "actual_effects": [
+    [
+      1,
+      "A",
+      "{\"book\":\"A\",\"client_key\":\"intent-A\",\"generation\":3,\"incarnation\":\"order-A-v1\",\"price_cents\":1000,\"quantity\":2,\"receiver\":\"mock-source-1\",\"reservation\":\"reserve-A\",\"symbol\":\"SYN\",\"tenant\":\"museum\"}",
+      "210fc03980fe8671200f6b33d581a0ffe6d4e7264ff8a3a6402ea572c9af2b6e"
+    ],
+    [
+      2,
+      "B",
+      "{\"book\":\"B\",\"client_key\":\"intent-B\",\"generation\":3,\"incarnation\":\"order-B-v1\",\"price_cents\":1000,\"quantity\":2,\"receiver\":\"mock-source-1\",\"reservation\":\"reserve-B\",\"symbol\":\"SYN\",\"tenant\":\"museum\"}",
+      "6cda9a7dedd79991bc43a3d7e9f53c80589a7721a84754ba7561d8961eba0e3a"
+    ]
+  ],
+  "confirmations": [],
+  "local_sends": [
+    [
+      "A"
+    ],
+    [
+      "B"
+    ]
+  ],
+  "observations": [
+    [
+      "477bc4eaed80c9f110ab6be4c00669519e7be6e7d8173ba1ff3161bd1e1587b0",
+      "no_correlated_final_receipt"
+    ],
+    [
+      "477bc4eaed80c9f110ab6be4c00669519e7be6e7d8173ba1ff3161bd1e1587b0",
+      "no_correlated_final_receipt"
+    ]
+  ],
+  "receipt": {
+    "query": "review-A-1",
+    "receipt": null,
+    "result": "not_found",
+    "source": "mock-source-1",
+    "source_cut": 101,
+    "version": 1
+  },
+  "result": {
+    "A_confirmations": 0,
+    "A_dispatches": 1,
+    "A_effects": 1,
+    "A_reserved_cents": 2000,
+    "A_state": "unresolved",
+    "B_dispatches": 1,
+    "B_effects": 1,
+    "case": "authenticated_unscoped_absence",
+    "new_caller_pids_checked": true,
+    "receiver_unchanged_by_recovery": true,
+    "repeat_lookup_observations": 2,
+    "result": "no_correlated_final_receipt"
+  }
+}

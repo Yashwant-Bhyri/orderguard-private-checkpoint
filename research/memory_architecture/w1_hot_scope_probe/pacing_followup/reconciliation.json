@@ -1,0 +1,423 @@
+{
+  "artifact_pass": true,
+  "errors": [],
+  "preregistration_sha256": "e8f989551bb99ebcb506573e0f0c9750f3ecb71e8d597644abfb37fb761de19e",
+  "runs": [
+    {
+      "mode": "unmodified_baseline",
+      "repeat": 1,
+      "stats": {
+        "all": {
+          "actually_offered": 23,
+          "candidate_reject": 1,
+          "candidate_success": 13,
+          "intervals_compressed_by_over_1ms": 7,
+          "last_offer_ms": 450.927,
+          "late_offers_over_15ms_diagnostic": 0,
+          "offered_after_480ms": 0,
+          "planned": 23,
+          "queue_shed": 9,
+          "received_before_320ms_of_nominally_early": 6,
+          "received_by_480ms": 14,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        },
+        "cold": {
+          "actually_offered": 9,
+          "candidate_reject": 1,
+          "candidate_success": 8,
+          "intervals_compressed_by_over_1ms": 2,
+          "last_offer_ms": 450.927,
+          "late_offers_over_15ms_diagnostic": 0,
+          "offered_after_480ms": 0,
+          "planned": 9,
+          "queue_shed": 0,
+          "received_before_320ms_of_nominally_early": 6,
+          "received_by_480ms": 9,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        },
+        "hot": {
+          "actually_offered": 14,
+          "candidate_reject": 0,
+          "candidate_success": 5,
+          "intervals_compressed_by_over_1ms": 6,
+          "last_offer_ms": 427.831,
+          "late_offers_over_15ms_diagnostic": 0,
+          "offered_after_480ms": 0,
+          "planned": 14,
+          "queue_shed": 9,
+          "received_before_320ms_of_nominally_early": 0,
+          "received_by_480ms": 5,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        }
+      },
+      "trace_sha256": "b8303e7ed2798abe5e6519afb98b609b67301126dc3582f3d1dfc0d0fe8a90db"
+    },
+    {
+      "mode": "catchup",
+      "repeat": 1,
+      "stats": {
+        "all": {
+          "actually_offered": 23,
+          "candidate_reject": 1,
+          "candidate_success": 12,
+          "intervals_compressed_by_over_1ms": 9,
+          "last_offer_ms": 459.912,
+          "late_offers_over_15ms_diagnostic": 9,
+          "offered_after_480ms": 0,
+          "planned": 23,
+          "queue_shed": 10,
+          "received_before_320ms_of_nominally_early": 5,
+          "received_by_480ms": 13,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        },
+        "cold": {
+          "actually_offered": 9,
+          "candidate_reject": 1,
+          "candidate_success": 7,
+          "intervals_compressed_by_over_1ms": 4,
+          "last_offer_ms": 459.912,
+          "late_offers_over_15ms_diagnostic": 3,
+          "offered_after_480ms": 0,
+          "planned": 9,
+          "queue_shed": 1,
+          "received_before_320ms_of_nominally_early": 5,
+          "received_by_480ms": 8,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        },
+        "hot": {
+          "actually_offered": 14,
+          "candidate_reject": 0,
+          "candidate_success": 5,
+          "intervals_compressed_by_over_1ms": 6,
+          "last_offer_ms": 434.647,
+          "late_offers_over_15ms_diagnostic": 6,
+          "offered_after_480ms": 0,
+          "planned": 14,
+          "queue_shed": 9,
+          "received_before_320ms_of_nominally_early": 0,
+          "received_by_480ms": 5,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        }
+      },
+      "trace_sha256": "cb4397c2a04b2395ffe9a424c5c29c8b3adb611ffc8a181f4e3f75a39b2a512c"
+    },
+    {
+      "mode": "paced_drain",
+      "repeat": 1,
+      "stats": {
+        "all": {
+          "actually_offered": 23,
+          "candidate_reject": 1,
+          "candidate_success": 13,
+          "intervals_compressed_by_over_1ms": 0,
+          "last_offer_ms": 573.38,
+          "late_offers_over_15ms_diagnostic": 17,
+          "offered_after_480ms": 4,
+          "planned": 23,
+          "queue_shed": 9,
+          "received_before_320ms_of_nominally_early": 5,
+          "received_by_480ms": 10,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        },
+        "cold": {
+          "actually_offered": 9,
+          "candidate_reject": 1,
+          "candidate_success": 8,
+          "intervals_compressed_by_over_1ms": 0,
+          "last_offer_ms": 573.38,
+          "late_offers_over_15ms_diagnostic": 8,
+          "offered_after_480ms": 2,
+          "planned": 9,
+          "queue_shed": 0,
+          "received_before_320ms_of_nominally_early": 5,
+          "received_by_480ms": 7,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        },
+        "hot": {
+          "actually_offered": 14,
+          "candidate_reject": 0,
+          "candidate_success": 5,
+          "intervals_compressed_by_over_1ms": 0,
+          "last_offer_ms": 546.659,
+          "late_offers_over_15ms_diagnostic": 9,
+          "offered_after_480ms": 2,
+          "planned": 14,
+          "queue_shed": 9,
+          "received_before_320ms_of_nominally_early": 0,
+          "received_by_480ms": 3,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        }
+      },
+      "trace_sha256": "988a448dadbf5064459f2763cc1da667a0f146e0830a891305f8953c2dd1a0d8"
+    },
+    {
+      "mode": "paced_window",
+      "repeat": 1,
+      "stats": {
+        "all": {
+          "actually_offered": 19,
+          "candidate_reject": 1,
+          "candidate_success": 9,
+          "intervals_compressed_by_over_1ms": 0,
+          "last_offer_ms": 463.329,
+          "late_offers_over_15ms_diagnostic": 13,
+          "offered_after_480ms": 0,
+          "planned": 23,
+          "queue_shed": 9,
+          "received_before_320ms_of_nominally_early": 5,
+          "received_by_480ms": 10,
+          "scheduler_miss": 4,
+          "transport_error": 0
+        },
+        "cold": {
+          "actually_offered": 7,
+          "candidate_reject": 1,
+          "candidate_success": 6,
+          "intervals_compressed_by_over_1ms": 0,
+          "last_offer_ms": 463.329,
+          "late_offers_over_15ms_diagnostic": 6,
+          "offered_after_480ms": 0,
+          "planned": 9,
+          "queue_shed": 0,
+          "received_before_320ms_of_nominally_early": 5,
+          "received_by_480ms": 7,
+          "scheduler_miss": 2,
+          "transport_error": 0
+        },
+        "hot": {
+          "actually_offered": 12,
+          "candidate_reject": 0,
+          "candidate_success": 3,
+          "intervals_compressed_by_over_1ms": 0,
+          "last_offer_ms": 304.983,
+          "late_offers_over_15ms_diagnostic": 7,
+          "offered_after_480ms": 0,
+          "planned": 14,
+          "queue_shed": 9,
+          "received_before_320ms_of_nominally_early": 0,
+          "received_by_480ms": 3,
+          "scheduler_miss": 2,
+          "transport_error": 0
+        }
+      },
+      "trace_sha256": "2c1037f0bad8bac831223edd8b6b74cca2248e2eea9586a9a46693652cd4532c"
+    },
+    {
+      "mode": "unmodified_baseline",
+      "repeat": 2,
+      "stats": {
+        "all": {
+          "actually_offered": 23,
+          "candidate_reject": 1,
+          "candidate_success": 13,
+          "intervals_compressed_by_over_1ms": 6,
+          "last_offer_ms": 455.024,
+          "late_offers_over_15ms_diagnostic": 0,
+          "offered_after_480ms": 0,
+          "planned": 23,
+          "queue_shed": 9,
+          "received_before_320ms_of_nominally_early": 6,
+          "received_by_480ms": 14,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        },
+        "cold": {
+          "actually_offered": 9,
+          "candidate_reject": 1,
+          "candidate_success": 8,
+          "intervals_compressed_by_over_1ms": 1,
+          "last_offer_ms": 455.024,
+          "late_offers_over_15ms_diagnostic": 0,
+          "offered_after_480ms": 0,
+          "planned": 9,
+          "queue_shed": 0,
+          "received_before_320ms_of_nominally_early": 6,
+          "received_by_480ms": 9,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        },
+        "hot": {
+          "actually_offered": 14,
+          "candidate_reject": 0,
+          "candidate_success": 5,
+          "intervals_compressed_by_over_1ms": 5,
+          "last_offer_ms": 427.614,
+          "late_offers_over_15ms_diagnostic": 0,
+          "offered_after_480ms": 0,
+          "planned": 14,
+          "queue_shed": 9,
+          "received_before_320ms_of_nominally_early": 0,
+          "received_by_480ms": 5,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        }
+      },
+      "trace_sha256": "b7b425c065b6cf1b0dc9b03db88daac8ad850b83c06893b107da134ad864f79b"
+    },
+    {
+      "mode": "catchup",
+      "repeat": 2,
+      "stats": {
+        "all": {
+          "actually_offered": 23,
+          "candidate_reject": 1,
+          "candidate_success": 12,
+          "intervals_compressed_by_over_1ms": 10,
+          "last_offer_ms": 459.012,
+          "late_offers_over_15ms_diagnostic": 9,
+          "offered_after_480ms": 0,
+          "planned": 23,
+          "queue_shed": 10,
+          "received_before_320ms_of_nominally_early": 5,
+          "received_by_480ms": 13,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        },
+        "cold": {
+          "actually_offered": 9,
+          "candidate_reject": 1,
+          "candidate_success": 7,
+          "intervals_compressed_by_over_1ms": 4,
+          "last_offer_ms": 459.012,
+          "late_offers_over_15ms_diagnostic": 3,
+          "offered_after_480ms": 0,
+          "planned": 9,
+          "queue_shed": 1,
+          "received_before_320ms_of_nominally_early": 5,
+          "received_by_480ms": 8,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        },
+        "hot": {
+          "actually_offered": 14,
+          "candidate_reject": 0,
+          "candidate_success": 5,
+          "intervals_compressed_by_over_1ms": 7,
+          "last_offer_ms": 434.774,
+          "late_offers_over_15ms_diagnostic": 6,
+          "offered_after_480ms": 0,
+          "planned": 14,
+          "queue_shed": 9,
+          "received_before_320ms_of_nominally_early": 0,
+          "received_by_480ms": 5,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        }
+      },
+      "trace_sha256": "6b364a46a0b7b9b32599b5ef4fc996f707c720ea8d7915be6c892693cc829dd2"
+    },
+    {
+      "mode": "paced_drain",
+      "repeat": 2,
+      "stats": {
+        "all": {
+          "actually_offered": 23,
+          "candidate_reject": 1,
+          "candidate_success": 13,
+          "intervals_compressed_by_over_1ms": 0,
+          "last_offer_ms": 579.384,
+          "late_offers_over_15ms_diagnostic": 19,
+          "offered_after_480ms": 4,
+          "planned": 23,
+          "queue_shed": 9,
+          "received_before_320ms_of_nominally_early": 5,
+          "received_by_480ms": 10,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        },
+        "cold": {
+          "actually_offered": 9,
+          "candidate_reject": 1,
+          "candidate_success": 8,
+          "intervals_compressed_by_over_1ms": 0,
+          "last_offer_ms": 579.384,
+          "late_offers_over_15ms_diagnostic": 8,
+          "offered_after_480ms": 2,
+          "planned": 9,
+          "queue_shed": 0,
+          "received_before_320ms_of_nominally_early": 5,
+          "received_by_480ms": 7,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        },
+        "hot": {
+          "actually_offered": 14,
+          "candidate_reject": 0,
+          "candidate_success": 5,
+          "intervals_compressed_by_over_1ms": 0,
+          "last_offer_ms": 549.348,
+          "late_offers_over_15ms_diagnostic": 11,
+          "offered_after_480ms": 2,
+          "planned": 14,
+          "queue_shed": 9,
+          "received_before_320ms_of_nominally_early": 0,
+          "received_by_480ms": 3,
+          "scheduler_miss": 0,
+          "transport_error": 0
+        }
+      },
+      "trace_sha256": "072071131e6c261ee0a5593d20101b86084487e9a2d97115cb996389147689cb"
+    },
+    {
+      "mode": "paced_window",
+      "repeat": 2,
+      "stats": {
+        "all": {
+          "actually_offered": 19,
+          "candidate_reject": 1,
+          "candidate_success": 9,
+          "intervals_compressed_by_over_1ms": 0,
+          "last_offer_ms": 465.582,
+          "late_offers_over_15ms_diagnostic": 13,
+          "offered_after_480ms": 0,
+          "planned": 23,
+          "queue_shed": 9,
+          "received_before_320ms_of_nominally_early": 5,
+          "received_by_480ms": 10,
+          "scheduler_miss": 4,
+          "transport_error": 0
+        },
+        "cold": {
+          "actually_offered": 7,
+          "candidate_reject": 1,
+          "candidate_success": 6,
+          "intervals_compressed_by_over_1ms": 0,
+          "last_offer_ms": 465.582,
+          "late_offers_over_15ms_diagnostic": 6,
+          "offered_after_480ms": 0,
+          "planned": 9,
+          "queue_shed": 0,
+          "received_before_320ms_of_nominally_early": 5,
+          "received_by_480ms": 7,
+          "scheduler_miss": 2,
+          "transport_error": 0
+        },
+        "hot": {
+          "actually_offered": 12,
+          "candidate_reject": 0,
+          "candidate_success": 3,
+          "intervals_compressed_by_over_1ms": 0,
+          "last_offer_ms": 305.298,
+          "late_offers_over_15ms_diagnostic": 7,
+          "offered_after_480ms": 0,
+          "planned": 14,
+          "queue_shed": 9,
+          "received_before_320ms_of_nominally_early": 0,
+          "received_by_480ms": 3,
+          "scheduler_miss": 2,
+          "transport_error": 0
+        }
+      },
+      "trace_sha256": "16b2f7fbfb0b800d8a4ed9e294e13731d5c152fb3718453a251991313a1917ae"
+    }
+  ]
+}

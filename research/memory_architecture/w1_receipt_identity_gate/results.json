@@ -1,0 +1,403 @@
+{
+  "crosscheck_of_saved_v0_witness": {
+    "common_v0_sha256": "80f44be20d9da58720e4b01c29bd59ea81e15ff52f22bfe24ec52875304e5cb5",
+    "old_vs_new_revisions": [
+      41,
+      43
+    ]
+  },
+  "does_not_establish": [
+    "production receipt auth",
+    "durability",
+    "native v0 or v1 integration",
+    "real venue finality",
+    "scale"
+  ],
+  "gold_sha256": "7ab946411e87b40005b6d357f2c0259a56bca260794ee3227270fdb569ede464",
+  "independent_case_results": [
+    {
+      "attempts": 2,
+      "case": "exact_retry",
+      "delivery_ids": [
+        "d0"
+      ],
+      "new_risk_ABC": [
+        "allow",
+        "allow",
+        "allow"
+      ],
+      "result": "transport_retry",
+      "source_occurrences": [
+        "o0"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "redelivery_same_observation",
+      "delivery_ids": [
+        "d0",
+        "d1"
+      ],
+      "new_risk_ABC": [
+        "allow",
+        "allow",
+        "allow"
+      ],
+      "result": "source_redelivery",
+      "source_occurrences": [
+        "o0"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "new_observation_same_terminal",
+      "delivery_ids": [
+        "d0",
+        "d1"
+      ],
+      "new_risk_ABC": [
+        "allow",
+        "allow",
+        "allow"
+      ],
+      "result": "equivalent_terminal",
+      "source_occurrences": [
+        "o0",
+        "o1"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "verified_old_partial",
+      "delivery_ids": [
+        "d0",
+        "d1"
+      ],
+      "new_risk_ABC": [
+        "allow",
+        "allow",
+        "allow"
+      ],
+      "result": "historical_only",
+      "source_occurrences": [
+        "o0",
+        "o1"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "unknown_revision_partial",
+      "delivery_ids": [
+        "d0",
+        "d1"
+      ],
+      "new_risk_ABC": [
+        "hold",
+        "hold",
+        "allow"
+      ],
+      "result": "reconcile",
+      "source_occurrences": [
+        "o0",
+        "o1"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "newer_partial",
+      "delivery_ids": [
+        "d0",
+        "d1"
+      ],
+      "new_risk_ABC": [
+        "hold",
+        "hold",
+        "allow"
+      ],
+      "result": "reconcile",
+      "source_occurrences": [
+        "o0",
+        "o1"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "same_revision_changed_fill",
+      "delivery_ids": [
+        "d0",
+        "d1"
+      ],
+      "new_risk_ABC": [
+        "hold",
+        "hold",
+        "allow"
+      ],
+      "result": "reconcile",
+      "source_occurrences": [
+        "o0",
+        "o1"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "same_revision_changed_fee",
+      "delivery_ids": [
+        "d0",
+        "d1"
+      ],
+      "new_risk_ABC": [
+        "hold",
+        "hold",
+        "allow"
+      ],
+      "result": "reconcile",
+      "source_occurrences": [
+        "o0",
+        "o1"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "newer_changed_final_status",
+      "delivery_ids": [
+        "d0",
+        "d1"
+      ],
+      "new_risk_ABC": [
+        "hold",
+        "hold",
+        "allow"
+      ],
+      "result": "reconcile",
+      "source_occurrences": [
+        "o0",
+        "o1"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "newer_changed_notional",
+      "delivery_ids": [
+        "d0",
+        "d1"
+      ],
+      "new_risk_ABC": [
+        "hold",
+        "hold",
+        "allow"
+      ],
+      "result": "reconcile",
+      "source_occurrences": [
+        "o0",
+        "o1"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "reused_delivery_altered_payload",
+      "delivery_ids": [
+        "d0"
+      ],
+      "new_risk_ABC": [
+        "hold",
+        "hold",
+        "allow"
+      ],
+      "result": "delivery_conflict",
+      "source_occurrences": [
+        "o0",
+        "o1"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "reused_source_altered_payload",
+      "delivery_ids": [
+        "d0",
+        "d1"
+      ],
+      "new_risk_ABC": [
+        "hold",
+        "hold",
+        "allow"
+      ],
+      "result": "source_conflict",
+      "source_occurrences": [
+        "o0"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "unknown_incarnation",
+      "delivery_ids": [
+        "d0",
+        "d1"
+      ],
+      "new_risk_ABC": [
+        "hold",
+        "hold",
+        "allow"
+      ],
+      "result": "unbound_lineage",
+      "source_occurrences": [
+        "o0",
+        "o1"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "missing_no_correction_attestation",
+      "delivery_ids": [
+        "d0",
+        "d1"
+      ],
+      "new_risk_ABC": [
+        "hold",
+        "hold",
+        "allow"
+      ],
+      "result": "unsupported_semantics",
+      "source_occurrences": [
+        "o0",
+        "o1"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "unauthenticated_contradiction",
+      "delivery_ids": [
+        "d0",
+        "d1"
+      ],
+      "new_risk_ABC": [
+        "allow",
+        "allow",
+        "allow"
+      ],
+      "result": "unverified",
+      "source_occurrences": [
+        "o0"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "untrusted_issuer",
+      "delivery_ids": [
+        "d0",
+        "d1"
+      ],
+      "new_risk_ABC": [
+        "allow",
+        "allow",
+        "allow"
+      ],
+      "result": "unverified",
+      "source_occurrences": [
+        "o0"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "older_impossible_cumulative",
+      "delivery_ids": [
+        "d0",
+        "d1"
+      ],
+      "new_risk_ABC": [
+        "hold",
+        "hold",
+        "allow"
+      ],
+      "result": "reconcile",
+      "source_occurrences": [
+        "o0",
+        "o1"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "older_unproved_detail",
+      "delivery_ids": [
+        "d0",
+        "d1"
+      ],
+      "new_risk_ABC": [
+        "hold",
+        "hold",
+        "allow"
+      ],
+      "result": "reconcile",
+      "source_occurrences": [
+        "o0",
+        "o1"
+      ],
+      "total_release_cents": 3000
+    },
+    {
+      "attempts": 2,
+      "case": "same_revision_partial",
+      "delivery_ids": [
+        "d0",
+        "d1"
+      ],
+      "new_risk_ABC": [
+        "hold",
+        "hold",
+        "allow"
+      ],
+      "result": "reconcile",
+      "source_occurrences": [
+        "o0",
+        "o1"
+      ],
+      "total_release_cents": 3000
+    }
+  ],
+  "kind": "detached synthetic acceptance reference only",
+  "sequence_results": [
+    {
+      "attempts": 4,
+      "case": "conflict_then_clean_or_retry_cannot_clear_hold",
+      "new_risk_ABC": [
+        "hold",
+        "hold",
+        "allow"
+      ],
+      "results": [
+        "reconcile",
+        "transport_retry",
+        "delivery_conflict"
+      ]
+    },
+    {
+      "attempts": 3,
+      "case": "untrusted_id_cannot_poison_later_authenticated_occurrence",
+      "new_risk_ABC": [
+        "allow",
+        "allow",
+        "allow"
+      ],
+      "results": [
+        "unverified",
+        "equivalent_terminal"
+      ]
+    }
+  ]
+}

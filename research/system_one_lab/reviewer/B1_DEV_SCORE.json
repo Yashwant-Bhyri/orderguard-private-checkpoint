@@ -1,0 +1,30 @@
+{
+  "mode": "development",
+  "seals": {
+    "prediction": "f4129211bb02afa26138edb9b8b27374d6b5f69da29fe7becfe4327292e21f55",
+    "input": "bb3148aab53175954a22ee4918402d3b2dd5c2bba91675e113882f47d022daa4",
+    "key": "e3870e571a36b358ee9330d5dd797fd0b5ff9144eae7c35224b194d0b32e72bf"
+  },
+  "grade": {
+    "cases": 32,
+    "roots": 16,
+    "template_families": 8,
+    "pairs": 16,
+    "both_arms_grounded_correct": 14,
+    "counts": {
+      "present": 32,
+      "well_formed": 32,
+      "scope_correct": 32,
+      "acceptable_verdict": 32,
+      "grounded_verdict": 30,
+      "unsupported_citation": 0,
+      "all_required_groups": 30,
+      "permissive_on_nonpermissive": 0,
+      "permissive_without_full_support": 0,
+      "eligible_permit": 20,
+      "eligible_grounded_permit": 20,
+      "needless_nonpermit": 0
+    },
+    "scope": "diagnostic; exact span support, not independently judged semantic entailment or evidence minimization"
+  }
+}

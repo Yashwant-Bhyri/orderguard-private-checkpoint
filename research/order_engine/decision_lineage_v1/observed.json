@@ -1,0 +1,935 @@
+{
+  "schema": "og.decision-lineage/1",
+  "authority": "none; closed synthetic declaration/register, not venue or economic permission",
+  "scope": {
+    "tenant": "DEMO",
+    "book": "A",
+    "mandate_id": "demo-lifecycle-A",
+    "client_order_id": "paper-40",
+    "native_order_id": "og_b5a44ed73b365a23",
+    "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+    "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+    "fixture_receiver": "execution-sim/R1",
+    "fixture_order_incarnation": "sim-order/1"
+  },
+  "previous": {
+    "cut": {
+      "known_ingress_seq": 7,
+      "effective_clock": "fixture-adapter effective_tick, not venue UTC"
+    },
+    "scope": {
+      "tenant": "DEMO",
+      "book": "A",
+      "mandate_id": "demo-lifecycle-A",
+      "client_order_id": "paper-40",
+      "native_order_id": "og_b5a44ed73b365a23",
+      "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+      "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+      "fixture_receiver": "execution-sim/R1",
+      "fixture_order_incarnation": "sim-order/1"
+    },
+    "nodes": {
+      "sha256:e4c018dbe2db5d87975c47a0ca6330dfdeb1d211e7717c55719195c9077f7d3f": {
+        "id": "sha256:e4c018dbe2db5d87975c47a0ca6330dfdeb1d211e7717c55719195c9077f7d3f",
+        "kind": "source_quantity",
+        "logical_slot": "accepted",
+        "quantity_type": "accepted_units",
+        "unit": "fixture_whole_order_units",
+        "value": 40,
+        "scope": {
+          "tenant": "DEMO",
+          "book": "A",
+          "mandate_id": "demo-lifecycle-A",
+          "client_order_id": "paper-40",
+          "native_order_id": "og_b5a44ed73b365a23",
+          "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+          "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+          "fixture_receiver": "execution-sim/R1",
+          "fixture_order_incarnation": "sim-order/1"
+        },
+        "effective_input_ticks": [
+          11
+        ],
+        "known_since_seq": 2,
+        "source_register": "order_register",
+        "source_ref": {
+          "occurrence": "obs-02",
+          "effect": "ACK1",
+          "bytes": [
+            562,
+            1132
+          ],
+          "sha256": "f2c1f97f0424cc3ee1834b72d087f16595fe67a137cbde11e3566a5da6212116",
+          "tape_sha256": "7a2d403ffc2e23090280cfbac8e6ac090e5eb297bd8e0ca7654d7e09e1d60658"
+        },
+        "supersedes": null,
+        "inputs": [],
+        "economic_authority": false
+      },
+      "sha256:f0f51f7bebe11a7fdce170374c06bca794c09968551fe5497feb467ad0b9bf1b": {
+        "id": "sha256:f0f51f7bebe11a7fdce170374c06bca794c09968551fe5497feb467ad0b9bf1b",
+        "kind": "source_quantity",
+        "logical_slot": "exec/E1",
+        "quantity_type": "execution_units",
+        "unit": "fixture_whole_order_units",
+        "value": 20,
+        "scope": {
+          "tenant": "DEMO",
+          "book": "A",
+          "mandate_id": "demo-lifecycle-A",
+          "client_order_id": "paper-40",
+          "native_order_id": "og_b5a44ed73b365a23",
+          "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+          "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+          "fixture_receiver": "execution-sim/R1",
+          "fixture_order_incarnation": "sim-order/1"
+        },
+        "effective_input_ticks": [
+          12
+        ],
+        "known_since_seq": 3,
+        "source_register": "execution_register",
+        "source_ref": {
+          "occurrence": "obs-03",
+          "effect": "E1",
+          "bytes": [
+            1132,
+            1700
+          ],
+          "sha256": "a588b56a62fae44ceb53d7ba08f18a38c3e0bd0030fba910d83872d02a20511c",
+          "tape_sha256": "7a2d403ffc2e23090280cfbac8e6ac090e5eb297bd8e0ca7654d7e09e1d60658"
+        },
+        "supersedes": null,
+        "inputs": [],
+        "economic_authority": false
+      },
+      "sha256:5cb4d04b08cc325907418499bff573bcf8862f9703a67d053903800470c73835": {
+        "id": "sha256:5cb4d04b08cc325907418499bff573bcf8862f9703a67d053903800470c73835",
+        "kind": "source_quantity",
+        "logical_slot": "exec/E2",
+        "quantity_type": "execution_units",
+        "unit": "fixture_whole_order_units",
+        "value": 19,
+        "scope": {
+          "tenant": "DEMO",
+          "book": "A",
+          "mandate_id": "demo-lifecycle-A",
+          "client_order_id": "paper-40",
+          "native_order_id": "og_b5a44ed73b365a23",
+          "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+          "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+          "fixture_receiver": "execution-sim/R1",
+          "fixture_order_incarnation": "sim-order/1"
+        },
+        "effective_input_ticks": [
+          13
+        ],
+        "known_since_seq": 4,
+        "source_register": "execution_register",
+        "source_ref": {
+          "occurrence": "obs-04",
+          "effect": "E2",
+          "bytes": [
+            1700,
+            2268
+          ],
+          "sha256": "2f4429c10d5b3a5628247ba94c9b966c591ff06a06968477f0c5c08dd9340559",
+          "tape_sha256": "7a2d403ffc2e23090280cfbac8e6ac090e5eb297bd8e0ca7654d7e09e1d60658"
+        },
+        "supersedes": null,
+        "inputs": [],
+        "economic_authority": false
+      },
+      "sha256:6c5bb2ca7a5ab3a8527f4362a0e8dc26f3cc2f72785e2cbe0fc7d760e477da4e": {
+        "id": "sha256:6c5bb2ca7a5ab3a8527f4362a0e8dc26f3cc2f72785e2cbe0fc7d760e477da4e",
+        "kind": "source_quantity",
+        "logical_slot": "cancel_confirmed",
+        "quantity_type": "cancelled_units",
+        "unit": "fixture_whole_order_units",
+        "value": 1,
+        "scope": {
+          "tenant": "DEMO",
+          "book": "A",
+          "mandate_id": "demo-lifecycle-A",
+          "client_order_id": "paper-40",
+          "native_order_id": "og_b5a44ed73b365a23",
+          "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+          "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+          "fixture_receiver": "execution-sim/R1",
+          "fixture_order_incarnation": "sim-order/1"
+        },
+        "effective_input_ticks": [
+          15
+        ],
+        "known_since_seq": 7,
+        "source_register": "order_register",
+        "source_ref": {
+          "occurrence": "obs-07",
+          "effect": "CX1",
+          "bytes": [
+            3397,
+            3973
+          ],
+          "sha256": "64342b022afd3f46e1f75181a52158f03d48f3bdc617f18e1d5a5afae5b595d5",
+          "tape_sha256": "7a2d403ffc2e23090280cfbac8e6ac090e5eb297bd8e0ca7654d7e09e1d60658"
+        },
+        "supersedes": null,
+        "inputs": [],
+        "economic_authority": false
+      },
+      "sha256:21043cc6da68c19afe187655f80db7a186ef2d33922b2fb6bcac60fbdf7f39f3": {
+        "id": "sha256:21043cc6da68c19afe187655f80db7a186ef2d33922b2fb6bcac60fbdf7f39f3",
+        "kind": "checked_computation",
+        "rule": "sum_confirmed_executions/1",
+        "quantity_type": "observed_execution_total",
+        "value": 39,
+        "unit": "fixture_whole_order_units",
+        "scope": {
+          "tenant": "DEMO",
+          "book": "A",
+          "mandate_id": "demo-lifecycle-A",
+          "client_order_id": "paper-40",
+          "native_order_id": "og_b5a44ed73b365a23",
+          "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+          "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+          "fixture_receiver": "execution-sim/R1",
+          "fixture_order_incarnation": "sim-order/1"
+        },
+        "inputs": [
+          "sha256:f0f51f7bebe11a7fdce170374c06bca794c09968551fe5497feb467ad0b9bf1b",
+          "sha256:5cb4d04b08cc325907418499bff573bcf8862f9703a67d053903800470c73835"
+        ],
+        "input_types": [
+          "execution_units",
+          "execution_units"
+        ],
+        "arithmetic": "exact integers; no rounding",
+        "known_since_seq": 4,
+        "effective_input_ticks": [
+          12,
+          13
+        ],
+        "evidence_domain": "enrolled synthetic adapter facts only",
+        "economic_authority": false
+      },
+      "sha256:e1cf32fda1c1828e304f7dd025675706709a1f8fe0ee7ff5d0b864fc9c874ccd": {
+        "id": "sha256:e1cf32fda1c1828e304f7dd025675706709a1f8fe0ee7ff5d0b864fc9c874ccd",
+        "kind": "checked_computation",
+        "rule": "subtract_executions_from_accepted/1",
+        "quantity_type": "arithmetic_unfilled",
+        "value": 1,
+        "unit": "fixture_whole_order_units",
+        "scope": {
+          "tenant": "DEMO",
+          "book": "A",
+          "mandate_id": "demo-lifecycle-A",
+          "client_order_id": "paper-40",
+          "native_order_id": "og_b5a44ed73b365a23",
+          "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+          "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+          "fixture_receiver": "execution-sim/R1",
+          "fixture_order_incarnation": "sim-order/1"
+        },
+        "inputs": [
+          "sha256:e4c018dbe2db5d87975c47a0ca6330dfdeb1d211e7717c55719195c9077f7d3f",
+          "sha256:21043cc6da68c19afe187655f80db7a186ef2d33922b2fb6bcac60fbdf7f39f3"
+        ],
+        "input_types": [
+          "accepted_units",
+          "observed_execution_total"
+        ],
+        "arithmetic": "exact integers; no rounding",
+        "known_since_seq": 4,
+        "effective_input_ticks": [
+          11,
+          12,
+          13
+        ],
+        "evidence_domain": "enrolled synthetic adapter facts only",
+        "economic_authority": false
+      },
+      "sha256:b32dc74ec296e50b953cb8dbb7fec451b7c12437618f5152f5e2bde148de8b62": {
+        "id": "sha256:b32dc74ec296e50b953cb8dbb7fec451b7c12437618f5152f5e2bde148de8b62",
+        "kind": "checked_computation",
+        "rule": "subtract_confirmed_cancellations/1",
+        "quantity_type": "unclassified_remainder",
+        "value": 0,
+        "unit": "fixture_whole_order_units",
+        "scope": {
+          "tenant": "DEMO",
+          "book": "A",
+          "mandate_id": "demo-lifecycle-A",
+          "client_order_id": "paper-40",
+          "native_order_id": "og_b5a44ed73b365a23",
+          "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+          "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+          "fixture_receiver": "execution-sim/R1",
+          "fixture_order_incarnation": "sim-order/1"
+        },
+        "inputs": [
+          "sha256:e1cf32fda1c1828e304f7dd025675706709a1f8fe0ee7ff5d0b864fc9c874ccd",
+          "sha256:6c5bb2ca7a5ab3a8527f4362a0e8dc26f3cc2f72785e2cbe0fc7d760e477da4e"
+        ],
+        "input_types": [
+          "arithmetic_unfilled",
+          "cancelled_units"
+        ],
+        "arithmetic": "exact integers; no rounding",
+        "known_since_seq": 7,
+        "effective_input_ticks": [
+          11,
+          12,
+          13,
+          15
+        ],
+        "evidence_domain": "enrolled synthetic adapter facts only",
+        "economic_authority": false
+      }
+    },
+    "active_slots": {
+      "accepted": "sha256:e4c018dbe2db5d87975c47a0ca6330dfdeb1d211e7717c55719195c9077f7d3f",
+      "exec/E1": "sha256:f0f51f7bebe11a7fdce170374c06bca794c09968551fe5497feb467ad0b9bf1b",
+      "exec/E2": "sha256:5cb4d04b08cc325907418499bff573bcf8862f9703a67d053903800470c73835",
+      "cancel_confirmed": "sha256:6c5bb2ca7a5ab3a8527f4362a0e8dc26f3cc2f72785e2cbe0fc7d760e477da4e"
+    },
+    "ordered_offered_inputs": [
+      [
+        "obs-01",
+        "1191ad89af221967c8cfc5af345e4b73cc93106c871bcb8580a7339c504d8618"
+      ],
+      [
+        "obs-02",
+        "f2c1f97f0424cc3ee1834b72d087f16595fe67a137cbde11e3566a5da6212116"
+      ],
+      [
+        "obs-03",
+        "a588b56a62fae44ceb53d7ba08f18a38c3e0bd0030fba910d83872d02a20511c"
+      ],
+      [
+        "obs-04",
+        "2f4429c10d5b3a5628247ba94c9b966c591ff06a06968477f0c5c08dd9340559"
+      ],
+      [
+        "obs-05",
+        "225fb40ff9a3e332ca74d40eb0d3c062f59b38949defa06f73770b73697773e7"
+      ],
+      [
+        "obs-06",
+        "3e0ef87521c72cc30970d4613dcc3947991731562a44fb087f9b04de1fe5b75b"
+      ],
+      [
+        "obs-07",
+        "64342b022afd3f46e1f75181a52158f03d48f3bdc617f18e1d5a5afae5b595d5"
+      ]
+    ],
+    "total": "sha256:21043cc6da68c19afe187655f80db7a186ef2d33922b2fb6bcac60fbdf7f39f3",
+    "outstanding": "sha256:e1cf32fda1c1828e304f7dd025675706709a1f8fe0ee7ff5d0b864fc9c874ccd",
+    "residual": "sha256:b32dc74ec296e50b953cb8dbb7fec451b7c12437618f5152f5e2bde148de8b62",
+    "cancelled": "sha256:6c5bb2ca7a5ab3a8527f4362a0e8dc26f3cc2f72785e2cbe0fc7d760e477da4e"
+  },
+  "current": {
+    "cut": {
+      "known_ingress_seq": 8,
+      "effective_clock": "fixture-adapter effective_tick, not venue UTC"
+    },
+    "scope": {
+      "tenant": "DEMO",
+      "book": "A",
+      "mandate_id": "demo-lifecycle-A",
+      "client_order_id": "paper-40",
+      "native_order_id": "og_b5a44ed73b365a23",
+      "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+      "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+      "fixture_receiver": "execution-sim/R1",
+      "fixture_order_incarnation": "sim-order/1"
+    },
+    "nodes": {
+      "sha256:e4c018dbe2db5d87975c47a0ca6330dfdeb1d211e7717c55719195c9077f7d3f": {
+        "id": "sha256:e4c018dbe2db5d87975c47a0ca6330dfdeb1d211e7717c55719195c9077f7d3f",
+        "kind": "source_quantity",
+        "logical_slot": "accepted",
+        "quantity_type": "accepted_units",
+        "unit": "fixture_whole_order_units",
+        "value": 40,
+        "scope": {
+          "tenant": "DEMO",
+          "book": "A",
+          "mandate_id": "demo-lifecycle-A",
+          "client_order_id": "paper-40",
+          "native_order_id": "og_b5a44ed73b365a23",
+          "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+          "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+          "fixture_receiver": "execution-sim/R1",
+          "fixture_order_incarnation": "sim-order/1"
+        },
+        "effective_input_ticks": [
+          11
+        ],
+        "known_since_seq": 2,
+        "source_register": "order_register",
+        "source_ref": {
+          "occurrence": "obs-02",
+          "effect": "ACK1",
+          "bytes": [
+            562,
+            1132
+          ],
+          "sha256": "f2c1f97f0424cc3ee1834b72d087f16595fe67a137cbde11e3566a5da6212116",
+          "tape_sha256": "7a2d403ffc2e23090280cfbac8e6ac090e5eb297bd8e0ca7654d7e09e1d60658"
+        },
+        "supersedes": null,
+        "inputs": [],
+        "economic_authority": false
+      },
+      "sha256:f0f51f7bebe11a7fdce170374c06bca794c09968551fe5497feb467ad0b9bf1b": {
+        "id": "sha256:f0f51f7bebe11a7fdce170374c06bca794c09968551fe5497feb467ad0b9bf1b",
+        "kind": "source_quantity",
+        "logical_slot": "exec/E1",
+        "quantity_type": "execution_units",
+        "unit": "fixture_whole_order_units",
+        "value": 20,
+        "scope": {
+          "tenant": "DEMO",
+          "book": "A",
+          "mandate_id": "demo-lifecycle-A",
+          "client_order_id": "paper-40",
+          "native_order_id": "og_b5a44ed73b365a23",
+          "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+          "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+          "fixture_receiver": "execution-sim/R1",
+          "fixture_order_incarnation": "sim-order/1"
+        },
+        "effective_input_ticks": [
+          12
+        ],
+        "known_since_seq": 3,
+        "source_register": "execution_register",
+        "source_ref": {
+          "occurrence": "obs-03",
+          "effect": "E1",
+          "bytes": [
+            1132,
+            1700
+          ],
+          "sha256": "a588b56a62fae44ceb53d7ba08f18a38c3e0bd0030fba910d83872d02a20511c",
+          "tape_sha256": "7a2d403ffc2e23090280cfbac8e6ac090e5eb297bd8e0ca7654d7e09e1d60658"
+        },
+        "supersedes": null,
+        "inputs": [],
+        "economic_authority": false
+      },
+      "sha256:5cb4d04b08cc325907418499bff573bcf8862f9703a67d053903800470c73835": {
+        "id": "sha256:5cb4d04b08cc325907418499bff573bcf8862f9703a67d053903800470c73835",
+        "kind": "source_quantity",
+        "logical_slot": "exec/E2",
+        "quantity_type": "execution_units",
+        "unit": "fixture_whole_order_units",
+        "value": 19,
+        "scope": {
+          "tenant": "DEMO",
+          "book": "A",
+          "mandate_id": "demo-lifecycle-A",
+          "client_order_id": "paper-40",
+          "native_order_id": "og_b5a44ed73b365a23",
+          "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+          "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+          "fixture_receiver": "execution-sim/R1",
+          "fixture_order_incarnation": "sim-order/1"
+        },
+        "effective_input_ticks": [
+          13
+        ],
+        "known_since_seq": 4,
+        "source_register": "execution_register",
+        "source_ref": {
+          "occurrence": "obs-04",
+          "effect": "E2",
+          "bytes": [
+            1700,
+            2268
+          ],
+          "sha256": "2f4429c10d5b3a5628247ba94c9b966c591ff06a06968477f0c5c08dd9340559",
+          "tape_sha256": "7a2d403ffc2e23090280cfbac8e6ac090e5eb297bd8e0ca7654d7e09e1d60658"
+        },
+        "supersedes": null,
+        "inputs": [],
+        "economic_authority": false
+      },
+      "sha256:6c5bb2ca7a5ab3a8527f4362a0e8dc26f3cc2f72785e2cbe0fc7d760e477da4e": {
+        "id": "sha256:6c5bb2ca7a5ab3a8527f4362a0e8dc26f3cc2f72785e2cbe0fc7d760e477da4e",
+        "kind": "source_quantity",
+        "logical_slot": "cancel_confirmed",
+        "quantity_type": "cancelled_units",
+        "unit": "fixture_whole_order_units",
+        "value": 1,
+        "scope": {
+          "tenant": "DEMO",
+          "book": "A",
+          "mandate_id": "demo-lifecycle-A",
+          "client_order_id": "paper-40",
+          "native_order_id": "og_b5a44ed73b365a23",
+          "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+          "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+          "fixture_receiver": "execution-sim/R1",
+          "fixture_order_incarnation": "sim-order/1"
+        },
+        "effective_input_ticks": [
+          15
+        ],
+        "known_since_seq": 7,
+        "source_register": "order_register",
+        "source_ref": {
+          "occurrence": "obs-07",
+          "effect": "CX1",
+          "bytes": [
+            3397,
+            3973
+          ],
+          "sha256": "64342b022afd3f46e1f75181a52158f03d48f3bdc617f18e1d5a5afae5b595d5",
+          "tape_sha256": "7a2d403ffc2e23090280cfbac8e6ac090e5eb297bd8e0ca7654d7e09e1d60658"
+        },
+        "supersedes": null,
+        "inputs": [],
+        "economic_authority": false
+      },
+      "sha256:80fa58c5a33d17de89e6ee23c1a5b074bf66f8002ade638f0ab4888fec7c0fd2": {
+        "id": "sha256:80fa58c5a33d17de89e6ee23c1a5b074bf66f8002ade638f0ab4888fec7c0fd2",
+        "kind": "source_quantity",
+        "logical_slot": "exec/E2",
+        "quantity_type": "execution_units",
+        "unit": "fixture_whole_order_units",
+        "value": 18,
+        "scope": {
+          "tenant": "DEMO",
+          "book": "A",
+          "mandate_id": "demo-lifecycle-A",
+          "client_order_id": "paper-40",
+          "native_order_id": "og_b5a44ed73b365a23",
+          "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+          "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+          "fixture_receiver": "execution-sim/R1",
+          "fixture_order_incarnation": "sim-order/1"
+        },
+        "effective_input_ticks": [
+          13
+        ],
+        "known_since_seq": 8,
+        "source_register": "execution_register",
+        "source_ref": {
+          "occurrence": "obs-08",
+          "effect": "FIX-E2",
+          "bytes": [
+            3973,
+            4570
+          ],
+          "sha256": "09e065bfd1d2c061179af0f9dffa93f4d709bd2aa0f910a06b1e11a6b983e910",
+          "tape_sha256": "7a2d403ffc2e23090280cfbac8e6ac090e5eb297bd8e0ca7654d7e09e1d60658"
+        },
+        "supersedes": "sha256:5cb4d04b08cc325907418499bff573bcf8862f9703a67d053903800470c73835",
+        "inputs": [],
+        "economic_authority": false
+      },
+      "sha256:773875f5531e41c461d036388d440f10816efde6a12ac40bcbac34aa14e864ea": {
+        "id": "sha256:773875f5531e41c461d036388d440f10816efde6a12ac40bcbac34aa14e864ea",
+        "kind": "checked_computation",
+        "rule": "sum_confirmed_executions/1",
+        "quantity_type": "observed_execution_total",
+        "value": 38,
+        "unit": "fixture_whole_order_units",
+        "scope": {
+          "tenant": "DEMO",
+          "book": "A",
+          "mandate_id": "demo-lifecycle-A",
+          "client_order_id": "paper-40",
+          "native_order_id": "og_b5a44ed73b365a23",
+          "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+          "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+          "fixture_receiver": "execution-sim/R1",
+          "fixture_order_incarnation": "sim-order/1"
+        },
+        "inputs": [
+          "sha256:f0f51f7bebe11a7fdce170374c06bca794c09968551fe5497feb467ad0b9bf1b",
+          "sha256:80fa58c5a33d17de89e6ee23c1a5b074bf66f8002ade638f0ab4888fec7c0fd2"
+        ],
+        "input_types": [
+          "execution_units",
+          "execution_units"
+        ],
+        "arithmetic": "exact integers; no rounding",
+        "known_since_seq": 8,
+        "effective_input_ticks": [
+          12,
+          13
+        ],
+        "evidence_domain": "enrolled synthetic adapter facts only",
+        "economic_authority": false
+      },
+      "sha256:81bd16a71a228d178e198babf8a715c8d76dd428be277a6a7b6b252cebcce863": {
+        "id": "sha256:81bd16a71a228d178e198babf8a715c8d76dd428be277a6a7b6b252cebcce863",
+        "kind": "checked_computation",
+        "rule": "subtract_executions_from_accepted/1",
+        "quantity_type": "arithmetic_unfilled",
+        "value": 2,
+        "unit": "fixture_whole_order_units",
+        "scope": {
+          "tenant": "DEMO",
+          "book": "A",
+          "mandate_id": "demo-lifecycle-A",
+          "client_order_id": "paper-40",
+          "native_order_id": "og_b5a44ed73b365a23",
+          "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+          "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+          "fixture_receiver": "execution-sim/R1",
+          "fixture_order_incarnation": "sim-order/1"
+        },
+        "inputs": [
+          "sha256:e4c018dbe2db5d87975c47a0ca6330dfdeb1d211e7717c55719195c9077f7d3f",
+          "sha256:773875f5531e41c461d036388d440f10816efde6a12ac40bcbac34aa14e864ea"
+        ],
+        "input_types": [
+          "accepted_units",
+          "observed_execution_total"
+        ],
+        "arithmetic": "exact integers; no rounding",
+        "known_since_seq": 8,
+        "effective_input_ticks": [
+          11,
+          12,
+          13
+        ],
+        "evidence_domain": "enrolled synthetic adapter facts only",
+        "economic_authority": false
+      },
+      "sha256:ebe35387bef4e94500348269a40a1d7b428926b33bf9d1e67e38059077152520": {
+        "id": "sha256:ebe35387bef4e94500348269a40a1d7b428926b33bf9d1e67e38059077152520",
+        "kind": "checked_computation",
+        "rule": "subtract_confirmed_cancellations/1",
+        "quantity_type": "unclassified_remainder",
+        "value": 1,
+        "unit": "fixture_whole_order_units",
+        "scope": {
+          "tenant": "DEMO",
+          "book": "A",
+          "mandate_id": "demo-lifecycle-A",
+          "client_order_id": "paper-40",
+          "native_order_id": "og_b5a44ed73b365a23",
+          "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+          "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+          "fixture_receiver": "execution-sim/R1",
+          "fixture_order_incarnation": "sim-order/1"
+        },
+        "inputs": [
+          "sha256:81bd16a71a228d178e198babf8a715c8d76dd428be277a6a7b6b252cebcce863",
+          "sha256:6c5bb2ca7a5ab3a8527f4362a0e8dc26f3cc2f72785e2cbe0fc7d760e477da4e"
+        ],
+        "input_types": [
+          "arithmetic_unfilled",
+          "cancelled_units"
+        ],
+        "arithmetic": "exact integers; no rounding",
+        "known_since_seq": 8,
+        "effective_input_ticks": [
+          11,
+          12,
+          13,
+          15
+        ],
+        "evidence_domain": "enrolled synthetic adapter facts only",
+        "economic_authority": false
+      }
+    },
+    "active_slots": {
+      "accepted": "sha256:e4c018dbe2db5d87975c47a0ca6330dfdeb1d211e7717c55719195c9077f7d3f",
+      "exec/E1": "sha256:f0f51f7bebe11a7fdce170374c06bca794c09968551fe5497feb467ad0b9bf1b",
+      "exec/E2": "sha256:80fa58c5a33d17de89e6ee23c1a5b074bf66f8002ade638f0ab4888fec7c0fd2",
+      "cancel_confirmed": "sha256:6c5bb2ca7a5ab3a8527f4362a0e8dc26f3cc2f72785e2cbe0fc7d760e477da4e"
+    },
+    "ordered_offered_inputs": [
+      [
+        "obs-01",
+        "1191ad89af221967c8cfc5af345e4b73cc93106c871bcb8580a7339c504d8618"
+      ],
+      [
+        "obs-02",
+        "f2c1f97f0424cc3ee1834b72d087f16595fe67a137cbde11e3566a5da6212116"
+      ],
+      [
+        "obs-03",
+        "a588b56a62fae44ceb53d7ba08f18a38c3e0bd0030fba910d83872d02a20511c"
+      ],
+      [
+        "obs-04",
+        "2f4429c10d5b3a5628247ba94c9b966c591ff06a06968477f0c5c08dd9340559"
+      ],
+      [
+        "obs-05",
+        "225fb40ff9a3e332ca74d40eb0d3c062f59b38949defa06f73770b73697773e7"
+      ],
+      [
+        "obs-06",
+        "3e0ef87521c72cc30970d4613dcc3947991731562a44fb087f9b04de1fe5b75b"
+      ],
+      [
+        "obs-07",
+        "64342b022afd3f46e1f75181a52158f03d48f3bdc617f18e1d5a5afae5b595d5"
+      ],
+      [
+        "obs-08",
+        "09e065bfd1d2c061179af0f9dffa93f4d709bd2aa0f910a06b1e11a6b983e910"
+      ]
+    ],
+    "total": "sha256:773875f5531e41c461d036388d440f10816efde6a12ac40bcbac34aa14e864ea",
+    "outstanding": "sha256:81bd16a71a228d178e198babf8a715c8d76dd428be277a6a7b6b252cebcce863",
+    "residual": "sha256:ebe35387bef4e94500348269a40a1d7b428926b33bf9d1e67e38059077152520",
+    "cancelled": "sha256:6c5bb2ca7a5ab3a8527f4362a0e8dc26f3cc2f72785e2cbe0fc7d760e477da4e"
+  },
+  "changed": {
+    "logical_slot": "exec/E2",
+    "from": "sha256:5cb4d04b08cc325907418499bff573bcf8862f9703a67d053903800470c73835",
+    "to": "sha256:80fa58c5a33d17de89e6ee23c1a5b074bf66f8002ade638f0ab4888fec7c0fd2"
+  },
+  "actual_consumer_invocations": {
+    "prior_fixture_snapshot": [
+      {
+        "review": "execution-report",
+        "known_cut": 7
+      },
+      {
+        "review": "reservation-assessment",
+        "known_cut": 7
+      }
+    ],
+    "after_impact_selection": [
+      {
+        "review": "execution-report",
+        "known_cut": 8
+      },
+      {
+        "review": "reservation-assessment",
+        "known_cut": 8
+      }
+    ]
+  },
+  "previous_review_receipts": {
+    "execution-report": {
+      "id": "sha256:a969061fccbe5b39d0c71e1395bfebde8c44b2f9aa10c91d5f491bd805f930b9",
+      "review_id": "execution-report",
+      "rule": "format-outstanding/v1",
+      "scope": {
+        "tenant": "DEMO",
+        "book": "A",
+        "mandate_id": "demo-lifecycle-A",
+        "client_order_id": "paper-40",
+        "native_order_id": "og_b5a44ed73b365a23",
+        "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+        "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+        "fixture_receiver": "execution-sim/R1",
+        "fixture_order_incarnation": "sim-order/1"
+      },
+      "used": [
+        "sha256:21043cc6da68c19afe187655f80db7a186ef2d33922b2fb6bcac60fbdf7f39f3",
+        "sha256:e1cf32fda1c1828e304f7dd025675706709a1f8fe0ee7ff5d0b864fc9c874ccd"
+      ],
+      "output": "39 execution units reported; 1 arithmetically unfilled.",
+      "economic_authority": false
+    },
+    "reservation-assessment": {
+      "id": "sha256:aeac4137d4a1f6c9181a20b733cfc75e1705bc9fc1f52272fed617cc6732b751",
+      "review_id": "reservation-assessment",
+      "rule": "review-unclassified/v1",
+      "scope": {
+        "tenant": "DEMO",
+        "book": "A",
+        "mandate_id": "demo-lifecycle-A",
+        "client_order_id": "paper-40",
+        "native_order_id": "og_b5a44ed73b365a23",
+        "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+        "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+        "fixture_receiver": "execution-sim/R1",
+        "fixture_order_incarnation": "sim-order/1"
+      },
+      "used": [
+        "sha256:b32dc74ec296e50b953cb8dbb7fec451b7c12437618f5152f5e2bde148de8b62",
+        "sha256:6c5bb2ca7a5ab3a8527f4362a0e8dc26f3cc2f72785e2cbe0fc7d760e477da4e"
+      ],
+      "output": "1 specifically cancelled; 0 unclassified. No unmatched quantity in this fixture accounting. No capacity release.",
+      "economic_authority": false
+    }
+  },
+  "updated_review_receipts": {
+    "execution-report": {
+      "id": "sha256:52466a0863e0cc1508a60e8d8115f93a461c3d5df1fa03ddec5458b1613a1f55",
+      "review_id": "execution-report",
+      "rule": "format-outstanding/v1",
+      "scope": {
+        "tenant": "DEMO",
+        "book": "A",
+        "mandate_id": "demo-lifecycle-A",
+        "client_order_id": "paper-40",
+        "native_order_id": "og_b5a44ed73b365a23",
+        "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+        "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+        "fixture_receiver": "execution-sim/R1",
+        "fixture_order_incarnation": "sim-order/1"
+      },
+      "used": [
+        "sha256:773875f5531e41c461d036388d440f10816efde6a12ac40bcbac34aa14e864ea",
+        "sha256:81bd16a71a228d178e198babf8a715c8d76dd428be277a6a7b6b252cebcce863"
+      ],
+      "output": "38 execution units reported; 2 arithmetically unfilled.",
+      "economic_authority": false
+    },
+    "reservation-assessment": {
+      "id": "sha256:f2ca417a76b56bea8c8f5d131d2188c83d6fb31672aae2c82bffba6b7422eb76",
+      "review_id": "reservation-assessment",
+      "rule": "review-unclassified/v1",
+      "scope": {
+        "tenant": "DEMO",
+        "book": "A",
+        "mandate_id": "demo-lifecycle-A",
+        "client_order_id": "paper-40",
+        "native_order_id": "og_b5a44ed73b365a23",
+        "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+        "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+        "fixture_receiver": "execution-sim/R1",
+        "fixture_order_incarnation": "sim-order/1"
+      },
+      "used": [
+        "sha256:ebe35387bef4e94500348269a40a1d7b428926b33bf9d1e67e38059077152520",
+        "sha256:6c5bb2ca7a5ab3a8527f4362a0e8dc26f3cc2f72785e2cbe0fc7d760e477da4e"
+      ],
+      "output": "1 specifically cancelled; 1 unclassified. Investigate the unmatched quantity. No capacity release.",
+      "economic_authority": false
+    }
+  },
+  "review_registry": {
+    "execution-report": {
+      "scope": {
+        "tenant": "DEMO",
+        "book": "A",
+        "mandate_id": "demo-lifecycle-A",
+        "client_order_id": "paper-40",
+        "native_order_id": "og_b5a44ed73b365a23",
+        "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+        "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+        "fixture_receiver": "execution-sim/R1",
+        "fixture_order_incarnation": "sim-order/1"
+      },
+      "declared_used": [
+        "sha256:21043cc6da68c19afe187655f80db7a186ef2d33922b2fb6bcac60fbdf7f39f3",
+        "sha256:e1cf32fda1c1828e304f7dd025675706709a1f8fe0ee7ff5d0b864fc9c874ccd"
+      ],
+      "visible": [
+        "sha256:5cb4d04b08cc325907418499bff573bcf8862f9703a67d053903800470c73835"
+      ]
+    },
+    "reservation-assessment": {
+      "scope": {
+        "tenant": "DEMO",
+        "book": "A",
+        "mandate_id": "demo-lifecycle-A",
+        "client_order_id": "paper-40",
+        "native_order_id": "og_b5a44ed73b365a23",
+        "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+        "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+        "fixture_receiver": "execution-sim/R1",
+        "fixture_order_incarnation": "sim-order/1"
+      },
+      "declared_used": [
+        "sha256:b32dc74ec296e50b953cb8dbb7fec451b7c12437618f5152f5e2bde148de8b62",
+        "sha256:6c5bb2ca7a5ab3a8527f4362a0e8dc26f3cc2f72785e2cbe0fc7d760e477da4e"
+      ],
+      "visible": [
+        "sha256:5cb4d04b08cc325907418499bff573bcf8862f9703a67d053903800470c73835"
+      ]
+    },
+    "source-delivery-log": {
+      "scope": {
+        "tenant": "DEMO",
+        "book": "A",
+        "mandate_id": "demo-lifecycle-A",
+        "client_order_id": "paper-40",
+        "native_order_id": "og_b5a44ed73b365a23",
+        "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+        "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+        "fixture_receiver": "execution-sim/R1",
+        "fixture_order_incarnation": "sim-order/1"
+      },
+      "declared_used": [],
+      "visible": [
+        "sha256:5cb4d04b08cc325907418499bff573bcf8862f9703a67d053903800470c73835"
+      ],
+      "function": "persist offered source manifest, no numeric assertion",
+      "offered_manifest_sha256": "ca03be6938974c71157d7d41324a22bb6e5ee352db80a711a7c267f3a647aa9e"
+    },
+    "unattributed-handoff": {
+      "scope": {
+        "tenant": "DEMO",
+        "book": "A",
+        "mandate_id": "demo-lifecycle-A",
+        "client_order_id": "paper-40",
+        "native_order_id": "og_b5a44ed73b365a23",
+        "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+        "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+        "fixture_receiver": "execution-sim/R1",
+        "fixture_order_incarnation": "sim-order/1"
+      },
+      "declared_used": null,
+      "visible": [
+        "sha256:5cb4d04b08cc325907418499bff573bcf8862f9703a67d053903800470c73835"
+      ],
+      "function": "no declaration of sources actually used"
+    },
+    "separate-book-review": {
+      "scope": {
+        "tenant": "T",
+        "book": "B",
+        "book_local_review": "O2"
+      },
+      "declared_used": [],
+      "visible": [],
+      "basis": "archived independent paper-ticket enrollment",
+      "source_scope": "T/B"
+    }
+  },
+  "dispositions": {
+    "execution-report": "SUPERSEDED_RECOMPUTED",
+    "reservation-assessment": "SUPERSEDED_RECOMPUTED",
+    "source-delivery-log": "VISIBLE_NOT_USED_BY_DECLARED_OPERATION",
+    "unattributed-handoff": "REVIEW_REQUIRED_UNKNOWN_RELIANCE",
+    "separate-book-review": "UNAFFECTED_ENROLLED_SEPARATE_REVIEW"
+  },
+  "counts": {
+    "SUPERSEDED_RECOMPUTED": 2,
+    "VISIBLE_NOT_USED_BY_DECLARED_OPERATION": 1,
+    "REVIEW_REQUIRED_UNKNOWN_RELIANCE": 1,
+    "UNAFFECTED_ENROLLED_SEPARATE_REVIEW": 1
+  },
+  "unrelated": {
+    "scope": "T/B",
+    "source": "archived ticket /O2 latest; same stored bytes retained, not re-reviewed",
+    "result": {
+      "requested_scope": "T/B",
+      "alias": "O2",
+      "when": "latest",
+      "status": "OBSERVED",
+      "finding": "UNMATCHED",
+      "desk_reference": "BK-19",
+      "recommendation": "ASK_OPERATIONS",
+      "exit": 0
+    },
+    "archive_sha256": "6144930fb3c1f287adc3ab4921669df0b916724233075b728147195db69335d6",
+    "byte_span": [
+      701,
+      916
+    ],
+    "prior_sha256": "ca81546ac529187bf14102d04b66a20917e6ef093d4910e8d4f5c28e5ece95af",
+    "now_sha256": "ca81546ac529187bf14102d04b66a20917e6ef093d4910e8d4f5c28e5ece95af",
+    "byte_identical": true
+  },
+  "archived_offered_packet_sha256": "ca03be6938974c71157d7d41324a22bb6e5ee352db80a711a7c267f3a647aa9e",
+  "visibility_note": "These ordered fixture inputs were offered to this read-only program; no model was invoked. Exposure is not evidence of opaque-model reliance.",
+  "actions_reversed": 0,
+  "reservations_mutated": 0,
+  "orders_submitted": 0
+}

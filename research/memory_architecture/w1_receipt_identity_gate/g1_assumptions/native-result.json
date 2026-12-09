@@ -1,0 +1,50 @@
+{
+  "scope": "native unsigned synthetic ReceiverCore.propose, in-memory SQLite; externalDelivery only a harness label",
+  "observations": [
+    {
+      "externalDelivery": "transport-A",
+      "clientOrderId": "client-A",
+      "quantity": 1,
+      "result": "filled",
+      "reason": "within_mandate",
+      "orderId": "og_689baba76b13e2c5",
+      "replay": false,
+      "ledgerEffect": true,
+      "rows": 1
+    },
+    {
+      "externalDelivery": "transport-B",
+      "clientOrderId": "client-A",
+      "quantity": 1,
+      "result": "filled",
+      "reason": "replay_of_committed_order",
+      "orderId": "og_689baba76b13e2c5",
+      "replay": true,
+      "ledgerEffect": false,
+      "rows": 1
+    },
+    {
+      "externalDelivery": "transport-C",
+      "clientOrderId": "client-A",
+      "quantity": 2,
+      "result": "denied",
+      "reason": "idempotency_conflict",
+      "orderId": null,
+      "replay": false,
+      "ledgerEffect": false,
+      "rows": 1
+    },
+    {
+      "externalDelivery": "transport-D",
+      "clientOrderId": "client-B",
+      "quantity": 1,
+      "result": "filled",
+      "reason": "within_mandate",
+      "orderId": "og_f484d8c8dc3f7d2e",
+      "replay": false,
+      "ledgerEffect": true,
+      "rows": 2
+    }
+  ],
+  "usedNotionalUsd": 200
+}

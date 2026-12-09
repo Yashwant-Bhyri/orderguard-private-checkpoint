@@ -1,0 +1,10 @@
+{
+  "extends_sha256": "dd457930be8c530115a342b56c4407277504c8f18a50d66297abdcb9258fe4f9",
+  "reason": "Identical source bodies and external origin names across books make the r1 verifier susceptible to source-commit aliasing; an injected bug actually escaped all 21 initial checks. Inputs and earlier expected outputs unchanged.",
+  "new_independent_expectations": [
+    "All field cells and separately fetched origin records must name the exact commit issued to that scoped source occurrence, including cedar where its bytes and ID equal amber.",
+    "Both raw original and raw correction are readable byte-for-byte at the old cut; neither merely guessed from a later read.",
+    "Cedar cannot resolve the amber-only correction even after the correction commit; distinguishes unknown/unavailable from any positive fact.",
+    "Fetching cedar with amber's original field-commit cannot resolve an origin despite equal bytes and same external occurrence name."
+  ]
+}

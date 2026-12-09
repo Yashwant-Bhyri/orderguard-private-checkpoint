@@ -1,0 +1,1 @@
+Reed bursary courier: opened OP-22 in the operating expense journal for 22 service credits. This is an administrative invoice; a new ticket does not debit the journal.

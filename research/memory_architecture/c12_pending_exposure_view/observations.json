@@ -1,0 +1,185 @@
+{
+  "format": "c12-pending-observations/1",
+  "streams": {
+    "paper-stream/shared/inc-001": {
+      "scope": "demo/desk-A",
+      "cut_label": "t-close-07",
+      "currency": "USD",
+      "period": "point_in_time_open_reservations",
+      "deliveries": [
+        {
+          "seq": 1,
+          "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+          "hash": "25cb572b8afce774a659fe3f53b45b54670361add4589db6206895e80754118f",
+          "event": {
+            "kind": "reserve",
+            "order": {
+              "order_id": "O1",
+              "agent": "amber",
+              "contract_id": "c-a",
+              "symbol": "SYN",
+              "side": "buy",
+              "quantity": 50,
+              "limit_price": 1,
+              "idempotency_key": "original/O1",
+              "venue": "fixture-only"
+            },
+            "reservation": {
+              "order_id": "O1",
+              "reservation_id": "firm/A/amber#1:O1",
+              "domain": "firm/A/amber",
+              "notional_usd": 50,
+              "risk_units": 0.0
+            }
+          }
+        },
+        {
+          "seq": 2,
+          "prev": "25cb572b8afce774a659fe3f53b45b54670361add4589db6206895e80754118f",
+          "hash": "289fa4c36a439aa87f2dd37b47f274cde5ca72ec90185bd3d3291cd0fdda4d98",
+          "event": {
+            "kind": "transition",
+            "order_id": "O1",
+            "to": "submitted"
+          }
+        },
+        {
+          "seq": 3,
+          "prev": "289fa4c36a439aa87f2dd37b47f274cde5ca72ec90185bd3d3291cd0fdda4d98",
+          "hash": "ed52ae65d24da4361466462fe10ab8e5c2ff0a2e7d06253de1da4e29d6de579e",
+          "event": {
+            "kind": "transition",
+            "order_id": "O1",
+            "to": "uncertain"
+          }
+        },
+        {
+          "seq": 4,
+          "prev": "ed52ae65d24da4361466462fe10ab8e5c2ff0a2e7d06253de1da4e29d6de579e",
+          "hash": "110786461d11952a6d585e64997ff87f4430cef2e8d9f71140d6a40e11ad500e",
+          "event": {
+            "kind": "reserve",
+            "order": {
+              "order_id": "O2",
+              "agent": "blue",
+              "contract_id": "c-b",
+              "symbol": "SYN",
+              "side": "buy",
+              "quantity": 40,
+              "limit_price": 1,
+              "idempotency_key": "original/O2",
+              "venue": "fixture-only"
+            },
+            "reservation": {
+              "order_id": "O2",
+              "reservation_id": "firm/A/blue#1:O2",
+              "domain": "firm/A/blue",
+              "notional_usd": 40,
+              "risk_units": 0.0
+            }
+          }
+        },
+        {
+          "seq": 5,
+          "prev": "110786461d11952a6d585e64997ff87f4430cef2e8d9f71140d6a40e11ad500e",
+          "hash": "58650ad920da0431b3e473ff0c985f9290d9c76974b5eac420e688d65a778d55",
+          "event": {
+            "kind": "transition",
+            "order_id": "O2",
+            "to": "submitted"
+          }
+        },
+        {
+          "seq": 6,
+          "prev": "58650ad920da0431b3e473ff0c985f9290d9c76974b5eac420e688d65a778d55",
+          "hash": "b7fbb42dba6b9798eebf62bbb0a0012b34d25c215810de75fdc34f2cb6b7d928",
+          "event": {
+            "kind": "transition",
+            "order_id": "O2",
+            "to": "acknowledged"
+          }
+        },
+        {
+          "seq": 1,
+          "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+          "hash": "25cb572b8afce774a659fe3f53b45b54670361add4589db6206895e80754118f",
+          "event": {
+            "kind": "reserve",
+            "order": {
+              "order_id": "O1",
+              "agent": "amber",
+              "contract_id": "c-a",
+              "symbol": "SYN",
+              "side": "buy",
+              "quantity": 50,
+              "limit_price": 1,
+              "idempotency_key": "original/O1",
+              "venue": "fixture-only"
+            },
+            "reservation": {
+              "order_id": "O1",
+              "reservation_id": "firm/A/amber#1:O1",
+              "domain": "firm/A/amber",
+              "notional_usd": 50,
+              "risk_units": 0.0
+            }
+          }
+        },
+        {
+          "seq": 3,
+          "prev": "289fa4c36a439aa87f2dd37b47f274cde5ca72ec90185bd3d3291cd0fdda4d98",
+          "hash": "ed52ae65d24da4361466462fe10ab8e5c2ff0a2e7d06253de1da4e29d6de579e",
+          "event": {
+            "kind": "transition",
+            "order_id": "O1",
+            "to": "uncertain"
+          }
+        }
+      ]
+    },
+    "paper-stream/independent/inc-001": {
+      "scope": "demo/desk-B",
+      "cut_label": "t-close-07",
+      "currency": "USD",
+      "period": "point_in_time_open_reservations",
+      "deliveries": [
+        {
+          "seq": 1,
+          "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+          "hash": "c8abf41366a4540e6a9cfdde5346c013fcc167276d364a2f0ebab13ea486d03e",
+          "event": {
+            "kind": "reserve",
+            "order": {
+              "order_id": "O1",
+              "agent": "cedar",
+              "contract_id": "c-c",
+              "symbol": "SYN",
+              "side": "buy",
+              "quantity": 25,
+              "limit_price": 1,
+              "idempotency_key": "original/O1",
+              "venue": "fixture-only"
+            },
+            "reservation": {
+              "order_id": "O1",
+              "reservation_id": "firm/B/cedar#1:O1",
+              "domain": "firm/B/cedar",
+              "notional_usd": 25,
+              "risk_units": 0.0
+            }
+          }
+        },
+        {
+          "seq": 2,
+          "prev": "c8abf41366a4540e6a9cfdde5346c013fcc167276d364a2f0ebab13ea486d03e",
+          "hash": "2e4a1d25273ea9bc99d9d3c864945a46f58406cfbfbd6b361c80ff7dedfe37b3",
+          "event": {
+            "kind": "transition",
+            "order_id": "O1",
+            "to": "submitted"
+          }
+        }
+      ]
+    }
+  }
+}

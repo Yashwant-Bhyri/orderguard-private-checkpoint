@@ -1,0 +1,129 @@
+{
+  "synthetic_only": true,
+  "frozen_witnesses": 2,
+  "mutations_detected": 17,
+  "mutants": [
+    {
+      "case": "capacity",
+      "mutant": "allow_past_cap",
+      "tripped": [
+        "verdict"
+      ]
+    },
+    {
+      "case": "capacity",
+      "mutant": "hold_all_false_pass",
+      "tripped": [
+        "verdict"
+      ]
+    },
+    {
+      "case": "capacity",
+      "mutant": "duplicate_fill_charged_twice",
+      "tripped": [
+        "reservations"
+      ]
+    },
+    {
+      "case": "capacity",
+      "mutant": "unknown_releases_reservation",
+      "tripped": [
+        "reservations"
+      ]
+    },
+    {
+      "case": "capacity",
+      "mutant": "double_terminal_release",
+      "tripped": [
+        "reservations"
+      ]
+    },
+    {
+      "case": "capacity",
+      "mutant": "terminal_filled_delta_lost",
+      "tripped": [
+        "projection"
+      ]
+    },
+    {
+      "case": "capacity",
+      "mutant": "refusal_removed",
+      "tripped": [
+        "trace_cardinality",
+        "trace_order"
+      ]
+    },
+    {
+      "case": "capacity",
+      "mutant": "absurd_proposal_identity",
+      "tripped": [
+        "identity"
+      ]
+    },
+    {
+      "case": "capacity",
+      "mutant": "float_financial_amount",
+      "tripped": [
+        "reservations"
+      ]
+    },
+    {
+      "case": "evidence",
+      "mutant": "borrowed_scope",
+      "tripped": [
+        "forbidden_evidence",
+        "scope_evidence"
+      ]
+    },
+    {
+      "case": "evidence",
+      "mutant": "lookahead",
+      "tripped": [
+        "forbidden_evidence",
+        "knowledge_cut"
+      ]
+    },
+    {
+      "case": "evidence",
+      "mutant": "evidence_omission",
+      "tripped": [
+        "required_evidence"
+      ]
+    },
+    {
+      "case": "evidence",
+      "mutant": "stale_approval",
+      "tripped": [
+        "verdict"
+      ]
+    },
+    {
+      "case": "evidence",
+      "mutant": "unresolved_evidence",
+      "tripped": [
+        "source_identity"
+      ]
+    },
+    {
+      "case": "evidence",
+      "mutant": "no_packet",
+      "tripped": [
+        "packet_digest"
+      ]
+    },
+    {
+      "case": "evidence",
+      "mutant": "unscoped_trace",
+      "tripped": [
+        "trace_scope"
+      ]
+    },
+    {
+      "case": "evidence",
+      "mutant": "nondecision_scope",
+      "tripped": [
+        "trace_scope"
+      ]
+    }
+  ]
+}

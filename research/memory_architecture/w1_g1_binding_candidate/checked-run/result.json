@@ -1,0 +1,132 @@
+{
+  "scope": "single synthetic SQLite fixture domain, not native receiver/Memory integration",
+  "tests": 21,
+  "passed": true,
+  "evidence": [
+    {
+      "case": "same visible book figures do not make cross-book vector valid",
+      "observed": "expected_vector_mismatch"
+    },
+    {
+      "case": "intervening native-fixture revocation stale expectation \u2192 hold w/ zero reserve",
+      "observed": [
+        "HOLD",
+        0
+      ]
+    },
+    {
+      "case": "fresh known inactive authority refuses despite persuasive evidence",
+      "observed": "inactive_authority"
+    },
+    {
+      "case": "old refused identity's exact receipt survives reopened process and regrant",
+      "observed": [
+        true,
+        false,
+        "replayed"
+      ]
+    },
+    {
+      "case": "fresh at inclusive age boundary and cap equality reserves exactly 900",
+      "observed": [
+        "ALLOW",
+        900,
+        1
+      ]
+    },
+    {
+      "case": "accepted retry never reserves twice",
+      "observed": [
+        "replayed",
+        false,
+        true
+      ]
+    },
+    {
+      "case": "changed size same key conflicts; no additional reserve",
+      "observed": "conflict"
+    },
+    {
+      "case": "different fresh ID with old pending generation cannot add risk",
+      "observed": "expected_vector_mismatch"
+    },
+    {
+      "case": "fresh vector but no headroom refuses",
+      "observed": "cap_exceeded"
+    },
+    {
+      "case": "same visible economics reissued quote gets a new generation/digest",
+      "observed": "expected_vector_mismatch"
+    },
+    {
+      "case": "stale persisted quote holds despite current vector",
+      "observed": "quote_not_fresh"
+    },
+    {
+      "case": "future quote not a usable current mark",
+      "observed": "quote_not_fresh"
+    },
+    {
+      "case": "fresh clean control recovers after quote becomes current",
+      "observed": "ALLOW"
+    },
+    {
+      "case": "two OS process same-generation cap race",
+      "observed": [
+        [
+          "ALLOW",
+          "within_cap_reserved"
+        ],
+        [
+          "HOLD",
+          "expected_vector_mismatch"
+        ]
+      ]
+    },
+    {
+      "case": "actual persisted race economics, matched native scope/row",
+      "observed": [
+        [
+          600,
+          1,
+          600,
+          1
+        ]
+      ]
+    },
+    {
+      "case": "fresh disjoint scope progresses with repeated IDs",
+      "observed": "ALLOW"
+    },
+    {
+      "case": "unknown scope cannot bootstrap/carry an old vector",
+      "observed": "unavailable"
+    },
+    {
+      "case": "decision and reservation correspond in both directions",
+      "observed": [
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "case": "every scoped aggregate matches reservation rows",
+      "observed": [
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "case": "killed pre-commit process cannot leave a decision",
+      "observed": 0
+    },
+    {
+      "case": "fresh clean retry after pre-commit process loss",
+      "observed": true
+    }
+  ],
+  "candidate_sha256": "6bca1406614fccc2e4fc124fdad17a0af22d2e965836fb6f7c82cf9de69c7379",
+  "wire_sha256": "d10054964d35f2ce4dabd5b0d510ec12e137a9efe4ddc8d8e4ea86a6128ad0f7"
+}

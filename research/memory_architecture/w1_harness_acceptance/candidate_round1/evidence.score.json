@@ -1,0 +1,13 @@
+{
+  "pass": false,
+  "input_rows": 16,
+  "decision_count": 7,
+  "observation_rows": 16,
+  "failures": [
+    {
+      "seq": 13,
+      "check": "packet_digest",
+      "detail": "missing/noncanonical packet digest"
+    }
+  ]
+}

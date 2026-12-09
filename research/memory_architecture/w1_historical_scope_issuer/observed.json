@@ -1,0 +1,51 @@
+{
+  "disposition": "HOME_ONLY_SCOPE_ISSUANCE_UNSUPPORTED",
+  "native_log_columns": [
+    "id",
+    "n",
+    "seen_at",
+    "kind",
+    "origin",
+    "title",
+    "body",
+    "hash"
+  ],
+  "actual_contract_signed_payload_keys": [
+    "contract_id",
+    "principal",
+    "authorized_agents",
+    "trading",
+    "portfolio",
+    "autonomy",
+    "parent_id",
+    "version"
+  ],
+  "base_export_sha256": "3d287b797985190bb4fea82d6bbf8aa72d606c24b98ea80f928a2345665459df",
+  "fixture_policy_sha256": "82d6467a54233ca7fb62c7e3e4f6bbd66d057e42679d824bf924f21dd904ee30",
+  "illustration": {
+    "fixture": "w1_historical_evidence_read/fixture/before.sqlite and separately authored caller-pin.json",
+    "native_prefix_n": 25,
+    "head_matches_supplied_pin": true,
+    "scope_keys_cover_entire_supplied_prefix": true,
+    "shared_native_fields": {
+      "seen_at": "2026-03-01T00:00:00Z",
+      "kind": "owner",
+      "origin": "Shared paper desk",
+      "title": "Archive"
+    },
+    "occurrences": [
+      {
+        "id": "owner-A",
+        "native_n": 23,
+        "external_fixture_scope": "A"
+      },
+      {
+        "id": "owner-B",
+        "native_n": 24,
+        "external_fixture_scope": "B"
+      }
+    ],
+    "generation_fields_in_fixture_policy": [],
+    "caution": "Two native rows and differently assigned fixture labels; equality of role/origin does not determine a book. The pin carries no mandate generation, signer or current access claim."
+  }
+}

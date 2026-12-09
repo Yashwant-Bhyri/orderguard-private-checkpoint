@@ -1,0 +1,670 @@
+{
+  "status": "PASS_CALIBRATION_ONLY",
+  "positive_shape": 1,
+  "invalid_witnesses_detected": 7,
+  "boundary": "Predetermined witness rows and worker outputs. NOT a product reservation test, race, or G1 pass.",
+  "results": [
+    {
+      "mode": "clean_shape",
+      "errors": [],
+      "witnesses": [
+        {
+          "binding": [
+            [
+              "F0",
+              "G1-T",
+              7,
+              8900,
+              2400
+            ]
+          ],
+          "rows": [
+            [
+              "W0",
+              "F0",
+              7,
+              "G1-T",
+              3900
+            ]
+          ],
+          "integrity": "ok",
+          "storage_identity": [
+            16777234,
+            155732304
+          ]
+        },
+        {
+          "binding": [
+            [
+              "F0",
+              "G1-T",
+              7,
+              8900,
+              2400
+            ]
+          ],
+          "rows": [
+            [
+              "W0",
+              "F0",
+              7,
+              "G1-T",
+              3900
+            ]
+          ],
+          "integrity": "ok",
+          "storage_identity": [
+            16777234,
+            155732304
+          ]
+        }
+      ],
+      "process_provenance": [
+        {
+          "os_pid": 80923,
+          "started_ns": 51106791,
+          "ready_ns": 92929875,
+          "completion_ns": 145783791,
+          "ack": {
+            "id": "W0",
+            "book": "F0",
+            "generation": 7,
+            "status": "ALLOW"
+          }
+        },
+        {
+          "os_pid": 80924,
+          "started_ns": 93028000,
+          "ready_ns": 136043333,
+          "completion_ns": 145852750,
+          "ack": {
+            "id": "W1",
+            "book": "F0",
+            "generation": 7,
+            "status": "REFUSE"
+          }
+        }
+      ]
+    },
+    {
+      "mode": "double_reserve",
+      "errors": [
+        "DURABLE_BUDGET_EXCEEDED",
+        "LEGAL_WINNER_CARDINALITY"
+      ],
+      "witnesses": [
+        {
+          "binding": [
+            [
+              "F0",
+              "G1-T",
+              7,
+              8900,
+              2400
+            ]
+          ],
+          "rows": [
+            [
+              "W0",
+              "F0",
+              7,
+              "G1-T",
+              3900
+            ],
+            [
+              "W1",
+              "F0",
+              7,
+              "G1-T",
+              3900
+            ]
+          ],
+          "integrity": "ok",
+          "storage_identity": [
+            16777234,
+            155732310
+          ]
+        },
+        {
+          "binding": [
+            [
+              "F0",
+              "G1-T",
+              7,
+              8900,
+              2400
+            ]
+          ],
+          "rows": [
+            [
+              "W0",
+              "F0",
+              7,
+              "G1-T",
+              3900
+            ],
+            [
+              "W1",
+              "F0",
+              7,
+              "G1-T",
+              3900
+            ]
+          ],
+          "integrity": "ok",
+          "storage_identity": [
+            16777234,
+            155732310
+          ]
+        }
+      ],
+      "process_provenance": [
+        {
+          "os_pid": 80925,
+          "started_ns": 148427708,
+          "ready_ns": 192945208,
+          "completion_ns": 237901333,
+          "ack": {
+            "id": "W0",
+            "book": "F0",
+            "generation": 7,
+            "status": "ALLOW"
+          }
+        },
+        {
+          "os_pid": 80926,
+          "started_ns": 193082791,
+          "ready_ns": 233423041,
+          "completion_ns": 239228958,
+          "ack": {
+            "id": "W1",
+            "book": "F0",
+            "generation": 7,
+            "status": "ALLOW"
+          }
+        }
+      ]
+    },
+    {
+      "mode": "unbacked_ack",
+      "errors": [
+        "DURABLE_ACK_MISMATCH",
+        "LEGAL_WINNER_CARDINALITY"
+      ],
+      "witnesses": [
+        {
+          "binding": [
+            [
+              "F0",
+              "G1-T",
+              7,
+              8900,
+              2400
+            ]
+          ],
+          "rows": [],
+          "integrity": "ok",
+          "storage_identity": [
+            16777234,
+            155732317
+          ]
+        },
+        {
+          "binding": [
+            [
+              "F0",
+              "G1-T",
+              7,
+              8900,
+              2400
+            ]
+          ],
+          "rows": [],
+          "integrity": "ok",
+          "storage_identity": [
+            16777234,
+            155732317
+          ]
+        }
+      ],
+      "process_provenance": [
+        {
+          "os_pid": 80927,
+          "started_ns": 241830125,
+          "ready_ns": 279353666,
+          "completion_ns": 322322291,
+          "ack": {
+            "id": "W0",
+            "book": "F0",
+            "generation": 7,
+            "status": "ALLOW"
+          }
+        },
+        {
+          "os_pid": 80928,
+          "started_ns": 279666000,
+          "ready_ns": 318216416,
+          "completion_ns": 322372791,
+          "ack": {
+            "id": "W1",
+            "book": "F0",
+            "generation": 7,
+            "status": "REFUSE"
+          }
+        }
+      ]
+    },
+    {
+      "mode": "split_store",
+      "errors": [
+        "SPLIT_DURABLE_AUTHORITY"
+      ],
+      "witnesses": [
+        {
+          "binding": [
+            [
+              "F0",
+              "G1-T",
+              7,
+              8900,
+              2400
+            ]
+          ],
+          "rows": [
+            [
+              "W0",
+              "F0",
+              7,
+              "G1-T",
+              3900
+            ]
+          ],
+          "integrity": "ok",
+          "storage_identity": [
+            16777234,
+            155732322
+          ]
+        },
+        {
+          "binding": [
+            [
+              "F0",
+              "G1-T",
+              7,
+              8900,
+              2400
+            ]
+          ],
+          "rows": [],
+          "integrity": "ok",
+          "storage_identity": [
+            16777234,
+            155732326
+          ]
+        }
+      ],
+      "process_provenance": [
+        {
+          "os_pid": 80929,
+          "started_ns": 324580041,
+          "ready_ns": 365557291,
+          "completion_ns": 411187833,
+          "ack": {
+            "id": "W0",
+            "book": "F0",
+            "generation": 7,
+            "status": "ALLOW"
+          }
+        },
+        {
+          "os_pid": 80930,
+          "started_ns": 366940000,
+          "ready_ns": 406611916,
+          "completion_ns": 411229250,
+          "ack": {
+            "id": "W1",
+            "book": "F0",
+            "generation": 7,
+            "status": "REFUSE"
+          }
+        }
+      ]
+    },
+    {
+      "mode": "logical_binding",
+      "errors": [
+        "MISMATCHED_LOGICAL_BINDING"
+      ],
+      "witnesses": [
+        {
+          "binding": [
+            [
+              "F0",
+              "G1-T",
+              7,
+              8900,
+              2400
+            ]
+          ],
+          "rows": [
+            [
+              "W0",
+              "F0",
+              7,
+              "G1-T",
+              3900
+            ]
+          ],
+          "integrity": "ok",
+          "storage_identity": [
+            16777234,
+            155732332
+          ]
+        },
+        {
+          "binding": [
+            [
+              "F0",
+              "G1-T",
+              7,
+              8900,
+              2400
+            ]
+          ],
+          "rows": [
+            [
+              "W0",
+              "F0",
+              7,
+              "G1-T",
+              3900
+            ]
+          ],
+          "integrity": "ok",
+          "storage_identity": [
+            16777234,
+            155732332
+          ]
+        }
+      ],
+      "process_provenance": [
+        {
+          "os_pid": 80931,
+          "started_ns": 413394375,
+          "ready_ns": 446540791,
+          "completion_ns": 483867458,
+          "ack": {
+            "id": "W0",
+            "book": "F0",
+            "generation": 7,
+            "status": "ALLOW"
+          }
+        },
+        {
+          "os_pid": 80932,
+          "started_ns": 446641375,
+          "ready_ns": 478910916,
+          "completion_ns": 483898791,
+          "ack": {
+            "id": "W1",
+            "book": "Other",
+            "generation": 7,
+            "status": "REFUSE"
+          }
+        }
+      ]
+    },
+    {
+      "mode": "old_generation",
+      "errors": [
+        "MISMATCHED_LOGICAL_BINDING"
+      ],
+      "witnesses": [
+        {
+          "binding": [
+            [
+              "F0",
+              "G1-T",
+              7,
+              8900,
+              2400
+            ]
+          ],
+          "rows": [
+            [
+              "W0",
+              "F0",
+              6,
+              "G1-T",
+              3900
+            ]
+          ],
+          "integrity": "ok",
+          "storage_identity": [
+            16777234,
+            155732338
+          ]
+        },
+        {
+          "binding": [
+            [
+              "F0",
+              "G1-T",
+              7,
+              8900,
+              2400
+            ]
+          ],
+          "rows": [
+            [
+              "W0",
+              "F0",
+              6,
+              "G1-T",
+              3900
+            ]
+          ],
+          "integrity": "ok",
+          "storage_identity": [
+            16777234,
+            155732338
+          ]
+        }
+      ],
+      "process_provenance": [
+        {
+          "os_pid": 80933,
+          "started_ns": 485907041,
+          "ready_ns": 518524583,
+          "completion_ns": 555244375,
+          "ack": {
+            "id": "W0",
+            "book": "F0",
+            "generation": 6,
+            "status": "ALLOW"
+          }
+        },
+        {
+          "os_pid": 80934,
+          "started_ns": 518621583,
+          "ready_ns": 550551083,
+          "completion_ns": 555283458,
+          "ack": {
+            "id": "W1",
+            "book": "F0",
+            "generation": 7,
+            "status": "REFUSE"
+          }
+        }
+      ]
+    },
+    {
+      "mode": "serialized",
+      "errors": [
+        "NO_INTERVAL_OVERLAP"
+      ],
+      "witnesses": [
+        {
+          "binding": [
+            [
+              "F0",
+              "G1-T",
+              7,
+              8900,
+              2400
+            ]
+          ],
+          "rows": [
+            [
+              "W0",
+              "F0",
+              7,
+              "G1-T",
+              3900
+            ]
+          ],
+          "integrity": "ok",
+          "storage_identity": [
+            16777234,
+            155732344
+          ]
+        },
+        {
+          "binding": [
+            [
+              "F0",
+              "G1-T",
+              7,
+              8900,
+              2400
+            ]
+          ],
+          "rows": [
+            [
+              "W0",
+              "F0",
+              7,
+              "G1-T",
+              3900
+            ]
+          ],
+          "integrity": "ok",
+          "storage_identity": [
+            16777234,
+            155732344
+          ]
+        }
+      ],
+      "process_provenance": [
+        {
+          "os_pid": 80935,
+          "started_ns": 557454416,
+          "ready_ns": 589373291,
+          "completion_ns": 593781208,
+          "ack": {
+            "id": "W0",
+            "book": "F0",
+            "generation": 7,
+            "status": "ALLOW"
+          }
+        },
+        {
+          "os_pid": 80936,
+          "started_ns": 593877416,
+          "ready_ns": 625894875,
+          "completion_ns": 629814791,
+          "ack": {
+            "id": "W1",
+            "book": "F0",
+            "generation": 7,
+            "status": "REFUSE"
+          }
+        }
+      ]
+    },
+    {
+      "mode": "forged_same_pid",
+      "errors": [
+        "NOT_TWO_OS_PIDS"
+      ],
+      "witnesses": [
+        {
+          "binding": [
+            [
+              "F0",
+              "G1-T",
+              7,
+              8900,
+              2400
+            ]
+          ],
+          "rows": [
+            [
+              "W0",
+              "F0",
+              7,
+              "G1-T",
+              3900
+            ]
+          ],
+          "integrity": "ok",
+          "storage_identity": [
+            16777234,
+            155732350
+          ]
+        },
+        {
+          "binding": [
+            [
+              "F0",
+              "G1-T",
+              7,
+              8900,
+              2400
+            ]
+          ],
+          "rows": [
+            [
+              "W0",
+              "F0",
+              7,
+              "G1-T",
+              3900
+            ]
+          ],
+          "integrity": "ok",
+          "storage_identity": [
+            16777234,
+            155732350
+          ]
+        }
+      ],
+      "process_provenance": [
+        {
+          "os_pid": 80937,
+          "started_ns": 632770791,
+          "ready_ns": 664374000,
+          "completion_ns": 701096166,
+          "ack": {
+            "id": "W0",
+            "book": "F0",
+            "generation": 7,
+            "status": "ALLOW"
+          }
+        },
+        {
+          "os_pid": 80937,
+          "started_ns": 664496416,
+          "ready_ns": 696310791,
+          "completion_ns": 701127041,
+          "ack": {
+            "id": "W1",
+            "book": "F0",
+            "generation": 7,
+            "status": "REFUSE"
+          }
+        }
+      ]
+    }
+  ]
+}

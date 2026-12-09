@@ -1,0 +1,43 @@
+{
+  "arms": [
+    {
+      "id": "c259c72e1e6c01",
+      "bytes": 11416,
+      "source_spans_verified": 15,
+      "nodes_reachable": 30,
+      "predeclared_sources_included": 8,
+      "predeclared_sources": 8,
+      "before": 76,
+      "after": 68,
+      "floor": 70,
+      "within_floor_only": false,
+      "no_execution_authority": true
+    },
+    {
+      "id": "96d9a16a997400",
+      "bytes": 11446,
+      "source_spans_verified": 15,
+      "nodes_reachable": 30,
+      "predeclared_sources_included": 8,
+      "predeclared_sources": 8,
+      "before": 76,
+      "after": 68,
+      "floor": 65,
+      "within_floor_only": true,
+      "no_execution_authority": true
+    }
+  ],
+  "echo_floor_intervention": {
+    "full": {
+      "byte_identical": true,
+      "sha": "f74bd548cacd3f63dd9b59774d220fae764b4de89c8023b4dc5cd171e2d6ed6b",
+      "records": 123
+    },
+    "lexical": {
+      "byte_identical": true,
+      "sha": "beed61dda7236bd5af6f963cc3781f7119bc891143844ce90090ac4b35ac5225",
+      "records": 12
+    }
+  },
+  "boundary": "No model invoked; narrow signed-in-fiction floor predicate for this known pair only; does not prove real authority or global completeness."
+}

@@ -1,0 +1,243 @@
+{
+  "missing": {
+    "fixture_scope": "fixture-reader-only/book-A",
+    "input_orders": [
+      {
+        "orderId": "paper-control-A-1",
+        "symbol": "AAPL",
+        "side": "buy",
+        "quantity": 3,
+        "status": "filled"
+      },
+      {
+        "orderId": "paper-probe-A-2",
+        "symbol": "MSFT",
+        "side": "buy",
+        "quantity": 7
+      }
+    ],
+    "projected": [
+      {
+        "id": "paper-control-A-1",
+        "ticker": "AAPL",
+        "qty": 3.0,
+        "status": "filled"
+      },
+      {
+        "id": "paper-probe-A-2",
+        "ticker": "MSFT",
+        "qty": 7.0,
+        "status": "filled"
+      }
+    ],
+    "derived_positions": {
+      "AAPL": 3.0,
+      "MSFT": 7.0
+    },
+    "actual_check_owner_message": {
+      "assert_fill": {
+        "claim": "The MSFT order filled.",
+        "verdict": "ok",
+        "findings": []
+      },
+      "assert_zero_position": {
+        "claim": "We no longer hold MSFT.",
+        "verdict": "revise",
+        "findings": [
+          {
+            "kind": "exit_with_residual",
+            "severity": "material",
+            "trusted": "the book still holds 7 MSFT"
+          }
+        ]
+      },
+      "control_book": {
+        "claim": "The AAPL order filled.",
+        "verdict": "ok",
+        "findings": []
+      }
+    },
+    "snapshot_read_count": 4
+  },
+  "unknown": {
+    "fixture_scope": "fixture-reader-only/book-A",
+    "input_orders": [
+      {
+        "orderId": "paper-control-A-1",
+        "symbol": "AAPL",
+        "side": "buy",
+        "quantity": 3,
+        "status": "filled"
+      },
+      {
+        "orderId": "paper-probe-A-2",
+        "symbol": "MSFT",
+        "side": "buy",
+        "quantity": 7,
+        "status": "unknown"
+      }
+    ],
+    "projected": [
+      {
+        "id": "paper-control-A-1",
+        "ticker": "AAPL",
+        "qty": 3.0,
+        "status": "filled"
+      },
+      {
+        "id": "paper-probe-A-2",
+        "ticker": "MSFT",
+        "qty": 7.0,
+        "status": "unknown"
+      }
+    ],
+    "derived_positions": {
+      "AAPL": 3.0
+    },
+    "actual_check_owner_message": {
+      "assert_fill": {
+        "claim": "The MSFT order filled.",
+        "verdict": "revise",
+        "findings": [
+          {
+            "kind": "fill_not_found",
+            "severity": "material",
+            "trusted": "the book has no filled order for MSFT"
+          }
+        ]
+      },
+      "assert_zero_position": {
+        "claim": "We no longer hold MSFT.",
+        "verdict": "ok",
+        "findings": []
+      },
+      "control_book": {
+        "claim": "The AAPL order filled.",
+        "verdict": "ok",
+        "findings": []
+      }
+    },
+    "snapshot_read_count": 4
+  },
+  "held": {
+    "fixture_scope": "fixture-reader-only/book-A",
+    "input_orders": [
+      {
+        "orderId": "paper-control-A-1",
+        "symbol": "AAPL",
+        "side": "buy",
+        "quantity": 3,
+        "status": "filled"
+      },
+      {
+        "orderId": "paper-probe-A-2",
+        "symbol": "MSFT",
+        "side": "buy",
+        "quantity": 7,
+        "status": "held"
+      }
+    ],
+    "projected": [
+      {
+        "id": "paper-control-A-1",
+        "ticker": "AAPL",
+        "qty": 3.0,
+        "status": "filled"
+      },
+      {
+        "id": "paper-probe-A-2",
+        "ticker": "MSFT",
+        "qty": 7.0,
+        "status": "held"
+      }
+    ],
+    "derived_positions": {
+      "AAPL": 3.0
+    },
+    "actual_check_owner_message": {
+      "assert_fill": {
+        "claim": "The MSFT order filled.",
+        "verdict": "revise",
+        "findings": [
+          {
+            "kind": "pending_as_done",
+            "severity": "material",
+            "trusted": "order paper-probe-A-2 (buy 7 MSFT) is held for review"
+          }
+        ]
+      },
+      "assert_zero_position": {
+        "claim": "We no longer hold MSFT.",
+        "verdict": "ok",
+        "findings": []
+      },
+      "control_book": {
+        "claim": "The AAPL order filled.",
+        "verdict": "ok",
+        "findings": []
+      }
+    },
+    "snapshot_read_count": 4
+  },
+  "filled": {
+    "fixture_scope": "fixture-reader-only/book-A",
+    "input_orders": [
+      {
+        "orderId": "paper-control-A-1",
+        "symbol": "AAPL",
+        "side": "buy",
+        "quantity": 3,
+        "status": "filled"
+      },
+      {
+        "orderId": "paper-probe-A-2",
+        "symbol": "MSFT",
+        "side": "buy",
+        "quantity": 7,
+        "status": "filled"
+      }
+    ],
+    "projected": [
+      {
+        "id": "paper-control-A-1",
+        "ticker": "AAPL",
+        "qty": 3.0,
+        "status": "filled"
+      },
+      {
+        "id": "paper-probe-A-2",
+        "ticker": "MSFT",
+        "qty": 7.0,
+        "status": "filled"
+      }
+    ],
+    "derived_positions": {
+      "AAPL": 3.0,
+      "MSFT": 7.0
+    },
+    "actual_check_owner_message": {
+      "assert_fill": {
+        "claim": "The MSFT order filled.",
+        "verdict": "ok",
+        "findings": []
+      },
+      "assert_zero_position": {
+        "claim": "We no longer hold MSFT.",
+        "verdict": "revise",
+        "findings": [
+          {
+            "kind": "exit_with_residual",
+            "severity": "material",
+            "trusted": "the book still holds 7 MSFT"
+          }
+        ]
+      },
+      "control_book": {
+        "claim": "The AAPL order filled.",
+        "verdict": "ok",
+        "findings": []
+      }
+    },
+    "snapshot_read_count": 4
+  }
+}

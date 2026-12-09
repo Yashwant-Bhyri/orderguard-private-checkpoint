@@ -1,0 +1,7 @@
+{
+  "full_source_and_true_pin": 144,
+  "omitted_source_original_pin": "receipt_pin_mismatch",
+  "omitted_source_if_caller_trusts_wrong_registry": 161,
+  "omitted_delta": -17,
+  "conclusion": "Matching a receipt proves membership as attested, not the independent truth or completeness of its issuer catalog."
+}

@@ -1,0 +1,180 @@
+controller.py: OK
+inside.py: OK
+job.json: OK
+WRAPPER_FOREGROUND_PID=507221
+workspace=/data_ft_7/wilson/wan2.1_robotics_research/workspaces/claude_unrelated_test_20261119/orderguard_s1
+script=/data_ft_7/wilson/wan2.1_robotics_research/workspaces/claude_unrelated_test_20261119/orderguard_s1/inputs/s1train/job.py
+timeout_seconds=180
+minimum_free_gib=47
+log=/data_ft_7/wilson/wan2.1_robotics_research/workspaces/claude_unrelated_test_20261119/orderguard_s1/logs/20261209T165424Z_job_507221.log
+GPU idle scan: 16 samples, 2 seconds apart (30-second window); selection: lowest mean utilization (refuse if all > ORDERGUARD_MAX_MEAN_UTIL, default 50%) with >=48128 MiB free
+GPU sample 1/16 at +0.002s (index, name, MiB free, utilization %):
+0, NVIDIA RTX A6000, 48540, 0
+1, NVIDIA RTX A6000, 48540, 0
+2, NVIDIA RTX A6000, 48540, 0
+3, NVIDIA RTX A6000, 48540, 0
+4, NVIDIA RTX A6000, 48540, 0
+5, NVIDIA RTX A6000, 48540, 0
+6, NVIDIA RTX A6000, 48540, 0
+7, NVIDIA RTX A6000, 48540, 0
+GPU sample 2/16 at +5.976s (index, name, MiB free, utilization %):
+0, NVIDIA RTX A6000, 48540, 0
+1, NVIDIA RTX A6000, 48540, 0
+2, NVIDIA RTX A6000, 48540, 0
+3, NVIDIA RTX A6000, 48540, 0
+4, NVIDIA RTX A6000, 48540, 0
+5, NVIDIA RTX A6000, 48540, 0
+6, NVIDIA RTX A6000, 48540, 0
+7, NVIDIA RTX A6000, 48540, 0
+GPU sample 3/16 at +6.150s (index, name, MiB free, utilization %):
+0, NVIDIA RTX A6000, 48540, 0
+1, NVIDIA RTX A6000, 48540, 0
+2, NVIDIA RTX A6000, 48540, 0
+3, NVIDIA RTX A6000, 48540, 0
+4, NVIDIA RTX A6000, 48540, 0
+5, NVIDIA RTX A6000, 48540, 0
+6, NVIDIA RTX A6000, 48540, 0
+7, NVIDIA RTX A6000, 48540, 0
+GPU sample 4/16 at +6.345s (index, name, MiB free, utilization %):
+0, NVIDIA RTX A6000, 48540, 0
+1, NVIDIA RTX A6000, 48540, 0
+2, NVIDIA RTX A6000, 48540, 0
+3, NVIDIA RTX A6000, 48540, 0
+4, NVIDIA RTX A6000, 48540, 0
+5, NVIDIA RTX A6000, 48540, 0
+6, NVIDIA RTX A6000, 48540, 0
+7, NVIDIA RTX A6000, 48540, 0
+GPU sample 5/16 at +8.009s (index, name, MiB free, utilization %):
+0, NVIDIA RTX A6000, 48540, 0
+1, NVIDIA RTX A6000, 48540, 0
+2, NVIDIA RTX A6000, 48540, 0
+3, NVIDIA RTX A6000, 48540, 0
+4, NVIDIA RTX A6000, 48540, 0
+5, NVIDIA RTX A6000, 48540, 0
+6, NVIDIA RTX A6000, 48540, 0
+7, NVIDIA RTX A6000, 48540, 0
+GPU sample 6/16 at +17.457s (index, name, MiB free, utilization %):
+0, NVIDIA RTX A6000, 48540, 0
+1, NVIDIA RTX A6000, 48540, 0
+2, NVIDIA RTX A6000, 48540, 0
+3, NVIDIA RTX A6000, 48540, 0
+4, NVIDIA RTX A6000, 48540, 0
+5, NVIDIA RTX A6000, 48540, 0
+6, NVIDIA RTX A6000, 48540, 0
+7, NVIDIA RTX A6000, 48540, 0
+GPU sample 7/16 at +17.640s (index, name, MiB free, utilization %):
+0, NVIDIA RTX A6000, 48540, 0
+1, NVIDIA RTX A6000, 48540, 0
+2, NVIDIA RTX A6000, 48540, 0
+3, NVIDIA RTX A6000, 48540, 0
+4, NVIDIA RTX A6000, 48540, 0
+5, NVIDIA RTX A6000, 48540, 0
+6, NVIDIA RTX A6000, 48540, 0
+7, NVIDIA RTX A6000, 48540, 0
+GPU sample 8/16 at +17.823s (index, name, MiB free, utilization %):
+0, NVIDIA RTX A6000, 48540, 0
+1, NVIDIA RTX A6000, 48540, 0
+2, NVIDIA RTX A6000, 48540, 0
+3, NVIDIA RTX A6000, 48540, 0
+4, NVIDIA RTX A6000, 48540, 0
+5, NVIDIA RTX A6000, 48540, 0
+6, NVIDIA RTX A6000, 48540, 0
+7, NVIDIA RTX A6000, 48540, 0
+GPU sample 9/16 at +18.037s (index, name, MiB free, utilization %):
+0, NVIDIA RTX A6000, 48540, 0
+1, NVIDIA RTX A6000, 48540, 0
+2, NVIDIA RTX A6000, 48540, 0
+3, NVIDIA RTX A6000, 48540, 0
+4, NVIDIA RTX A6000, 48540, 0
+5, NVIDIA RTX A6000, 48540, 0
+6, NVIDIA RTX A6000, 48540, 0
+7, NVIDIA RTX A6000, 48540, 0
+GPU sample 10/16 at +18.193s (index, name, MiB free, utilization %):
+0, NVIDIA RTX A6000, 48540, 0
+1, NVIDIA RTX A6000, 48540, 0
+2, NVIDIA RTX A6000, 48540, 0
+3, NVIDIA RTX A6000, 48540, 0
+4, NVIDIA RTX A6000, 48540, 0
+5, NVIDIA RTX A6000, 48540, 0
+6, NVIDIA RTX A6000, 48540, 0
+7, NVIDIA RTX A6000, 48540, 0
+GPU sample 11/16 at +24.019s (index, name, MiB free, utilization %):
+0, NVIDIA RTX A6000, 48540, 0
+1, NVIDIA RTX A6000, 48540, 0
+2, NVIDIA RTX A6000, 48540, 0
+3, NVIDIA RTX A6000, 48540, 0
+4, NVIDIA RTX A6000, 48540, 0
+5, NVIDIA RTX A6000, 48540, 0
+6, NVIDIA RTX A6000, 48540, 0
+7, NVIDIA RTX A6000, 48540, 0
+GPU sample 12/16 at +24.212s (index, name, MiB free, utilization %):
+0, NVIDIA RTX A6000, 48540, 0
+1, NVIDIA RTX A6000, 48540, 0
+2, NVIDIA RTX A6000, 48540, 0
+3, NVIDIA RTX A6000, 48540, 0
+4, NVIDIA RTX A6000, 48540, 0
+5, NVIDIA RTX A6000, 48540, 0
+6, NVIDIA RTX A6000, 48540, 0
+7, NVIDIA RTX A6000, 48540, 0
+GPU sample 13/16 at +24.432s (index, name, MiB free, utilization %):
+0, NVIDIA RTX A6000, 48540, 0
+1, NVIDIA RTX A6000, 48540, 0
+2, NVIDIA RTX A6000, 48540, 0
+3, NVIDIA RTX A6000, 48540, 0
+4, NVIDIA RTX A6000, 48540, 0
+5, NVIDIA RTX A6000, 48540, 0
+6, NVIDIA RTX A6000, 48540, 0
+7, NVIDIA RTX A6000, 48540, 0
+GPU sample 14/16 at +26.010s (index, name, MiB free, utilization %):
+0, NVIDIA RTX A6000, 48540, 0
+1, NVIDIA RTX A6000, 48540, 0
+2, NVIDIA RTX A6000, 48540, 0
+3, NVIDIA RTX A6000, 48540, 0
+4, NVIDIA RTX A6000, 48540, 0
+5, NVIDIA RTX A6000, 48540, 0
+6, NVIDIA RTX A6000, 48540, 0
+7, NVIDIA RTX A6000, 48540, 0
+GPU sample 15/16 at +35.946s (index, name, MiB free, utilization %):
+0, NVIDIA RTX A6000, 48540, 0
+1, NVIDIA RTX A6000, 48540, 0
+2, NVIDIA RTX A6000, 48540, 0
+3, NVIDIA RTX A6000, 48540, 0
+4, NVIDIA RTX A6000, 48540, 0
+5, NVIDIA RTX A6000, 48540, 0
+6, NVIDIA RTX A6000, 48540, 0
+7, NVIDIA RTX A6000, 48540, 0
+GPU sample 16/16 at +36.166s (index, name, MiB free, utilization %):
+0, NVIDIA RTX A6000, 48540, 0
+1, NVIDIA RTX A6000, 48540, 0
+2, NVIDIA RTX A6000, 48540, 0
+3, NVIDIA RTX A6000, 48540, 0
+4, NVIDIA RTX A6000, 48540, 0
+5, NVIDIA RTX A6000, 48540, 0
+6, NVIDIA RTX A6000, 48540, 0
+7, NVIDIA RTX A6000, 48540, 0
+Final pre-launch GPU snapshot (index, name, MiB free, utilization %):
+0, NVIDIA RTX A6000, 48540, 0
+1, NVIDIA RTX A6000, 48540, 0
+2, NVIDIA RTX A6000, 48540, 0
+3, NVIDIA RTX A6000, 48540, 0
+4, NVIDIA RTX A6000, 48540, 0
+5, NVIDIA RTX A6000, 48540, 0
+6, NVIDIA RTX A6000, 48540, 0
+7, NVIDIA RTX A6000, 48540, 0
+gpu 7: other_processes=0 mean_util=0% over 16 samples, free=48540 MiB
+gpu 6: other_processes=0 mean_util=0% over 16 samples, free=48540 MiB
+gpu 5: other_processes=0 mean_util=0% over 16 samples, free=48540 MiB
+gpu 4: other_processes=0 mean_util=0% over 16 samples, free=48540 MiB
+gpu 3: other_processes=0 mean_util=0% over 16 samples, free=48540 MiB
+gpu 2: other_processes=0 mean_util=0% over 16 samples, free=48540 MiB
+gpu 1: other_processes=0 mean_util=0% over 16 samples, free=48540 MiB
+gpu 0: other_processes=0 mean_util=0% over 16 samples, free=48540 MiB
+selected_physical_gpus=0
+num_gpus=1
+CUDA_VISIBLE_DEVICES=0
+log=/data_ft_7/wilson/wan2.1_robotics_research/workspaces/claude_unrelated_test_20261119/orderguard_s1/logs/20261209T165424Z_job_507221.log
+[lane 0-S1ISOCUDAUNIX_20261209_01 card 0] start 0: /data_ft_7/wilson/wan2.1_robotics_research/workspaces/claude_unrelated_test_20261119/orderguard_s1/venv_g1/bin/python /data_ft_7/wilson/wan2.1_robotics_research/workspaces/claude_unrelated_test_20261119/orderguard_s1/inputs/s1train/S1ISOCUDAUNIX_20261209_01/controller.py
+[lane 0-S1ISOCUDAUNIX_20261209_01 card 0] done 0 rc=0 in 0.0 min (log lane0-S1ISOCUDAUNIX_20261209_01_00.log)
+[lane 0] idle 0.0 min; exiting
+queue runner finished; 0 failed commands
+job_exit_status=0

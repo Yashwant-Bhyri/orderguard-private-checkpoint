@@ -1,0 +1,5 @@
+Scope: museum-kitchen/lunch/2026-03-02..06
+Issuer: paper service planner
+Known at: 2026-03-01T16:00:00Z
+Covers this workweek. The kitchen schedules one lunch serving per listed diner on each service day.
+servings_per_day: 110 servings/service-day

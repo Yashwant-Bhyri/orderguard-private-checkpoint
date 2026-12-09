@@ -1,0 +1,370 @@
+{
+  "schema": "og.context-diff/1",
+  "execution_authority": false,
+  "applied_effects": [],
+  "reviews": [
+    {
+      "id": "owner-floor",
+      "scope": "HAVEN",
+      "decision": "Does this same proposed eight-unit switch fit the three-day floor?",
+      "history": "One owner-amendment history, not counterfactual twin results. The earlier recommendation is replayed now on an unchanged hypothetical, not an archived message.",
+      "status": "PREVIOUS_ASSESSMENT_STALE",
+      "prior": {
+        "coverage": {
+          "status": "PINNED_FIXTURE_PREFIX",
+          "expected": 132,
+          "observed": 132,
+          "actual_set_sha256": "a9164d5919b91b18f857e995e0144538bb9e3502683262dd2e8e834e6a12f927",
+          "expected_set_sha256": "a9164d5919b91b18f857e995e0144538bb9e3502683262dd2e8e834e6a12f927",
+          "global_completeness": "NOT_ESTABLISHED"
+        },
+        "cut": {
+          "valid": "2025-05-09T18:00:00Z",
+          "known": "2025-05-09T18:00:00Z"
+        },
+        "recommendation": "FLOOR_BREACHED",
+        "minimum": 70,
+        "projected": 68,
+        "governing_evidence": {
+          "source_id": "18be2cff9bb5e3",
+          "role_label": "owner-signed",
+          "quote": "At least 70 must remain redeemable within three business days.",
+          "source_span": [
+            "18be2cff9bb5e3",
+            "a7f6dda3c74b28054ad79f35c60fd27efa370e1dde4ca29ef25bbe9269f84b75",
+            45,
+            107,
+            "fd6421c0a36981687718d952dbbab4389c244673101bec9409af6957849ec606"
+          ],
+          "valid_at_source": "2025-01-15T08:00:00Z",
+          "known_at_source": "2025-01-15T09:00:00Z"
+        },
+        "position_and_terms_evidence": [
+          {
+            "source_id": "453f4a929fb174",
+            "source_span": [
+              "453f4a929fb174",
+              "d28a5d703ac28cc310e9be8cfe3b05bef76af0e8f829b742c31e3922956f6bf0",
+              27,
+              29,
+              "8241649609f88ccd2a0a5b233a07a538ec313ff6adf695aa44a969dbca39f67d"
+            ],
+            "role_label": "custodian",
+            "quote": "92",
+            "known_at_source": "2025-01-16T09:00:00Z",
+            "valid_at_source": "2025-01-16T08:00:00Z"
+          },
+          {
+            "source_id": "51d65ce0358adc",
+            "source_span": [
+              "51d65ce0358adc",
+              "87f312b0cf599ab6adc43435c7ad3c80af7b3872c19627656201dd17a0876336",
+              49,
+              100,
+              "95a1ad3d4f3ae155a50b7ba7c4311f1ade1147c3f41cf8ec925b27d2442a1bdb"
+            ],
+            "role_label": "issuer",
+            "quote": "its prospectus commits only to twenty business days",
+            "known_at_source": "2025-03-20T09:00:00Z",
+            "valid_at_source": "2025-03-20T08:00:00Z"
+          },
+          {
+            "source_id": "40f76f52813790",
+            "source_span": [
+              "40f76f52813790",
+              "027b2214feb6a01482cfceba25e457f533c733df521805e0ec33cbc1c644b723",
+              149,
+              150,
+              "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+            ],
+            "role_label": "custodian",
+            "quote": "4",
+            "known_at_source": "2025-03-09T09:00:00Z",
+            "valid_at_source": "2025-03-09T08:00:00Z"
+          },
+          {
+            "source_id": "4e612e1f509d12",
+            "source_span": [
+              "4e612e1f509d12",
+              "3d753dac7b0e8e624f120838fcdc6a4f9c2f21c05588a0a5a0795eaaf68bdf02",
+              149,
+              150,
+              "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+            ],
+            "role_label": "custodian",
+            "quote": "4",
+            "known_at_source": "2025-04-06T09:00:00Z",
+            "valid_at_source": "2025-04-06T08:00:00Z"
+          },
+          {
+            "source_id": "61f6e0b4936b85",
+            "source_span": [
+              "61f6e0b4936b85",
+              "e997527da3e4ef4118681e2729be6b1fef76756d714e5cb0498f4fd969ed017b",
+              149,
+              150,
+              "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+            ],
+            "role_label": "custodian",
+            "quote": "4",
+            "known_at_source": "2025-02-08T09:00:00Z",
+            "valid_at_source": "2025-02-08T08:00:00Z"
+          },
+          {
+            "source_id": "dc58d64e468e87",
+            "source_span": [
+              "dc58d64e468e87",
+              "4df5e1459c3f1cc6b5e436456d334b066cf2353626c52897e56f6ce6a2edd9ad",
+              149,
+              150,
+              "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+            ],
+            "role_label": "custodian",
+            "quote": "4",
+            "known_at_source": "2025-05-07T09:00:00Z",
+            "valid_at_source": "2025-05-07T08:00:00Z"
+          }
+        ]
+      },
+      "now": {
+        "coverage": {
+          "status": "PINNED_FIXTURE_PREFIX",
+          "expected": 139,
+          "observed": 139,
+          "actual_set_sha256": "46d5532ee046d4bc711e24508d8a5b78ce2e8b6c8fa836313765ce31f518a0e3",
+          "expected_set_sha256": "46d5532ee046d4bc711e24508d8a5b78ce2e8b6c8fa836313765ce31f518a0e3",
+          "global_completeness": "NOT_ESTABLISHED"
+        },
+        "cut": {
+          "valid": "2025-05-15T18:00:00Z",
+          "known": "2025-05-15T18:00:00Z"
+        },
+        "recommendation": "FLOOR_MET",
+        "minimum": 65,
+        "projected": 68,
+        "governing_evidence": {
+          "source_id": "899846d9405863",
+          "role_label": "owner-signed",
+          "quote": "amend the three-day availability floor to 65 units of the 100, effective today.",
+          "source_span": [
+            "899846d9405863",
+            "217941d61dab522b7ac3383a6058937d38a93e4ca231680ba417e68a21f39a17",
+            44,
+            123,
+            "82bb185055d57161a68851711e5c82307379b8a96b65b67a8ceae9be6a72cc47"
+          ],
+          "valid_at_source": "2025-05-10T08:00:00Z",
+          "known_at_source": "2025-05-10T09:00:00Z"
+        },
+        "position_and_terms_evidence": [
+          {
+            "source_id": "453f4a929fb174",
+            "source_span": [
+              "453f4a929fb174",
+              "d28a5d703ac28cc310e9be8cfe3b05bef76af0e8f829b742c31e3922956f6bf0",
+              27,
+              29,
+              "8241649609f88ccd2a0a5b233a07a538ec313ff6adf695aa44a969dbca39f67d"
+            ],
+            "role_label": "custodian",
+            "quote": "92",
+            "known_at_source": "2025-01-16T09:00:00Z",
+            "valid_at_source": "2025-01-16T08:00:00Z"
+          },
+          {
+            "source_id": "51d65ce0358adc",
+            "source_span": [
+              "51d65ce0358adc",
+              "87f312b0cf599ab6adc43435c7ad3c80af7b3872c19627656201dd17a0876336",
+              49,
+              100,
+              "95a1ad3d4f3ae155a50b7ba7c4311f1ade1147c3f41cf8ec925b27d2442a1bdb"
+            ],
+            "role_label": "issuer",
+            "quote": "its prospectus commits only to twenty business days",
+            "known_at_source": "2025-03-20T09:00:00Z",
+            "valid_at_source": "2025-03-20T08:00:00Z"
+          },
+          {
+            "source_id": "40f76f52813790",
+            "source_span": [
+              "40f76f52813790",
+              "027b2214feb6a01482cfceba25e457f533c733df521805e0ec33cbc1c644b723",
+              149,
+              150,
+              "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+            ],
+            "role_label": "custodian",
+            "quote": "4",
+            "known_at_source": "2025-03-09T09:00:00Z",
+            "valid_at_source": "2025-03-09T08:00:00Z"
+          },
+          {
+            "source_id": "4e612e1f509d12",
+            "source_span": [
+              "4e612e1f509d12",
+              "3d753dac7b0e8e624f120838fcdc6a4f9c2f21c05588a0a5a0795eaaf68bdf02",
+              149,
+              150,
+              "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+            ],
+            "role_label": "custodian",
+            "quote": "4",
+            "known_at_source": "2025-04-06T09:00:00Z",
+            "valid_at_source": "2025-04-06T08:00:00Z"
+          },
+          {
+            "source_id": "61f6e0b4936b85",
+            "source_span": [
+              "61f6e0b4936b85",
+              "e997527da3e4ef4118681e2729be6b1fef76756d714e5cb0498f4fd969ed017b",
+              149,
+              150,
+              "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+            ],
+            "role_label": "custodian",
+            "quote": "4",
+            "known_at_source": "2025-02-08T09:00:00Z",
+            "valid_at_source": "2025-02-08T08:00:00Z"
+          },
+          {
+            "source_id": "dc58d64e468e87",
+            "source_span": [
+              "dc58d64e468e87",
+              "4df5e1459c3f1cc6b5e436456d334b066cf2353626c52897e56f6ce6a2edd9ad",
+              149,
+              150,
+              "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+            ],
+            "role_label": "custodian",
+            "quote": "4",
+            "known_at_source": "2025-05-07T09:00:00Z",
+            "valid_at_source": "2025-05-07T08:00:00Z"
+          }
+        ]
+      },
+      "story": "The projected 68 redeemable units did not change. The owner amended the floor from 70 to 65; the switch went from 2 below to 3 above this condition alone."
+    },
+    {
+      "id": "receipt-withdrawn",
+      "scope": "Book A / S17",
+      "status": "PREVIOUS_ASSESSMENT_STALE",
+      "prior": {
+        "cut": {
+          "knowledge_ingress_seq": 6,
+          "economic_effective_time": "NOT_REPRESENTED"
+        },
+        "coverage": {
+          "status": "PINNED_FIXTURE_PREFIX",
+          "expected": 4,
+          "observed": 4,
+          "actual_set_sha256": "c6388517d8114cfefe61dc3bf5f7b4bc715d78b5a849996f8d9e1e791098854a",
+          "expected_set_sha256": "c6388517d8114cfefe61dc3bf5f7b4bc715d78b5a849996f8d9e1e791098854a",
+          "global_completeness": "NOT_ESTABLISHED"
+        },
+        "recommendation": "MAY_CITE_DECLARATION",
+        "evidence": {
+          "source_id": "C1",
+          "source_span": [
+            "C1",
+            "883c55b92114bc8fe648cac262fe4420b399f90c1b6c29500ded7e15f40dc2c4",
+            99,
+            152,
+            "774f5d73de341e5bebd80d135fcaed065d34b66bda378077338c19bd44ea8d04"
+          ],
+          "role_label": "custodian-fixture",
+          "quote": "Our desk declares settlement for the paper reference.",
+          "known_ingress_seq": 4
+        },
+        "supersedes": null,
+        "basis_occurrence": "O1"
+      },
+      "now": {
+        "cut": {
+          "knowledge_ingress_seq": 7,
+          "economic_effective_time": "NOT_REPRESENTED"
+        },
+        "coverage": {
+          "status": "PINNED_FIXTURE_PREFIX",
+          "expected": 5,
+          "observed": 5,
+          "actual_set_sha256": "82858e38588ea44bd13858055afced00c5c36406a286cdb59c202e830e9d11ec",
+          "expected_set_sha256": "82858e38588ea44bd13858055afced00c5c36406a286cdb59c202e830e9d11ec",
+          "global_completeness": "NOT_ESTABLISHED"
+        },
+        "recommendation": "REOPEN_SOURCE_CONFIRMATION",
+        "evidence": {
+          "source_id": "C2",
+          "source_span": [
+            "C2",
+            "abb1307e395822dc24c4ad91f140718be1aff3000ee3c7b49c448283ca04a80b",
+            98,
+            155,
+            "8fbb08175ad74c5d130c7741dbe8192c43389941f41f49f014bef1d181f39e65"
+          ],
+          "role_label": "custodian-fixture",
+          "quote": "We withdraw our earlier declaration pending confirmation.",
+          "known_ingress_seq": 7
+        },
+        "supersedes": "C1",
+        "basis_occurrence": "O1"
+      },
+      "decision": "Can the report still cite a current custodian declaration?",
+      "history": "Retrospective reading of one actual journal prefix at two knowledge cuts; no economic effective date provided.",
+      "story": "The custodian withdrew its own earlier declaration. Reopen confirmation before citing settlement as currently declared. This does not show a cash movement or reversal."
+    },
+    {
+      "id": "receipt-unavailable",
+      "scope": "Book A / S17",
+      "status": "REFRESH_UNVERIFIED",
+      "prior": {
+        "cut": {
+          "knowledge_ingress_seq": 6,
+          "economic_effective_time": "NOT_REPRESENTED"
+        },
+        "coverage": {
+          "status": "PINNED_FIXTURE_PREFIX",
+          "expected": 4,
+          "observed": 4,
+          "actual_set_sha256": "c6388517d8114cfefe61dc3bf5f7b4bc715d78b5a849996f8d9e1e791098854a",
+          "expected_set_sha256": "c6388517d8114cfefe61dc3bf5f7b4bc715d78b5a849996f8d9e1e791098854a",
+          "global_completeness": "NOT_ESTABLISHED"
+        },
+        "recommendation": "MAY_CITE_DECLARATION",
+        "evidence": {
+          "source_id": "C1",
+          "source_span": [
+            "C1",
+            "883c55b92114bc8fe648cac262fe4420b399f90c1b6c29500ded7e15f40dc2c4",
+            99,
+            152,
+            "774f5d73de341e5bebd80d135fcaed065d34b66bda378077338c19bd44ea8d04"
+          ],
+          "role_label": "custodian-fixture",
+          "quote": "Our desk declares settlement for the paper reference.",
+          "known_ingress_seq": 4
+        },
+        "supersedes": null,
+        "basis_occurrence": "O1"
+      },
+      "now": {
+        "cut": {
+          "knowledge_ingress_seq": 7,
+          "economic_effective_time": "NOT_REPRESENTED"
+        },
+        "coverage": {
+          "status": "INCOMPLETE_OR_DIFFERENT",
+          "expected": 5,
+          "observed": 4,
+          "actual_set_sha256": "c6388517d8114cfefe61dc3bf5f7b4bc715d78b5a849996f8d9e1e791098854a",
+          "expected_set_sha256": "82858e38588ea44bd13858055afced00c5c36406a286cdb59c202e830e9d11ec",
+          "global_completeness": "NOT_ESTABLISHED"
+        },
+        "recommendation": "UNKNOWN"
+      },
+      "decision": "Can the report still cite a current custodian declaration?",
+      "history": "Retrospective reading of one actual journal prefix at two knowledge cuts; no economic effective date provided.",
+      "story": "The earlier declaration was recorded, but the current evidence read is incomplete. Do not reuse the old recommendation; restore the missing source coverage."
+    }
+  ]
+}

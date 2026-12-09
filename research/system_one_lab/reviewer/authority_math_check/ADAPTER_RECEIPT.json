@@ -1,0 +1,21 @@
+{
+  "fixture_scope": "paper cells from one enrolled liquidity case and a nonfinancial archive control only",
+  "cedar_verified_fields": {
+    "before": 76,
+    "after": 68,
+    "minimum": 65,
+    "margin": 3
+  },
+  "citations_exact": 12,
+  "source_documents_including_request": 9,
+  "archive_unauthorized_request": "requires_rule_administrator",
+  "archive_mixed": "gap",
+  "unsupported_other_ground": {
+    "dispatch": false,
+    "authority_granted": false,
+    "result": "consistent_on_checked_fields_only",
+    "problems": []
+  },
+  "cli_emitted_packet_count": 2,
+  "conclusion": "enclosed advisory prototype; not a new-family evaluator"
+}

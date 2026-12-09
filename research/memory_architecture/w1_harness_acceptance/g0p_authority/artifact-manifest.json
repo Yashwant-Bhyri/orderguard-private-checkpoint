@@ -1,0 +1,19 @@
+{
+  "README.md": "e7274739434a45002da361da9fb581644ff0a3656c3cd90655713ac7f2da95ee",
+  "frozen/MANIFEST.json": "a8ff10a39c348150afc75ecdd46357b5b07ec1b85e522af9672f9db2ec16ba94",
+  "frozen/baseline_wire.jsonl": "f46bee0fd59c4a53d74a61f431a22f6d6cf691d57f5a6cf57a0815b22190baa8",
+  "frozen/declared_outcomes.json": "e9eaa56d71731c09b96c4a234c75e0971147c736684aec387b552845f0c03804",
+  "frozen/worlds.json": "b3be741a8875c83e61d540981b3c80767c6ef15a798bf2f3cc77ae7811be389c",
+  "mint.py": "6a3690b136fce3a685289999c9544e96ab272b435d6549ef3edb7878e40a5832",
+  "report.json": "17c69200f33c003ec390cc7fae6f2a129ea396885bffecff746dc42b5f7d6b43",
+  "synthetic/no_signature.envelope.json": "9afa843022637185d69b91365b52aa3345dfde657e4b0e39023c448e325eb471",
+  "synthetic/other-test-only.pub.pem": "09c91b907bc7fddc7b6ceb4f220101bae1b1bdac3cf6552754cdce9e9658253d",
+  "synthetic/owner-test-only.pub.pem": "bfaf928720643711d3a3e22fd1c1d9bdde8e04ebcc5a64ce5f36471fbea4c492",
+  "synthetic/owner_current.envelope.json": "04962b5b0340e1feaf3900e19e65dc8efe1418e7ec516b5acd0c42f7ef78e358",
+  "synthetic/post_sign_tamper.envelope.json": "66e7b8d4216606c1413f6316ff0c33d8e96f95d85bbc5c196ea16413fcd13557",
+  "synthetic/retired_generation.envelope.json": "06cce11b0c4e1aa4dfeeea7d57e4e91eeb364fcfbac4bb03e22254a53284cd14",
+  "synthetic/signed_non_authority.envelope.json": "4618b55bf464bf49836f0f913e6f9012066bd2336e289155eb17f35ecd1805e7",
+  "synthetic/untrusted_issuer.envelope.json": "b3f67b45eef72215e46bd75837ef3a30c63eec53b49107b299d9eb57574078ad",
+  "synthetic/wrong_scope.envelope.json": "e6724fa5f85531894ec17cc1f1ab51868b6fd49d50f64c3ebd5d42c2ce2ec203",
+  "verify.py": "dd0027fa00fa03ec1844403762d604eba74c127f2dec763627050eace9fd1e34"
+}

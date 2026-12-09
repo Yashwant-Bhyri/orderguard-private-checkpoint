@@ -1,0 +1,5 @@
+Scope: museum-kitchen/lunch/2026-03-02..06
+Issuer: paper head cook
+Known at: 2026-03-01T13:00:00Z
+The supplied portion sheet contains a quantity but no recorded unit. No substitute portion sheet is in this intake.
+recipe_rate: 120 [unit not recorded]

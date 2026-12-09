@@ -1,0 +1,89 @@
+{
+  "case_fixture_binding": {
+    "action_sha256": "5f992f4c7aea8e472f68cf2ffcaaf5df873869ef4f5b115f60c62d389d57391e",
+    "book": "A",
+    "mandate": "g1a-synthetic-A",
+    "native_closed_head_sha256": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1",
+    "native_creation_event_sha256": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c",
+    "native_order_id": "og_30daf82873a0a64d",
+    "request_id": "O1",
+    "scope": "T/A",
+    "tenant": "T"
+  },
+  "economic_effect_of_recommendation": "none",
+  "funds_released_by_review": false,
+  "mandate": "g1a-synthetic-A",
+  "memory": {
+    "case_link_basis": "fixture-authored binding verified against literal note bytes, request/action hash, native event and closed head",
+    "catalog_sha256": "cc9eb53514d20a77237be461b75159d2c120f2893d7197115a77fa087f1e909a",
+    "correction_is_retroactive_to_same_valid_tick": true,
+    "earlier": {
+      "evidence": {
+        "end": 126,
+        "key": "operations-match",
+        "quote": "Operations has not matched O1 to the local cancellation entry.",
+        "revision": "r1",
+        "source_id": "review/O1/first",
+        "source_sha256": "dada96fadb996f7a11e0823d3923cffbec7d5ad466613e768184f8f80bdffd86",
+        "span_sha256": "d4736b29f1e6170bf6ea4bf481906216a311e1acda4a534598b8eb3b62ae79a0",
+        "start": 64
+      },
+      "known_cut": 10,
+      "recommendation": "ASK_OPERATIONS",
+      "status": "EVIDENCE_RESOLVED"
+    },
+    "latest": {
+      "evidence": {
+        "end": 119,
+        "key": "operations-match",
+        "quote": "Operations matched O1 to the local cancellation entry.",
+        "revision": "r2",
+        "source_id": "review/O1/correction",
+        "source_sha256": "49e1664d189d50dc1e040a892cc86769901a90be5fc8ba5e6e789fbf7cbe3f7e",
+        "span_sha256": "8a003442eac29844d6e9e9991ceca417125b683fff87177a5698ab58ce4c3a55",
+        "start": 65
+      },
+      "known_cut": 20,
+      "status": "EVIDENCE_RESOLVED"
+    },
+    "scope": "T/A",
+    "snapshot_sha256": "0c261408f32b8904a37ed1404f4c0a0d6e1b84675d555ea1c2e26c91c98257d4",
+    "valid_tick": 50
+  },
+  "new_order": false,
+  "next_step": "The internal reconciliation ticket is ready to close. Nothing was closed or sent.",
+  "optional_reviewer": null,
+  "owner_notified": null,
+  "paper": {
+    "admission": "HOLD",
+    "current": {
+      "current_native_head": {
+        "hash": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1",
+        "seq": 2
+      },
+      "day": "2026-03-02",
+      "native_status": "cancelled",
+      "order_id": "og_30daf82873a0a64d",
+      "order_residual_reserved_cents": 0
+    },
+    "new_effect": false,
+    "original_delivery": null,
+    "original_event": {
+      "event_sha256": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c",
+      "notional_cents": 60000,
+      "order_id": "og_30daf82873a0a64d",
+      "originally_reserved_cents": 60000,
+      "seq": 1,
+      "type": "held"
+    },
+    "read_as_of": "closed native fixture head; not reconstructed at memory cuts",
+    "snapshot_sha256": "d9a7d2bb9931837bd6a5838c0c91d72ed44293fcc3ca402e65238961c1deb7ac"
+  },
+  "question": "Can we close the $600 reconciliation ticket for paper order O1?",
+  "recommendation": "READY_TO_CLOSE_INTERNAL_TICKET",
+  "request_id": "O1",
+  "schema": "orderguard.single-review-example/1",
+  "scope": "T/A",
+  "shared_commit_or_real_issuer_authority": false,
+  "ticket_mutated": false
+}

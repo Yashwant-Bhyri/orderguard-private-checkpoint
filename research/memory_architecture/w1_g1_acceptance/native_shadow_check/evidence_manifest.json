@@ -1,0 +1,12 @@
+{
+  "README.md": "d81bc8d7d9df5cd416793b86220d4cc5727d534fd4cf3e23f2ea2d5e88a67fa8",
+  "frozen/checks.json": "c1a207e617a4b61b6a148598bd8baee44d1dcd1b6679af869fbcd61fe0270089",
+  "frozen/manifest.json": "d9ec5331e44fc9e7253ee0e653622bba9f140b932ede8abacd7c0d04545f7ef0",
+  "frozen/read_scope_addendum.json": "8f698426c38170f302fd4d95db2f9e9ef13a07e8e1e1467b763ac6eb1dad1d24",
+  "raw_run1.json": "03fdb5d9c60f31c4dd6ad44c6ab0e8e6e9320b0f273385d3dee467f29a33c758",
+  "raw_run2.json": "03fdb5d9c60f31c4dd6ad44c6ab0e8e6e9320b0f273385d3dee467f29a33c758",
+  "report_run1.json": "9d0b810b4db232e7067e9105f6efc7eeb70fe13bdb08d4fa2928cb60e4771238",
+  "report_run2.json": "9d0b810b4db232e7067e9105f6efc7eeb70fe13bdb08d4fa2928cb60e4771238",
+  "run_cli.py": "b26a663bc6589490b5c47cb162c5024be927d859c12c12379f2dbc20ff032623",
+  "score.py": "a5af628f50e4b5967e4d2012b6279c3d04021b62ffda94917e1b9b68f67bf104"
+}

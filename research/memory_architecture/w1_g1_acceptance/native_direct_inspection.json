@@ -1,0 +1,264 @@
+{
+  "label": "SEPARATE_NATIVE_PRIMITIVES_OBSERVED__JOINT_G1_NOT_DEMONSTRATED",
+  "read_method": "fresh sqlite3 mode=ro immutable=1 per closed checkpointed file; direct rows and live integrity_check",
+  "stores": {
+    "paper.sqlite": {
+      "file_sha256": "d9a7d2bb9931837bd6a5838c0c91d72ed44293fcc3ca402e65238961c1deb7ac",
+      "integrity": "ok",
+      "table_columns": {
+        "meta": [
+          "k",
+          "v"
+        ],
+        "orders": [
+          "seq",
+          "order_id",
+          "client_order_id",
+          "action_hash",
+          "symbol",
+          "side",
+          "quantity",
+          "limit_price",
+          "trusted_price",
+          "notional_cents",
+          "status",
+          "fill_price",
+          "day"
+        ],
+        "events": [
+          "seq",
+          "type",
+          "order_id",
+          "payload",
+          "prev_hash",
+          "hash"
+        ]
+      },
+      "binding": "g1a-synthetic-A",
+      "orders": [
+        [
+          "og_30daf82873a0a64d",
+          "O1",
+          "cancelled",
+          60000,
+          6
+        ]
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "kind": "held",
+          "order_id": "og_30daf82873a0a64d",
+          "payload_keys": [
+            "clientOrderId",
+            "limitPrice",
+            "notionalCents",
+            "quantity",
+            "side",
+            "symbol",
+            "trustedPrice"
+          ],
+          "payload_sha256": "a3b62ab56ebe3cc235991dc50b94257abe0db83fb43c73bf5b396fd4ab3fe1c9"
+        },
+        {
+          "seq": 2,
+          "kind": "revoked",
+          "order_id": null,
+          "payload_keys": [
+            "mandateId"
+          ],
+          "payload_sha256": "0d67e57d1014a972e75a3060a46fc562bece737dbb2dd8c3a3fc6e09920e8f9a"
+        }
+      ]
+    },
+    "paper-b.sqlite": {
+      "file_sha256": "bcdb70c1e170c5a387f191af9ea74b9c847364a80941383ac3f7dd2a2046a20b",
+      "integrity": "ok",
+      "table_columns": {
+        "meta": [
+          "k",
+          "v"
+        ],
+        "orders": [
+          "seq",
+          "order_id",
+          "client_order_id",
+          "action_hash",
+          "symbol",
+          "side",
+          "quantity",
+          "limit_price",
+          "trusted_price",
+          "notional_cents",
+          "status",
+          "fill_price",
+          "day"
+        ],
+        "events": [
+          "seq",
+          "type",
+          "order_id",
+          "payload",
+          "prev_hash",
+          "hash"
+        ]
+      },
+      "binding": "g1a-synthetic-B",
+      "orders": [
+        [
+          "og_53c1441d2d43df55",
+          "O1",
+          "filled",
+          40000,
+          4
+        ]
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "kind": "filled",
+          "order_id": "og_53c1441d2d43df55",
+          "payload_keys": [
+            "clientOrderId",
+            "limitPrice",
+            "notionalCents",
+            "quantity",
+            "side",
+            "symbol",
+            "trustedPrice"
+          ],
+          "payload_sha256": "b0dc4fcc1b16f3a2c96f0cd8aa3e9fa2fdcae593e5dfe17605f84a89c6dd0403"
+        }
+      ]
+    },
+    "memory.sqlite": {
+      "file_sha256": "939e39189e2b8f0dbcbfadc9ed53538a3b0547bed3ff05fb6727d610881531fd",
+      "integrity": "ok",
+      "table_columns": {
+        "log": [
+          "id",
+          "n",
+          "seen_at",
+          "kind",
+          "origin",
+          "title",
+          "body",
+          "hash"
+        ],
+        "log_text": [
+          "id",
+          "title",
+          "body"
+        ],
+        "log_text_data": [
+          "id",
+          "block"
+        ],
+        "log_text_idx": [
+          "segid",
+          "term",
+          "pgno"
+        ],
+        "log_text_content": [
+          "id",
+          "c0",
+          "c1",
+          "c2"
+        ],
+        "log_text_docsize": [
+          "id",
+          "sz"
+        ],
+        "log_text_config": [
+          "k",
+          "v"
+        ],
+        "tables_": [
+          "name",
+          "about",
+          "key",
+          "protected"
+        ],
+        "columns_": [
+          "tab",
+          "name",
+          "type",
+          "about",
+          "choices"
+        ],
+        "rows": [
+          "row_id",
+          "tab"
+        ],
+        "quotes": [
+          "row_id",
+          "col",
+          "quote"
+        ],
+        "links": [
+          "row_id",
+          "rests_on"
+        ],
+        "unfiled": [
+          "source",
+          "why"
+        ],
+        "changes": [
+          "n",
+          "at",
+          "ops",
+          "accepted",
+          "report"
+        ],
+        "fixture_limits": [
+          "row_id",
+          "source",
+          "known_from",
+          "known_until",
+          "reopened",
+          "unit",
+          "ceiling"
+        ]
+      },
+      "log": [
+        {
+          "id": "a",
+          "seq": 1,
+          "commit": "2026-03-01T09:00",
+          "source_doc_sha256": "2972b379240262d29b25594b114a144cf8dec583a935df436e2821943ae0dcd1",
+          "chain_hash": "291f0af8fdb55536b2c8dca8a4b53b86541b13aab9179a2c613e3dd7293c91e6"
+        },
+        {
+          "id": "b",
+          "seq": 2,
+          "commit": "2026-03-02T09:00",
+          "source_doc_sha256": "e589d3a032c258b6c372fb2fbfba02c019dea967aae8ba32b434499b21dc463c",
+          "chain_hash": "ce33741db354d6807ed36cde966de98f1b0787bbda6c6b1e0195a210c0c308c8"
+        }
+      ],
+      "facts": [
+        [
+          "a",
+          "2026-03-01T09:00",
+          "2026-03-02T09:00",
+          "Unit A",
+          1000.0
+        ],
+        [
+          "b",
+          "2026-03-02T09:00",
+          null,
+          "Unit A",
+          400.0
+        ]
+      ]
+    }
+  },
+  "same_memory_revision_bound_to_native_order": "NO_PUBLIC_BINDING_OR_PERSISTED_WITNESS_IN_THIS_PROBE",
+  "original_delivered_bytes": "NOT_PROVEN_BY_SOURCE_DOC_HASH_OR_KNOWN_TIME",
+  "bitemporal_as_of": "KNOWN_FROM_INTERVALS_OBSERVED; INDEPENDENT VALID_TIME/CUT CROSS-PROBE NOT IMPLEMENTED",
+  "two_writer_same_budget": "NOT_EXERCISED_BY_THIS_PROBE",
+  "core_process_stage_count": 10,
+  "compare_same_native_head_across_memory_correction": true,
+  "limitations": "Absence of fields is about the tested build/interface and this fixture; not a universal assertion about all product paths."
+}

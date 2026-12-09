@@ -1,0 +1,47 @@
+{
+  "scope": "2 synthetic development decisions on 1 private queue under the project foreground consumer; NOT a comparative benchmark",
+  "run": "S1PL1R1_20261209_01",
+  "wrapper_pid": 421847,
+  "wrapper_sha256": "2b2c9ef1a398b1fd79f39bcdd5c4d109462d8dd1b492807bd247ee861f823abc",
+  "cuda_preflight_sha256": "0a6c63f93de36a89101a5a5d43118389471c5765aa32236c9cb903a6a611501c",
+  "gpu": "NVIDIA RTX A6000",
+  "gpu_count": 1,
+  "gpu_index": 0,
+  "project_weight_files": {
+    "qwen": {
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "resolved_bytes": 19306310880
+    },
+    "karpo": {
+      "revision": "0fb729874694e9a4928882eefb2cb1aa49b93735",
+      "resolved_bytes": 16789656992
+    }
+  },
+  "sha256": {
+    "gpu_smoke.py": "b68faefd76e7f29e5e1b174b91611de3bfce8ff8b9f7744b4ecefcff81e76876",
+    "smoke_inputs.jsonl": "66663a689f1dc3c7f10d777109ec15df8228f48bafb5eb07ba9aed61209262b0",
+    "job_cuda.json": "f7bae76a5c358d1aaa81b5c265a92e03cfe8c8615185f9ef0d677d882461de97",
+    "job_models.json": "63a3674c977e5a32e6bd4091aae49f7c90c68ebbf0c2344c173c844c6552a7ed",
+    "b1.py": "edc44fa37582641cec5eb3041c3ae6bcfe88405370b53ee5954ec269691bdd70",
+    "dev_predictions.jsonl": "f4129211bb02afa26138edb9b8b27374d6b5f69da29fe7becfe4327292e21f55",
+    "pl2_transfer.json": "9494718becda25b87581230be85587bf562b464fe49838f80ce38e7ae2e4c6a7",
+    "observed/qwen_votes.json": "f9f0620f48ad50deec64f2f0e0c2b516875987c6b28c48718e9a817fa0f989b0",
+    "observed/qwen_paper.jsonl": "1b7159160b0526b96a8ed34bfedcc294618e0e1abe77ac234f45814029b227cc",
+    "paper_review_v1.py": "a6e2e21604781a35cd1dd74ea2bbe50b313ccbd43ff8265fdd45d7eea9cd0032",
+    "paper_review.py": "da0f3b53b122b2049dda244b33890c3f7d0ec2679dd0e94996619f11d8359270",
+    "test_paper_review.py": "593f5db2f8a21e94e761cdc91064ccb0ce8f569e8871aef01528f94e79e38a6f",
+    "observed/qwen_paper_with_remedy.jsonl": "09803bad416d011245793bb8f0ed10015916da869e78b5d0a245bac5a772298f",
+    "observed/karpo_votes.json": "818dd5adccb6a5a96875d35b5004ca604564e0961450dd764a32a7f67a292bcb",
+    "observed/karpo_paper_with_remedy.jsonl": "09803bad416d011245793bb8f0ed10015916da869e78b5d0a245bac5a772298f"
+  },
+  "job_evidence": {
+    "cuda_sanity": "done",
+    "model_task": "done",
+    "two_model_exit_codes": [
+      0,
+      0
+    ],
+    "admitted_one_card": true,
+    "closed_unique_queue": true
+  }
+}

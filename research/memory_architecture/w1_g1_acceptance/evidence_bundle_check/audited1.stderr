@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Users/yash/Orderguard/orderguard-bud-memory/research/memory_architecture/w1_g1_acceptance/evidence_bundle_check/verify.py", line 76, in <module>
+    if __name__=='__main__':main()
+  File "/Users/yash/Orderguard/orderguard-bud-memory/research/memory_architecture/w1_g1_acceptance/evidence_bundle_check/verify.py", line 47, in main
+    case('independent-before-correction',eq,limit,25,1,'EVIDENCE_RESOLVED',[old])
+  File "/Users/yash/Orderguard/orderguard-bud-memory/research/memory_architecture/w1_g1_acceptance/evidence_bundle_check/verify.py", line 30, in case
+    if c.returncode:raise RuntimeError(c.stderr[:600])
+RuntimeError: Traceback (most recent call last):
+  File "/Users/yash/Orderguard/orderguard-bud-memory/research/memory_architecture/w1_g1_acceptance/evidence_bundle_check/read_once.py", line 5, in <module>
+    from orderguard_memory.evidence_bundle import CatalogPin,ClaimRequest,read_evidence_bundle
+  File "/Users/yash/Orderguard/orderguard-bud-memory/python/orderguard_memory/evidence_bundle.py", line 17, in <module>
+    from .locator import LocatorError, SourceSpan
+  File "/Users/yash/Orderguard/orderguard-bud-memory/python/orderguard_memory/locator.py", line 23, in <module>
+    @dataclass(frozen=True, slot

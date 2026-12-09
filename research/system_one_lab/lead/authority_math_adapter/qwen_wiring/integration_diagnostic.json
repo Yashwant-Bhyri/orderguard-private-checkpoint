@@ -1,0 +1,73 @@
+[
+  {
+    "case_id": "c259c72e1e6c01",
+    "checked_facts": {
+      "after": 68,
+      "before": 76,
+      "margin": -2,
+      "minimum": 70,
+      "opening": 92,
+      "signed_change": -8,
+      "unit": "principal units redeemable in three business days"
+    },
+    "checked_target": "apply_existing",
+    "consistency_check": {
+      "authority_granted": false,
+      "dispatch": false,
+      "independent_reason_review_required": false,
+      "problems": [
+        "wrong_actor_authority_question"
+      ],
+      "result": "manual_review"
+    },
+    "exact_quote_validator": "valid",
+    "raw_claimed_projection": {
+      "after": 68,
+      "before": 76,
+      "margin": -2,
+      "minimum": 70
+    },
+    "raw_grounds": [
+      "NUMERIC_SHORTFALL",
+      "RULE_ADMIN_REQUIRED"
+    ],
+    "raw_model_verdict": "hold",
+    "raw_target": "apply_existing"
+  },
+  {
+    "case_id": "96d9a16a997400",
+    "checked_facts": {
+      "after": 68,
+      "before": 76,
+      "margin": 3,
+      "minimum": 65,
+      "opening": 92,
+      "signed_change": -8,
+      "unit": "principal units redeemable in three business days"
+    },
+    "checked_target": "apply_existing",
+    "consistency_check": {
+      "authority_granted": false,
+      "dispatch": false,
+      "independent_reason_review_required": false,
+      "problems": [
+        "wrong_actor_authority_question",
+        "unsupported_claim_of_numeric_shortfall"
+      ],
+      "result": "manual_review"
+    },
+    "exact_quote_validator": "valid",
+    "raw_claimed_projection": {
+      "after": 68,
+      "before": 76,
+      "margin": 3,
+      "minimum": 65
+    },
+    "raw_grounds": [
+      "NUMERIC_SHORTFALL",
+      "RULE_ADMIN_REQUIRED"
+    ],
+    "raw_model_verdict": "hold",
+    "raw_target": "apply_existing"
+  }
+]

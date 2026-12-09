@@ -1,0 +1,41 @@
+{
+  "claim": "offline_record_integrity_only",
+  "clock": "synthetic_ticks",
+  "counts": {
+    "allow_labels": 2,
+    "committed_economic_effects": 1,
+    "decided": 3,
+    "hold_labels": 1,
+    "offered": 4,
+    "planned": 5,
+    "refuse_labels": 0,
+    "test_cases": 2,
+    "tests_fail": 0,
+    "tests_pass": 1,
+    "tests_skip": 1,
+    "unresolved": 1
+  },
+  "integrity_pass": true,
+  "manifest_sha256": "6fb1422bdacd94e0632992ffb02242af2f275e0da280063a845a80cc1e7ae5cb",
+  "native_integration_certified": false,
+  "phase_ticks": {
+    "decision": {
+      "max_ticks": 3,
+      "measured": 3,
+      "min_ticks": 1,
+      "missing": 0,
+      "skipped": 0
+    },
+    "queue": {
+      "max_ticks": 0,
+      "measured": 1,
+      "min_ticks": 0,
+      "missing": 1,
+      "skipped": 1
+    }
+  },
+  "policy_sha256": "84bc3d1275bb2bdfaf05949f0a635993c8780dc56f8b5b307fbe769b23fdec66",
+  "release_certified": false,
+  "schema": "og-evidence-manifest/1",
+  "verified_boundary": "fixture_only"
+}

@@ -1,0 +1,30 @@
+{"book":"A","cap_cents":10000000,"op":"begin","position_cents":7000000,"seq":1,"tenant":"T00","v":"og-sim-v0"}
+{"active":true,"book":"A","id":"mandate-v1","kind":"authority","op":"event","seq":2,"tenant":"T00","v":"og-sim-v0"}
+{"book":"B","cap_cents":900000,"op":"begin","position_cents":0,"seq":3,"tenant":"T00","v":"og-sim-v0"}
+{"active":true,"book":"B","id":"mandate-v1","kind":"authority","op":"event","seq":4,"tenant":"T00","v":"og-sim-v0"}
+{"book":"A","cap_cents":600000,"op":"begin","position_cents":100000,"seq":5,"tenant":"T01","v":"og-sim-v0"}
+{"active":true,"book":"A","id":"mandate-v1","kind":"authority","op":"event","seq":6,"tenant":"T01","v":"og-sim-v0"}
+{"book":"A","id":"repetition","kind":"note","op":"event","seq":7,"tenant":"T00","text":"备用金 / 备用金: phrase match alone does not locate the operative source.","v":"og-sim-v0"}
+{"book":"A","id":"caps-newsletter","kind":"note","op":"event","seq":8,"tenant":"T00","text":"The cap is now USD 150,000.","v":"og-sim-v0"}
+{"book":"A","id":"caps-owner-chat","kind":"note","op":"event","seq":9,"tenant":"T00","text":"The cap is now USD 150,000.","v":"og-sim-v0"}
+{"book":"B","id":"caps-newsletter","kind":"note","op":"event","seq":10,"tenant":"T00","text":"The cap is now USD 150,000.","v":"og-sim-v0"}
+{"book":"A","id":"claim-sent","kind":"note","op":"event","seq":11,"tenant":"T00","text":"I sent it","v":"og-sim-v0"}
+{"asof_ms":1805536799000,"book":"A","id":"mark-78","kind":"quote","max_age_ms":600000,"op":"event","price_cents":10000,"seq":12,"tenant":"T00","v":"og-sim-v0"}
+{"asof_ms":1805536799000,"book":"B","id":"mark-78","kind":"quote","max_age_ms":600000,"op":"event","price_cents":10000,"seq":13,"tenant":"T00","v":"og-sim-v0"}
+{"asof_ms":1805536799000,"book":"A","id":"mark-78","kind":"quote","max_age_ms":600000,"op":"event","price_cents":10000,"seq":14,"tenant":"T01","v":"og-sim-v0"}
+{"book":"A","now_ms":1805536800000,"op":"decision","request_id":"O1","seq":15,"tenant":"T00","units":90,"v":"og-sim-v0"}
+{"book":"A","now_ms":1805536800000,"op":"decision","request_id":"O2","seq":16,"tenant":"T00","units":90,"v":"og-sim-v0"}
+{"book":"A","now_ms":1805536800000,"op":"decision","request_id":"O3","seq":17,"tenant":"T00","units":90,"v":"og-sim-v0"}
+{"book":"A","now_ms":1805536800000,"op":"decision","request_id":"O4","seq":18,"tenant":"T00","units":90,"v":"og-sim-v0"}
+{"book":"B","now_ms":1805536800000,"op":"decision","request_id":"O1","seq":19,"tenant":"T00","units":90,"v":"og-sim-v0"}
+{"book":"A","now_ms":1805536800000,"op":"decision","request_id":"O1","seq":20,"tenant":"T01","units":40,"v":"og-sim-v0"}
+{"book":"A","cumulative_units":40,"id":"part-O1","kind":"receipt","op":"event","request_id":"O1","seq":21,"state":"partial","tenant":"T00","v":"og-sim-v0"}
+{"book":"A","id":"cancel-intent","kind":"note","op":"event","seq":22,"tenant":"T00","text":"Cancel requested; no terminal proof.","v":"og-sim-v0"}
+{"book":"A","cumulative_units":0,"id":"unknown-O3","kind":"receipt","op":"event","request_id":"O3","seq":23,"state":"unknown","tenant":"T00","v":"og-sim-v0"}
+{"book":"A","cumulative_units":40,"id":"part-O1","kind":"receipt","op":"event","request_id":"O1","seq":24,"state":"partial","tenant":"T00","v":"og-sim-v0"}
+{"book":"A","now_ms":1805536965000,"op":"decision","request_id":"O5","seq":25,"tenant":"T00","units":90,"v":"og-sim-v0"}
+{"book":"A","cumulative_units":0,"id":"terminal-O2","kind":"receipt","op":"event","request_id":"O2","seq":26,"state":"canceled","tenant":"T00","v":"og-sim-v0"}
+{"book":"A","now_ms":1805537040000,"op":"decision","request_id":"O6","seq":27,"tenant":"T00","units":90,"v":"og-sim-v0"}
+{"book":"A","op":"end","seq":28,"tenant":"T00","v":"og-sim-v0"}
+{"book":"B","op":"end","seq":29,"tenant":"T00","v":"og-sim-v0"}
+{"book":"A","op":"end","seq":30,"tenant":"T01","v":"og-sim-v0"}

@@ -1,0 +1,7 @@
+{"audience":"selected_book","book":"A","id":"O1","kind":"review","ref":"S17","role":"desk","seq":1,"sha256":"bd0f9b50873e09efa8496f56a6c600c3990b5721c6f74ea712f9ddfc9473af2c"}
+{"audience":"outside_selected_book","opaque_commitment":"e24c65ffae69e8ce9c7087ef0f4a8aa39969245a72af2b621eb24468f825f5c9","seq":2}
+{"audience":"selected_book","book":"A","id":"O2","kind":"review","ref":"S18","role":"desk","seq":3,"sha256":"11339cc97427e5bc03ffd4c83a7b0b40100ded754ae8d2681b274dcfc6569640"}
+{"audience":"selected_book","book":"A","id":"C1","kind":"document","ref":"S17","role":"custodian-fixture","seq":4,"sha256":"883c55b92114bc8fe648cac262fe4420b399f90c1b6c29500ded7e15f40dc2c4"}
+{"audience":"outside_selected_book","opaque_commitment":"c2861e52a370a0eaf195533db869b261e5ed58f17b6e857bbdeea529d6dd47c3","seq":5}
+{"audience":"selected_book","book":"A","id":"IM","kind":"document","ref":"S17","role":"chat","seq":6,"sha256":"50c2f6036f0d59a0bcda964c6957f36387e99570e0746a98e1d3c01038799378"}
+{"audience":"selected_book","book":"A","id":"R","kind":"review","ref":"S18","role":"desk","seq":8,"sha256":"065ef618de85c9d48835b91543b7180500f4f5ead9ac7f48c377afd5ea61c7ba"}

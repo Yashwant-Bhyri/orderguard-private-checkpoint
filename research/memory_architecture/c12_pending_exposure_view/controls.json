@@ -1,0 +1,16 @@
+{
+  "result": "PASSED",
+  "normal_pending_USD": 90,
+  "same_local_id_other_book_USD": 25,
+  "no_action": true,
+  "controls": {
+    "no_redeliveries": 90,
+    "conflicting_redelivery": "CONFLICTING_REDELIVERY",
+    "missing_one_enrolled_event": "PINNED_STREAM_FRONTIER_INCOMPLETE_OR_CHANGED",
+    "other_currency": "CURRENCY_MISMATCH",
+    "daily_flow_not_open_snapshot": "PERIOD_OR_MEASURE_MISMATCH",
+    "unmapped_stream_claiming_scope": "UNENROLLED_OR_MISSING_DOMAIN_STREAM",
+    "omitted_active_member": "RESERVATION_OR_SCOPE_MAPPING_INCOMPLETE",
+    "uncertified_roster": "SCOPE_MEMBERSHIP_UNPROVED"
+  }
+}

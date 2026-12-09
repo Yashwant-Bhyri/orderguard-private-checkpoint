@@ -1,0 +1,105 @@
+{
+  "schema": "og.historical-public-wheel-acceptance/1",
+  "wheel": "orderguard-1.0.0-py3-none-any.whl",
+  "module_sha256": "0acb4d081e1b5855d619af4303b99e141c07902f5aed2f46adfc45c8289cb874",
+  "distribution_guide": "orderguard_trade/HISTORICAL_READ.md",
+  "imported_from_wheel": true,
+  "research_package_importable": false,
+  "ordinary_runtime_package_roots": [
+    "built wheel",
+    "third-party site-packages; no site/.pth initialization"
+  ],
+  "network_and_file_writes_denied_to_reader": true,
+  "request_outputs": {
+    "authorized": {
+      "code": 0,
+      "status": "reported_evidence",
+      "reason": null,
+      "item_count": 8,
+      "has_owner_context": true,
+      "may_act": false,
+      "establishes_original_decision": false,
+      "rendered_prompt_sha256": "fb49ae7d0d1b41fd9fb01fba7560ed73e1759a09af1baa713f4fc7d45c26db47"
+    },
+    "open_foreign_id": {
+      "code": 0,
+      "status": "no_matching_visible_evidence",
+      "reason": null,
+      "item_count": 0,
+      "has_owner_context": true,
+      "may_act": false,
+      "establishes_original_decision": false,
+      "rendered_prompt_sha256": "248f90028b881a79f743378485927e9dcd4f00012feb62ce4a7f2ff92962a0fd"
+    },
+    "missing_policy": {
+      "code": 2,
+      "status": "unavailable",
+      "reason": "independent_operator_enrollment_required",
+      "item_count": 0,
+      "has_owner_context": false,
+      "may_act": false,
+      "establishes_original_decision": null,
+      "rendered_prompt_sha256": null
+    },
+    "bad_policy_digest": {
+      "code": 2,
+      "status": "unavailable",
+      "reason": "operator_digest_mismatch",
+      "item_count": 0,
+      "has_owner_context": false,
+      "may_act": false,
+      "establishes_original_decision": null,
+      "rendered_prompt_sha256": null
+    },
+    "same_pin_later_requested_seq": {
+      "code": 2,
+      "status": "unavailable",
+      "reason": "scope_or_cut_not_enrolled",
+      "item_count": 0,
+      "has_owner_context": false,
+      "may_act": false,
+      "establishes_original_decision": null,
+      "rendered_prompt_sha256": null
+    },
+    "same_pin_later_seen_instant": {
+      "code": 2,
+      "status": "unavailable",
+      "reason": "scope_or_cut_not_enrolled",
+      "item_count": 0,
+      "has_owner_context": false,
+      "may_act": false,
+      "establishes_original_decision": null,
+      "rendered_prompt_sha256": null
+    },
+    "wrong_book": {
+      "code": 2,
+      "status": "unavailable",
+      "reason": "scope_or_cut_not_enrolled",
+      "item_count": 0,
+      "has_owner_context": false,
+      "may_act": false,
+      "establishes_original_decision": null,
+      "rendered_prompt_sha256": null
+    },
+    "missing_closed_export": {
+      "code": 2,
+      "status": "unavailable",
+      "reason": "closed_evidence_unavailable",
+      "item_count": 0,
+      "has_owner_context": false,
+      "may_act": false,
+      "establishes_original_decision": null,
+      "rendered_prompt_sha256": null
+    },
+    "bad_closed_export_digest": {
+      "code": 2,
+      "status": "unavailable",
+      "reason": "operator_digest_mismatch",
+      "item_count": 0,
+      "has_owner_context": false,
+      "may_act": false,
+      "establishes_original_decision": null,
+      "rendered_prompt_sha256": null
+    }
+  }
+}

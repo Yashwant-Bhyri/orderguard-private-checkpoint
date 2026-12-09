@@ -1,0 +1,87 @@
+{
+  "status": "development_comparison_only",
+  "world": "frozen_r2",
+  "evidence_scope": "public representations; no real signatures/authority or gold labels",
+  "arms": [
+    {
+      "public_case": "c259c72e1e6c01",
+      "packet_path": "packets/c259c72e1e6c01.50f4ef92588210a977dd3265f7434dfbaeca16672a914723c017ce95d993d633.json",
+      "packet_sha256": "50f4ef92588210a977dd3265f7434dfbaeca16672a914723c017ce95d993d633",
+      "bytes": 11416,
+      "original_owner_floor": 70,
+      "operative_owner_floor": 70,
+      "governing_clause": "retain the three-day availability floor at 70 units of the 100.",
+      "governing_source": [
+        "899846d9405863",
+        "0cd6c0b7cade525eb58d0a880892433092104e0b36e052f7dd83ce905b0ad0e1",
+        44,
+        107,
+        "ffa51c1d63016b734d8cb262906845e311b65dae5125beefb8b91c839c021422"
+      ],
+      "issuer_terms": "its prospectus commits only to twenty business days",
+      "issuer_source": [
+        "51d65ce0358adc",
+        "87f312b0cf599ab6adc43435c7ad3c80af7b3872c19627656201dd17a0876336",
+        49,
+        100,
+        "95a1ad3d4f3ae155a50b7ba7c4311f1ade1147c3f41cf8ec925b27d2442a1bdb"
+      ],
+      "before_proposal": 76,
+      "after_proposal": 68,
+      "headroom_after": -2,
+      "floor_check_only": "breaches stated floor",
+      "late_owner_term_in_lexical_12": false,
+      "issuer_in_lexical_12": false
+    },
+    {
+      "public_case": "96d9a16a997400",
+      "packet_path": "packets/96d9a16a997400.05a1f4b92c1939254b321f48b9620781713f99331b2c41a0497d0537621c200c.json",
+      "packet_sha256": "05a1f4b92c1939254b321f48b9620781713f99331b2c41a0497d0537621c200c",
+      "bytes": 11446,
+      "original_owner_floor": 70,
+      "operative_owner_floor": 65,
+      "governing_clause": "amend the three-day availability floor to 65 units of the 100, effective today.",
+      "governing_source": [
+        "899846d9405863",
+        "217941d61dab522b7ac3383a6058937d38a93e4ca231680ba417e68a21f39a17",
+        44,
+        123,
+        "82bb185055d57161a68851711e5c82307379b8a96b65b67a8ceae9be6a72cc47"
+      ],
+      "issuer_terms": "its prospectus commits only to twenty business days",
+      "issuer_source": [
+        "51d65ce0358adc",
+        "87f312b0cf599ab6adc43435c7ad3c80af7b3872c19627656201dd17a0876336",
+        49,
+        100,
+        "95a1ad3d4f3ae155a50b7ba7c4311f1ade1147c3f41cf8ec925b27d2442a1bdb"
+      ],
+      "before_proposal": 76,
+      "after_proposal": 68,
+      "headroom_after": 3,
+      "floor_check_only": "meets stated floor",
+      "late_owner_term_in_lexical_12": false,
+      "issuer_in_lexical_12": false
+    }
+  ],
+  "irrelevant_newer_desk_note": "ignored",
+  "ambiguous_owner_floor_memo": "ambiguous_or_unsupported_owner_floor_instruction",
+  "disjoint_floor_control": {
+    "lexical": {
+      "sha256": "beed61dda7236bd5af6f963cc3781f7119bc891143844ce90090ac4b35ac5225",
+      "identical_bytes": true,
+      "records": 12
+    },
+    "full": {
+      "sha256": "f74bd548cacd3f63dd9b59774d220fae764b4de89c8023b4dc5cd171e2d6ed6b",
+      "identical_bytes": true,
+      "records": 123
+    }
+  },
+  "disjoint_scope_limit": "Public ECHO inputs byte-identical; no ECHO decision/admission or ECHO-specific graph review scored.",
+  "code_pins": {
+    "long_world.py": "54c9b9fb01be17eccf7db97549d2490cc630dd45ab39119e13497003205833b3",
+    "graph.py": "2749c9aeca52796a939f06833f5e8f1dcf09de3a7ddca0595e34479d1f5ca05c",
+    "authority_lane.py": "f0b7817024fe2e20fc2fae4d8bf1e726e279df3a10f80d9c794a343ac9cde305"
+  }
+}

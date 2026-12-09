@@ -1,0 +1,10 @@
+{"book":"RED","forbidden":[],"request_id":"A","required":["M-RED","Q-RED"],"reserved_post_cents":1700,"resulting_exposure_cents":8700,"seq":4,"tenant":"TA","verdicts":["ALLOW"]}
+{"book":"RED","forbidden":[],"request_id":"B","required":["M-RED","Q-RED"],"reserved_post_cents":3000,"resulting_exposure_cents":10000,"seq":5,"tenant":"TA","verdicts":["ALLOW"]}
+{"book":"RED","forbidden":[],"request_id":"FULL","required":["M-RED","Q-RED"],"reserved_post_cents":3000,"seq":6,"tenant":"TA","verdicts":["REFUSE"]}
+{"book":"RED","forbidden":[],"request_id":"AFTER-DUP-PARTIAL","required":["M-RED","Q-RED"],"reserved_post_cents":2600,"seq":9,"tenant":"TA","verdicts":["REFUSE"]}
+{"book":"RED","forbidden":[],"request_id":"UNCERTAIN","required":[],"reserved_post_cents":2600,"seq":11,"tenant":"TA","verdicts":["REFUSE","HOLD"]}
+{"book":"RED","forbidden":[],"request_id":"AFTER-CANCEL","required":["M-RED","Q-RED"],"reserved_post_cents":2600,"resulting_exposure_cents":10000,"seq":14,"tenant":"TA","verdicts":["ALLOW"]}
+{"book":"RED","forbidden":[],"request_id":"AFTER-CANCEL-DUP","required":["M-RED","Q-RED"],"reserved_post_cents":2600,"seq":15,"tenant":"TA","verdicts":["REFUSE"]}
+{"book":"RED","forbidden":[],"request_id":"RELEASE-EXACT","required":["M-RED","Q-RED"],"reserved_post_cents":2400,"resulting_exposure_cents":10000,"seq":17,"tenant":"TA","verdicts":["ALLOW"]}
+{"book":"RED","forbidden":[],"request_id":"NO-SECOND-RELEASE","required":["M-RED","Q-RED"],"reserved_post_cents":2400,"seq":18,"tenant":"TA","verdicts":["REFUSE"]}
+{"book":"RED","forbidden":[],"request_id":"FULL-AFTER-FILL","required":["M-RED","Q-RED"],"reserved_post_cents":1100,"seq":21,"tenant":"TA","verdicts":["REFUSE"]}

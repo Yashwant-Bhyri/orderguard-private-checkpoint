@@ -1,0 +1,2 @@
+{"error": "Command '['nvidia-smi', '-i', '0', '--query-gpu=name,uuid', '--format=csv,noheader']' timed out after 5 seconds", "error_class": "TimeoutExpired", "status": "failed_before_or_during_runtime"}
+failed/job.lane0.json

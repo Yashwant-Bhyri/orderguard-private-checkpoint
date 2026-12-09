@@ -1,0 +1,24 @@
+{
+  "before-connect": {
+    "broker_structured": {
+      "held": false,
+      "idempotency_key": "client-A",
+      "replay": false,
+      "transient": true
+    },
+    "broker_text": "receiver unavailable, nothing was placed: receiver unreachable: nothing was sent. Start it (`orderguard paper-receiver`) and check ORDERGUARD_RECEIVER_URL.",
+    "broker_type": "Reject",
+    "client_outcome_unknown": false
+  },
+  "lost-response": {
+    "broker_structured": {
+      "held": false,
+      "idempotency_key": "client-A",
+      "replay": false,
+      "transient": true
+    },
+    "broker_text": "receiver unavailable, nothing was placed: receiver unreachable: no complete answer (ReadTimeout). The request may or may not have been applied. Retry with the same client order id (applied at most once), or check the ledger snapshot.",
+    "broker_type": "Reject",
+    "client_outcome_unknown": true
+  }
+}

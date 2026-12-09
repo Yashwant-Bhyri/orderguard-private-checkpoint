@@ -1,0 +1,392 @@
+{
+  "schema": "og.paper-order-reconciliation/1",
+  "scope": {
+    "tenant": "DEMO",
+    "book": "A",
+    "mandate_id": "demo-lifecycle-A",
+    "client_order_id": "paper-40",
+    "native_order_id": "og_b5a44ed73b365a23",
+    "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+    "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+    "fixture_receiver": "execution-sim/R1",
+    "fixture_order_incarnation": "sim-order/1"
+  },
+  "native_read_at_unknown_ack": {
+    "reader": "receiver/bridge/paper-v2-shadow.mjs (actual read-only invocation)",
+    "client_order_id": "paper-40",
+    "native_order_id": "og_b5a44ed73b365a23",
+    "canonical_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+    "native_requested_units": 40,
+    "local_status": "held",
+    "local_reserved_cents": 40000,
+    "creation_event": {
+      "type": "held",
+      "seq": 1,
+      "order_id": "og_b5a44ed73b365a23",
+      "event_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+      "notional_cents": 40000,
+      "originally_reserved_cents": 40000
+    },
+    "local_verified_head": {
+      "seq": 1,
+      "hash": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0"
+    },
+    "snapshot_sha256": "6f8a7ecd2da55d44e108cd9a0a4724cb81f900f7f6bb098c51198b96fb078f34",
+    "original_reply_or_delivery": null
+  },
+  "read_only_reconciliations": 1,
+  "new_submissions": 0,
+  "new_cancellations": 0,
+  "applied_ledger_mutations": 0,
+  "authorizes_trade": false,
+  "tape_sha256": "7a2d403ffc2e23090280cfbac8e6ac090e5eb297bd8e0ca7654d7e09e1d60658",
+  "as_known_through_seq": 9,
+  "source_clock": "synthetic source effective_tick vs knowledge arrival seq; not venue time",
+  "basis": "Native proves local held order only. Acceptance, executions, cancellation evidence and corrections come from enrolled fictional adapter register.",
+  "current": {
+    "state": "RECONCILE_CONFLICT",
+    "accepted_units": 40,
+    "executed_units": null,
+    "observed_execution_units": null,
+    "actual_venue_executed_units": null,
+    "execution_coverage": "conflicting_execution_contents",
+    "arithmetic_unfilled_units": null,
+    "explicitly_cancelled_units": 1,
+    "unclassified_units": null,
+    "known_working_units": null,
+    "last_consistent": {
+      "state": "CORRECTION_REOPENS_RESIDUAL_RECONCILIATION",
+      "accepted_units": 40,
+      "executed_units": 38,
+      "observed_execution_units": 38,
+      "actual_venue_executed_units": null,
+      "execution_coverage": "pinned_fictional_execution_observations_only",
+      "arithmetic_unfilled_units": 2,
+      "explicitly_cancelled_units": 1,
+      "unclassified_units": 1,
+      "known_working_units": null,
+      "execution_effects": {
+        "E1": 20,
+        "E2": 18
+      },
+      "settlement_status": "UNVERIFIED"
+    },
+    "settlement_status": "UNVERIFIED",
+    "reason": "same effect ID carries different economic content"
+  },
+  "history": [
+    {
+      "known_seq": 1,
+      "application": "OBSERVED",
+      "source_evidence": {
+        "occurrence": "obs-01",
+        "known_seq": 1,
+        "source": "transport",
+        "effective_tick": 10,
+        "event_id": "attempt-A",
+        "kind": "unknown_ack",
+        "bytes": [
+          0,
+          562
+        ],
+        "sha256": "1191ad89af221967c8cfc5af345e4b73cc93106c871bcb8580a7339c504d8618"
+      },
+      "view": {
+        "state": "ACK_UNRESOLVED_LOOKUP_ONLY",
+        "accepted_units": null,
+        "executed_units": null,
+        "observed_execution_units": 0,
+        "actual_venue_executed_units": null,
+        "execution_coverage": "no_execution_report_observed",
+        "arithmetic_unfilled_units": null,
+        "explicitly_cancelled_units": null,
+        "unclassified_units": null,
+        "known_working_units": null,
+        "execution_effects": {},
+        "settlement_status": "UNVERIFIED"
+      }
+    },
+    {
+      "known_seq": 2,
+      "application": "OBSERVED",
+      "source_evidence": {
+        "occurrence": "obs-02",
+        "known_seq": 2,
+        "source": "order_register",
+        "effective_tick": 11,
+        "event_id": "ACK1",
+        "kind": "accepted",
+        "bytes": [
+          562,
+          1132
+        ],
+        "sha256": "f2c1f97f0424cc3ee1834b72d087f16595fe67a137cbde11e3566a5da6212116"
+      },
+      "view": {
+        "state": "ACCEPTED_AWAITING_EXECUTION_EVIDENCE",
+        "accepted_units": 40,
+        "executed_units": null,
+        "observed_execution_units": 0,
+        "actual_venue_executed_units": null,
+        "execution_coverage": "no_execution_report_observed",
+        "arithmetic_unfilled_units": null,
+        "explicitly_cancelled_units": null,
+        "unclassified_units": null,
+        "known_working_units": null,
+        "execution_effects": {},
+        "settlement_status": "UNVERIFIED"
+      }
+    },
+    {
+      "known_seq": 3,
+      "application": "OBSERVED",
+      "source_evidence": {
+        "occurrence": "obs-03",
+        "known_seq": 3,
+        "source": "execution_register",
+        "effective_tick": 12,
+        "event_id": "E1",
+        "kind": "fill",
+        "bytes": [
+          1132,
+          1700
+        ],
+        "sha256": "a588b56a62fae44ceb53d7ba08f18a38c3e0bd0030fba910d83872d02a20511c"
+      },
+      "view": {
+        "state": "UNCLASSIFIED_REMAINDER",
+        "accepted_units": 40,
+        "executed_units": 20,
+        "observed_execution_units": 20,
+        "actual_venue_executed_units": null,
+        "execution_coverage": "pinned_fictional_execution_observations_only",
+        "arithmetic_unfilled_units": 20,
+        "explicitly_cancelled_units": null,
+        "unclassified_units": 20,
+        "known_working_units": null,
+        "execution_effects": {
+          "E1": 20
+        },
+        "settlement_status": "UNVERIFIED"
+      }
+    },
+    {
+      "known_seq": 4,
+      "application": "OBSERVED",
+      "source_evidence": {
+        "occurrence": "obs-04",
+        "known_seq": 4,
+        "source": "execution_register",
+        "effective_tick": 13,
+        "event_id": "E2",
+        "kind": "fill",
+        "bytes": [
+          1700,
+          2268
+        ],
+        "sha256": "2f4429c10d5b3a5628247ba94c9b966c591ff06a06968477f0c5c08dd9340559"
+      },
+      "view": {
+        "state": "UNCLASSIFIED_REMAINDER",
+        "accepted_units": 40,
+        "executed_units": 39,
+        "observed_execution_units": 39,
+        "actual_venue_executed_units": null,
+        "execution_coverage": "pinned_fictional_execution_observations_only",
+        "arithmetic_unfilled_units": 1,
+        "explicitly_cancelled_units": null,
+        "unclassified_units": 1,
+        "known_working_units": null,
+        "execution_effects": {
+          "E1": 20,
+          "E2": 19
+        },
+        "settlement_status": "UNVERIFIED"
+      }
+    },
+    {
+      "known_seq": 5,
+      "application": "REOBSERVATION_NO_EFFECT",
+      "source_evidence": {
+        "occurrence": "obs-05",
+        "known_seq": 5,
+        "source": "execution_register",
+        "effective_tick": 12,
+        "event_id": "E1",
+        "kind": "fill",
+        "bytes": [
+          2268,
+          2836
+        ],
+        "sha256": "225fb40ff9a3e332ca74d40eb0d3c062f59b38949defa06f73770b73697773e7"
+      },
+      "view": {
+        "state": "UNCLASSIFIED_REMAINDER",
+        "accepted_units": 40,
+        "executed_units": 39,
+        "observed_execution_units": 39,
+        "actual_venue_executed_units": null,
+        "execution_coverage": "pinned_fictional_execution_observations_only",
+        "arithmetic_unfilled_units": 1,
+        "explicitly_cancelled_units": null,
+        "unclassified_units": 1,
+        "known_working_units": null,
+        "execution_effects": {
+          "E1": 20,
+          "E2": 19
+        },
+        "settlement_status": "UNVERIFIED"
+      }
+    },
+    {
+      "known_seq": 6,
+      "application": "OBSERVED",
+      "source_evidence": {
+        "occurrence": "obs-06",
+        "known_seq": 6,
+        "source": "transport",
+        "effective_tick": 14,
+        "event_id": "CR1",
+        "kind": "cancel_requested",
+        "bytes": [
+          2836,
+          3397
+        ],
+        "sha256": "3e0ef87521c72cc30970d4613dcc3947991731562a44fb087f9b04de1fe5b75b"
+      },
+      "view": {
+        "state": "CANCELLATION_REQUESTED_NOT_CONFIRMED",
+        "accepted_units": 40,
+        "executed_units": 39,
+        "observed_execution_units": 39,
+        "actual_venue_executed_units": null,
+        "execution_coverage": "pinned_fictional_execution_observations_only",
+        "arithmetic_unfilled_units": 1,
+        "explicitly_cancelled_units": null,
+        "unclassified_units": 1,
+        "known_working_units": null,
+        "execution_effects": {
+          "E1": 20,
+          "E2": 19
+        },
+        "settlement_status": "UNVERIFIED"
+      }
+    },
+    {
+      "known_seq": 7,
+      "application": "OBSERVED",
+      "source_evidence": {
+        "occurrence": "obs-07",
+        "known_seq": 7,
+        "source": "order_register",
+        "effective_tick": 15,
+        "event_id": "CX1",
+        "kind": "cancel_confirmed",
+        "bytes": [
+          3397,
+          3973
+        ],
+        "sha256": "64342b022afd3f46e1f75181a52158f03d48f3bdc617f18e1d5a5afae5b595d5"
+      },
+      "view": {
+        "state": "ACCOUNTED_BY_FILLS_AND_CANCELLATION",
+        "accepted_units": 40,
+        "executed_units": 39,
+        "observed_execution_units": 39,
+        "actual_venue_executed_units": null,
+        "execution_coverage": "pinned_fictional_execution_observations_only",
+        "arithmetic_unfilled_units": 1,
+        "explicitly_cancelled_units": 1,
+        "unclassified_units": 0,
+        "known_working_units": 0,
+        "execution_effects": {
+          "E1": 20,
+          "E2": 19
+        },
+        "settlement_status": "UNVERIFIED"
+      }
+    },
+    {
+      "known_seq": 8,
+      "application": "OBSERVED",
+      "source_evidence": {
+        "occurrence": "obs-08",
+        "known_seq": 8,
+        "source": "execution_register",
+        "effective_tick": 13,
+        "event_id": "FIX-E2",
+        "kind": "fill_corrected",
+        "bytes": [
+          3973,
+          4570
+        ],
+        "sha256": "09e065bfd1d2c061179af0f9dffa93f4d709bd2aa0f910a06b1e11a6b983e910"
+      },
+      "view": {
+        "state": "CORRECTION_REOPENS_RESIDUAL_RECONCILIATION",
+        "accepted_units": 40,
+        "executed_units": 38,
+        "observed_execution_units": 38,
+        "actual_venue_executed_units": null,
+        "execution_coverage": "pinned_fictional_execution_observations_only",
+        "arithmetic_unfilled_units": 2,
+        "explicitly_cancelled_units": 1,
+        "unclassified_units": 1,
+        "known_working_units": null,
+        "execution_effects": {
+          "E1": 20,
+          "E2": 18
+        },
+        "settlement_status": "UNVERIFIED"
+      }
+    },
+    {
+      "known_seq": 9,
+      "application": "CONFLICT_QUARANTINED",
+      "source_evidence": {
+        "occurrence": "obs-09",
+        "known_seq": 9,
+        "source": "execution_register",
+        "effective_tick": 12,
+        "event_id": "E1",
+        "kind": "fill",
+        "bytes": [
+          4570,
+          5138
+        ],
+        "sha256": "f9ca41486913c863a2db1a96c9bf78ef5f628414a60a857e68a601903b0f2f56"
+      },
+      "view": {
+        "state": "RECONCILE_CONFLICT",
+        "accepted_units": 40,
+        "executed_units": null,
+        "observed_execution_units": null,
+        "actual_venue_executed_units": null,
+        "execution_coverage": "conflicting_execution_contents",
+        "arithmetic_unfilled_units": null,
+        "explicitly_cancelled_units": 1,
+        "unclassified_units": null,
+        "known_working_units": null,
+        "last_consistent": {
+          "state": "CORRECTION_REOPENS_RESIDUAL_RECONCILIATION",
+          "accepted_units": 40,
+          "executed_units": 38,
+          "observed_execution_units": 38,
+          "actual_venue_executed_units": null,
+          "execution_coverage": "pinned_fictional_execution_observations_only",
+          "arithmetic_unfilled_units": 2,
+          "explicitly_cancelled_units": 1,
+          "unclassified_units": 1,
+          "known_working_units": null,
+          "execution_effects": {
+            "E1": 20,
+            "E2": 18
+          },
+          "settlement_status": "UNVERIFIED"
+        },
+        "settlement_status": "UNVERIFIED",
+        "reason": "same effect ID carries different economic content"
+      }
+    }
+  ]
+}

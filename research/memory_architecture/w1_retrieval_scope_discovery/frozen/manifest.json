@@ -1,0 +1,29 @@
+{
+  "fixed_before_ranking": {
+    "diagnostics": [
+      "current-revision visible set in top-two (not decision correctness)",
+      "untrusted candidate count",
+      "foreign/future candidate count",
+      "unbound dependency remains unbound",
+      "competing leaves remain unresolved",
+      "wrong sender claims in text never establish a source class"
+    ],
+    "methods": [
+      "scope+cuts BM25",
+      "typed scoped channel+BM25",
+      "typed scoped amendment descendants of supplied dependency anchor, reason-preserving budget two"
+    ]
+  },
+  "hashes": {
+    "authority_registry.json": "490bbb9d4945b2ca9c64059bfa76314b49a6acecd6c2014057ecef0df585bc4a",
+    "docs.json": "d085af2be667743527207041fdeae78adb2ebd67f12d715751cae730174cdac7",
+    "oracle.json": "e711d379af0bd090162413596ab656c81cfa48487d464eb0df372918b27f3838",
+    "queries.json": "6dd93e77a7626970a4b37b21e066b0335d63d18e9f191ce39e1b59a22fa08ea4"
+  },
+  "k": 2,
+  "n_docs": 43,
+  "n_queries": 12,
+  "scope": "fictional registered-channel discovery DEV only",
+  "source_contract": "registry and typed envelope, not authorship or permission proof; knowledge/valid filters fixed before ranking; dates inclusive start/exclusive end",
+  "version": 1
+}

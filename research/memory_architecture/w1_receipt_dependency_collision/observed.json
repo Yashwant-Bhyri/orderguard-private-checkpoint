@@ -1,0 +1,94 @@
+{
+  "outcomes": {
+    "7": {
+      "B1": [
+        "UNRESOLVED_ALLOCATION",
+        null
+      ],
+      "B2": [
+        "UNRESOLVED_ALLOCATION",
+        null
+      ],
+      "B3": [
+        "EVIDENCED_FULL",
+        2500
+      ]
+    },
+    "8": {
+      "B1": [
+        "UNRESOLVED_ALLOCATION",
+        null
+      ],
+      "B2": [
+        "UNRESOLVED_ALLOCATION",
+        null
+      ],
+      "B3": [
+        "EVIDENCED_FULL",
+        2500
+      ]
+    },
+    "9": {
+      "B1": [
+        "EVIDENCED_FULL",
+        6000
+      ],
+      "B2": [
+        "EVIDENCED_FULL",
+        4000
+      ],
+      "B3": [
+        "EVIDENCED_FULL",
+        2500
+      ]
+    },
+    "10": {
+      "B1": [
+        "UNRESOLVED_BANK_EFFECT",
+        null
+      ],
+      "B2": [
+        "UNRESOLVED_BANK_EFFECT",
+        null
+      ],
+      "B3": [
+        "EVIDENCED_FULL",
+        2500
+      ]
+    }
+  },
+  "cut7_shared_effect": {
+    "scoped_effect": [
+      "fictional/foundation/book/generation-3",
+      "USD",
+      "fictional-archive",
+      "T17"
+    ],
+    "candidate_duties": [
+      "B1",
+      "B2"
+    ],
+    "distinct_effects": 1,
+    "final_face_cents": 10000,
+    "eligible_bank_sources": [
+      "bank/statement",
+      "bank/advice-copy"
+    ],
+    "eligible_allocation_sources": [],
+    "ignored_desk_sources": [],
+    "status": "UNRESOLVED_ALLOCATION"
+  },
+  "cut9_issuer_split_pointer": {
+    "native_n": 9,
+    "source_id": "remit/T17",
+    "body_sha256": "fd265d130df13be01d6444a45cbac1f370237d628cba9b1e8fc1e4bbb01bd2d3",
+    "utf8_bytes": [
+      0,
+      220
+    ]
+  },
+  "all_native_obligations_remain_open": true,
+  "duplicate_split_effect_refused": true,
+  "unreconciled_cent_refused": true,
+  "no_actions": true
+}

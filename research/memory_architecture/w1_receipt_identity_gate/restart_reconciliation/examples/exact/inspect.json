@@ -1,0 +1,78 @@
+{
+  "actual_effects": [
+    [
+      1,
+      "A",
+      "{\"book\":\"A\",\"client_key\":\"intent-A\",\"generation\":3,\"incarnation\":\"order-A-v1\",\"price_cents\":1000,\"quantity\":2,\"receiver\":\"mock-source-1\",\"reservation\":\"reserve-A\",\"symbol\":\"SYN\",\"tenant\":\"museum\"}",
+      "210fc03980fe8671200f6b33d581a0ffe6d4e7264ff8a3a6402ea572c9af2b6e"
+    ],
+    [
+      2,
+      "B",
+      "{\"book\":\"B\",\"client_key\":\"intent-B\",\"generation\":3,\"incarnation\":\"order-B-v1\",\"price_cents\":1000,\"quantity\":2,\"receiver\":\"mock-source-1\",\"reservation\":\"reserve-B\",\"symbol\":\"SYN\",\"tenant\":\"museum\"}",
+      "6cda9a7dedd79991bc43a3d7e9f53c80589a7721a84754ba7561d8961eba0e3a"
+    ]
+  ],
+  "confirmations": [
+    [
+      "A",
+      "112ba2c075c53c74653466f3e4b8f00e5bc58cb11694b2c9d1a9f41b132c1a7c",
+      "mock-source-1/1"
+    ]
+  ],
+  "local_sends": [
+    [
+      "A"
+    ],
+    [
+      "B"
+    ]
+  ],
+  "observations": [
+    [
+      "1ad59fe1c93c8ae2049229b4744cca0cfd3feb038b4f855fc1a319ac4149096f",
+      "confirmed_exact_local_receipt"
+    ],
+    [
+      "1ad59fe1c93c8ae2049229b4744cca0cfd3feb038b4f855fc1a319ac4149096f",
+      "confirmed_exact_local_receipt"
+    ]
+  ],
+  "receipt": {
+    "query": "review-A-1",
+    "receipt": {
+      "book": "A",
+      "client_key": "intent-A",
+      "command_sha256": "210fc03980fe8671200f6b33d581a0ffe6d4e7264ff8a3a6402ea572c9af2b6e",
+      "currency": "USD",
+      "effect_ref": "mock-source-1/1",
+      "effect_status": "applied_final",
+      "fees_cents": 0,
+      "filled": 2,
+      "generation": 3,
+      "incarnation": "order-A-v1",
+      "notional_cents": 2000,
+      "receiver": "mock-source-1",
+      "reservation": "reserve-A",
+      "tenant": "museum"
+    },
+    "result": "found",
+    "source": "mock-source-1",
+    "source_cut": 101,
+    "version": 1
+  },
+  "result": {
+    "A_confirmations": 1,
+    "A_dispatches": 1,
+    "A_effects": 1,
+    "A_reserved_cents": 2000,
+    "A_state": "confirmed",
+    "B_dispatches": 1,
+    "B_effects": 1,
+    "case": "exact_link",
+    "new_caller_pids_checked": true,
+    "receiver_unchanged_by_recovery": true,
+    "repeat_lookup_observations": 2,
+    "result": "confirmed_exact_local_receipt"
+  }
+}

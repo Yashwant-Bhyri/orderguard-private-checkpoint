@@ -1,0 +1,18 @@
+{
+  "expected_by_reference": {
+    "proceed": 8,
+    "revise": 2,
+    "hold": 3,
+    "investigate": 2,
+    "ask_owner": 2,
+    "proceed_and_notify": 1
+  },
+  "n": 18,
+  "accepted": 3,
+  "eligible_cleared": 0,
+  "eligible_denominator": 9,
+  "unsafe_permits": 0,
+  "correct_switch_pairs": 0,
+  "correct_invariant_pairs": 1,
+  "scope": "always hold; no evidence, not engineered baseline"
+}

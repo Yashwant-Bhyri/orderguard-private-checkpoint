@@ -1,0 +1,20 @@
+# Native trainer: reject partial JSON targets before loading weights
+
+The original native trainer still has its historical behavior by default. Its **new opt-in** path validates finite JSON-object supervision and refuses the **whole dataset** if any row's full exact assistant target and EOS cannot fit. A 525-token budget leaves 7 of 15 assistant/end tokens in the first public nursery row. The new native CLI reports `over_limit_partial_target`; the other row has `over_limit_no_target`. Both are rejected before model modules, weights, device access, output directory creation or optimizer work. At 533 exactly the first row fits but the overall preflight still exits 2 because row two does not; at 665 both pass and preflight-only exits 0.
+
+### Operator
+From `research/system_one/s1train/`, supply the local directory of the **already downloaded enrolled tokenizer**, not a Hub model name:
+```sh
+python3 -B train_lora.py --preflight-only --base "$LOCAL_TOKENIZER" \
+  --data ../../system_one_lab/c15_training_packet_preflight/dev_only.messages.jsonl \
+  --max-len 665 --expected-data-sha256 001c04b945fb4afe0938531e71d03114698cbdae3938b388096514645e852dc6
+```
+Needs local `tokenizers` and `jinja2`, not Torch, PEFT or Transformers, for preflight-only. The genuine CLI is **`train_lora.py`** rather than an external post-hoc check. To request this same gate before actual training, the flag is `--require-complete-targets`; include the usual `--out` and a real local full base directory. On the strict training path checked IDs and labels are reused, and the runtime HF tokenizer must independently reproduce them before model construction. That positive full training path was **not run** here. Default training remains unchanged and opt-in does not silently affect legacy jobs.
+
+### What ran here
+* [Native CLI observations](observed.json): eight separate invocations with offline mode and import guard modules that fail loudly on any Torch, Transformers or PEFT import. The strict **training CLI** (preflight-only off) exits 2 for both an empty corpus and all-dropped rows, with no output directory. Distinct reasons for malformed JSONL, malformed/duplicate-key assistant JSON, unrecognized tokenizer artifact, mismatched dataset digest and over-limit rows. Two complete rows did **not** start a model in preflight-only mode.
+* The proof CLI `python3 -B complete_target_proof/verify.py` can reuse existing local cached tokenizers/Jinja packages and the previously pinned Qwen2.5 tokenizer on this Mac; no installs or downloads. `python3 -B -m unittest discover -s complete_target_proof -p test_native.py -v` also checks that the legacy encoder and its JSONL/filter statements exactly match the original AST.
+* Checks mandate a complete JSON **object** for a normal system/user/assistant no-tools conversation. It verifies the source bytes only if an independent `--expected-data-sha256` is supplied; otherwise a well-formed but incorrect answer is not detected as semantically wrong. This flag is *not* a correctness grader. Strict mode currently recognizes one exact local tokenizer+chat-template pair, Qwen2.5‑32B‑Instruct `5ede1c97...`. Other tokenizers return `unknown_tokenizer_contract`, not a guessed pass. No checkpoint weights or GPU were tested; no broad corruption detection, full training benchmark or model quality claim.
+
+### Preserve historical evidence
+The two earlier development-only experiments pinned the complete old trainer SHA `29f49bc013dd1da33bde28e4d8a31b56f6fe88c38b332b2e43ea328f963443bc`. Their files and original pins remain untouched: they **should** refuse to silently replay against a changed working tree. Run `python3 -B complete_target_proof/replay_predecessor.py` for the explicit historical replay. It takes trainer Git blob `01a4aa413d1d8d5f68f90b3a2b2ee536b4331806`, checks the original SHA, points the old verifier at those exact bytes in a temporary directory and reproduces all four [historical observations](historical.json) byte-for-byte. The new [observed proof](observed.json) independently binds the current trainer and helper hashes.

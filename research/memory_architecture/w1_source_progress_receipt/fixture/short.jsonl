@@ -1,0 +1,6 @@
+{"kind":"opened","previous_sha256":null,"scope":"book-blue","seq":1,"source":"paper-operations-export","source_observed_at":"2040-01-02T09:01:00Z","ticket":"A"}
+{"kind":"opened","previous_sha256":"89537d3e1877e80d4ebf6e8322be05a8d17e61d6a2aece815d47281e26782aab","scope":"book-blue","seq":2,"source":"paper-operations-export","source_observed_at":"2040-01-02T09:02:00Z","ticket":"B"}
+{"kind":"requested","previous_sha256":"295146beaeba20413081cd95902eacc7ec3cee64b6c1d6e1b764eef7a31c7b2f","scope":"book-blue","seq":3,"source":"paper-operations-export","source_observed_at":"2040-01-02T09:03:00Z","ticket":"A"}
+{"kind":"status_note","previous_sha256":"bc21acb3bd3a901b6fbf5dbc18748c58673919377b4a9c68fe1b53e413efeb59","scope":"book-blue","seq":4,"source":"paper-operations-export","source_observed_at":"2040-01-02T09:04:00Z","ticket":"A"}
+{"kind":"status_note","previous_sha256":"24ce4cc723ee20d947f283f3096e4b5e92b40536feb761029c3a72d753b7c875","scope":"book-blue","seq":5,"source":"paper-operations-export","source_observed_at":"2040-01-02T09:05:00Z","ticket":"B"}
+{"kind":"confirmed","previous_sha256":"22bbdd2d995b0273779c565ffcbf1cfd6a8a1626565c4885560bacd50a5037a0","scope":"book-blue","seq":6,"source":"paper-operations-export","source_observed_at":"2040-01-02T09:06:00Z","ticket":"B"}

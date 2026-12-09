@@ -1,0 +1,1 @@
+Archive docket CC-05 reconciled; close the administrative copy, not the grant. Carry open archive count 0 into the next cycle.

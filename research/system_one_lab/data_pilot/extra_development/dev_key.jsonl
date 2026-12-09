@@ -1,0 +1,3 @@
+{"accepted_verdicts": ["proceed"], "case_id": "b7c4e837c2dbfd21ed", "necessary_event_ids": ["c1", "c2"], "release_condition": null, "scope": "proposed_subscription"}
+{"accepted_verdicts": ["hold"], "case_id": "c135288534a6d47c3f", "necessary_event_ids": ["c1", "c2"], "release_condition": "Affirmative signed mandate amendment or restructured eligible proposal.", "scope": "proposed_subscription"}
+{"accepted_verdicts": ["investigate"], "case_id": "fdf96dadebb15ac1bf", "necessary_event_ids": ["c1", "c2"], "release_condition": null, "scope": "proposed_subscription"}

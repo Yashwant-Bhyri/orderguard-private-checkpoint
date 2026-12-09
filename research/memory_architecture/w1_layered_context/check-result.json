@@ -1,0 +1,13 @@
+{
+  "local_controls": "passed",
+  "packet_bytes": 6071,
+  "mandatory_only_budget": 4772,
+  "explicit_gap_reasons": [
+    "missing_source",
+    "untrusted_trace_on_mandatory_path",
+    "dependency_cycle",
+    "span_mismatch",
+    "source_role_type_mismatch",
+    "missing_at_cut"
+  ]
+}

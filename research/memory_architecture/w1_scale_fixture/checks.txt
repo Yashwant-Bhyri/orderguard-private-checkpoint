@@ -1,0 +1,20 @@
+test_archived_report_rewritten (test_pilot.PaperFixtureTests) ... ok
+test_byte_corruption_and_resealed_semantic_corruption (test_pilot.PaperFixtureTests) ... ok
+test_changed_duplicate_falsely_appears_new (test_pilot.PaperFixtureTests) ... ok
+test_early_release_without_ordered_terminal (test_pilot.PaperFixtureTests) ... ok
+test_equal_time_reorder_killed_even_if_totals_unchanged (test_pilot.PaperFixtureTests) ... ok
+test_extra_identical_retry_in_other_book_rejected (test_pilot.PaperFixtureTests) ... ok
+test_matched_pair_changes_exactly_one_event (test_pilot.PaperFixtureTests) ... ok
+test_resealed_missing_retry_with_unchanged_ledger_rejected (test_pilot.PaperFixtureTests) ... ok
+test_same_seed_repeat_and_different_noise (test_pilot.PaperFixtureTests) ... ok
+test_scope_control_stays_absent (test_pilot.PaperFixtureTests) ... ok
+test_tampered_duplicate_payload_quarantined (test_pilot.PaperFixtureTests) ... ok
+test_time_travel_on_delayed_commit (test_pilot.PaperFixtureTests) ... ok
+test_unknown_kind_not_silently_accepted (test_pilot.PaperFixtureTests) ... ok
+test_wrong_book_on_late_correction (test_pilot.PaperFixtureTests) ... ok
+test_wrong_expected_file_rejected_even_if_manifest_resealed (test_pilot.PaperFixtureTests) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.036s
+
+OK

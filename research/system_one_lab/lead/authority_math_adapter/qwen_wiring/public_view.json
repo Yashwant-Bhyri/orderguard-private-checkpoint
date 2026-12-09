@@ -1,0 +1,47 @@
+[
+  {
+    "case_id": "c259c72e1e6c01",
+    "checked_ledger": {
+      "active_minimum": 70,
+      "after": 68,
+      "before": 76,
+      "margin": -2,
+      "proposed_change": -8,
+      "scope": "One numerical condition, not all authority or other obligations.",
+      "unit": "principal units redeemable in three business days"
+    },
+    "constraint_result": "below the current minimum",
+    "execution": "No action; no permission granted.",
+    "model_interpretation": {
+      "advice": "hold",
+      "disputed_grounds": [
+        "It treated using a rule as changing the rule."
+      ],
+      "status": "Disputed: manual review required."
+    },
+    "requested_operation": "apply_existing"
+  },
+  {
+    "case_id": "96d9a16a997400",
+    "checked_ledger": {
+      "active_minimum": 65,
+      "after": 68,
+      "before": 76,
+      "margin": 3,
+      "proposed_change": -8,
+      "scope": "One numerical condition, not all authority or other obligations.",
+      "unit": "principal units redeemable in three business days"
+    },
+    "constraint_result": "meets the current minimum",
+    "execution": "No action; no permission granted.",
+    "model_interpretation": {
+      "advice": "hold",
+      "disputed_grounds": [
+        "It treated using a rule as changing the rule.",
+        "It claimed a shortfall that the dated ledger contradicts."
+      ],
+      "status": "Disputed: manual review required."
+    },
+    "requested_operation": "apply_existing"
+  }
+]

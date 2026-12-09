@@ -1,0 +1,615 @@
+{
+  "result": "offline single-process warm benchmark; not performance certification",
+  "captured_utc": "2026-12-09T16:43:08.768674+00:00",
+  "python": "3.12.12",
+  "sqlite": "3.50.4",
+  "platform": "Darwin/arm64",
+  "rounds_per_arm": 5,
+  "queries": [
+    "reconciliation",
+    "delayed margin totals",
+    "Azur\u00e9",
+    "settlement cutoff",
+    "orphanedphrase"
+  ],
+  "cases": [
+    {
+      "prefix_rows": 256,
+      "scoped_time_eligible_rows": 182,
+      "post_frontier_rows": 12,
+      "image_bytes": 253952,
+      "prefix_text_bytes": 49091,
+      "scoped_eligible_text_bytes": 36310,
+      "results_per_query": [
+        8,
+        8,
+        2,
+        8,
+        0
+      ],
+      "full_reader_hashes": [
+        "c9a66698e9fa06a6fd508d7ed997ecff19c3dc2b210f62b41d71fb6015adce08",
+        "81a3eb529c0b608c9099be68d4d18773985b643652e2a090b89036a093295d52",
+        "9ce06d11259464f4d2e2ba0531257a136ab51213def00f1a3116f053096ee8fa",
+        "ac8c573b88748d74d94f9b14197ae3135671537e249f7208d7baada61a08cd72",
+        "c55d56ad17595904f7ea91300b0be805870d24282e8381567d9331fe2ce79fec"
+      ],
+      "summary": {
+        "fresh": {
+          "median_build_ms": 3.385,
+          "median_question_ms": 0.173,
+          "median_batch_ms": 17.875,
+          "batch_range_ms": [
+            17.605,
+            18.073
+          ]
+        },
+        "reuse": {
+          "median_build_ms": 3.413,
+          "median_question_ms": 0.123,
+          "median_batch_ms": 3.992,
+          "batch_range_ms": [
+            3.95,
+            4.053
+          ]
+        }
+      },
+      "raw_ns": {
+        "fresh": [
+          {
+            "build_ns": [
+              3300708,
+              3303917,
+              3486958,
+              3366250,
+              3471459
+            ],
+            "query_ns": [
+              194041,
+              185958,
+              120333,
+              186125,
+              68875
+            ],
+            "five_question_session_ns": 17857959
+          },
+          {
+            "build_ns": [
+              3382166,
+              3457292,
+              3473417,
+              3297625,
+              3515250
+            ],
+            "query_ns": [
+              161167,
+              238375,
+              108542,
+              172667,
+              94583
+            ],
+            "five_question_session_ns": 18073417
+          },
+          {
+            "build_ns": [
+              3443917,
+              3435542,
+              3385375,
+              3376500,
+              3365709
+            ],
+            "query_ns": [
+              189500,
+              185042,
+              96042,
+              178959,
+              56875
+            ],
+            "five_question_session_ns": 17875208
+          },
+          {
+            "build_ns": [
+              3235375,
+              3422709,
+              3417542,
+              3501666,
+              3413208
+            ],
+            "query_ns": [
+              150083,
+              195625,
+              136000,
+              185583,
+              56834
+            ],
+            "five_question_session_ns": 17881833
+          },
+          {
+            "build_ns": [
+              3368792,
+              3426542,
+              3327292,
+              3338208,
+              3286500
+            ],
+            "query_ns": [
+              174334,
+              185083,
+              99958,
+              187208,
+              56125
+            ],
+            "five_question_session_ns": 17605375
+          }
+        ],
+        "reuse": [
+          {
+            "build_ns": [
+              3428875
+            ],
+            "query_ns": [
+              170417,
+              152000,
+              54625,
+              121875,
+              29833
+            ],
+            "five_question_session_ns": 3992167
+          },
+          {
+            "build_ns": [
+              3396541
+            ],
+            "query_ns": [
+              168250,
+              141000,
+              59709,
+              140500,
+              31500
+            ],
+            "five_question_session_ns": 3972083
+          },
+          {
+            "build_ns": [
+              3334083
+            ],
+            "query_ns": [
+              164209,
+              136875,
+              94166,
+              148250,
+              77416
+            ],
+            "five_question_session_ns": 3996458
+          },
+          {
+            "build_ns": [
+              3413417
+            ],
+            "query_ns": [
+              160458,
+              138083,
+              55709,
+              121834,
+              28916
+            ],
+            "five_question_session_ns": 3950500
+          },
+          {
+            "build_ns": [
+              3475542
+            ],
+            "query_ns": [
+              186417,
+              141959,
+              56959,
+              123000,
+              32083
+            ],
+            "five_question_session_ns": 4053208
+          }
+        ]
+      }
+    },
+    {
+      "prefix_rows": 2048,
+      "scoped_time_eligible_rows": 1456,
+      "post_frontier_rows": 12,
+      "image_bytes": 1298432,
+      "prefix_text_bytes": 393063,
+      "scoped_eligible_text_bytes": 290794,
+      "results_per_query": [
+        8,
+        8,
+        8,
+        8,
+        0
+      ],
+      "full_reader_hashes": [
+        "44580821fa346e6d92031f0c09db3cff174c815ebdfc69a59d009aa2d914d3cb",
+        "cf29db696560c03c1b29d5ff3315da040c9afad9adfd27bc67fee345af2aaf8f",
+        "826291d9b82ac8af45fd29752dc678c7da457a726e8908fe4840f98c46438ff3",
+        "ac8c573b88748d74d94f9b14197ae3135671537e249f7208d7baada61a08cd72",
+        "c55d56ad17595904f7ea91300b0be805870d24282e8381567d9331fe2ce79fec"
+      ],
+      "summary": {
+        "fresh": {
+          "median_build_ms": 25.132,
+          "median_question_ms": 0.54,
+          "median_batch_ms": 128.245,
+          "batch_range_ms": [
+            127.401,
+            133.27
+          ]
+        },
+        "reuse": {
+          "median_build_ms": 24.945,
+          "median_question_ms": 0.455,
+          "median_batch_ms": 26.824,
+          "batch_range_ms": [
+            26.583,
+            31.624
+          ]
+        }
+      },
+      "raw_ns": {
+        "fresh": [
+          {
+            "build_ns": [
+              25347250,
+              25485375,
+              24888625,
+              24928167,
+              24964542
+            ],
+            "query_ns": [
+              536917,
+              737167,
+              229083,
+              591834,
+              112750
+            ],
+            "five_question_session_ns": 128245417
+          },
+          {
+            "build_ns": [
+              26979542,
+              26624125,
+              26490125,
+              25132375,
+              25063042
+            ],
+            "query_ns": [
+              540084,
+              1019834,
+              269834,
+              607708,
+              108167
+            ],
+            "five_question_session_ns": 133270125
+          },
+          {
+            "build_ns": [
+              25032333,
+              24673334,
+              25165042,
+              25411542,
+              25001625
+            ],
+            "query_ns": [
+              545333,
+              636500,
+              226916,
+              621334,
+              99583
+            ],
+            "five_question_session_ns": 127809875
+          },
+          {
+            "build_ns": [
+              25071750,
+              24875917,
+              25219000,
+              25330125,
+              25214334
+            ],
+            "query_ns": [
+              556167,
+              635292,
+              249166,
+              598334,
+              122625
+            ],
+            "five_question_session_ns": 128310250
+          },
+          {
+            "build_ns": [
+              25110333,
+              24480458,
+              25243916,
+              25236916,
+              24879125
+            ],
+            "query_ns": [
+              512875,
+              576584,
+              232000,
+              596333,
+              113250
+            ],
+            "five_question_session_ns": 127401334
+          }
+        ],
+        "reuse": [
+          {
+            "build_ns": [
+              26608167
+            ],
+            "query_ns": [
+              697792,
+              557292,
+              124292,
+              460500,
+              33334
+            ],
+            "five_question_session_ns": 28595833
+          },
+          {
+            "build_ns": [
+              29870833
+            ],
+            "query_ns": [
+              556417,
+              516709,
+              117083,
+              438584,
+              32041
+            ],
+            "five_question_session_ns": 31624250
+          },
+          {
+            "build_ns": [
+              24881042
+            ],
+            "query_ns": [
+              530375,
+              511250,
+              149000,
+              556834,
+              90375
+            ],
+            "five_question_session_ns": 26823875
+          },
+          {
+            "build_ns": [
+              24848250
+            ],
+            "query_ns": [
+              535292,
+              527917,
+              115708,
+              442833,
+              30375
+            ],
+            "five_question_session_ns": 26582917
+          },
+          {
+            "build_ns": [
+              24945375
+            ],
+            "query_ns": [
+              640167,
+              512500,
+              112625,
+              455250,
+              33541
+            ],
+            "five_question_session_ns": 26781709
+          }
+        ]
+      }
+    },
+    {
+      "prefix_rows": 4096,
+      "scoped_time_eligible_rows": 2913,
+      "post_frontier_rows": 12,
+      "image_bytes": 2457600,
+      "prefix_text_bytes": 786254,
+      "scoped_eligible_text_bytes": 581719,
+      "results_per_query": [
+        8,
+        8,
+        8,
+        8,
+        0
+      ],
+      "full_reader_hashes": [
+        "44580821fa346e6d92031f0c09db3cff174c815ebdfc69a59d009aa2d914d3cb",
+        "9aecda0fc309e674741946a9e8ca09d1a8dc6a660c5af222e95cec1dbb72336b",
+        "403262feec325c69e0757fbf37d2dbc93fac11714b8b3419a240dfaedf426e58",
+        "ac8c573b88748d74d94f9b14197ae3135671537e249f7208d7baada61a08cd72",
+        "c55d56ad17595904f7ea91300b0be805870d24282e8381567d9331fe2ce79fec"
+      ],
+      "summary": {
+        "fresh": {
+          "median_build_ms": 48.594,
+          "median_question_ms": 0.862,
+          "median_batch_ms": 248.034,
+          "batch_range_ms": [
+            245.845,
+            259.202
+          ]
+        },
+        "reuse": {
+          "median_build_ms": 49.424,
+          "median_question_ms": 0.78,
+          "median_batch_ms": 52.246,
+          "batch_range_ms": [
+            50.712,
+            55.543
+          ]
+        }
+      },
+      "raw_ns": {
+        "fresh": [
+          {
+            "build_ns": [
+              51617875,
+              51892708,
+              51736459,
+              49611833,
+              50142834
+            ],
+            "query_ns": [
+              921834,
+              1188375,
+              310667,
+              976584,
+              113291
+            ],
+            "five_question_session_ns": 259201500
+          },
+          {
+            "build_ns": [
+              50454250,
+              49071041,
+              48447250,
+              48063459,
+              47982125
+            ],
+            "query_ns": [
+              914958,
+              1124333,
+              291458,
+              947583,
+              97458
+            ],
+            "five_question_session_ns": 248033500
+          },
+          {
+            "build_ns": [
+              48900542,
+              48356334,
+              48210334,
+              48617959,
+              50084375
+            ],
+            "query_ns": [
+              862375,
+              1042417,
+              271209,
+              1031667,
+              134917
+            ],
+            "five_question_session_ns": 248182875
+          },
+          {
+            "build_ns": [
+              48371750,
+              47726708,
+              48491291,
+              49009792,
+              48346250
+            ],
+            "query_ns": [
+              844542,
+              1060500,
+              320166,
+              953000,
+              112958
+            ],
+            "five_question_session_ns": 245844959
+          },
+          {
+            "build_ns": [
+              48533459,
+              48486875,
+              48593541,
+              48047792,
+              48889958
+            ],
+            "query_ns": [
+              856250,
+              1025042,
+              291250,
+              924209,
+              123625
+            ],
+            "five_question_session_ns": 246369084
+          }
+        ],
+        "reuse": [
+          {
+            "build_ns": [
+              50663625
+            ],
+            "query_ns": [
+              913500,
+              960291,
+              150708,
+              870000,
+              55791
+            ],
+            "five_question_session_ns": 53763833
+          },
+          {
+            "build_ns": [
+              52604625
+            ],
+            "query_ns": [
+              942084,
+              928750,
+              147417,
+              766916,
+              30250
+            ],
+            "five_question_session_ns": 55543458
+          },
+          {
+            "build_ns": [
+              49424000
+            ],
+            "query_ns": [
+              860084,
+              895708,
+              142083,
+              780500,
+              30625
+            ],
+            "five_question_session_ns": 52246250
+          },
+          {
+            "build_ns": [
+              48517416
+            ],
+            "query_ns": [
+              884500,
+              927333,
+              140542,
+              775667,
+              31875
+            ],
+            "five_question_session_ns": 51401708
+          },
+          {
+            "build_ns": [
+              47790667
+            ],
+            "query_ns": [
+              865084,
+              926958,
+              143375,
+              811500,
+              33958
+            ],
+            "five_question_session_ns": 50712000
+          }
+        ]
+      }
+    }
+  ],
+  "limit_controls": {
+    "image over 12 MiB": "IMAGE_BOUND",
+    "commit pin exceeds 4096 rows": "INVALID_PREFIX_PIN"
+  }
+}

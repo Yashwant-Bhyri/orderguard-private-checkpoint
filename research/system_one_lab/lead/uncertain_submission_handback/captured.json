@@ -1,0 +1,160 @@
+[
+  {
+    "call_binding": {
+      "case": "receipt-lost_reply",
+      "original_client_order_id": "paper-dev-lost-reply",
+      "request_fingerprint": "95e5afdb645ac0b06d117fa5ff07abc8cafc015bf154266a2ae24b35fb94c08a",
+      "requested_client_order_id": "paper-dev-lost-reply",
+      "scope": "offline test/demonstration only"
+    },
+    "capture": {
+      "external_socket_attempts": 0,
+      "fixture_original_posts": 1,
+      "owner_notifications": 0,
+      "readback_calls": 0,
+      "receiver_is_in_memory": true,
+      "second_submit_calls": 0
+    },
+    "mode": "offline_synthetic_mapper",
+    "native_result": {
+      "gate": {
+        "decision": "allow",
+        "mandate": "paper-test",
+        "reasons": [
+          "synthetic test gate"
+        ]
+      },
+      "layers": "L5+L6+L8",
+      "next_step": "reconcile_original",
+      "ok": true,
+      "reason": "Order outcome unconfirmed. Reconcile the original client order id; do not resubmit.",
+      "reconcile_client_order_id": "paper-dev-lost-reply",
+      "replay": false,
+      "request_fingerprint": "95e5afdb645ac0b06d117fa5ff07abc8cafc015bf154266a2ae24b35fb94c08a",
+      "requested_client_order_id": "paper-dev-lost-reply",
+      "status": "unconfirmed",
+      "submitted": null
+    },
+    "source": "orderguard_mcp.core.submit_order",
+    "source_code_digests": {
+      "mapper": "bb64a7f6792c8f6f471e785c10718bbcbcadc2d7d155ea4add611dca1b28b54d",
+      "router": "327989dc35b72c7c8472d0134ca90ea2762935420bad820b685c7347d06058b5"
+    }
+  },
+  {
+    "call_binding": {
+      "case": "receipt-gate_refused",
+      "original_client_order_id": "paper-dev-gate-refused",
+      "request_fingerprint": "95e5afdb645ac0b06d117fa5ff07abc8cafc015bf154266a2ae24b35fb94c08a",
+      "requested_client_order_id": "paper-dev-gate-refused",
+      "scope": "offline test/demonstration only"
+    },
+    "capture": {
+      "external_socket_attempts": 0,
+      "fixture_original_posts": 0,
+      "owner_notifications": 0,
+      "readback_calls": 0,
+      "receiver_is_in_memory": true,
+      "second_submit_calls": 0
+    },
+    "mode": "offline_synthetic_mapper",
+    "native_result": {
+      "gate": {
+        "decision": "refuse",
+        "mandate": "paper-test",
+        "reasons": [
+          "synthetic test gate"
+        ]
+      },
+      "layers": "L5+L6+L8",
+      "ok": true,
+      "reason": "not sent to the broker: synthetic test gate",
+      "replay": false,
+      "status": "refused",
+      "submitted": false
+    },
+    "source": "orderguard_mcp.core.submit_order",
+    "source_code_digests": {
+      "mapper": "bb64a7f6792c8f6f471e785c10718bbcbcadc2d7d155ea4add611dca1b28b54d",
+      "router": "327989dc35b72c7c8472d0134ca90ea2762935420bad820b685c7347d06058b5"
+    }
+  },
+  {
+    "call_binding": {
+      "case": "receipt-awaiting_human",
+      "original_client_order_id": "paper-dev-awaiting-human",
+      "request_fingerprint": "95e5afdb645ac0b06d117fa5ff07abc8cafc015bf154266a2ae24b35fb94c08a",
+      "requested_client_order_id": "paper-dev-awaiting-human",
+      "scope": "offline test/demonstration only"
+    },
+    "capture": {
+      "external_socket_attempts": 0,
+      "fixture_original_posts": 0,
+      "owner_notifications": 0,
+      "readback_calls": 0,
+      "receiver_is_in_memory": true,
+      "second_submit_calls": 0
+    },
+    "mode": "offline_synthetic_mapper",
+    "native_result": {
+      "gate": {
+        "decision": "hold",
+        "mandate": "paper-test",
+        "reasons": [
+          "synthetic test gate"
+        ]
+      },
+      "layers": "L5+L6+L8",
+      "ok": true,
+      "reason": "not sent to the broker: synthetic test gate",
+      "replay": false,
+      "status": "held",
+      "submitted": false
+    },
+    "source": "orderguard_mcp.core.submit_order",
+    "source_code_digests": {
+      "mapper": "bb64a7f6792c8f6f471e785c10718bbcbcadc2d7d155ea4add611dca1b28b54d",
+      "router": "327989dc35b72c7c8472d0134ca90ea2762935420bad820b685c7347d06058b5"
+    }
+  },
+  {
+    "call_binding": {
+      "case": "receipt-paper_fill_receipt",
+      "original_client_order_id": "paper-dev-paper-fill-receipt",
+      "request_fingerprint": "95e5afdb645ac0b06d117fa5ff07abc8cafc015bf154266a2ae24b35fb94c08a",
+      "requested_client_order_id": "paper-dev-paper-fill-receipt",
+      "scope": "offline test/demonstration only"
+    },
+    "capture": {
+      "external_socket_attempts": 0,
+      "fixture_original_posts": 1,
+      "owner_notifications": 0,
+      "readback_calls": 0,
+      "receiver_is_in_memory": true,
+      "second_submit_calls": 0
+    },
+    "mode": "offline_synthetic_mapper",
+    "native_result": {
+      "gate": {
+        "decision": "allow",
+        "mandate": "paper-test",
+        "reasons": [
+          "synthetic test gate"
+        ]
+      },
+      "layers": "L5+L6+L8",
+      "ok": true,
+      "order_id": "R-PAPER-F17",
+      "price": 10.0,
+      "quantity": 1,
+      "replay": false,
+      "status": "filled",
+      "submitted": true
+    },
+    "source": "orderguard_mcp.core.submit_order",
+    "source_code_digests": {
+      "mapper": "bb64a7f6792c8f6f471e785c10718bbcbcadc2d7d155ea4add611dca1b28b54d",
+      "router": "327989dc35b72c7c8472d0134ca90ea2762935420bad820b685c7347d06058b5"
+    }
+  }
+]

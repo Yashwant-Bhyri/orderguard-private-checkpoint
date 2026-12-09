@@ -1,0 +1,19 @@
+{
+  "inputs": 18,
+  "pass": true,
+  "roots": 9,
+  "scope": "structure only",
+  "source_records": 72,
+  "structural_checks": [
+    "opaque input IDs",
+    "label-free input schema",
+    "matched key population",
+    "chronology and cutoff",
+    "unique source records",
+    "exact evidence offsets",
+    "one declared change per pair",
+    "pair partition",
+    "author key internal consistency"
+  ],
+  "verified_reference_spans": 68
+}

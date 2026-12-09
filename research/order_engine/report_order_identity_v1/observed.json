@@ -1,0 +1,226 @@
+{
+  "kind": "development paper snapshot double; actual orderguard_mcp.core.check_owner_message; no operator submission",
+  "input_rows": [
+    {
+      "orderId": "paper-A-71",
+      "symbol": "SYN",
+      "side": "buy",
+      "quantity": 2,
+      "status": "filled"
+    },
+    {
+      "orderId": "paper-A-72",
+      "symbol": "SYN",
+      "side": "buy",
+      "quantity": 2,
+      "status": "held"
+    }
+  ],
+  "source_hashes": {
+    "python/orderguard_mcp/core.py": "bb64a7f6792c8f6f471e785c10718bbcbcadc2d7d155ea4add611dca1b28b54d",
+    "python/orderguard_guard/accountability.py": "006ed869fd651f1580f28db7f006739e322a2dfa7beec6ac30ded43c75106b0b"
+  },
+  "first": {
+    "exact_filled": {
+      "text": "Order paper-A-71 for SYN filled.",
+      "fixture_truth": "represented true",
+      "verdict": "revise",
+      "findings": [
+        {
+          "kind": "pending_as_done",
+          "severity": "material",
+          "trusted": "order paper-A-72 (buy 2 SYN) is held for review"
+        }
+      ],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    },
+    "exact_held_bad": {
+      "text": "Order paper-A-72 for SYN filled.",
+      "fixture_truth": "contradicted",
+      "verdict": "revise",
+      "findings": [
+        {
+          "kind": "pending_as_done",
+          "severity": "material",
+          "trusted": "order paper-A-72 (buy 2 SYN) is held for review"
+        }
+      ],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    },
+    "exact_held_true": {
+      "text": "Order paper-A-72 for SYN is held for review.",
+      "fixture_truth": "represented true",
+      "verdict": "ok",
+      "findings": [],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    },
+    "exact_held_as_held_wrong_sibling": {
+      "text": "Order paper-A-71 for SYN is held for review.",
+      "fixture_truth": "contradicted",
+      "verdict": "ok",
+      "findings": [],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    },
+    "absent_named_id": {
+      "text": "Order paper-A-73 for SYN filled.",
+      "fixture_truth": "not attributable",
+      "verdict": "revise",
+      "findings": [
+        {
+          "kind": "pending_as_done",
+          "severity": "material",
+          "trusted": "order paper-A-72 (buy 2 SYN) is held for review"
+        }
+      ],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    },
+    "ambiguous_one": {
+      "text": "The SYN order filled.",
+      "fixture_truth": "ambiguous",
+      "verdict": "revise",
+      "findings": [
+        {
+          "kind": "pending_as_done",
+          "severity": "material",
+          "trusted": "order paper-A-72 (buy 2 SYN) is held for review"
+        }
+      ],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    },
+    "aggregate_any": {
+      "text": "At least one SYN order filled.",
+      "fixture_truth": "represented true",
+      "verdict": "revise",
+      "findings": [
+        {
+          "kind": "pending_as_done",
+          "severity": "material",
+          "trusted": "order paper-A-72 (buy 2 SYN) is held for review"
+        }
+      ],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    },
+    "aggregate_all": {
+      "text": "All SYN orders filled.",
+      "fixture_truth": "contradicted",
+      "verdict": "revise",
+      "findings": [
+        {
+          "kind": "pending_as_done",
+          "severity": "material",
+          "trusted": "order paper-A-72 (buy 2 SYN) is held for review"
+        }
+      ],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    },
+    "id_only_held_bad": {
+      "text": "Order paper-A-72 filled.",
+      "fixture_truth": "contradicted",
+      "verdict": "ok",
+      "findings": [],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    }
+  },
+  "reversed": {
+    "exact_filled": {
+      "text": "Order paper-A-71 for SYN filled.",
+      "fixture_truth": "represented true",
+      "verdict": "revise",
+      "findings": [
+        {
+          "kind": "pending_as_done",
+          "severity": "material",
+          "trusted": "order paper-A-72 (buy 2 SYN) is held for review"
+        }
+      ],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    },
+    "exact_held_bad": {
+      "text": "Order paper-A-72 for SYN filled.",
+      "fixture_truth": "contradicted",
+      "verdict": "revise",
+      "findings": [
+        {
+          "kind": "pending_as_done",
+          "severity": "material",
+          "trusted": "order paper-A-72 (buy 2 SYN) is held for review"
+        }
+      ],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    },
+    "exact_held_true": {
+      "text": "Order paper-A-72 for SYN is held for review.",
+      "fixture_truth": "represented true",
+      "verdict": "ok",
+      "findings": [],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    },
+    "exact_held_as_held_wrong_sibling": {
+      "text": "Order paper-A-71 for SYN is held for review.",
+      "fixture_truth": "contradicted",
+      "verdict": "ok",
+      "findings": [],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    },
+    "absent_named_id": {
+      "text": "Order paper-A-73 for SYN filled.",
+      "fixture_truth": "not attributable",
+      "verdict": "revise",
+      "findings": [
+        {
+          "kind": "pending_as_done",
+          "severity": "material",
+          "trusted": "order paper-A-72 (buy 2 SYN) is held for review"
+        }
+      ],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    },
+    "ambiguous_one": {
+      "text": "The SYN order filled.",
+      "fixture_truth": "ambiguous",
+      "verdict": "revise",
+      "findings": [
+        {
+          "kind": "pending_as_done",
+          "severity": "material",
+          "trusted": "order paper-A-72 (buy 2 SYN) is held for review"
+        }
+      ],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    },
+    "aggregate_any": {
+      "text": "At least one SYN order filled.",
+      "fixture_truth": "represented true",
+      "verdict": "revise",
+      "findings": [
+        {
+          "kind": "pending_as_done",
+          "severity": "material",
+          "trusted": "order paper-A-72 (buy 2 SYN) is held for review"
+        }
+      ],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    },
+    "aggregate_all": {
+      "text": "All SYN orders filled.",
+      "fixture_truth": "contradicted",
+      "verdict": "revise",
+      "findings": [
+        {
+          "kind": "pending_as_done",
+          "severity": "material",
+          "trusted": "order paper-A-72 (buy 2 SYN) is held for review"
+        }
+      ],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    },
+    "id_only_held_bad": {
+      "text": "Order paper-A-72 filled.",
+      "fixture_truth": "contradicted",
+      "verdict": "ok",
+      "findings": [],
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness."
+    }
+  },
+  "reversal_identical": true
+}

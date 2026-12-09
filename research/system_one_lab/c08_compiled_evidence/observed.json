@@ -1,0 +1,128 @@
+{
+  "cards": [
+    {
+      "action": "none",
+      "as_reported_outlet_input": {
+        "by_source": {
+          "catalogue-desk": 1.0,
+          "image-desk-digest": 1.0,
+          "morning-brief": 1.0
+        },
+        "needs": 2,
+        "sources": [
+          "catalogue-desk",
+          "image-desk-digest",
+          "morning-brief"
+        ],
+        "value": 1.0
+      },
+      "authority": "not_evaluated",
+      "citing_outlets_by_verified_source_kind": {
+        "enrolled:physical-hand-count": {
+          "citing_outlets": [
+            "morning-brief",
+            "catalogue-desk"
+          ],
+          "registration_ref": "863c9eebcbfa9fab8983a4f06d4a6fee10da372732114409bc835280cb53b09e"
+        }
+      },
+      "coverage": "needs_another_primary",
+      "independence_beyond_enrolled_paper_registry": "unknown",
+      "input_name": "nursery_observation_documentation",
+      "knowledge_cut": "2025-02-06T09:20:00Z",
+      "native_method": "orderguard_guard.graph.TriggerGraph.read_inputs",
+      "operational_conclusion": "unknown",
+      "operator_next": "Retrieve the original imaging record; don't count the digest on its own.",
+      "prior_enrollment_pin": "fe19ea1516ece946c8650afdaccf81e20ff03166daed9266743cf4222a318061",
+      "prior_packet_names": [
+        "syndicated",
+        "awaiting_original"
+      ],
+      "root_qualified_input": {
+        "by_source": {
+          "catalogue-desk": 1.0,
+          "morning-brief": 1.0
+        },
+        "needs": 2,
+        "sources": [
+          "enrolled:physical-hand-count"
+        ],
+        "value": 1.0
+      },
+      "rule_evaluated": false,
+      "schema": "og.paper.compiled-graph-input/v1",
+      "scope": "museum-nursery/room-R2",
+      "semantic_support_from_graph": "not_assessed",
+      "typed_observation_evidence": null,
+      "unresolved_inputs": [
+        {
+          "citation_ref": "0211e18981f77100cd947ba5fb5587a3edf33b9fb67d33b8827c87c04f69a8d3",
+          "citing_outlet": "image-desk-digest",
+          "missing_root": "camera",
+          "reason": "original_not_available_at_cut"
+        }
+      ],
+      "value_means": "A document hit this coverage input, not the tray count or truth of the claim."
+    },
+    {
+      "action": "none",
+      "as_reported_outlet_input": {
+        "by_source": {
+          "image-desk-digest": 1.0,
+          "morning-brief": 1.0
+        },
+        "needs": 2,
+        "sources": [
+          "image-desk-digest",
+          "morning-brief"
+        ],
+        "value": 1.0
+      },
+      "authority": "not_evaluated",
+      "citing_outlets_by_verified_source_kind": {
+        "enrolled:independent-overhead-image": {
+          "citing_outlets": [
+            "image-desk-digest"
+          ],
+          "registration_ref": "6e689a5caf5aea5364c12e35281ddd7c66f374e270b8e62e1330c003e26f319c"
+        },
+        "enrolled:physical-hand-count": {
+          "citing_outlets": [
+            "morning-brief"
+          ],
+          "registration_ref": "863c9eebcbfa9fab8983a4f06d4a6fee10da372732114409bc835280cb53b09e"
+        }
+      },
+      "coverage": "two_verified_source_kinds_present",
+      "independence_beyond_enrolled_paper_registry": "unknown",
+      "input_name": "nursery_observation_documentation",
+      "knowledge_cut": "2025-02-06T09:30:00Z",
+      "native_method": "orderguard_guard.graph.TriggerGraph.read_inputs",
+      "operational_conclusion": "unknown",
+      "operator_next": "Inspect the two original, scoped observations before interpreting the reported count.",
+      "prior_enrollment_pin": "fe19ea1516ece946c8650afdaccf81e20ff03166daed9266743cf4222a318061",
+      "prior_packet_names": [
+        "two_primaries"
+      ],
+      "root_qualified_input": {
+        "by_source": {
+          "image-desk-digest": 1.0,
+          "morning-brief": 1.0
+        },
+        "needs": 2,
+        "sources": [
+          "enrolled:independent-overhead-image",
+          "enrolled:physical-hand-count"
+        ],
+        "value": 1.0
+      },
+      "rule_evaluated": false,
+      "schema": "og.paper.compiled-graph-input/v1",
+      "scope": "museum-nursery/room-R2",
+      "semantic_support_from_graph": "not_assessed",
+      "typed_observation_evidence": null,
+      "unresolved_inputs": [],
+      "value_means": "A document hit this coverage input, not the tray count or truth of the claim."
+    }
+  ]
+}

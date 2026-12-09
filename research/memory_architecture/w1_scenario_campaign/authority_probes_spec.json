@@ -1,0 +1,6 @@
+{
+  "revision":"frozen-probe-supplement-v1",
+  "case_scope":"D150-style old read after explicit revocation; D151-style boolean reactivation; no signatures or policy-generation verification",
+  "expected":[["T00","A","PRE","ALLOW",500000],["T00","A","AFTER-STALEREAD","HOLD",500000],["T00","A","AFTER-REVOKE","REFUSE",500000],["T00","B","AFTER-REVOKE","ALLOW",100000],["T00","A","RESTORED","ALLOW",1000000],["T00","A","STALE","HOLD",1000000],["T00","A","FRESH","ALLOW",1500000]],
+  "fresh_pair":{"threshold_ms":30000,"rows_differ_on":"now_ms","control":"ALLOW","variant":"HOLD","delta_ms":1}
+}

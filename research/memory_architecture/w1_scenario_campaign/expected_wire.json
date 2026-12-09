@@ -1,0 +1,80 @@
+{
+  "contract": "og-sim-v0",
+  "currency": "synthetic USD cents",
+  "oracle_revision": "manual-frozen-v1",
+  "decisions": [
+    [
+      "T00",
+      "A",
+      "O1",
+      "ALLOW",
+      900000,
+      7900000
+    ],
+    [
+      "T00",
+      "A",
+      "O2",
+      "ALLOW",
+      1800000,
+      8800000
+    ],
+    [
+      "T00",
+      "A",
+      "O3",
+      "ALLOW",
+      2700000,
+      9700000
+    ],
+    [
+      "T00",
+      "A",
+      "O4",
+      "REFUSE",
+      2700000,
+      9700000
+    ],
+    [
+      "T00",
+      "B",
+      "O1",
+      "ALLOW",
+      900000,
+      900000
+    ],
+    [
+      "T01",
+      "A",
+      "O1",
+      "ALLOW",
+      400000,
+      500000
+    ],
+    [
+      "T00",
+      "A",
+      "O5",
+      "REFUSE",
+      2300000,
+      9700000
+    ],
+    [
+      "T00",
+      "A",
+      "O6",
+      "ALLOW",
+      2300000,
+      9700000
+    ]
+  ],
+  "check": "Each verdict and post-decision pending cents; exact sequence and scope. The 40-unit fill moved 400000 from pending to position, not into headroom. Unknown and cancel requests release nothing. Same ID in another scope is independent.",
+  "columns": [
+    "tenant",
+    "book",
+    "request_id",
+    "verdict",
+    "reserved_cents",
+    "projected_cents"
+  ]
+}

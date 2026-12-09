@@ -1,0 +1,47 @@
+{
+  "packet": "M-HOOK-01 + eligible M-HOOK-02 + blocked-hook fallback M-FIXTURE-01",
+  "worktree": "~/Orderguard/orderguard-bud-memory",
+  "branch": "bud/memory-research",
+  "start_evidence_utc": "2026-12-09T14:50:07Z (earliest OpenCode runtime log; packet start preceded this and was not separately clocked)",
+  "end_utc": "2026-12-09T15:00:06Z",
+  "scope": "synthetic local no-egress only; no production changes or protected-path writes",
+  "jobs": [
+    {
+      "id": "M-HOOK-01",
+      "state": "blocked",
+      "current": false,
+      "actual_verification": "Pinned OpenCode 1.18.18 and SHA-256 4f5979c2dadb06fbff1335335afaaea274e58f92e79aa43cf2ed98618d555422. No-plugin debug config completed with plugin list empty. With the import-free local plugin entry configured, no-egress debug config remained running after 10 seconds; it was terminated. The scratch log shows config-file resolution only; no plugin-loaded marker, hook event, compaction, persisted summary, or following request was observed.",
+      "next_eligible_id": "M-HOOK-02 (contract-only fallback; real capture is not eligible until a controlled local hook path works)",
+      "product_facing_update": "The pinned runtime is present, but the no-egress plugin path stalled before any hook event, so real compaction remains unverified.",
+      "artifacts": [
+        "runtime_probe/project/.opencode/plugins/memory-preflight.mjs",
+        "runtime_probe/project/opencode.json",
+        "runtime_probe/data/opencode/log/opencode.log"
+      ]
+    },
+    {
+      "id": "M-HOOK-02",
+      "state": "complete",
+      "current": false,
+      "actual_verification": "Saved the queue's contract-only fallback defining three separate runtime artifacts: actual summarizer request, read-back persisted summary, and actual first ordinary request after compaction. No runtime capture occurred; status remains unverified.",
+      "next_eligible_id": "M-FIXTURE-01",
+      "product_facing_update": "The capture contract is explicit, but it does not claim a compaction or next-request capture happened.",
+      "artifacts": ["M_HOOK_02_CAPTURE_CONTRACT.md"]
+    },
+    {
+      "id": "M-FIXTURE-01",
+      "state": "complete",
+      "current": false,
+      "actual_verification": "Pinned the full synthetic time_records fixture digest and verified the prepared known-time input binds to ordered IDs [fact-old, fact-late-correction]; fact-future-effective is excluded. Reversed order and relabeling as observed runtime input both fail. Existing experiment tests plus three new checks: 11 passed.",
+      "next_eligible_id": "NONE in this packet; M-ATTACH-01 is not eligible until independent review and a real harness preflight",
+      "product_facing_update": "The synthetic known-time request now binds to its exact two-source order; swapping the references is rejected, while runtime exposure stays unknown.",
+      "artifacts": [
+        "fixture_binding.json",
+        "check_fixture_binding.py",
+        "test_fixture_binding.py"
+      ]
+    }
+  ],
+  "active_workers_at_stop": [],
+  "next_wake": "none; stop at this packet pending independent review and real-runtime prerequisites"
+}

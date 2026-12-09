@@ -1,0 +1,92 @@
+{
+  "books": {
+    "A": {
+      "book": "A",
+      "current_held_notional_cents": 0,
+      "current_held_order_rows": 0,
+      "event_types": {
+        "held": 1,
+        "revoked": 1
+      },
+      "orders": [
+        {
+          "client_order_id": "O1",
+          "current_row_state": "cancelled",
+          "historical_admission_event": {
+            "event_sha256": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c",
+            "seq": 1,
+            "type": "held"
+          },
+          "original_observation": {
+            "basis": "archived structured return; not exact delivered reply bytes or signed acknowledgment",
+            "decision": "held",
+            "ledgerEffect_returned": false,
+            "linked_native_event_seq": 1,
+            "original_receipt_proved": false,
+            "reason": "step_up_required",
+            "state": "CAPTURED_NATIVE_CALL_RESPONSE"
+          },
+          "quote_freshness": "NOT_REPRESENTED",
+          "recorded_notional_cents": 60000,
+          "recorded_reference_price": 100.0
+        }
+      ],
+      "recorded_native_event_rows": 2,
+      "recorded_native_order_rows": 1,
+      "schema_fingerprint": "c3d76393d78a28fcf3217f9999b8d7bd6fb3db2bcdba155e318ba3970de01bbe",
+      "snapshot_evidence": "OBSERVED_CLOSED_COPY"
+    },
+    "B": {
+      "book": "B",
+      "current_held_notional_cents": 0,
+      "current_held_order_rows": 0,
+      "event_types": {
+        "filled": 1
+      },
+      "orders": [
+        {
+          "client_order_id": "O1",
+          "current_row_state": "filled",
+          "historical_admission_event": {
+            "event_sha256": "2d2cd11558d5b287e1b6cb1874710f6321c60c0b836f831bfec9ce9a8a365c78",
+            "seq": 1,
+            "type": "filled"
+          },
+          "original_observation": {
+            "basis": "archived structured return; not exact delivered reply bytes or signed acknowledgment",
+            "decision": "filled",
+            "ledgerEffect_returned": true,
+            "linked_native_event_seq": 1,
+            "original_receipt_proved": false,
+            "reason": "within_mandate",
+            "state": "CAPTURED_NATIVE_CALL_RESPONSE"
+          },
+          "quote_freshness": "NOT_REPRESENTED",
+          "recorded_notional_cents": 40000,
+          "recorded_reference_price": 100.0
+        }
+      ],
+      "recorded_native_event_rows": 1,
+      "recorded_native_order_rows": 1,
+      "schema_fingerprint": "c3d76393d78a28fcf3217f9999b8d7bd6fb3db2bcdba155e318ba3970de01bbe",
+      "snapshot_evidence": "OBSERVED_CLOSED_COPY"
+    }
+  },
+  "boundary": "closed synthetic native paper snapshots only",
+  "external_economic_effect_count": null,
+  "manifest_sha256": "51f3d252e6057e4184d900564926cf52bec60489a34d8ca700f471a35dc9e167",
+  "native_memory_receiver_binding": "NOT_DEMONSTRATED",
+  "native_v2_fields": {
+    "compared_memory_cut_at_reserve": "NOT_REPRESENTED",
+    "durable_refusal_journal": "NOT_REPRESENTED",
+    "original_signed_or_receiver_acknowledged_receipt": "NOT_REPRESENTED",
+    "owner_authenticated_policy_generation": "NOT_REPRESENTED",
+    "quote_source_asof_and_expiry": "NOT_REPRESENTED",
+    "shared_budget_generation": "NOT_REPRESENTED",
+    "trusted_decision_time": "NOT_REPRESENTED",
+    "verified_external_execution_or_settlement": "NOT_REPRESENTED"
+  },
+  "new_effects_since_any_earlier_cut": null,
+  "production_authority": false,
+  "result": "READ_OK"
+}

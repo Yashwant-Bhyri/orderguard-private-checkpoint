@@ -1,0 +1,87 @@
+{
+  "status": "PASS: scoped fixture-only",
+  "observed_at_utc": "2026-12-09T14:35:05.348754+00:00",
+  "inputs": "synthetic nonsecret development scenarios only",
+  "independent_process_replays": 12,
+  "distinct_scenarios": 6,
+  "sampled_range": "D000 through D078; not the full 181-day operational trace",
+  "python": "3.9.6",
+  "sqlite": "3.54.0",
+  "network_or_gpu": false,
+  "full_scale_capacity": "UNMEASURED",
+  "product_implementation": "NOT_RUN",
+  "cases": [
+    {
+      "seed": "og-memory-cert-v1/A",
+      "variant": "correction",
+      "rows_per_replay": 189,
+      "timeline_sha256": "f415ca972bbef6ee0be7ebedf852a16da678a7aa3189190a814bbce176350152",
+      "manifest_sha256": "bf9115ad2a2397a25e1d0d426d9635202b1dbf4acd3a8719eeda68d3d3999a08",
+      "expected_sha256": "25588c7ebc1317448907ecb1513deeabf1bce014a1cebac57792f6bf862730e9",
+      "distinct_python_generations": 2,
+      "exact_repeat": true,
+      "group_checks_per_replay": 36,
+      "independent_sql_checks_per_replay": 6
+    },
+    {
+      "seed": "og-memory-cert-v1/A",
+      "variant": "no-correction",
+      "rows_per_replay": 188,
+      "timeline_sha256": "3b7c906f3b0da18c8ae0de48a2092bb0cb4f9173aad9b8bfb674404d751df52d",
+      "manifest_sha256": "c9f62d935c9b92f8073aa67c4ab535ed6d126ce28bb3ecd8981d68ed03b718bd",
+      "expected_sha256": "25588c7ebc1317448907ecb1513deeabf1bce014a1cebac57792f6bf862730e9",
+      "distinct_python_generations": 2,
+      "exact_repeat": true,
+      "group_checks_per_replay": 36,
+      "independent_sql_checks_per_replay": 6
+    },
+    {
+      "seed": "og-memory-cert-v1/B",
+      "variant": "correction",
+      "rows_per_replay": 189,
+      "timeline_sha256": "236e64a7148e6d40381c1af2cee08d423f8e5a71cb8c9e875bc063149394dc19",
+      "manifest_sha256": "508ed2c81a49c4f7a523b80bc5366f692c01db8c0740ea7c98f1ec506f585eb3",
+      "expected_sha256": "25588c7ebc1317448907ecb1513deeabf1bce014a1cebac57792f6bf862730e9",
+      "distinct_python_generations": 2,
+      "exact_repeat": true,
+      "group_checks_per_replay": 36,
+      "independent_sql_checks_per_replay": 6
+    },
+    {
+      "seed": "og-memory-cert-v1/B",
+      "variant": "no-correction",
+      "rows_per_replay": 188,
+      "timeline_sha256": "b9218f6cf50e6240e498d861af77586f256fa7943132f553fab231a854b875c4",
+      "manifest_sha256": "3f5974245eeb8812f984a259b3faff0eb651884ef0dd7fa6c0ebbbe21746b7d4",
+      "expected_sha256": "25588c7ebc1317448907ecb1513deeabf1bce014a1cebac57792f6bf862730e9",
+      "distinct_python_generations": 2,
+      "exact_repeat": true,
+      "group_checks_per_replay": 36,
+      "independent_sql_checks_per_replay": 6
+    },
+    {
+      "seed": "og-memory-cert-v1/C",
+      "variant": "correction",
+      "rows_per_replay": 189,
+      "timeline_sha256": "4fc1efe660cd4d7d9fc368209d49f9c098d23d79f504a2486cc87c7eda69da00",
+      "manifest_sha256": "b9815dee8d7a3ba03b30daa29111d4339aff00b5403351bf45443141814aa806",
+      "expected_sha256": "25588c7ebc1317448907ecb1513deeabf1bce014a1cebac57792f6bf862730e9",
+      "distinct_python_generations": 2,
+      "exact_repeat": true,
+      "group_checks_per_replay": 36,
+      "independent_sql_checks_per_replay": 6
+    },
+    {
+      "seed": "og-memory-cert-v1/C",
+      "variant": "no-correction",
+      "rows_per_replay": 188,
+      "timeline_sha256": "aa94df32b052dc93a768a98cef0660b77a7624ed3b097af250f92e556e10fa6f",
+      "manifest_sha256": "f608b0b21b1fb31b0baf1924c9433bf23137f533f18852549a3f49fa20ea6f34",
+      "expected_sha256": "25588c7ebc1317448907ecb1513deeabf1bce014a1cebac57792f6bf862730e9",
+      "distinct_python_generations": 2,
+      "exact_repeat": true,
+      "group_checks_per_replay": 36,
+      "independent_sql_checks_per_replay": 6
+    }
+  ]
+}

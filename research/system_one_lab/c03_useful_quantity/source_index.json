@@ -1,0 +1,34 @@
+{
+  "planning-cap": {
+    "body_sha256": "cc4adddc96ef4a928a18d09bb898543f526dbb07af05b7e1738d94de7880bfb6",
+    "source_file": "sources/planning-cap.txt"
+  },
+  "recipe-sheet": {
+    "body_sha256": "45a650a6b3b7ec6dc52c499eb23e93289ae78319b255ad484568d8e315a7a9ab",
+    "source_file": "sources/recipe-sheet.txt"
+  },
+  "recipe-unit-missing": {
+    "body_sha256": "2261d61dbb23aa24eef31cfc3fe5d487f64238a47f1620366d022f4d63df2309",
+    "source_file": "sources/recipe-unit-missing.txt"
+  },
+  "service-brief": {
+    "body_sha256": "1fa8ab6e6546e284d3fba91105d6ce0655497ee73742d3cd40b7d32ca1c24a0e",
+    "source_file": "sources/service-brief.txt"
+  },
+  "service-roster-a": {
+    "body_sha256": "bc473faf58156c15faf5c67e71adf58b354437f131d2105757cfee52113503c9",
+    "source_file": "sources/service-roster-a.txt"
+  },
+  "service-roster-b": {
+    "body_sha256": "87d9e553a3a8ad265a857adb71fe003ab57e5abebad95815e2d9caf5b1f36cdb",
+    "source_file": "sources/service-roster-b.txt"
+  },
+  "stock-card": {
+    "body_sha256": "b28542e1f052eb0353af191b8193a44c49b729d40bbe5e2618f78f20785fc7ec",
+    "source_file": "sources/stock-card.txt"
+  },
+  "supplier-sheet": {
+    "body_sha256": "e135879f1b871cc993209fbc5d7f9d140a04b5b801232238ad95d031de173fbb",
+    "source_file": "sources/supplier-sheet.txt"
+  }
+}

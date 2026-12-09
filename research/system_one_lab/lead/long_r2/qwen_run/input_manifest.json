@@ -1,0 +1,27 @@
+{
+  "adapted_sha256": "6d3a13cf915f6de2425e9e4b6b13572897d8f499a6df3592e6c95c6f705e17b6",
+  "arms": [
+    {
+      "case_id": "c259c72e1e6c01",
+      "native_nodes": 30,
+      "native_sha256": "50f4ef92588210a977dd3265f7434dfbaeca16672a914723c017ce95d993d633",
+      "num_source_records": 8,
+      "raw_evidence_bytes": 1504,
+      "resolved_full_packet_sha256": "3c3294945ab90185282c97f047ddb1a0e3a9db9425f2368a953446373464ddd3"
+    },
+    {
+      "case_id": "96d9a16a997400",
+      "native_nodes": 30,
+      "native_sha256": "05a1f4b92c1939254b321f48b9620781713f99331b2c41a0497d0537621c200c",
+      "num_source_records": 8,
+      "raw_evidence_bytes": 1516,
+      "resolved_full_packet_sha256": "b2ee62132398de9db628871d11fc06782abcc7d406bc12ecf0e768725f569998"
+    },
+    {
+      "both_interventions_byte_equal": true,
+      "case_id": "echo-floor-control-d120",
+      "lexical_sha256": "beed61dda7236bd5af6f963cc3781f7119bc891143844ce90090ac4b35ac5225",
+      "num_source_records": 12
+    }
+  ]
+}

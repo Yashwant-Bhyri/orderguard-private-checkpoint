@@ -1,0 +1,17 @@
+{
+  "dependency_occurrence": {
+    "scope": "fictional/room-2",
+    "source_id": "bulletin-0",
+    "source_sha256": "3f6a5e63240517887d968aa356c5b32ab7d4d946b2dc0360db252abe0970105a"
+  },
+  "known_cut": {
+    "clock": "fixture-knowledge-cut",
+    "tick": 18
+  },
+  "max_candidates": 4,
+  "scope": "fictional/room-2",
+  "valid_at": {
+    "clock": "fixture-valid-day",
+    "tick": 12
+  }
+}

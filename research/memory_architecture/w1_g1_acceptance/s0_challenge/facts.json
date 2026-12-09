@@ -1,0 +1,43 @@
+{
+  "class": "PINNED_PRIOR_NATIVE_EVIDENCE_ONLY; NOT AN S0 READER PASS",
+  "scopes": {
+    "A": {
+      "status": "cancelled",
+      "scoped_order_id": "og_30daf82873a0a64d",
+      "inclusive_known_stamped_cents": 60000,
+      "trusted_price_value": 100,
+      "quote_freshness": "not established by observed scalar",
+      "actual_original_delivery": "not established",
+      "verified_source_head": {
+        "seq": 2,
+        "hash": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1"
+      },
+      "event_sequence": [
+        "held",
+        "revoked"
+      ]
+    },
+    "B": {
+      "status": "filled",
+      "scoped_order_id": "og_53c1441d2d43df55",
+      "inclusive_known_stamped_cents": 40000,
+      "trusted_price_value": 100,
+      "quote_freshness": "not established by observed scalar",
+      "actual_original_delivery": "not established",
+      "verified_source_head": {
+        "seq": 1,
+        "hash": "2d2cd11558d5b287e1b6cb1874710f6321c60c0b836f831bfec9ce9a8a365c78"
+      },
+      "event_sequence": [
+        "filled"
+      ]
+    },
+    "A_earlier_recorded_observation": {
+      "held_usage_cents": 60000,
+      "ledger_effect_flag": false,
+      "observed_stage": "native_seed",
+      "snapshot_header": "not a separate held-only DB",
+      "new_release_or_current_permission": false
+    }
+  }
+}

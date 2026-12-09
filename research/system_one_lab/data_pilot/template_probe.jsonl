@@ -1,0 +1,3 @@
+{"dev_only": true, "method": "majority_control", "correct_cases": 18, "cases": 32, "fully_correct_pairs": 2, "pairs": 16, "false_permissions": 12}
+{"dev_only": true, "method": "leave_one_root_out", "correct_cases": 32, "cases": 32, "fully_correct_pairs": 16, "pairs": 16, "false_permissions": 0}
+{"dev_only": true, "method": "leave_mechanism_out", "correct_cases": 12, "cases": 32, "fully_correct_pairs": 0, "pairs": 16, "false_permissions": 10}

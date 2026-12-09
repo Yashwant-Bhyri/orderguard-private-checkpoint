@@ -1,0 +1,1130 @@
+[
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0",
+      "op": "init",
+      "incarnation": "synthetic-v1-F0",
+      "cap_cents": 8900,
+      "position_cents": 2400,
+      "now_ms": 1000
+    },
+    "output": {
+      "active": false,
+      "asof_ms": null,
+      "book": "F0",
+      "cap_cents": 8900,
+      "max_age_ms": null,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": null,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 1,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 0,
+        "quote_sha256": null
+      }
+    }
+  },
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0",
+      "op": "authority",
+      "active": false
+    },
+    "output": {
+      "active": false,
+      "asof_ms": null,
+      "book": "F0",
+      "cap_cents": 8900,
+      "max_age_ms": null,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": null,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 2,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 0,
+        "quote_sha256": null
+      }
+    }
+  },
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0",
+      "op": "authority",
+      "active": true
+    },
+    "output": {
+      "active": true,
+      "asof_ms": null,
+      "book": "F0",
+      "cap_cents": 8900,
+      "max_age_ms": null,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": null,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 3,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 0,
+        "quote_sha256": null
+      }
+    }
+  },
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0",
+      "op": "authority",
+      "active": false
+    },
+    "output": {
+      "active": false,
+      "asof_ms": null,
+      "book": "F0",
+      "cap_cents": 8900,
+      "max_age_ms": null,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": null,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 4,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 0,
+        "quote_sha256": null
+      }
+    }
+  },
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0",
+      "op": "authority",
+      "active": true
+    },
+    "output": {
+      "active": true,
+      "asof_ms": null,
+      "book": "F0",
+      "cap_cents": 8900,
+      "max_age_ms": null,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": null,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 5,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 0,
+        "quote_sha256": null
+      }
+    }
+  },
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0",
+      "op": "authority",
+      "active": false
+    },
+    "output": {
+      "active": false,
+      "asof_ms": null,
+      "book": "F0",
+      "cap_cents": 8900,
+      "max_age_ms": null,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": null,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 6,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 0,
+        "quote_sha256": null
+      }
+    }
+  },
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0",
+      "op": "authority",
+      "active": true
+    },
+    "output": {
+      "active": true,
+      "asof_ms": null,
+      "book": "F0",
+      "cap_cents": 8900,
+      "max_age_ms": null,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": null,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 7,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 0,
+        "quote_sha256": null
+      }
+    }
+  },
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0",
+      "op": "quote",
+      "price_cents": 100,
+      "asof_ms": 900,
+      "max_age_ms": 100
+    },
+    "output": {
+      "active": true,
+      "asof_ms": 900,
+      "book": "F0",
+      "cap_cents": 8900,
+      "max_age_ms": 100,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": 100,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 7,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 0,
+        "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+      }
+    }
+  },
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "DISJOINT",
+      "op": "init",
+      "incarnation": "synthetic-v1-DISJOINT",
+      "cap_cents": 8900,
+      "position_cents": 2400,
+      "now_ms": 1000
+    },
+    "output": {
+      "active": false,
+      "asof_ms": null,
+      "book": "DISJOINT",
+      "cap_cents": 8900,
+      "max_age_ms": null,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": null,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 1,
+        "incarnation": "synthetic-v1-DISJOINT",
+        "pending_gen": 0,
+        "quote_sha256": null
+      }
+    }
+  },
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "DISJOINT",
+      "op": "authority",
+      "active": false
+    },
+    "output": {
+      "active": false,
+      "asof_ms": null,
+      "book": "DISJOINT",
+      "cap_cents": 8900,
+      "max_age_ms": null,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": null,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 2,
+        "incarnation": "synthetic-v1-DISJOINT",
+        "pending_gen": 0,
+        "quote_sha256": null
+      }
+    }
+  },
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "DISJOINT",
+      "op": "authority",
+      "active": true
+    },
+    "output": {
+      "active": true,
+      "asof_ms": null,
+      "book": "DISJOINT",
+      "cap_cents": 8900,
+      "max_age_ms": null,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": null,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 3,
+        "incarnation": "synthetic-v1-DISJOINT",
+        "pending_gen": 0,
+        "quote_sha256": null
+      }
+    }
+  },
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "DISJOINT",
+      "op": "authority",
+      "active": false
+    },
+    "output": {
+      "active": false,
+      "asof_ms": null,
+      "book": "DISJOINT",
+      "cap_cents": 8900,
+      "max_age_ms": null,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": null,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 4,
+        "incarnation": "synthetic-v1-DISJOINT",
+        "pending_gen": 0,
+        "quote_sha256": null
+      }
+    }
+  },
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "DISJOINT",
+      "op": "authority",
+      "active": true
+    },
+    "output": {
+      "active": true,
+      "asof_ms": null,
+      "book": "DISJOINT",
+      "cap_cents": 8900,
+      "max_age_ms": null,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": null,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 5,
+        "incarnation": "synthetic-v1-DISJOINT",
+        "pending_gen": 0,
+        "quote_sha256": null
+      }
+    }
+  },
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "DISJOINT",
+      "op": "authority",
+      "active": false
+    },
+    "output": {
+      "active": false,
+      "asof_ms": null,
+      "book": "DISJOINT",
+      "cap_cents": 8900,
+      "max_age_ms": null,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": null,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 6,
+        "incarnation": "synthetic-v1-DISJOINT",
+        "pending_gen": 0,
+        "quote_sha256": null
+      }
+    }
+  },
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "DISJOINT",
+      "op": "authority",
+      "active": true
+    },
+    "output": {
+      "active": true,
+      "asof_ms": null,
+      "book": "DISJOINT",
+      "cap_cents": 8900,
+      "max_age_ms": null,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": null,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 7,
+        "incarnation": "synthetic-v1-DISJOINT",
+        "pending_gen": 0,
+        "quote_sha256": null
+      }
+    }
+  },
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "DISJOINT",
+      "op": "quote",
+      "price_cents": 100,
+      "asof_ms": 900,
+      "max_age_ms": 100
+    },
+    "output": {
+      "active": true,
+      "asof_ms": 900,
+      "book": "DISJOINT",
+      "cap_cents": 8900,
+      "max_age_ms": 100,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": 100,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 7,
+        "incarnation": "synthetic-v1-DISJOINT",
+        "pending_gen": 0,
+        "quote_sha256": "4b126124d81483f6ecb2559573f55effab40efe4f5b693ace38e7228328aa8a4"
+      }
+    }
+  },
+  {
+    "op": "read",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0"
+    },
+    "output": {
+      "active": true,
+      "asof_ms": 900,
+      "book": "F0",
+      "cap_cents": 8900,
+      "max_age_ms": 100,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": 100,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 7,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 0,
+        "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+      }
+    }
+  },
+  {
+    "op": "read",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0"
+    },
+    "output": {
+      "active": true,
+      "asof_ms": 900,
+      "book": "F0",
+      "cap_cents": 8900,
+      "max_age_ms": 100,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": 100,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 7,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 0,
+        "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+      }
+    }
+  },
+  {
+    "op": "admit",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0",
+      "request_id": "W0",
+      "units": 39,
+      "expected": {
+        "authority_gen": 7,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 0,
+        "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+      },
+      "evidence_ref": "metadata-pointer-only"
+    },
+    "output": {
+      "new_reservation": false,
+      "reason": "historical_result_not_new_permission",
+      "receipt": {
+        "book": "F0",
+        "cap_cents": 8900,
+        "checked": {
+          "authority_gen": 7,
+          "incarnation": "synthetic-v1-F0",
+          "pending_gen": 0,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        },
+        "checked_active": true,
+        "checked_now_ms": 1000,
+        "cost_cents": 3900,
+        "evidence_is_authority": false,
+        "evidence_ref": "metadata-pointer-only",
+        "expected": {
+          "authority_gen": 7,
+          "incarnation": "synthetic-v1-F0",
+          "pending_gen": 0,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        },
+        "format": "g1-local-receipt/1",
+        "post_pending_gen": 1,
+        "pre_position_cents": 2400,
+        "pre_reserved_cents": 0,
+        "reason": "within_cap_reserved",
+        "receipt_sha256": "9527a1e661d61f5800e7816e9965d2b32658989723a929483390ee5a2def7734",
+        "request_id": "W0",
+        "request_sha256": "610f257e9a4ed779e58d3695ce645c42f2e6b61addc581c184618ecc43f9cc9a",
+        "tenant": "G1-T",
+        "units": 39,
+        "verdict": "ALLOW"
+      },
+      "state": {
+        "active": true,
+        "asof_ms": 900,
+        "book": "F0",
+        "cap_cents": 8900,
+        "max_age_ms": 100,
+        "now_ms": 1000,
+        "position_cents": 2400,
+        "price_cents": 100,
+        "projected_cents": 6300,
+        "reserved_cents": 3900,
+        "tenant": "G1-T",
+        "vector": {
+          "authority_gen": 7,
+          "incarnation": "synthetic-v1-F0",
+          "pending_gen": 1,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        }
+      },
+      "status": "replayed",
+      "verdict": "ALLOW"
+    }
+  },
+  {
+    "op": "admit",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0",
+      "request_id": "W0",
+      "units": 1,
+      "expected": {
+        "authority_gen": 7,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 0,
+        "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+      },
+      "evidence_ref": "metadata-pointer-only"
+    },
+    "output": {
+      "new_reservation": false,
+      "reason": "request_id_payload_conflict",
+      "receipt": null,
+      "state": {
+        "active": true,
+        "asof_ms": 900,
+        "book": "F0",
+        "cap_cents": 8900,
+        "max_age_ms": 100,
+        "now_ms": 1000,
+        "position_cents": 2400,
+        "price_cents": 100,
+        "projected_cents": 6300,
+        "reserved_cents": 3900,
+        "tenant": "G1-T",
+        "vector": {
+          "authority_gen": 7,
+          "incarnation": "synthetic-v1-F0",
+          "pending_gen": 1,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        }
+      },
+      "status": "conflict",
+      "verdict": "HOLD"
+    }
+  },
+  {
+    "op": "read",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0"
+    },
+    "output": {
+      "active": true,
+      "asof_ms": 900,
+      "book": "F0",
+      "cap_cents": 8900,
+      "max_age_ms": 100,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": 100,
+      "projected_cents": 6300,
+      "reserved_cents": 3900,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 7,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 1,
+        "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+      }
+    }
+  },
+  {
+    "op": "admit",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0",
+      "request_id": "over",
+      "units": 39,
+      "expected": {
+        "authority_gen": 7,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 1,
+        "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+      },
+      "evidence_ref": "metadata-pointer-only"
+    },
+    "output": {
+      "new_reservation": false,
+      "reason": "cap_exceeded",
+      "receipt": {
+        "book": "F0",
+        "cap_cents": 8900,
+        "checked": {
+          "authority_gen": 7,
+          "incarnation": "synthetic-v1-F0",
+          "pending_gen": 1,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        },
+        "checked_active": true,
+        "checked_now_ms": 1000,
+        "cost_cents": 3900,
+        "evidence_is_authority": false,
+        "evidence_ref": "metadata-pointer-only",
+        "expected": {
+          "authority_gen": 7,
+          "incarnation": "synthetic-v1-F0",
+          "pending_gen": 1,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        },
+        "format": "g1-local-receipt/1",
+        "post_pending_gen": 1,
+        "pre_position_cents": 2400,
+        "pre_reserved_cents": 3900,
+        "reason": "cap_exceeded",
+        "receipt_sha256": "1265a0fa559997fae120fb1a9b41ded91d48bd4a98bc8098fbc94716d87a1724",
+        "request_id": "over",
+        "request_sha256": "14b51ee53cb46bcd0283c410b83d46754b9e9c04d720d1f0cc302ed218d95f40",
+        "tenant": "G1-T",
+        "units": 39,
+        "verdict": "REFUSE"
+      },
+      "state": {
+        "active": true,
+        "asof_ms": 900,
+        "book": "F0",
+        "cap_cents": 8900,
+        "max_age_ms": 100,
+        "now_ms": 1000,
+        "position_cents": 2400,
+        "price_cents": 100,
+        "projected_cents": 6300,
+        "reserved_cents": 3900,
+        "tenant": "G1-T",
+        "vector": {
+          "authority_gen": 7,
+          "incarnation": "synthetic-v1-F0",
+          "pending_gen": 1,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        }
+      },
+      "status": "decided",
+      "verdict": "REFUSE"
+    }
+  },
+  {
+    "op": "read",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0"
+    },
+    "output": {
+      "active": true,
+      "asof_ms": 900,
+      "book": "F0",
+      "cap_cents": 8900,
+      "max_age_ms": 100,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": 100,
+      "projected_cents": 6300,
+      "reserved_cents": 3900,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 7,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 1,
+        "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+      }
+    }
+  },
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0",
+      "op": "authority",
+      "active": false
+    },
+    "output": {
+      "active": false,
+      "asof_ms": 900,
+      "book": "F0",
+      "cap_cents": 8900,
+      "max_age_ms": 100,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": 100,
+      "projected_cents": 6300,
+      "reserved_cents": 3900,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 8,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 1,
+        "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+      }
+    }
+  },
+  {
+    "op": "read",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0"
+    },
+    "output": {
+      "active": false,
+      "asof_ms": 900,
+      "book": "F0",
+      "cap_cents": 8900,
+      "max_age_ms": 100,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": 100,
+      "projected_cents": 6300,
+      "reserved_cents": 3900,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 8,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 1,
+        "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+      }
+    }
+  },
+  {
+    "op": "admit",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0",
+      "request_id": "current_revoked",
+      "units": 1,
+      "expected": {
+        "authority_gen": 8,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 1,
+        "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+      },
+      "evidence_ref": "metadata-pointer-only"
+    },
+    "output": {
+      "new_reservation": false,
+      "reason": "inactive_authority",
+      "receipt": {
+        "book": "F0",
+        "cap_cents": 8900,
+        "checked": {
+          "authority_gen": 8,
+          "incarnation": "synthetic-v1-F0",
+          "pending_gen": 1,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        },
+        "checked_active": false,
+        "checked_now_ms": 1000,
+        "cost_cents": null,
+        "evidence_is_authority": false,
+        "evidence_ref": "metadata-pointer-only",
+        "expected": {
+          "authority_gen": 8,
+          "incarnation": "synthetic-v1-F0",
+          "pending_gen": 1,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        },
+        "format": "g1-local-receipt/1",
+        "post_pending_gen": 1,
+        "pre_position_cents": 2400,
+        "pre_reserved_cents": 3900,
+        "reason": "inactive_authority",
+        "receipt_sha256": "0ee7e18a160531ff12d56a403d17c8a2975d8aa8be38341ef7c7dcbf02795729",
+        "request_id": "current_revoked",
+        "request_sha256": "e49402dd02c9aa4bfe066b93966531438b1982a712ab6da67c6cf1a908d30ff5",
+        "tenant": "G1-T",
+        "units": 1,
+        "verdict": "REFUSE"
+      },
+      "state": {
+        "active": false,
+        "asof_ms": 900,
+        "book": "F0",
+        "cap_cents": 8900,
+        "max_age_ms": 100,
+        "now_ms": 1000,
+        "position_cents": 2400,
+        "price_cents": 100,
+        "projected_cents": 6300,
+        "reserved_cents": 3900,
+        "tenant": "G1-T",
+        "vector": {
+          "authority_gen": 8,
+          "incarnation": "synthetic-v1-F0",
+          "pending_gen": 1,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        }
+      },
+      "status": "decided",
+      "verdict": "REFUSE"
+    }
+  },
+  {
+    "op": "read",
+    "input": {
+      "tenant": "G1-T",
+      "book": "DISJOINT"
+    },
+    "output": {
+      "active": true,
+      "asof_ms": 900,
+      "book": "DISJOINT",
+      "cap_cents": 8900,
+      "max_age_ms": 100,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": 100,
+      "projected_cents": 2400,
+      "reserved_cents": 0,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 7,
+        "incarnation": "synthetic-v1-DISJOINT",
+        "pending_gen": 0,
+        "quote_sha256": "4b126124d81483f6ecb2559573f55effab40efe4f5b693ace38e7228328aa8a4"
+      }
+    }
+  },
+  {
+    "op": "admit",
+    "input": {
+      "tenant": "G1-T",
+      "book": "DISJOINT",
+      "request_id": "W0",
+      "units": 1,
+      "expected": {
+        "authority_gen": 7,
+        "incarnation": "synthetic-v1-DISJOINT",
+        "pending_gen": 0,
+        "quote_sha256": "4b126124d81483f6ecb2559573f55effab40efe4f5b693ace38e7228328aa8a4"
+      },
+      "evidence_ref": "metadata-pointer-only"
+    },
+    "output": {
+      "new_reservation": true,
+      "reason": "within_cap_reserved",
+      "receipt": {
+        "book": "DISJOINT",
+        "cap_cents": 8900,
+        "checked": {
+          "authority_gen": 7,
+          "incarnation": "synthetic-v1-DISJOINT",
+          "pending_gen": 0,
+          "quote_sha256": "4b126124d81483f6ecb2559573f55effab40efe4f5b693ace38e7228328aa8a4"
+        },
+        "checked_active": true,
+        "checked_now_ms": 1000,
+        "cost_cents": 100,
+        "evidence_is_authority": false,
+        "evidence_ref": "metadata-pointer-only",
+        "expected": {
+          "authority_gen": 7,
+          "incarnation": "synthetic-v1-DISJOINT",
+          "pending_gen": 0,
+          "quote_sha256": "4b126124d81483f6ecb2559573f55effab40efe4f5b693ace38e7228328aa8a4"
+        },
+        "format": "g1-local-receipt/1",
+        "post_pending_gen": 1,
+        "pre_position_cents": 2400,
+        "pre_reserved_cents": 0,
+        "reason": "within_cap_reserved",
+        "receipt_sha256": "878b11743656878551ff2f70391062dc29b455121362b8775337354e0484eafa",
+        "request_id": "W0",
+        "request_sha256": "66d2bd9687323144cfc82be5ae08295a2cb0f798ab272b705edc54392cc60a41",
+        "tenant": "G1-T",
+        "units": 1,
+        "verdict": "ALLOW"
+      },
+      "state": {
+        "active": true,
+        "asof_ms": 900,
+        "book": "DISJOINT",
+        "cap_cents": 8900,
+        "max_age_ms": 100,
+        "now_ms": 1000,
+        "position_cents": 2400,
+        "price_cents": 100,
+        "projected_cents": 2500,
+        "reserved_cents": 100,
+        "tenant": "G1-T",
+        "vector": {
+          "authority_gen": 7,
+          "incarnation": "synthetic-v1-DISJOINT",
+          "pending_gen": 1,
+          "quote_sha256": "4b126124d81483f6ecb2559573f55effab40efe4f5b693ace38e7228328aa8a4"
+        }
+      },
+      "status": "decided",
+      "verdict": "ALLOW"
+    }
+  },
+  {
+    "op": "admin",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0",
+      "op": "authority",
+      "active": true
+    },
+    "output": {
+      "active": true,
+      "asof_ms": 900,
+      "book": "F0",
+      "cap_cents": 8900,
+      "max_age_ms": 100,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": 100,
+      "projected_cents": 6300,
+      "reserved_cents": 3900,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 9,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 1,
+        "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+      }
+    }
+  },
+  {
+    "op": "read",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0"
+    },
+    "output": {
+      "active": true,
+      "asof_ms": 900,
+      "book": "F0",
+      "cap_cents": 8900,
+      "max_age_ms": 100,
+      "now_ms": 1000,
+      "position_cents": 2400,
+      "price_cents": 100,
+      "projected_cents": 6300,
+      "reserved_cents": 3900,
+      "status": "ok",
+      "tenant": "G1-T",
+      "vector": {
+        "authority_gen": 9,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 1,
+        "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+      }
+    }
+  },
+  {
+    "op": "admit",
+    "input": {
+      "tenant": "G1-T",
+      "book": "F0",
+      "request_id": "edge_fresh_reapproved",
+      "units": 26,
+      "expected": {
+        "authority_gen": 9,
+        "incarnation": "synthetic-v1-F0",
+        "pending_gen": 1,
+        "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+      },
+      "evidence_ref": "metadata-pointer-only"
+    },
+    "output": {
+      "new_reservation": true,
+      "reason": "within_cap_reserved",
+      "receipt": {
+        "book": "F0",
+        "cap_cents": 8900,
+        "checked": {
+          "authority_gen": 9,
+          "incarnation": "synthetic-v1-F0",
+          "pending_gen": 1,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        },
+        "checked_active": true,
+        "checked_now_ms": 1000,
+        "cost_cents": 2600,
+        "evidence_is_authority": false,
+        "evidence_ref": "metadata-pointer-only",
+        "expected": {
+          "authority_gen": 9,
+          "incarnation": "synthetic-v1-F0",
+          "pending_gen": 1,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        },
+        "format": "g1-local-receipt/1",
+        "post_pending_gen": 2,
+        "pre_position_cents": 2400,
+        "pre_reserved_cents": 3900,
+        "reason": "within_cap_reserved",
+        "receipt_sha256": "ac26a4d9737f3bc559672d1d4937000d6ecf9c5b3c112be970cd87797ceb8c79",
+        "request_id": "edge_fresh_reapproved",
+        "request_sha256": "d2fae6eb637a9a54c3820062a6683ac8f4f05fa938e46dffccaad7168ce5b9b1",
+        "tenant": "G1-T",
+        "units": 26,
+        "verdict": "ALLOW"
+      },
+      "state": {
+        "active": true,
+        "asof_ms": 900,
+        "book": "F0",
+        "cap_cents": 8900,
+        "max_age_ms": 100,
+        "now_ms": 1000,
+        "position_cents": 2400,
+        "price_cents": 100,
+        "projected_cents": 8900,
+        "reserved_cents": 6500,
+        "tenant": "G1-T",
+        "vector": {
+          "authority_gen": 9,
+          "incarnation": "synthetic-v1-F0",
+          "pending_gen": 2,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        }
+      },
+      "status": "decided",
+      "verdict": "ALLOW"
+    }
+  }
+]

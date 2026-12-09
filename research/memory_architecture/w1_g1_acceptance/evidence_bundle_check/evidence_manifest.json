@@ -1,0 +1,10 @@
+{
+  "README.md": "6af93473c7ebe16152549ba7a85a1fc1446be967ab625cbe49a1e881c0d523a7",
+  "audited_run1.json": "2fd7420e7cfec03591565ca8eb332c56a9fbd74490baa2179aa3e3b4dbecf2de",
+  "audited_run2.json": "2fd7420e7cfec03591565ca8eb332c56a9fbd74490baa2179aa3e3b4dbecf2de",
+  "fixture_local.py": "c09e8fa857c576491d984a60ae1be5f454a29ed0239ffabf9eb12ddb201c44bc",
+  "frozen/independent.json": "2e4a82bd3967d9dd4fa8eb0d9dfded9151c207ec39554df313335b51bc784bb9",
+  "generated/pins.json": "fd1c1ab8e6c938212a59d357c3064623079e06fc3f053d41cb8e34871cdcb0fd",
+  "read_once.py": "bc3f67cd53703b389ec8ca6b08a725b9e53d07b2bbc0d83a1a5c321bb5c56811",
+  "verify.py": "a09b979206f0388967b0b98a626f8602358d88a5b689ce69c663d8a46903af5e"
+}

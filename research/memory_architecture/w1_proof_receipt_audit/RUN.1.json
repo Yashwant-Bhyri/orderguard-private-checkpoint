@@ -1,0 +1,1385 @@
+{
+ "suite": "W1-EVID-CUT-01/independent.r1",
+ "mode": "candidate",
+ "fixture_sha256": "dd457930be8c530115a342b56c4407277504c8f18a50d66297abdcb9258fe4f9",
+ "candidate_sha256": "5969aa97a940084a41c8d80a9a9a86cd39ff28695cec6aa90d99efe59d1d975e",
+ "verifier_sha256": "782c75a59815df4550fcb063029011ef50c76002d90846e832118266404adccd",
+ "python": "3.9.6 (default, Mar 29 2024, 10:51:09) \n[Clang 15.0.0 (clang-1500.3.9.4)]",
+ "machine": "arm64",
+ "sqlite": "3.54.0",
+ "cli_restarts": 1,
+ "requests": 43,
+ "checks": [
+  {
+   "name": "two raw inputs already available before old cut",
+   "pass": true
+  },
+  {
+   "name": "same raw bytes distinct source occurrences",
+   "pass": true
+  },
+  {
+   "name": "old amount second exact occurrence",
+   "pass": true
+  },
+  {
+   "name": "old due exact original",
+   "pass": true
+  },
+  {
+   "name": "physical duplicate has independent identity and exact second span",
+   "pass": true
+  },
+  {
+   "name": "parallel book can produce positive independent result",
+   "pass": true
+  },
+  {
+   "name": "frozen packet bytes at capture book-amber",
+   "pass": true
+  },
+  {
+   "name": "frozen packet bytes at capture book-cedar",
+   "pass": true
+  },
+  {
+   "name": "own missing ACK is unconfirmed",
+   "pass": true
+  },
+  {
+   "name": "authentic foreign ACK cannot satisfy primary binding",
+   "pass": true
+  },
+  {
+   "name": "authentic sibling-attempt ACK cannot satisfy original binding",
+   "pass": true
+  },
+  {
+   "name": "foreign book actual positive leaves primary pending",
+   "pass": true
+  },
+  {
+   "name": "matching authenticated original ACK accepted",
+   "pass": true
+  },
+  {
+   "name": "old cut replicated after late filing/restart",
+   "pass": true
+  },
+  {
+   "name": "restatement retains original amount provenance",
+   "pass": true
+  },
+  {
+   "name": "restated due anchored to correction only",
+   "pass": true
+  },
+  {
+   "name": "no-op control book retains old due and proof",
+   "pass": true
+  },
+  {
+   "name": "literal historical packet retained byte-for-byte, not regenerated",
+   "pass": true
+  },
+  {
+   "name": "second same-bytes attempt still unconfirmed across restart",
+   "pass": true
+  },
+  {
+   "name": "authenticated receipt survives restart without human-read inference",
+   "pass": true
+  },
+  {
+   "name": "both independent sent attempts have different send commits",
+   "pass": true
+  }
+ ],
+ "all_passed": true,
+ "trace": [
+  {
+   "session": 1,
+   "request": {
+    "op": "source",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "occ": "orig-01",
+    "revision": "v1",
+    "published": 1790000100,
+    "observed": 1790000110,
+    "body_b64": "UsOpZiDDsSB8IHByaW9yIGFtb3VudCAzMSw2NTA7IGFsbG93ZWQgYW1vdW50IDMxLDY1MCBVU0Q7IGR1ZSAyMDI3LTEwLTAyLgo="
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 1,
+     "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02"
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "source",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "occ": "note-02",
+    "revision": "v2",
+    "published": 1790000100,
+    "observed": 1790000110,
+    "body_b64": "T25seSB0aGUgZHVlIGRhdGUgaXMgbm93IDIwMjctMTAtMTkuCg=="
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 2,
+     "source_digest": "6cd56ea50955a0c7a2e4bd1f97e389b631b6161c9a5d9f2928de5d218e3f17d7"
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "source",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "occ": "archive-03",
+    "revision": "v1",
+    "published": 1790000100,
+    "observed": 1790000110,
+    "body_b64": "UsOpZiDDsSB8IHByaW9yIGFtb3VudCAzMSw2NTA7IGFsbG93ZWQgYW1vdW50IDMxLDY1MCBVU0Q7IGR1ZSAyMDI3LTEwLTAyLgo="
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 3,
+     "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02"
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "source",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-cedar",
+     "role": "reviewer"
+    },
+    "occ": "orig-01",
+    "revision": "v1",
+    "published": 1790000100,
+    "observed": 1790000110,
+    "body_b64": "UsOpZiDDsSB8IHByaW9yIGFtb3VudCAzMSw2NTA7IGFsbG93ZWQgYW1vdW50IDMxLDY1MCBVU0Q7IGR1ZSAyMDI3LTEwLTAyLgo="
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 4,
+     "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02"
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "put",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "field": "amount",
+    "occ": "orig-01",
+    "revision": "v1",
+    "start": 46,
+    "end": 52,
+    "value_b64": "MzEsNjUw",
+    "effective": 1790000060
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 5
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "put",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "field": "due",
+    "occ": "orig-01",
+    "revision": "v1",
+    "start": 62,
+    "end": 72,
+    "value_b64": "MjAyNy0xMC0wMg==",
+    "effective": 1790000060
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 6
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "read",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "fields": [
+     "amount",
+     "due"
+    ],
+    "valid_at": 1790000200,
+    "cut": 6
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "cells": {
+      "amount": {
+       "commit": 5,
+       "entity": "fixture-invoice",
+       "field": "amount",
+       "occ": "orig-01",
+       "revision": "v1",
+       "start": 46,
+       "end": 52,
+       "effective": 1790000060,
+       "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02",
+       "source_commit": 1,
+       "published": 1790000100,
+       "observed": 1790000110,
+       "value_b64": "MzEsNjUw"
+      },
+      "due": {
+       "commit": 6,
+       "entity": "fixture-invoice",
+       "field": "due",
+       "occ": "orig-01",
+       "revision": "v1",
+       "start": 62,
+       "end": 72,
+       "effective": 1790000060,
+       "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02",
+       "source_commit": 1,
+       "published": 1790000100,
+       "observed": 1790000110,
+       "value_b64": "MjAyNy0xMC0wMg=="
+      }
+     },
+     "cut": 6,
+     "valid_at": 1790000200,
+     "scope": {
+      "tenant": "tenant-lumen",
+      "book": "book-amber",
+      "role": "reviewer"
+     },
+     "reducer": "leaf-step/v1"
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "origin",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "field": "amount",
+    "commit": 5
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 5,
+     "entity": "fixture-invoice",
+     "field": "amount",
+     "occ": "orig-01",
+     "revision": "v1",
+     "start": 46,
+     "end": 52,
+     "effective": 1790000060,
+     "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02",
+     "source_commit": 1,
+     "published": 1790000100,
+     "observed": 1790000110,
+     "value_b64": "MzEsNjUw"
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "origin",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "field": "due",
+    "commit": 6
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 6,
+     "entity": "fixture-invoice",
+     "field": "due",
+     "occ": "orig-01",
+     "revision": "v1",
+     "start": 62,
+     "end": 72,
+     "effective": 1790000060,
+     "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02",
+     "source_commit": 1,
+     "published": 1790000100,
+     "observed": 1790000110,
+     "value_b64": "MjAyNy0xMC0wMg=="
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "put",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "field": "copy_amount",
+    "occ": "archive-03",
+    "revision": "v1",
+    "start": 46,
+    "end": 52,
+    "value_b64": "MzEsNjUw",
+    "effective": 1790000060
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 7
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "read",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "fields": [
+     "copy_amount"
+    ],
+    "valid_at": 1790000200,
+    "cut": 7
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "cells": {
+      "copy_amount": {
+       "commit": 7,
+       "entity": "fixture-invoice",
+       "field": "copy_amount",
+       "occ": "archive-03",
+       "revision": "v1",
+       "start": 46,
+       "end": 52,
+       "effective": 1790000060,
+       "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02",
+       "source_commit": 3,
+       "published": 1790000100,
+       "observed": 1790000110,
+       "value_b64": "MzEsNjUw"
+      }
+     },
+     "cut": 7,
+     "valid_at": 1790000200,
+     "scope": {
+      "tenant": "tenant-lumen",
+      "book": "book-amber",
+      "role": "reviewer"
+     },
+     "reducer": "leaf-step/v1"
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "put",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-cedar",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "field": "amount",
+    "occ": "orig-01",
+    "revision": "v1",
+    "start": 46,
+    "end": 52,
+    "value_b64": "MzEsNjUw",
+    "effective": 1790000060
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 8
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "put",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-cedar",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "field": "due",
+    "occ": "orig-01",
+    "revision": "v1",
+    "start": 62,
+    "end": 72,
+    "value_b64": "MjAyNy0xMC0wMg==",
+    "effective": 1790000060
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 9
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "read",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-cedar",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "fields": [
+     "amount",
+     "due"
+    ],
+    "valid_at": 1790000200,
+    "cut": 9
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "cells": {
+      "amount": {
+       "commit": 8,
+       "entity": "fixture-invoice",
+       "field": "amount",
+       "occ": "orig-01",
+       "revision": "v1",
+       "start": 46,
+       "end": 52,
+       "effective": 1790000060,
+       "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02",
+       "source_commit": 4,
+       "published": 1790000100,
+       "observed": 1790000110,
+       "value_b64": "MzEsNjUw"
+      },
+      "due": {
+       "commit": 9,
+       "entity": "fixture-invoice",
+       "field": "due",
+       "occ": "orig-01",
+       "revision": "v1",
+       "start": 62,
+       "end": 72,
+       "effective": 1790000060,
+       "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02",
+       "source_commit": 4,
+       "published": 1790000100,
+       "observed": 1790000110,
+       "value_b64": "MjAyNy0xMC0wMg=="
+      }
+     },
+     "cut": 9,
+     "valid_at": 1790000200,
+     "scope": {
+      "tenant": "tenant-lumen",
+      "book": "book-cedar",
+      "role": "reviewer"
+     },
+     "reducer": "leaf-step/v1"
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "origin",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-cedar",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "field": "amount",
+    "commit": 8
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 8,
+     "entity": "fixture-invoice",
+     "field": "amount",
+     "occ": "orig-01",
+     "revision": "v1",
+     "start": 46,
+     "end": 52,
+     "effective": 1790000060,
+     "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02",
+     "source_commit": 4,
+     "published": 1790000100,
+     "observed": 1790000110,
+     "value_b64": "MzEsNjUw"
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "capture",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "boundary": "owner_output",
+    "recipient": "fixture-inbox",
+    "cut": 6,
+    "body_b64": "ICBbeyJyZWYiOiJvcmlnLTAxOmR1ZSJ9LCB7InJlZiI6Im9yaWctMDE6YW1vdW50In1dDQpyw6lwb25zZTogMzEsNjUwIHwgMjAyNy0xMC0wMgo="
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 10,
+     "digest": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf"
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "send",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-1"
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 11,
+     "status": "sent_unconfirmed",
+     "human_read": null
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "send",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-2"
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 12,
+     "status": "sent_unconfirmed",
+     "human_read": null
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "capture",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-cedar",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "boundary": "owner_output",
+    "recipient": "fixture-inbox",
+    "cut": 9,
+    "body_b64": "ICBbeyJyZWYiOiJvcmlnLTAxOmR1ZSJ9LCB7InJlZiI6Im9yaWctMDE6YW1vdW50In1dDQpyw6lwb25zZTogMzEsNjUwIHwgMjAyNy0xMC0wMgo="
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 13,
+     "digest": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf"
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "send",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-cedar",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-1"
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 14,
+     "status": "sent_unconfirmed",
+     "human_read": null
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "send",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-cedar",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-2"
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 15,
+     "status": "sent_unconfirmed",
+     "human_read": null
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "put",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "field": "due",
+    "occ": "note-02",
+    "revision": "v2",
+    "start": 25,
+    "end": 35,
+    "value_b64": "MjAyNy0xMC0xOQ==",
+    "effective": 1790000060
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 16
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "status",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-1"
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "status": "sent_unconfirmed",
+     "human_read": null,
+     "sent_commit": 11,
+     "ack_commit": null,
+     "recipient": "fixture-inbox",
+     "digest": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf"
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "ack",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-1",
+    "recipient": "fixture-inbox",
+    "digest": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf",
+    "mac": "dd5d43405477668fe535c708307d697e98f8e2a7fbfc15b803a29e75409f1023"
+   },
+   "response": {
+    "ok": false,
+    "error": "invalid receiver mac"
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "status",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-1"
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "status": "sent_unconfirmed",
+     "human_read": null,
+     "sent_commit": 11,
+     "ack_commit": null,
+     "recipient": "fixture-inbox",
+     "digest": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf"
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "ack",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-1",
+    "recipient": "fixture-inbox",
+    "digest": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf",
+    "mac": "7f0c4fbc4890a8274b615a4fef0a09265750d9bb9a8a6ca6a2ce1a5a2dc26fa4"
+   },
+   "response": {
+    "ok": false,
+    "error": "invalid receiver mac"
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "status",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-1"
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "status": "sent_unconfirmed",
+     "human_read": null,
+     "sent_commit": 11,
+     "ack_commit": null,
+     "recipient": "fixture-inbox",
+     "digest": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf"
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "ack",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-cedar",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-1",
+    "recipient": "fixture-inbox",
+    "digest": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf",
+    "mac": "dd5d43405477668fe535c708307d697e98f8e2a7fbfc15b803a29e75409f1023"
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 17,
+     "status": "delivery_confirmed",
+     "human_read": null
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "status",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-cedar",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-1"
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "status": "delivery_confirmed",
+     "human_read": null,
+     "sent_commit": 14,
+     "ack_commit": 17,
+     "recipient": "fixture-inbox",
+     "digest": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf"
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "status",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-1"
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "status": "sent_unconfirmed",
+     "human_read": null,
+     "sent_commit": 11,
+     "ack_commit": null,
+     "recipient": "fixture-inbox",
+     "digest": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf"
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "ack",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-1",
+    "recipient": "fixture-inbox",
+    "digest": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf",
+    "mac": "5484d1a4860fbf74149583153147fec7d0c6ac5d8c54d317f6db7b56835dda8e"
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 18,
+     "status": "delivery_confirmed",
+     "human_read": null
+    }
+   }
+  },
+  {
+   "session": 1,
+   "request": {
+    "op": "status",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-1"
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "status": "delivery_confirmed",
+     "human_read": null,
+     "sent_commit": 11,
+     "ack_commit": 18,
+     "recipient": "fixture-inbox",
+     "digest": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf"
+    }
+   }
+  },
+  {
+   "session": 2,
+   "request": {
+    "op": "read",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "fields": [
+     "amount",
+     "due"
+    ],
+    "valid_at": 1790000200,
+    "cut": 6
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "cells": {
+      "amount": {
+       "commit": 5,
+       "entity": "fixture-invoice",
+       "field": "amount",
+       "occ": "orig-01",
+       "revision": "v1",
+       "start": 46,
+       "end": 52,
+       "effective": 1790000060,
+       "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02",
+       "source_commit": 1,
+       "published": 1790000100,
+       "observed": 1790000110,
+       "value_b64": "MzEsNjUw"
+      },
+      "due": {
+       "commit": 6,
+       "entity": "fixture-invoice",
+       "field": "due",
+       "occ": "orig-01",
+       "revision": "v1",
+       "start": 62,
+       "end": 72,
+       "effective": 1790000060,
+       "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02",
+       "source_commit": 1,
+       "published": 1790000100,
+       "observed": 1790000110,
+       "value_b64": "MjAyNy0xMC0wMg=="
+      }
+     },
+     "cut": 6,
+     "valid_at": 1790000200,
+     "scope": {
+      "tenant": "tenant-lumen",
+      "book": "book-amber",
+      "role": "reviewer"
+     },
+     "reducer": "leaf-step/v1"
+    }
+   }
+  },
+  {
+   "session": 2,
+   "request": {
+    "op": "read",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "fields": [
+     "amount",
+     "due"
+    ],
+    "valid_at": 1790000200,
+    "cut": 16
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "cells": {
+      "amount": {
+       "commit": 5,
+       "entity": "fixture-invoice",
+       "field": "amount",
+       "occ": "orig-01",
+       "revision": "v1",
+       "start": 46,
+       "end": 52,
+       "effective": 1790000060,
+       "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02",
+       "source_commit": 1,
+       "published": 1790000100,
+       "observed": 1790000110,
+       "value_b64": "MzEsNjUw"
+      },
+      "due": {
+       "commit": 16,
+       "entity": "fixture-invoice",
+       "field": "due",
+       "occ": "note-02",
+       "revision": "v2",
+       "start": 25,
+       "end": 35,
+       "effective": 1790000060,
+       "source_digest": "6cd56ea50955a0c7a2e4bd1f97e389b631b6161c9a5d9f2928de5d218e3f17d7",
+       "source_commit": 2,
+       "published": 1790000100,
+       "observed": 1790000110,
+       "value_b64": "MjAyNy0xMC0xOQ=="
+      }
+     },
+     "cut": 16,
+     "valid_at": 1790000200,
+     "scope": {
+      "tenant": "tenant-lumen",
+      "book": "book-amber",
+      "role": "reviewer"
+     },
+     "reducer": "leaf-step/v1"
+    }
+   }
+  },
+  {
+   "session": 2,
+   "request": {
+    "op": "read",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-cedar",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "fields": [
+     "amount",
+     "due"
+    ],
+    "valid_at": 1790000200,
+    "cut": 16
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "cells": {
+      "amount": {
+       "commit": 8,
+       "entity": "fixture-invoice",
+       "field": "amount",
+       "occ": "orig-01",
+       "revision": "v1",
+       "start": 46,
+       "end": 52,
+       "effective": 1790000060,
+       "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02",
+       "source_commit": 4,
+       "published": 1790000100,
+       "observed": 1790000110,
+       "value_b64": "MzEsNjUw"
+      },
+      "due": {
+       "commit": 9,
+       "entity": "fixture-invoice",
+       "field": "due",
+       "occ": "orig-01",
+       "revision": "v1",
+       "start": 62,
+       "end": 72,
+       "effective": 1790000060,
+       "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02",
+       "source_commit": 4,
+       "published": 1790000100,
+       "observed": 1790000110,
+       "value_b64": "MjAyNy0xMC0wMg=="
+      }
+     },
+     "cut": 16,
+     "valid_at": 1790000200,
+     "scope": {
+      "tenant": "tenant-lumen",
+      "book": "book-cedar",
+      "role": "reviewer"
+     },
+     "reducer": "leaf-step/v1"
+    }
+   }
+  },
+  {
+   "session": 2,
+   "request": {
+    "op": "origin",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "field": "amount",
+    "commit": 5
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 5,
+     "entity": "fixture-invoice",
+     "field": "amount",
+     "occ": "orig-01",
+     "revision": "v1",
+     "start": 46,
+     "end": 52,
+     "effective": 1790000060,
+     "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02",
+     "source_commit": 1,
+     "published": 1790000100,
+     "observed": 1790000110,
+     "value_b64": "MzEsNjUw"
+    }
+   }
+  },
+  {
+   "session": 2,
+   "request": {
+    "op": "origin",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "field": "due",
+    "commit": 16
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 16,
+     "entity": "fixture-invoice",
+     "field": "due",
+     "occ": "note-02",
+     "revision": "v2",
+     "start": 25,
+     "end": 35,
+     "effective": 1790000060,
+     "source_digest": "6cd56ea50955a0c7a2e4bd1f97e389b631b6161c9a5d9f2928de5d218e3f17d7",
+     "source_commit": 2,
+     "published": 1790000100,
+     "observed": 1790000110,
+     "value_b64": "MjAyNy0xMC0xOQ=="
+    }
+   }
+  },
+  {
+   "session": 2,
+   "request": {
+    "op": "origin",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-cedar",
+     "role": "reviewer"
+    },
+    "entity": "fixture-invoice",
+    "field": "due",
+    "commit": 9
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "commit": 9,
+     "entity": "fixture-invoice",
+     "field": "due",
+     "occ": "orig-01",
+     "revision": "v1",
+     "start": 62,
+     "end": 72,
+     "effective": 1790000060,
+     "source_digest": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02",
+     "source_commit": 4,
+     "published": 1790000100,
+     "observed": 1790000110,
+     "value_b64": "MjAyNy0xMC0wMg=="
+    }
+   }
+  },
+  {
+   "session": 2,
+   "request": {
+    "op": "packet",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08"
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "packet": "dispatch-08",
+     "scope": {
+      "tenant": "tenant-lumen",
+      "book": "book-amber",
+      "role": "reviewer"
+     },
+     "body_b64": "ICBbeyJyZWYiOiJvcmlnLTAxOmR1ZSJ9LCB7InJlZiI6Im9yaWctMDE6YW1vdW50In1dDQpyw6lwb25zZTogMzEsNjUwIHwgMjAyNy0xMC0wMgo=",
+     "digest": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf",
+     "cut": 6,
+     "commit": 10,
+     "boundary": "owner_output",
+     "recipient": "fixture-inbox",
+     "codec": "opaque-bytes/v1"
+    }
+   }
+  },
+  {
+   "session": 2,
+   "request": {
+    "op": "status",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-2"
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "status": "sent_unconfirmed",
+     "human_read": null,
+     "sent_commit": 12,
+     "ack_commit": null,
+     "recipient": "fixture-inbox",
+     "digest": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf"
+    }
+   }
+  },
+  {
+   "session": 2,
+   "request": {
+    "op": "status",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-1"
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "status": "delivery_confirmed",
+     "human_read": null,
+     "sent_commit": 11,
+     "ack_commit": 18,
+     "recipient": "fixture-inbox",
+     "digest": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf"
+    }
+   }
+  },
+  {
+   "session": 2,
+   "request": {
+    "op": "status",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-1"
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "status": "delivery_confirmed",
+     "human_read": null,
+     "sent_commit": 11,
+     "ack_commit": 18,
+     "recipient": "fixture-inbox",
+     "digest": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf"
+    }
+   }
+  },
+  {
+   "session": 2,
+   "request": {
+    "op": "status",
+    "scope": {
+     "tenant": "tenant-lumen",
+     "book": "book-amber",
+     "role": "reviewer"
+    },
+    "packet": "dispatch-08",
+    "attempt": "attempt-2"
+   },
+   "response": {
+    "ok": true,
+    "result": {
+     "status": "sent_unconfirmed",
+     "human_read": null,
+     "sent_commit": 12,
+     "ack_commit": null,
+     "recipient": "fixture-inbox",
+     "digest": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf"
+    }
+   }
+  }
+ ]
+}

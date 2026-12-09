@@ -1,0 +1,1 @@
+Fern index publication: opened OP-05 in the operating expense journal for 26 service credits. This is an administrative invoice; a new ticket does not debit the journal.

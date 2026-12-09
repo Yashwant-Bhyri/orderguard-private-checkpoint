@@ -1,0 +1,33 @@
+{
+  "capture_statuses": [
+    "no_inference",
+    "admission_refused",
+    "input_overflow",
+    "timeout",
+    "backend_failed",
+    "output_token_cap",
+    "no_response",
+    "explicit_abstention",
+    "invalid_model_reply",
+    "literal_structure_valid_semantics_unreviewed"
+  ],
+  "explicit_abstention": {
+    "abstain": "short reason"
+  },
+  "format": "og.paper-obligation-review/v1",
+  "never_verified_by_this_probe": [
+    "entailment",
+    "discharge",
+    "release_authority"
+  ],
+  "required": [
+    "disposition",
+    "finding",
+    "operating_authority",
+    "next_step",
+    "missing_proof",
+    "evidence",
+    "eligible_quantity"
+  ],
+  "unit": "one independent session per admitted case; seven views of one fictional world, not seven roots"
+}

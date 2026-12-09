@@ -1,0 +1,101 @@
+{
+  "order": {
+    "bound_receipt": {
+      "id": "sha256:1166b958c77f7c853fda55777269151db7a8f57ae5c728c487f28f4aa6937b94",
+      "schema": "og.bound-calculation/1",
+      "rule": "subtract_executions_from_accepted/1",
+      "operation_version": "exact-integer-subtract/1",
+      "upstream_receipt_id": "sha256:81bd16a71a228d178e198babf8a715c8d76dd428be277a6a7b6b252cebcce863",
+      "scope": {
+        "tenant": "DEMO",
+        "book": "A",
+        "mandate_id": "demo-lifecycle-A",
+        "client_order_id": "paper-40",
+        "native_order_id": "og_b5a44ed73b365a23",
+        "native_action_sha256": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+        "native_creation_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+        "fixture_receiver": "execution-sim/R1",
+        "fixture_order_incarnation": "sim-order/1"
+      },
+      "temporal": {
+        "clock": "fictional_execution_register_ingress_seq",
+        "known_bound": 8,
+        "effective_meaning": "set of synthetic physical-effect ticks; not wall time",
+        "effective_coordinates": [
+          11,
+          12,
+          13
+        ]
+      },
+      "operands": [
+        {
+          "id": "sha256:e4c018dbe2db5d87975c47a0ca6330dfdeb1d211e7717c55719195c9077f7d3f",
+          "type": "accepted_units",
+          "unit": "fixture_whole_order_units"
+        },
+        {
+          "id": "sha256:773875f5531e41c461d036388d440f10816efde6a12ac40bcbac34aa14e864ea",
+          "type": "observed_execution_total",
+          "unit": "fixture_whole_order_units"
+        }
+      ],
+      "explicit_assumptions": [],
+      "value": 2,
+      "quantity_type": "arithmetic_unfilled",
+      "unit": "fixture_whole_order_units",
+      "authority": "none_from_receipt"
+    },
+    "upstream_byte_parity": true,
+    "roundtrip_equal": true,
+    "wrong_requested_measure": "working_units",
+    "semantic_refusal": "reported number is not the requested measure",
+    "stale_operand_refusal": "operand ID does not match actual version bytes"
+  },
+  "plan": {
+    "bound_receipt": {
+      "id": "sha256:7c2e1cd5e5d35e45231f47a1dab43413bfaf623b879a58f4b57cb14027bcbbeb",
+      "schema": "og.bound-calculation/1",
+      "rule": "annualized-month-pace/1",
+      "operation_version": "exact-integer-multiply/1",
+      "upstream_receipt_id": "sha256:681ed572728441c137228cd8378df866a49b33c474ef07c3e018201295360ee5",
+      "scope": {
+        "entity": "Lantern Works",
+        "currency": "USD",
+        "minor_unit_exponent": 2
+      },
+      "temporal": {
+        "clock": "fictional_filing_knowledge_date",
+        "known_bound": "2025-04-22",
+        "effective_meaning": "closed-open source month for annualization, not a recognized fiscal year",
+        "effective_coordinates": [
+          "2025-03-01",
+          "2025-04-01"
+        ]
+      },
+      "operands": [
+        {
+          "id": "sha256:ae8f29a885fd94c80f5f3ccdfe785ff52757c48c156a655c1270f45b0d71ff04",
+          "type": "recognized_month_revenue",
+          "unit": "currency_minor_units"
+        },
+        {
+          "id": "sha256:82d00340dad6412bcdf0832469152880bacd5c0d7d971cc5a82e428f058d7284",
+          "type": "months_at_constant_March_pace",
+          "unit": "months_per_annualized_year"
+        }
+      ],
+      "explicit_assumptions": [
+        "sha256:82d00340dad6412bcdf0832469152880bacd5c0d7d971cc5a82e428f058d7284"
+      ],
+      "value": 108000000,
+      "quantity_type": "annualized_run_rate",
+      "unit": "currency_minor_units_per_annualized_year",
+      "authority": "none_from_receipt"
+    },
+    "upstream_byte_parity": true,
+    "roundtrip_equal": true,
+    "wrong_requested_measure": "recognized_fiscal_year_revenue",
+    "semantic_refusal": "reported number is not the requested measure",
+    "stale_operand_refusal": "operand ID does not match actual version bytes"
+  }
+}

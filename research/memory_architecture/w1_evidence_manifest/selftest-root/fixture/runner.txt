@@ -1,0 +1,1 @@
+Fictional receipt recipe r1. No candidate executed. Values and times are authored fixtures.

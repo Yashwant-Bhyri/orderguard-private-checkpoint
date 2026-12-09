@@ -1,0 +1,15 @@
+{
+  "README.md": "ac959e0be47898f4139e3b7379181d2a6624d22d058dd7c0936a271a073d61ab",
+  "challenge.py": "3cbef4462b356c7f0ab7daa0c3840527ba4be139552ce6d99c678a57bae226b4",
+  "denied_scratch.json": "da6df8fdba9f56f3bc3280ad8ff2f1977a5c881e709fea4391df9e7095189739",
+  "facts.json": "b2a4bd9c08375e4a87ed74373c42e3884ec43c06e1e0e739f8cd175a5ac2c20d",
+  "facts.py": "558a2230ddf2a8e2c4520dbe523bcb9fcec5cf5927142e7b46620d65bd33d3f1",
+  "frozen/cases.json": "fff503bc282a0025e7d0fee9e221098ef2324638d0aa5f3b268914bfd4d0b7ce",
+  "frozen/manifest.json": "794d8b6c811459081df00a9ab1d5eb835d479ae77a76c5dbbba1e3165ed73c4b",
+  "materialize_exports.py": "a26d63cdae2cfe214cfa0da47c111f8fdda36bb4aee0720d8b717eb8557a5ec7",
+  "native_exports/MANIFEST.json": "b91538bc75ba901490fa7abd3fee0d953f017aa882954bc1f1ae4615c42da46c",
+  "run2/raw.json": "1aabc693f26344125b7c882510a67d4b5029122874343d6cdac97628c990286d",
+  "run2/report.json": "fe07d5dfd1caccfe4ea1caa5a9c14fbea7878dc7a7a5748b904893e1050b0b57",
+  "run3/raw.json": "1aabc693f26344125b7c882510a67d4b5029122874343d6cdac97628c990286d",
+  "run3/report.json": "fe07d5dfd1caccfe4ea1caa5a9c14fbea7878dc7a7a5748b904893e1050b0b57"
+}

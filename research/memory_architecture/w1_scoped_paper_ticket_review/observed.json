@@ -1,0 +1,62 @@
+[
+  {
+    "requested_scope": "T/A",
+    "alias": "release-check",
+    "when": "earlier",
+    "status": "OBSERVED",
+    "finding": "UNMATCHED",
+    "desk_reference": "CXL-11",
+    "recommendation": "ASK_OPERATIONS",
+    "exit": 0
+  },
+  {
+    "requested_scope": "T/A",
+    "alias": "release-check",
+    "when": "latest",
+    "status": "OBSERVED",
+    "finding": "MATCHED",
+    "desk_reference": "CXL-14",
+    "recommendation": "READY_TO_CLOSE_INTERNAL_TICKET",
+    "exit": 0
+  },
+  {
+    "requested_scope": "T/B",
+    "alias": "O2",
+    "when": "earlier",
+    "status": "OBSERVED",
+    "finding": "UNMATCHED",
+    "desk_reference": "BK-10",
+    "recommendation": "ASK_OPERATIONS",
+    "exit": 0
+  },
+  {
+    "requested_scope": "T/B",
+    "alias": "O2",
+    "when": "latest",
+    "status": "OBSERVED",
+    "finding": "UNMATCHED",
+    "desk_reference": "BK-19",
+    "recommendation": "ASK_OPERATIONS",
+    "exit": 0
+  },
+  {
+    "requested_scope": "T/A",
+    "alias": "OGT-02",
+    "when": "latest",
+    "status": "UNAVAILABLE",
+    "finding": null,
+    "desk_reference": null,
+    "recommendation": "DO_NOT_CLOSE_TICKET",
+    "exit": 2
+  },
+  {
+    "requested_scope": "T/B",
+    "alias": "not-enrolled",
+    "when": "latest",
+    "status": "UNAVAILABLE",
+    "finding": null,
+    "desk_reference": null,
+    "recommendation": "DO_NOT_CLOSE_TICKET",
+    "exit": 2
+  }
+]

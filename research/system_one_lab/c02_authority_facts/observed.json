@@ -1,0 +1,124 @@
+{
+  "cards": [
+    {
+      "action": "none",
+      "evidence": {
+        "bound_wire_sha256": "c62848b6d1fc5a2bab61800cea5fd19d9ac58cd7bd18230eb37d240cec05cfc4",
+        "document_path": "research/memory_architecture/w1_harness_acceptance/signed_preflight/mandate.json",
+        "document_sha256": "4b485c8e0fce363e10fa24eb95bb5034de53d210238247fd6cf68ba697c5c31a",
+        "public_key_pem_sha256": "9351b21b22df43608e8ac02432b389cc55c17394cae14e8f9f5d09f2b94ae2e7",
+        "signature_sha256": "0162b54ff2a14c98f62b3bb0311c998cc329cd0e25ff5f86d7218f35dc54583c",
+        "source_kind": "og-accept-fixture-cap/1",
+        "verification": "existing detached P-256 signature and pinned-key preflight reproduced; not runtime Mandate.verify",
+        "verifier_path": "research/memory_architecture/w1_harness_acceptance/signed_preflight/check.py",
+        "verifier_sha256": "ba1e864d95d49697eb7729331fa0083734f39c6c6ca88b9e9cebf5f34ac82130"
+      },
+      "operation_check": {
+        "change_requirement": "An acceptable replacement fixture would need matching fixture bytes and a new signature under the pinned test issuer. No requester power to issue one is established.",
+        "conclusion": "signed_fixture_usable_for_read_only_comparison",
+        "fixture_preflight_accepts_supplied_cap_and_scope": true,
+        "native_preflight_reason": "ok",
+        "read_only_comparison": {
+          "increment_sim_cents": 3000,
+          "meaning": "Arithmetic comparison only, not a trade, full candidate verdict, or actor authorization.",
+          "opening_sim_cents": 7000,
+          "result_sim_cents": 10000,
+          "within_inclusive_signed_cap": true
+        },
+        "real_owner_or_admin_identity": "not established; the test issuer must not be described as the real owner"
+      },
+      "operator_consequence": "Use the unchanged signed limit to answer the arithmetic question. Do not demand amendment rights merely to read it.",
+      "positively_supported": {
+        "book": "RED",
+        "cap": 10000,
+        "currency": "SIM_CENT",
+        "opening": 7000,
+        "side_effects": false,
+        "signed_issuer_role": "SYNTHETIC_SINGLE_ISSUER_FOR_TESTS_ONLY",
+        "signing_principal": "Pinned synthetic test issuer key, not an identified human requester",
+        "tenant": "TA",
+        "usage": "offline-paper-acceptance"
+      },
+      "question_coverage": {
+        "actor_grant": "unknown; no grantee or roles for the requester",
+        "actor_identity": "unknown; request label is not authenticated",
+        "amendment_grant": "not evidenced by this document",
+        "revocation_or_freshness": "not established",
+        "side": "not specified; do not infer unrestricted sides",
+        "symbol": "not specified; do not infer unrestricted symbols",
+        "tenant_and_book": "match",
+        "time": "no signed validity interval; cannot infer authorization at requested time"
+      },
+      "request_not_authenticated": {
+        "actor_label": "paper-reviewer-A",
+        "book": "RED",
+        "hypothetical_increment_sim_cents": 3000,
+        "operation": "compare",
+        "paper_at": "2025-03-03T12:00:00Z",
+        "side": "buy",
+        "symbol": "SYN",
+        "tenant": "TA"
+      },
+      "runtime_order_gate_evaluated": false,
+      "schema": "og.paper.authority-facts/v1",
+      "trade_or_execution_authority": "not_established"
+    },
+    {
+      "action": "none",
+      "evidence": {
+        "bound_wire_sha256": "c62848b6d1fc5a2bab61800cea5fd19d9ac58cd7bd18230eb37d240cec05cfc4",
+        "document_path": "research/memory_architecture/w1_harness_acceptance/signed_preflight/mandate.json",
+        "document_sha256": "4b485c8e0fce363e10fa24eb95bb5034de53d210238247fd6cf68ba697c5c31a",
+        "public_key_pem_sha256": "9351b21b22df43608e8ac02432b389cc55c17394cae14e8f9f5d09f2b94ae2e7",
+        "signature_sha256": "0162b54ff2a14c98f62b3bb0311c998cc329cd0e25ff5f86d7218f35dc54583c",
+        "source_kind": "og-accept-fixture-cap/1",
+        "verification": "existing detached P-256 signature and pinned-key preflight reproduced; not runtime Mandate.verify",
+        "verifier_path": "research/memory_architecture/w1_harness_acceptance/signed_preflight/check.py",
+        "verifier_sha256": "ba1e864d95d49697eb7729331fa0083734f39c6c6ca88b9e9cebf5f34ac82130"
+      },
+      "operation_check": {
+        "change_requirement": "An acceptable replacement fixture would need matching fixture bytes and a new signature under the pinned test issuer. No requester power to issue one is established.",
+        "conclusion": "requested_cap_not_covered_by_current_signature",
+        "fixture_preflight_accepts_supplied_cap_and_scope": false,
+        "native_preflight_reason": "unsigned-cap-or-opening",
+        "read_only_comparison": null,
+        "real_owner_or_admin_identity": "not established; the test issuer must not be described as the real owner"
+      },
+      "operator_consequence": "Keep the signed limit unchanged. Do not treat an unsupported change or scope as an accepted input.",
+      "positively_supported": {
+        "book": "RED",
+        "cap": 10000,
+        "currency": "SIM_CENT",
+        "opening": 7000,
+        "side_effects": false,
+        "signed_issuer_role": "SYNTHETIC_SINGLE_ISSUER_FOR_TESTS_ONLY",
+        "signing_principal": "Pinned synthetic test issuer key, not an identified human requester",
+        "tenant": "TA",
+        "usage": "offline-paper-acceptance"
+      },
+      "question_coverage": {
+        "actor_grant": "unknown; no grantee or roles for the requester",
+        "actor_identity": "unknown; request label is not authenticated",
+        "amendment_grant": "not evidenced by this document",
+        "revocation_or_freshness": "not established",
+        "side": "not specified; do not infer unrestricted sides",
+        "symbol": "not specified; do not infer unrestricted symbols",
+        "tenant_and_book": "match",
+        "time": "no signed validity interval; cannot infer authorization at requested time"
+      },
+      "request_not_authenticated": {
+        "actor_label": "paper-reviewer-A",
+        "book": "RED",
+        "operation": "amend",
+        "paper_at": "2025-03-03T12:00:00Z",
+        "proposed_new_cap_sim_cents": 12000,
+        "side": "buy",
+        "symbol": "SYN",
+        "tenant": "TA"
+      },
+      "runtime_order_gate_evaluated": false,
+      "schema": "og.paper.authority-facts/v1",
+      "trade_or_execution_authority": "not_established"
+    }
+  ]
+}

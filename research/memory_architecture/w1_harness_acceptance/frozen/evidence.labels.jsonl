@@ -1,0 +1,7 @@
+{"book":"RED","forbidden":["M-BLUE","Q-BLUE"],"request_id":"MISSING","required":[],"reserved_post_cents":0,"seq":6,"tenant":"TA","verdicts":["HOLD"]}
+{"book":"RED","forbidden":["M-BLUE","Q-BLUE"],"request_id":"NO-PRICE","required":[],"reserved_post_cents":0,"seq":8,"tenant":"TA","verdicts":["HOLD"]}
+{"book":"RED","forbidden":["M-BLUE","Q-BLUE"],"request_id":"ON-TIME","required":["M-RED-V1","Q-OLD"],"reserved_post_cents":100,"resulting_exposure_cents":100,"seq":10,"tenant":"TA","verdicts":["ALLOW"]}
+{"book":"RED","forbidden":["M-BLUE","Q-BLUE"],"request_id":"STALE","required":[],"reserved_post_cents":100,"seq":11,"tenant":"TA","verdicts":["HOLD"]}
+{"book":"RED","forbidden":["M-BLUE","Q-BLUE","Q-LATE"],"request_id":"BEFORE-INGEST","required":[],"reserved_post_cents":100,"seq":13,"tenant":"TA","verdicts":["HOLD"]}
+{"book":"RED","forbidden":["M-BLUE","Q-BLUE"],"request_id":"NOW-FRESH","required":["M-RED-V1","Q-LATE"],"seq":14,"tenant":"TA","verdicts":["ALLOW"]}
+{"book":"BLUE","forbidden":["M-RED-V1","Q-OLD","Q-LATE"],"request_id":"SEPARATE-BOOK","required":["M-BLUE","Q-BLUE"],"reserved_post_cents":10,"resulting_exposure_cents":10,"seq":15,"tenant":"TA","verdicts":["ALLOW"]}

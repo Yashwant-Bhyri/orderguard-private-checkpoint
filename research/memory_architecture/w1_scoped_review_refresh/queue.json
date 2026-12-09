@@ -1,0 +1,158 @@
+{
+  "after": {
+    "OGT-01": {
+      "last_supported_as_known": 20,
+      "operative": {
+        "as_known": 20,
+        "desk_reference": "CXL-14",
+        "finding": "MATCHED",
+        "native_observation": {
+          "amount_cents": 60000,
+          "closed_head": {
+            "hash": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1",
+            "seq": 2
+          },
+          "creation_event_sha256": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c",
+          "current": "cancelled",
+          "original": "held",
+          "reserved_now_cents": 0
+        },
+        "native_order_id": "og_30daf82873a0a64d",
+        "recommendation": "READY_TO_CLOSE_INTERNAL_TICKET",
+        "scope": "T/A",
+        "source_id": "OGT-01/ops/r2",
+        "source_sha256": "6e8fdad290e7bfc2ed05334980dc9028f5f05e82321a588cb6c0b41636c1d1c9",
+        "span_sha256": "6b1aa65010d4bd7e3d9df475ac5773fe612e6c49d19e57c97fa55287572f17f6"
+      },
+      "state": "supported_at_last_review_cut"
+    },
+    "OGT-02": {
+      "last_supported_as_known": 20,
+      "operative": {
+        "as_known": 20,
+        "desk_reference": "BK-19",
+        "finding": "UNMATCHED",
+        "native_observation": {
+          "amount_cents": 40000,
+          "closed_head": {
+            "hash": "2d2cd11558d5b287e1b6cb1874710f6321c60c0b836f831bfec9ce9a8a365c78",
+            "seq": 1
+          },
+          "creation_event_sha256": "2d2cd11558d5b287e1b6cb1874710f6321c60c0b836f831bfec9ce9a8a365c78",
+          "current": "filled",
+          "original": "filled",
+          "reserved_now_cents": 0
+        },
+        "native_order_id": "og_53c1441d2d43df55",
+        "recommendation": "ASK_OPERATIONS",
+        "scope": "T/B",
+        "source_id": "OGT-02/ops/r2",
+        "source_sha256": "44550173932960f901d63aa7ad40e179b10077bbdfe8cf43a36221a9aa1e2180",
+        "span_sha256": "9f4f58befe947fea72c9fdbd4e6f1086f5582e25aeef07520ccb3044c2947156"
+      },
+      "state": "supported_at_last_review_cut"
+    }
+  },
+  "before": {
+    "OGT-01": {
+      "as_known": 10,
+      "desk_reference": "CXL-11",
+      "finding": "UNMATCHED",
+      "native_observation": {
+        "amount_cents": 60000,
+        "closed_head": {
+          "hash": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1",
+          "seq": 2
+        },
+        "creation_event_sha256": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c",
+        "current": "cancelled",
+        "original": "held",
+        "reserved_now_cents": 0
+      },
+      "native_order_id": "og_30daf82873a0a64d",
+      "recommendation": "ASK_OPERATIONS",
+      "scope": "T/A",
+      "source_id": "OGT-01/ops/r1",
+      "source_sha256": "5f5b096985656e1c3784641a049729e5c47393ad7488234e3d86a339c3ced60a",
+      "span_sha256": "3a9e3e75db33e0b815b0038063cb67f3117960482a7492eed81a2029b9da77f8"
+    },
+    "OGT-02": {
+      "as_known": 20,
+      "desk_reference": "BK-19",
+      "finding": "UNMATCHED",
+      "native_observation": {
+        "amount_cents": 40000,
+        "closed_head": {
+          "hash": "2d2cd11558d5b287e1b6cb1874710f6321c60c0b836f831bfec9ce9a8a365c78",
+          "seq": 1
+        },
+        "creation_event_sha256": "2d2cd11558d5b287e1b6cb1874710f6321c60c0b836f831bfec9ce9a8a365c78",
+        "current": "filled",
+        "original": "filled",
+        "reserved_now_cents": 0
+      },
+      "native_order_id": "og_53c1441d2d43df55",
+      "recommendation": "ASK_OPERATIONS",
+      "scope": "T/B",
+      "source_id": "OGT-02/ops/r2",
+      "source_sha256": "44550173932960f901d63aa7ad40e179b10077bbdfe8cf43a36221a9aa1e2180",
+      "span_sha256": "9f4f58befe947fea72c9fdbd4e6f1086f5582e25aeef07520ccb3044c2947156"
+    }
+  },
+  "external_reads": [
+    {
+      "cut": 10,
+      "phase": "baseline",
+      "ticket": "OGT-01"
+    },
+    {
+      "cut": 20,
+      "phase": "baseline",
+      "ticket": "OGT-02"
+    },
+    {
+      "cut": 20,
+      "phase": "refresh",
+      "ticket": "OGT-01"
+    }
+  ],
+  "history": [
+    {
+      "cut": 10,
+      "event": "real_scoped_read",
+      "recommendation": "ASK_OPERATIONS",
+      "source": "OGT-01/ops/r1",
+      "ticket": "OGT-01"
+    },
+    {
+      "cut": 20,
+      "event": "real_scoped_read",
+      "recommendation": "ASK_OPERATIONS",
+      "source": "OGT-02/ops/r2",
+      "ticket": "OGT-02"
+    },
+    {
+      "cut": 20,
+      "event": "real_scoped_read",
+      "recommendation": "READY_TO_CLOSE_INTERNAL_TICKET",
+      "source": "OGT-01/ops/r2",
+      "ticket": "OGT-01"
+    }
+  ],
+  "input_model": "sealed synthetic inbox; complete list of changes for these fixture dependencies only",
+  "new_order": false,
+  "notice": {
+    "key": "ops-finding",
+    "known_cut": 20,
+    "scope": "T/A",
+    "valid_at": 50
+  },
+  "notice_attachment": "verified_literal",
+  "notified_owner": null,
+  "schema": "og.readonly-scoped-refresh/1",
+  "selected_for_refresh": [
+    "OGT-01"
+  ],
+  "shared_authority": false,
+  "ticket_mutated": false
+}

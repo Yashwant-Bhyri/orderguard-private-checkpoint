@@ -1,0 +1,80 @@
+{
+  "positive": {
+    "result": "VISIBLE_REPORTED_ANNUAL_FIGURE",
+    "cut": "2024-11-01",
+    "fact": {
+      "quantity_type": "recognized_fiscal_year_revenue",
+      "entity": {
+        "ticker": "AAPL",
+        "cik": "320193"
+      },
+      "value_major_units": "391035000000",
+      "currency": "USD",
+      "native_unit": "USD",
+      "fiscal_period": {
+        "label": "FY2024",
+        "duration": "FY",
+        "end_inclusive": "2024-09-28",
+        "start": null
+      },
+      "reported_public_day": "2024-11-01",
+      "time_precision": "filing calendar date, not intraday or local ingestion time",
+      "source": {
+        "form": "10-K",
+        "xbrl_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "accession": "0000320193-24-000123",
+        "index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/0000320193-24-000123-index.htm",
+        "normalized_source_record_sha256": "bc54d4547e793eccafd53b0b79b426c5dcfdc6c7ed001102685c924854ded70c",
+        "snapshot_db_sha256": "cf2f04c88714ca57712e7805301c3dbb154015eb67c582f81de47e920266addf"
+      },
+      "revision": {
+        "native_note": "original filing",
+        "visible_stored_value_versions": 1,
+        "explicit_supersedes_record": null
+      },
+      "raw_source_byte_span": null,
+      "audited_or_independently_authenticated": false
+    }
+  },
+  "day_before": {
+    "result": "NO_VISIBLE_FILING_IN_PINNED_STORE",
+    "cut": "2024-10-31",
+    "fact": null
+  },
+  "native_figure_check": {
+    "label": "confirmed",
+    "reason": "claimed $391.04B; FY2024 per SEC EDGAR 10-K (RevenueFromContractWithCustomerExcludingAssessedTax) is $391.04B",
+    "scope": "relative to this same stored record, not independent evidence"
+  },
+  "same_value_plan_control": {
+    "candidate": {
+      "quantity_type": "annualized_run_rate",
+      "entity": {
+        "ticker": "AAPL",
+        "cik": "320193"
+      },
+      "currency": "USD",
+      "value_major_units": "391035000000",
+      "fiscal_period": null,
+      "synthetic": true
+    },
+    "result": "REFUSE_NOT_REPORTED_FISCAL_YEAR_REVENUE"
+  },
+  "companion_actual_plan_control": {
+    "plan_id": "sha256:e1c2af58e8ddee6cf9f93ce2a210b273348d10302abebe87719261c17617911c",
+    "plan_kind": "annualized_run_rate",
+    "synthetic_filed_id": "sha256:7a78c99a913aaf23a18fc251f219784bf3669475adee4da6d9a96f262e846584",
+    "both_amount_minor_units": 120000000,
+    "entity": "Lantern Works",
+    "result": "REFUSE_NOT_REPORTED_FISCAL_YEAR_REVENUE"
+  },
+  "source_access": {
+    "pinned_truth_db": "reopened; no schema initialization or writes",
+    "filing_manifest_file": "10-K_2024-11-01.txt",
+    "accession_matched_manifest_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+    "manifest_html_sha256_not_verified_against_document": "c2e34f1f4b330a4c324aeda1fe3810b3fec5dbd6bc8820a5f06941407876f7c1",
+    "expected_local_plaintext_exists": false,
+    "exact_quote_or_source_span": null,
+    "source_record_hash_preimage": "not retained in the SQLite snapshot; not recomputed"
+  }
+}

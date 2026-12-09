@@ -1,0 +1,8 @@
+{
+  "case_count": 18,
+  "task": "5b373af8be0ef1e9532649d6f5a665e06bc1bc59501f8ba4e04d0ee90ba1ed86",
+  "inputs": "25ee2f0bbac68b28e4e66bdae3dd17b39c245b3a601bf71c9537fb812414c0c6",
+  "independent_labels": "02195d9504952a4a66237513537c41eadb11bde22c317dac698be242ea71a63f",
+  "phase": "before any author-key or model-output inspection",
+  "origin": "Astra reviewer; arrived after author, no historical score used for these labels"
+}

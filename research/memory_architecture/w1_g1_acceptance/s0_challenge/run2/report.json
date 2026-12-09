@@ -1,0 +1,58 @@
+{
+  "type": "S0_READ_ONLY_BLACK_BOX",
+  "fixture_acceptance_manifest": "794d8b6c811459081df00a9ab1d5eb835d479ae77a76c5dbbba1e3165ed73c4b",
+  "reader_sha256": "64f768b498cb6f74a882a79cac88b5ff24038d9fc2e122e57c3ae9a4d9d40d66",
+  "source_cross_check": "bytewise equal to original pinned files; real independent native exports also verified offline",
+  "results": {
+    "baseline": {
+      "passed": true,
+      "code": 0,
+      "status": "READ_OK",
+      "reason": null
+    },
+    "wrong_manifest_pin": {
+      "passed": true,
+      "code": 1,
+      "status": "REJECTED",
+      "reason": "digest_mismatch"
+    },
+    "wrong_snapshot_digest": {
+      "passed": true,
+      "code": 1,
+      "status": "REJECTED",
+      "reason": "digest_mismatch"
+    },
+    "wrong_scope_freshly_pinned": {
+      "passed": true,
+      "code": 1,
+      "status": "REJECTED",
+      "reason": "wrong_scoped_snapshot"
+    },
+    "missing_required_source": {
+      "passed": true,
+      "code": 1,
+      "status": "REJECTED",
+      "reason": "declared_export_evidence_missing"
+    },
+    "declared_A_unavailable": {
+      "passed": true,
+      "code": 2,
+      "status": "INCOMPLETE_EVIDENCE",
+      "reason": null
+    },
+    "archive_not_declared": {
+      "passed": true,
+      "code": 0,
+      "status": "READ_OK",
+      "reason": null
+    },
+    "wrong_archive_digest": {
+      "passed": true,
+      "code": 1,
+      "status": "REJECTED",
+      "reason": "digest_mismatch"
+    }
+  },
+  "total_scenarios": 8,
+  "exclusions": "No currently HELD order persists in supplied closed DBs; historical transcript proves earlier held/counted but is not an original delivered packet. Current-HELD-positive branch, atomic admission, acknowledged frontier, quote age, actual external settlement and delivery are not established."
+}

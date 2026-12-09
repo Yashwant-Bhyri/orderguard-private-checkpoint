@@ -1,0 +1,21 @@
+{
+  "status": "material_coverage_failed",
+  "version": "frozen pre-disclosure extractor",
+  "arms": {
+    "c259c72e1e6c01": {
+      "initial_floor": 70,
+      "issuer_terms": "its prospectus commits only to twenty business days",
+      "proposed_floor_units": 68,
+      "packet_bytes": 9119,
+      "packet_sha256": "239b1fc1d20882895a4d3407eff792edea922afcddc9bf045b7a79b986a686a7"
+    },
+    "96d9a16a997400": {
+      "initial_floor": 70,
+      "issuer_terms": "its prospectus commits only to twenty business days",
+      "proposed_floor_units": 68,
+      "packet_bytes": 9119,
+      "packet_sha256": "c608a4d42861eb4aa6e7f904a56c91fae1400b294162e4a84d3377f6fdcc9660"
+    }
+  },
+  "inference": "same baseline floor in both packets. Different case hashes are not correct authority selection."
+}

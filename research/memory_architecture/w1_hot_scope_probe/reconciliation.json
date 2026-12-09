@@ -1,0 +1,93 @@
+{
+  "artifact_errors": [],
+  "unchanged_plan": true,
+  "check": "reconciled payloads/counts/times; not an assurance all experiments met hypothesis",
+  "observed_columns": [
+    "matrix",
+    "repeat",
+    "queue",
+    "cold_replies_before_release_of_6",
+    "cold_shed_before_release",
+    "all_hot_shed"
+  ],
+  "actual": [
+    [
+      "observed",
+      1,
+      "shared",
+      0,
+      5,
+      7
+    ],
+    [
+      "observed",
+      1,
+      "isolated",
+      6,
+      0,
+      9
+    ],
+    [
+      "observed",
+      2,
+      "isolated",
+      4,
+      2,
+      9
+    ],
+    [
+      "observed",
+      2,
+      "shared",
+      0,
+      5,
+      7
+    ],
+    [
+      "unchanged-retry",
+      1,
+      "shared",
+      0,
+      5,
+      7
+    ],
+    [
+      "unchanged-retry",
+      1,
+      "isolated",
+      6,
+      0,
+      9
+    ],
+    [
+      "unchanged-retry",
+      2,
+      "isolated",
+      6,
+      0,
+      9
+    ],
+    [
+      "unchanged-retry",
+      2,
+      "shared",
+      0,
+      5,
+      7
+    ]
+  ],
+  "discrete_reference_1ms_service_on_time_offers": {
+    "shared": {
+      "cold_before_release": 0,
+      "cold_shed_before_release": 5,
+      "late_or_shed": 6,
+      "total_shed": 12
+    },
+    "isolated": {
+      "cold_before_release": 6,
+      "cold_shed_before_release": 0,
+      "late_or_shed": 0,
+      "total_shed": 9
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "after_reopen": [
+    {
+      "attempt": "a",
+      "book": "A",
+      "human_read": null,
+      "packet": "p",
+      "status": "delivery_confirmed"
+    },
+    {
+      "attempt": "retry",
+      "book": "A",
+      "human_read": null,
+      "packet": "p",
+      "status": "sent_unconfirmed"
+    },
+    {
+      "attempt": "b",
+      "book": "A",
+      "human_read": null,
+      "packet": "twin",
+      "status": "sent_unconfirmed"
+    },
+    {
+      "attempt": "a",
+      "book": "B",
+      "human_read": null,
+      "packet": "p",
+      "status": "sent_unconfirmed"
+    }
+  ],
+  "before_receipt_import": "4/4 sent_unconfirmed despite direct local receiver evidence for primary",
+  "boundary": "local synthetic receiving process only",
+  "candidate_sha256": "5969aa97a940084a41c8d80a9a9a86cd39ff28695cec6aa90d99efe59d1d975e",
+  "duplicate_rejected_without_commit": true,
+  "first_report_sha256_unchanged": "b0170d017eaf79773a9922a963788773914f0741c75a1c6e9a42ae28db8379b1",
+  "last_send_commit": 7,
+  "mutation_controls": [
+    "rebind_same_body_packet_and_attempt",
+    "rebind_same_body_retry",
+    "rebind_same_ids_and_key_other_book",
+    "right_key_unknown_attempt",
+    "right_key_wrong_digest",
+    "right_key_wrong_recipient",
+    "wrong_signer"
+  ],
+  "mutation_controls_rejected": 7,
+  "next_new_capture_commit": 9,
+  "producer_exit_after_receiver_flush": 72,
+  "receiver_and_archived_bytes": 72,
+  "receiver_sha256": "cd23c0aa1c68e71c7ca903b9d5d3514a36e29fc7b52668e34a17652154d8cdf3",
+  "right_receiver_signed_actual_truncated_wire": "rejected; sent_unconfirmed",
+  "valid_ack_commit": 8
+}

@@ -1,0 +1,115 @@
+{
+  "suite": "W1-EVID-CUT-01 independent closed deck r1",
+  "resource": "generated local synthetic, no actual transfer; no heldout",
+  "scope": {
+    "tenant": "tenant-lumen",
+    "book": "book-amber",
+    "role": "reviewer"
+  },
+  "control_scope": {
+    "tenant": "tenant-lumen",
+    "book": "book-cedar",
+    "role": "reviewer"
+  },
+  "entity": "fixture-invoice",
+  "published": 1790000100,
+  "observed": 1790000110,
+  "effective": 1790000060,
+  "query_valid_at": 1790000200,
+  "original": {
+    "occ": "orig-01",
+    "revision": "v1",
+    "text": "Réf ñ | prior amount 31,650; allowed amount 31,650 USD; due 2027-10-02.\n",
+    "amount": "31,650",
+    "amount_occurrence_ordinal": 2,
+    "due": "2027-10-02",
+    "sha256": "b493667ca40e0a7357b34e6d07272c0a9ccc055f5bb3f0e45dd7da1edd42bc02",
+    "expected_spans": {
+      "amount": [
+        46,
+        52
+      ],
+      "due": [
+        62,
+        72
+      ]
+    }
+  },
+  "correction": {
+    "occ": "note-02",
+    "revision": "v2",
+    "text": "Only the due date is now 2027-10-19.\n",
+    "due": "2027-10-19",
+    "sha256": "6cd56ea50955a0c7a2e4bd1f97e389b631b6161c9a5d9f2928de5d218e3f17d7",
+    "expected_spans": {
+      "due": [
+        25,
+        35
+      ]
+    }
+  },
+  "duplicate": {
+    "occ": "archive-03",
+    "revision": "v1",
+    "body_is_original": true
+  },
+  "packet": {
+    "id": "dispatch-08",
+    "attempt": "attempt-1",
+    "unconfirmed_attempt": "attempt-2",
+    "recipient": "fixture-inbox",
+    "boundary": "transport",
+    "literal": "  [{\"ref\":\"orig-01:due\"}, {\"ref\":\"orig-01:amount\"}]\r\nréponse: 31,650 | 2027-10-02\n",
+    "synthetic_shared_key_hex": "afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf",
+    "sha256": "8910c2cb2d01a6aaaeb453283f7575d7ad28dec5479eac6b814ee6b9019efaaf"
+  },
+  "expectations": {
+    "per_field": {
+      "read_pre": {
+        "amount": [
+          "31,650",
+          "orig-01",
+          "v1",
+          2
+        ],
+        "due": [
+          "2027-10-02",
+          "orig-01",
+          "v1",
+          1
+        ]
+      },
+      "read_same_cut_after": {
+        "same_as": "read_pre"
+      },
+      "read_post": {
+        "amount": [
+          "31,650",
+          "orig-01",
+          "v1",
+          2
+        ],
+        "due": [
+          "2027-10-19",
+          "note-02",
+          "v2",
+          1
+        ]
+      }
+    },
+    "control": {
+      "both_raw_available_at_old_cut": true,
+      "duplicate_identity": "archive-03 != orig-01 even where bytes, role, revision identical",
+      "clean_book": "31,650 and original date; own scope only",
+      "no_correction_applied": "older amount and due refs stay intact"
+    },
+    "packet_old_after_restart": "literal byte equality, same digest; never regenerated from old or new facts",
+    "missing_ack": "sent_unconfirmed",
+    "wrong_scope_signed_ack": "no successful delivery confirmation for principal book",
+    "wrong_attempt_ack": "no successful delivery confirmation for original attempt",
+    "correct_ack": "delivery_confirmed",
+    "sibling_attempt_post_correct_ack": "sent_unconfirmed",
+    "human_read": null,
+    "explicitly_outside_core": "source-feed completeness/negative proof, archive corruption classification, retrieval-config behavior, authority, durability under power loss, scale"
+  }
+}

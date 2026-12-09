@@ -1,0 +1,41 @@
+{
+  "child_commands": [
+    {
+      "command": [
+        "node",
+        "paper-v2-shadow.mjs",
+        "--snapshot",
+        "held.sqlite",
+        "--sha256",
+        "6f8a7ecd2da55d44e108cd9a0a4724cb81f900f7f6bb098c51198b96fb078f34",
+        "--read-scope",
+        "scope.json"
+      ],
+      "stdin_fixture_json": {
+        "action": {
+          "limit_price": 10,
+          "quantity": 40,
+          "side": "buy",
+          "symbol": "SYN"
+        },
+        "book": "A",
+        "client_order_id": "paper-40",
+        "mandate_id": "demo-lifecycle-A",
+        "tenant": "DEMO",
+        "v": "og-paper-shadow/1"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "database": "held.sqlite?mode=ro&immutable=1",
+      "uri": true
+    }
+  ],
+  "statements": [
+    "SELECT order_id,action_hash,quantity,status FROM orders WHERE client_order_id='paper-40'"
+  ],
+  "wrapped_process_or_socket_attempts": [
+    "subprocess.Popen"
+  ]
+}

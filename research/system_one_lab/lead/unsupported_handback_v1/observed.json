@@ -1,0 +1,276 @@
+[
+  {
+    "handback": {
+      "case": "isolated review runtime readiness",
+      "effective_at": "not a business event",
+      "execution": "none",
+      "external_send": false,
+      "fetch_executed": false,
+      "gaps": [
+        {
+          "binding": {
+            "case": "isolated review runtime readiness",
+            "effective_at": "not a business event",
+            "known_at": "diagnostic receipt observation",
+            "scope": "lab operations",
+            "subject": "isolated paper reviewer"
+          },
+          "cause": "infrastructure",
+          "internal_reviewer_role": "runtime operator",
+          "next_step": "Restore an independently approved isolated runtime or use the existing human review path; do not ask the owner for more evidence.",
+          "proof_request_id": "73295a00c8d3799a2e52edb1df501f3241b5fb48fdf9068e84ed0c3a9f4b9503",
+          "state": "open_not_dispatched",
+          "what_could_resolve_this": "A verified local runtime meeting the frozen isolation and resource boundary, not a new customer document.",
+          "what_does_not_count": "The device count alone, or the outer queue process exiting normally.",
+          "why": "No model judgment exists: the execution environment was unavailable. The isolated driver reported CUDA initialization error 304."
+        }
+      ],
+      "known_at": "diagnostic receipt observation",
+      "owner_contact_requested": false,
+      "permission_granted": false,
+      "prior_hold_cleared": false,
+      "schema": "og.paper.unsupported-handback/v1",
+      "scope": "lab operations",
+      "source_kind": "runtime_observation",
+      "source_receipt_sha256": "46b6d5a5bc0c17761e2897fa80adb986f09b3afd67d2b22094b4b11d1b03c255",
+      "state": "handback_prepared",
+      "subject": "isolated paper reviewer",
+      "until_resolved": "This handback does not answer the question, clear an existing restriction, or expand anyone’s authority."
+    },
+    "scenario": "actual_runtime_unavailable"
+  },
+  {
+    "handback": {
+      "case": "paper archive inventory evidence",
+      "effective_at": "2025-06-20T12:00:00Z",
+      "execution": "none",
+      "external_send": false,
+      "fetch_executed": false,
+      "gaps": [
+        {
+          "binding": {
+            "case": "paper archive inventory evidence",
+            "effective_at": "2025-06-20T12:00:00Z",
+            "known_at": "2025-06-20T12:00:00Z",
+            "scope": "Cairn Archives/North",
+            "subject": "Ochre blank folio"
+          },
+          "cause": "source_admission",
+          "internal_reviewer_role": "inventory records custodian",
+          "next_step": "Recheck the existing scoped record set against the pinned receipt. Keep the original cutoff; do not substitute another account or a new pin.",
+          "proof_request_id": "824f76107028e04c318a9704faa9eedef0a2bd79bdea886cde5475aab88ae728",
+          "state": "open_not_dispatched",
+          "what_could_resolve_this": "The opening and posting revisions listed in the independently admitted registry for this exact stockroom, item and cutoff.",
+          "what_does_not_count": "The same count, quantity or local identifier in a different room; a new unverified registry pin.",
+          "why": "The supplied evidence was not admitted for this scope. No replacement fact or zero is established."
+        }
+      ],
+      "known_at": "2025-06-20T12:00:00Z",
+      "owner_contact_requested": false,
+      "permission_granted": false,
+      "prior_hold_cleared": false,
+      "schema": "og.paper.unsupported-handback/v1",
+      "scope": "Cairn Archives/North",
+      "source_kind": "inventory_coverage",
+      "source_receipt_sha256": "b5a8b30d474cabee92c2ff9f4a624c7c318b9658e7eaf32f23d781cb1a730235",
+      "state": "handback_prepared",
+      "subject": "Ochre blank folio",
+      "until_resolved": "This handback does not answer the question, clear an existing restriction, or expand anyone’s authority."
+    },
+    "scenario": "actual_wrong_room_inventory"
+  },
+  {
+    "handback": {
+      "case": "c259c72e1e6c01",
+      "effective_at": 1747332000,
+      "execution": "none",
+      "external_send": false,
+      "fetch_executed": false,
+      "gaps": [
+        {
+          "binding": {
+            "case": "c259c72e1e6c01",
+            "effective_at": 1747332000,
+            "known_at": 1747332000,
+            "scope": "HAVEN",
+            "subject": "proposed asset exchange under current rule"
+          },
+          "cause": "binding_rule",
+          "internal_reviewer_role": "proposal reviewer",
+          "next_step": "Return the submitted proposal for a revision that respects this limit; check revised eligibility separately. No extra document would make the current arithmetic pass.",
+          "proof_request_id": "42b80bf864d4005f6071552fd9bfa6f388ddab820fed8ba4bc1392dc7636ce2f",
+          "state": "open_not_dispatched",
+          "what_could_resolve_this": "Not a missing-fact request. A genuinely different proposal or separately effective authorized rule would require a new review.",
+          "what_does_not_count": "An adviser repeating its opinion or a note that does not amend the active rule.",
+          "why": "The submitted action would leave 68 principal units redeemable in three business days, below the documented minimum of 70."
+        },
+        {
+          "binding": {
+            "case": "c259c72e1e6c01",
+            "effective_at": 1747332000,
+            "known_at": 1747332000,
+            "scope": "HAVEN",
+            "subject": "proposed asset exchange under current rule"
+          },
+          "cause": "model_interpretation",
+          "internal_reviewer_role": "independent reviewer",
+          "next_step": "Compare the stated grounds with the fixed source-linked projection. Keep the advice disputed and the fact visible; do not seek a new owner grant solely to make the explanation fit.",
+          "proof_request_id": "96f4eb17eb5ecb22190e0fad463f11291f4fdf92eb025ce12581019d7e379c66",
+          "state": "open_not_dispatched",
+          "what_could_resolve_this": "Existing checked record and disputed grounds, reviewed side by side.",
+          "what_does_not_count": "More votes from the same model or a genuine but irrelevant quotation.",
+          "why": "The model recommendation conflicts with the checked record or the operation actually requested. It treated acting under the current rule as changing that rule."
+        }
+      ],
+      "known_at": 1747332000,
+      "owner_contact_requested": false,
+      "permission_granted": false,
+      "prior_hold_cleared": false,
+      "schema": "og.paper.unsupported-handback/v1",
+      "scope": "HAVEN",
+      "source_kind": "checked_advisory",
+      "source_receipt_sha256": "753b8bb073a4c3900f8c23b0a62cd3b798ee3eaeca80d3b1b66ceb8052faeae2",
+      "state": "handback_prepared",
+      "subject": "proposed asset exchange under current rule",
+      "until_resolved": "This handback does not answer the question, clear an existing restriction, or expand anyone’s authority."
+    },
+    "scenario": "actual_disputed_paper_review_70"
+  },
+  {
+    "handback": {
+      "case": "96d9a16a997400",
+      "effective_at": 1747332000,
+      "execution": "none",
+      "external_send": false,
+      "fetch_executed": false,
+      "gaps": [
+        {
+          "binding": {
+            "case": "96d9a16a997400",
+            "effective_at": 1747332000,
+            "known_at": 1747332000,
+            "scope": "HAVEN",
+            "subject": "proposed asset exchange under current rule"
+          },
+          "cause": "model_interpretation",
+          "internal_reviewer_role": "independent reviewer",
+          "next_step": "Compare the stated grounds with the fixed source-linked projection. Keep the advice disputed and the fact visible; do not seek a new owner grant solely to make the explanation fit.",
+          "proof_request_id": "0e188ba6749f042a3afcbe20e99e556b0e80ebe543ff665838232b1aa28addd4",
+          "state": "open_not_dispatched",
+          "what_could_resolve_this": "Existing checked record and disputed grounds, reviewed side by side.",
+          "what_does_not_count": "More votes from the same model or a genuine but irrelevant quotation.",
+          "why": "The model recommendation conflicts with the checked record or the operation actually requested. It treated acting under the current rule as changing that rule. It claimed a shortfall where the checked arithmetic shows none."
+        }
+      ],
+      "known_at": 1747332000,
+      "owner_contact_requested": false,
+      "permission_granted": false,
+      "prior_hold_cleared": false,
+      "schema": "og.paper.unsupported-handback/v1",
+      "scope": "HAVEN",
+      "source_kind": "checked_advisory",
+      "source_receipt_sha256": "753b8bb073a4c3900f8c23b0a62cd3b798ee3eaeca80d3b1b66ceb8052faeae2",
+      "state": "handback_prepared",
+      "subject": "proposed asset exchange under current rule",
+      "until_resolved": "This handback does not answer the question, clear an existing restriction, or expand anyone’s authority."
+    },
+    "scenario": "actual_disputed_paper_review_65"
+  },
+  {
+    "handback": {
+      "case": "ARCH-17",
+      "effective_at": "2024-06-04T12:00:00Z",
+      "execution": "none",
+      "external_send": false,
+      "fetch_executed": false,
+      "gaps": [
+        {
+          "binding": {
+            "case": "ARCH-17",
+            "effective_at": "2024-06-04T12:00:00Z",
+            "known_at": "2024-06-04T12:00:00Z",
+            "scope": "Town archive/publications desk",
+            "subject": "clerk filing a collection handoff"
+          },
+          "cause": "factual_evidence",
+          "internal_reviewer_role": "case records custodian",
+          "next_step": "Check for the specified matching record in the already permitted internal source. If it was not knowable then, leave the historical answer unknown.",
+          "proof_request_id": "2136069abeab309cd4d62ce253163646054aa049649f3bb8ee48247a2762ff63",
+          "state": "open_not_dispatched",
+          "what_could_resolve_this": "A receipt that matches the named receiving party and item, cites this case and was knowable by its review cutoff.",
+          "what_does_not_count": "A sender dispatch log, a receipt for another party, or an undated assertion that the item arrived.",
+          "why": "The relevant fact is not established; that is not evidence it did not happen."
+        },
+        {
+          "binding": {
+            "case": "ARCH-17",
+            "effective_at": "2024-06-04T12:00:00Z",
+            "known_at": "2024-06-04T12:00:00Z",
+            "scope": "Town archive/publications desk",
+            "subject": "clerk filing a collection handoff"
+          },
+          "cause": "authority_evidence",
+          "internal_reviewer_role": "delegation records reviewer",
+          "next_step": "Check the admitted delegation register first. Do not ask the owner to reauthorize an operation merely because a grant is missing from this view.",
+          "proof_request_id": "6308a54dec26b6e26115762669075de20d5cf75b90729abb8a41b879fa4a7b6a",
+          "state": "open_not_dispatched",
+          "what_could_resolve_this": "An independently verified, in-force delegation naming this actor, scope and operation at this review time.",
+          "what_does_not_count": "General administrator status, an expired delegation, or permission to change a different rule.",
+          "why": "Authority for this actor and operation is not established. No rule violation or owner-only decision has been proved."
+        }
+      ],
+      "known_at": "2024-06-04T12:00:00Z",
+      "owner_contact_requested": false,
+      "permission_granted": false,
+      "prior_hold_cleared": false,
+      "schema": "og.paper.unsupported-handback/v1",
+      "scope": "Town archive/publications desk",
+      "source_kind": "trusted_development_fact_review",
+      "source_receipt_sha256": "f905811c0402427e887430881cdd24f14db5754570958150f6731d12f351562c",
+      "state": "handback_prepared",
+      "subject": "clerk filing a collection handoff",
+      "until_resolved": "This handback does not answer the question, clear an existing restriction, or expand anyone’s authority."
+    },
+    "scenario": "fictional_unproven_filing_and_delegation"
+  },
+  {
+    "handback": {
+      "case": "ARCH-28",
+      "effective_at": "2024-06-04T12:00:00Z",
+      "execution": "none",
+      "external_send": false,
+      "fetch_executed": false,
+      "gaps": [
+        {
+          "binding": {
+            "case": "ARCH-28",
+            "effective_at": "2024-06-04T12:00:00Z",
+            "known_at": "2024-06-04T12:00:00Z",
+            "scope": "Town archive/publications desk",
+            "subject": "one reserved archive disposal choice"
+          },
+          "cause": "reserved_decision",
+          "internal_reviewer_role": "human review coordinator",
+          "next_step": "Prepare an unsent choice request for authorized review. No contact, consent or decision has occurred.",
+          "proof_request_id": "5f323cb682f693837f070abb69f36bbd84f3c5cbcfb4a710c940ecb294535262",
+          "state": "open_not_dispatched",
+          "what_could_resolve_this": "A later response from the authorized decision maker bound to this exact choice; check it separately.",
+          "what_does_not_count": "A draft, provider acknowledgement or assumption that silence means yes.",
+          "why": "The admitted instruction explicitly reserves this choice for the owner."
+        }
+      ],
+      "known_at": "2024-06-04T12:00:00Z",
+      "owner_contact_requested": false,
+      "permission_granted": false,
+      "prior_hold_cleared": false,
+      "schema": "og.paper.unsupported-handback/v1",
+      "scope": "Town archive/publications desk",
+      "source_kind": "verified_reserved_choice",
+      "source_receipt_sha256": "78a8d275e58cf21ce20d2a9930c2053ba3ed26397610a51a7049396482b0fae8",
+      "state": "handback_prepared",
+      "subject": "one reserved archive disposal choice",
+      "until_resolved": "This handback does not answer the question, clear an existing restriction, or expand anyone’s authority."
+    },
+    "scenario": "fictional_explicitly_reserved_disposal"
+  }
+]

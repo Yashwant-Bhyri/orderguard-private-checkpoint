@@ -1,0 +1,42 @@
+{
+  "schema": "og.paper.owner-draft-history/v1",
+  "paper_as_of": "2026-12-15T15:02:00Z",
+  "scope": "North-gallery",
+  "recipient": "paper-owner:north-gallery",
+  "actual_external_delivery": "not_attempted",
+  "action": "none",
+  "desk_inbox_ack": "evidenced",
+  "review_completion": "registrar_evidenced",
+  "underlying_crate_arrival": "unknown",
+  "documents": [
+    {
+      "version": "initial/v1",
+      "scope": "North-gallery",
+      "destination": "paper-owner:north-gallery",
+      "occurrence_id": "paper-review:1a63e011277f54018f968e18e5fce38341778508c595da57b9534ef9dff93d30",
+      "written_at": "2026-12-15T15:00:00Z",
+      "source_state": "review_due",
+      "source_c09_observation_sha256": "9395877d4cf4ce9fdfebb6cc768894c068b75641b7c6eb47e56fd1da71a731ce",
+      "body_sha256": "b9fc77d0270cf2c651b715fb9456ce1ff0515a5dbbeab0515626489f2fae2317",
+      "body_utf8": "North Gallery custody review | 15 December 2026, 15:00 UTC\n\nThe desk was offline when the crate’s custody evidence was due for review on 14 December at 20:30 UTC. At the desk’s next check, on 15 December at 15:00 UTC, we had no confirmation that the review had taken place. We also cannot tell from that record whether the crate arrived.\n",
+      "paper_owner_channel": "destination_accepted_exact_bytes",
+      "human_read_status": "unknown",
+      "actual_owner_delivery": "not_sent_by_this_adapter"
+    },
+    {
+      "version": "addendum/v2",
+      "scope": "North-gallery",
+      "destination": "paper-owner:north-gallery",
+      "occurrence_id": "paper-review:1a63e011277f54018f968e18e5fce38341778508c595da57b9534ef9dff93d30",
+      "written_at": "2026-12-15T15:02:00Z",
+      "source_state": "review_already_discharged",
+      "source_c09_observation_sha256": "9395877d4cf4ce9fdfebb6cc768894c068b75641b7c6eb47e56fd1da71a731ce",
+      "body_sha256": "5545ad742024f605161ec8b374f23dfc5c741656b719fb109d1cba4c3d3199b6",
+      "body_utf8": "North Gallery custody review | Update, 15 December 2026, 15:02 UTC\n\nThe desk now has a registrar’s record that the custody review was completed. That record confirms the review, not the crate’s arrival. The earlier report still shows what the desk knew at 15:00 UTC.\n",
+      "appends_to_body_sha256": "b9fc77d0270cf2c651b715fb9456ce1ff0515a5dbbeab0515626489f2fae2317",
+      "paper_owner_channel": "no_matching_receipt",
+      "human_read_status": "unknown",
+      "actual_owner_delivery": "not_sent_by_this_adapter"
+    }
+  ]
+}

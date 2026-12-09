@@ -1,0 +1,10 @@
+{"phase": "model_start", "pid": 465608, "loaded_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"}
+{"phase": "loaded", "s": 6.991}
+{"phase": "returned", "index": 0, "status": "valid"}
+{"phase": "returned", "index": 1, "status": "valid"}
+{"phase": "done", "actual": 2, "peak_reserved_gib": 18.676, "wall_s": 47.753}
+STARTED_WRAPPER_PID=464616
+selected_physical_gpus=6
+num_gpus=1
+queue runner finished; 0 failed commands
+job_exit_status=0

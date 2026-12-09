@@ -1,0 +1,24 @@
+test_actual_measured_zero_requires_known_scoped_snapshot (test_reader.ReaderTests) ... ok
+test_archive_not_supplied_event_is_not_receipt (test_reader.ReaderTests) ... ok
+test_bad_manifest_pin (test_reader.ReaderTests) ... ok
+test_broken_event_chain (test_reader.ReaderTests) ... ok
+test_changed_status_with_unchanged_events (test_reader.ReaderTests) ... ok
+test_control_real_native_export (test_reader.ReaderTests) ... ok
+test_corruption_before_sql (test_reader.ReaderTests) ... ok
+test_declared_missing_is_failure_not_zero (test_reader.ReaderTests) ... ok
+test_even_an_empty_sidecar_blocks_sqlite (test_reader.ReaderTests) ... ok
+test_native_pre_revoke_held_control_not_free (test_reader.ReaderTests) ... ok
+test_no_external_economics_or_promoted_fields (test_reader.ReaderTests) ... ok
+test_no_writes_or_sidecars_in_export (test_reader.ReaderTests) ... ok
+test_paths_cannot_be_supplied_in_manifest (test_reader.ReaderTests) ... ok
+test_rehashed_wrong_scope_is_not_independent (test_reader.ReaderTests) ... ok
+test_snapshot_not_supplied_is_null_not_zero (test_reader.ReaderTests) ... ok
+test_symlink_rejected (test_reader.ReaderTests) ... ok
+test_unrecognized_schema_even_with_new_pin (test_reader.ReaderTests) ... ok
+test_unrecognized_schema_meta (test_reader.ReaderTests) ... ok
+test_untrusted_original_capture_not_current_row (test_reader.ReaderTests) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.059s
+
+OK

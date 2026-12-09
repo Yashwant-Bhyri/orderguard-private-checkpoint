@@ -1,0 +1,23 @@
+{
+  "boundary": "native paper anchor only; no venue status",
+  "events": [
+    {
+      "order_id": "og_b5a44ed73b365a23",
+      "payload": "{\"clientOrderId\":\"paper-40\",\"symbol\":\"SYN\",\"side\":\"buy\",\"quantity\":40,\"limitPrice\":10,\"trustedPrice\":10,\"notionalCents\":40000}",
+      "seq": 1,
+      "type": "held"
+    }
+  ],
+  "orders": [
+    {
+      "action_hash": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+      "client_order_id": "paper-40",
+      "fill_price": null,
+      "order_id": "og_b5a44ed73b365a23",
+      "quantity": 40,
+      "seq": 1,
+      "status": "held"
+    }
+  ],
+  "sha256": "6f8a7ecd2da55d44e108cd9a0a4724cb81f900f7f6bb098c51198b96fb078f34"
+}

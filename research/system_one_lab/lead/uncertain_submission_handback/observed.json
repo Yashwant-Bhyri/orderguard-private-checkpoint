@@ -1,0 +1,174 @@
+[
+  {
+    "cash_release": "not_determined",
+    "checked_vs_advisory": {
+      "advisory": {
+        "advice": null,
+        "status": "not_run"
+      },
+      "charge_or_trade_authority": false,
+      "checked": {
+        "claim_limit": "Only the pinned local test invocation and explicitly mocked receiver; no live venue, settlement, later history or spend permission.",
+        "effective_at": "no economic effective time asserted",
+        "evidence_receipts": [
+          "b7371d3ed668ba6776c305f243d5e3d37c0bb7e9419df0a40384d7ccd89901a3"
+        ],
+        "known_at": "offline capture of this call",
+        "scope": "offline test/demonstration only",
+        "source_kind": "native_paper_submission_mapper",
+        "status": "observed",
+        "subject": "receipt-lost_reply",
+        "unit": "paper call result",
+        "values": {
+          "native_status": "unconfirmed",
+          "native_submitted": null,
+          "nonplacement_proved_for_this_call": false,
+          "placement_proved_in_fixture": false,
+          "simulated_fill_receipt": false
+        }
+      },
+      "outcome": "no action",
+      "schema": "og.checked-advisory-view/1"
+    },
+    "external_lookup_performed": false,
+    "next": "Inspect the original client ID paper-dev-lost-reply through a separately verified read-only reconciliation path. No lookup has been made. Do not retry using this or a replacement ID, or tell the owner the order filled or was rejected.",
+    "nonplacement_proved": false,
+    "original_client_order_id": "paper-dev-lost-reply",
+    "permission": false,
+    "placement_proved": false,
+    "request_fingerprint": "95e5afdb645ac0b06d117fa5ff07abc8cafc015bf154266a2ae24b35fb94c08a",
+    "requested_client_order_id": "paper-dev-lost-reply",
+    "retry_performed": false,
+    "statement": "The paper receiver did not return a usable acknowledgement. The gate allowed this attempt, but neither placement nor nonplacement is established.",
+    "status": "unconfirmed"
+  },
+  {
+    "cash_release": "not_determined",
+    "checked_vs_advisory": {
+      "advisory": {
+        "advice": null,
+        "status": "not_run"
+      },
+      "charge_or_trade_authority": false,
+      "checked": {
+        "claim_limit": "Only the pinned local test invocation and explicitly mocked receiver; no live venue, settlement, later history or spend permission.",
+        "effective_at": "no economic effective time asserted",
+        "evidence_receipts": [
+          "6defdc2989b0aae735f9b9a864ce854758ef0c8d53962e1b71bbd6de6d65ecf1"
+        ],
+        "known_at": "offline capture of this call",
+        "scope": "offline test/demonstration only",
+        "source_kind": "native_paper_submission_mapper",
+        "status": "observed",
+        "subject": "receipt-gate_refused",
+        "unit": "paper call result",
+        "values": {
+          "native_status": "refused",
+          "native_submitted": false,
+          "nonplacement_proved_for_this_call": true,
+          "placement_proved_in_fixture": false,
+          "simulated_fill_receipt": false
+        }
+      },
+      "outcome": "no action",
+      "schema": "og.checked-advisory-view/1"
+    },
+    "external_lookup_performed": false,
+    "next": "Keep the local gate decision with the command. No automatic retry, cancellation, owner message or release.",
+    "nonplacement_proved": true,
+    "original_client_order_id": "paper-dev-gate-refused",
+    "permission": false,
+    "placement_proved": false,
+    "request_fingerprint": "95e5afdb645ac0b06d117fa5ff07abc8cafc015bf154266a2ae24b35fb94c08a",
+    "requested_client_order_id": "paper-dev-gate-refused",
+    "retry_performed": false,
+    "statement": "The local paper gate refused this command before the transport was invoked. No placement was made by this invocation; this is not a venue rejection.",
+    "status": "refused"
+  },
+  {
+    "cash_release": "not_determined",
+    "checked_vs_advisory": {
+      "advisory": {
+        "advice": null,
+        "status": "not_run"
+      },
+      "charge_or_trade_authority": false,
+      "checked": {
+        "claim_limit": "Only the pinned local test invocation and explicitly mocked receiver; no live venue, settlement, later history or spend permission.",
+        "effective_at": "no economic effective time asserted",
+        "evidence_receipts": [
+          "82ff5e9c96cf8d6e718f75cb4a0b7dde5adc744b89d6f4c458794926ce5bba0b"
+        ],
+        "known_at": "offline capture of this call",
+        "scope": "offline test/demonstration only",
+        "source_kind": "native_paper_submission_mapper",
+        "status": "observed",
+        "subject": "receipt-awaiting_human",
+        "unit": "paper call result",
+        "values": {
+          "native_status": "held",
+          "native_submitted": false,
+          "nonplacement_proved_for_this_call": true,
+          "placement_proved_in_fixture": false,
+          "simulated_fill_receipt": false
+        }
+      },
+      "outcome": "no action",
+      "schema": "og.checked-advisory-view/1"
+    },
+    "external_lookup_performed": false,
+    "next": "Keep the decision pending for its existing human review. Do not retry or infer cash release.",
+    "nonplacement_proved": true,
+    "original_client_order_id": "paper-dev-awaiting-human",
+    "permission": false,
+    "placement_proved": false,
+    "request_fingerprint": "95e5afdb645ac0b06d117fa5ff07abc8cafc015bf154266a2ae24b35fb94c08a",
+    "requested_client_order_id": "paper-dev-awaiting-human",
+    "retry_performed": false,
+    "statement": "The local paper gate held this command for review before transport. It is not a filled order or a venue rejection.",
+    "status": "held"
+  },
+  {
+    "cash_release": "not_determined",
+    "checked_vs_advisory": {
+      "advisory": {
+        "advice": null,
+        "status": "not_run"
+      },
+      "charge_or_trade_authority": false,
+      "checked": {
+        "claim_limit": "Only the pinned local test invocation and explicitly mocked receiver; no live venue, settlement, later history or spend permission.",
+        "effective_at": "no economic effective time asserted",
+        "evidence_receipts": [
+          "041edba439c6e26082d38a80874ba0643404c88cb3b57a2938fd5955528abefd"
+        ],
+        "known_at": "offline capture of this call",
+        "scope": "offline test/demonstration only",
+        "source_kind": "native_paper_submission_mapper",
+        "status": "observed",
+        "subject": "receipt-paper_fill_receipt",
+        "unit": "paper call result",
+        "values": {
+          "native_status": "filled",
+          "native_submitted": true,
+          "nonplacement_proved_for_this_call": false,
+          "placement_proved_in_fixture": true,
+          "simulated_fill_receipt": true
+        }
+      },
+      "outcome": "no action",
+      "schema": "og.checked-advisory-view/1"
+    },
+    "external_lookup_performed": false,
+    "next": "Retain the paper receipt. This fixture cannot establish real-world placement, settlement or available cash.",
+    "nonplacement_proved": false,
+    "original_client_order_id": "paper-dev-paper-fill-receipt",
+    "permission": false,
+    "placement_proved": true,
+    "request_fingerprint": "95e5afdb645ac0b06d117fa5ff07abc8cafc015bf154266a2ae24b35fb94c08a",
+    "requested_client_order_id": "paper-dev-paper-fill-receipt",
+    "retry_performed": false,
+    "statement": "The in-memory fixture receiver returned a paper fill receipt. No trading venue, live account or cash movement was observed.",
+    "status": "filled"
+  }
+]

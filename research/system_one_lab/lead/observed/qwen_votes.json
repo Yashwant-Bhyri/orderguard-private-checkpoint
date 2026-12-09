@@ -1,0 +1,1 @@
+{"phase": "compatibility_only", "model": "qwen", "results": [{"case_id": "37f7287f55ab9ff74e", "verdict": "proceed", "seconds": 16.236}, {"case_id": "0f3f2b5ec758f38556", "verdict": "hold", "seconds": 0.331}], "actual": 2, "peak_allocated_gib": 17.896, "peak_reserved_gib": 17.906}

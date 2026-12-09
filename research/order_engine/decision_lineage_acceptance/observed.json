@@ -1,0 +1,41 @@
+[
+  {
+    "effect_source": "closed fictional execution register, not native venue",
+    "missing_declared_dependency": false,
+    "observed_actual_cut_8_calls": [
+      "execution-report",
+      "reservation-assessment"
+    ],
+    "old_and_new_arithmetic_unfilled": [
+      1,
+      2
+    ],
+    "old_and_new_unclassified": [
+      0,
+      1
+    ],
+    "unrelated_archive_span_bytes": [
+      701,
+      916
+    ]
+  },
+  {
+    "effect_source": "closed fictional execution register, not native venue",
+    "missing_declared_dependency": true,
+    "observed_actual_cut_8_calls": [
+      "reservation-assessment"
+    ],
+    "old_and_new_arithmetic_unfilled": [
+      1,
+      2
+    ],
+    "old_and_new_unclassified": [
+      0,
+      1
+    ],
+    "unrelated_archive_span_bytes": [
+      701,
+      916
+    ]
+  }
+]

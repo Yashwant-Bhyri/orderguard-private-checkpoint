@@ -1,0 +1,722 @@
+{
+  "schema": "og.nonorder-plan/1",
+  "policy": "monthly revenue is an observation; annualized pace is a scenario, not filed annual revenue or forecast",
+  "previous": {
+    "as_known": "2025-04-10",
+    "active_march": {
+      "id": "sha256:3ae6418ffa24324e410556062d8324ff7921fb05ce1d0fc4091358d5f102a267",
+      "kind": "source",
+      "quantity_type": "recognized_month_revenue",
+      "value": 10000000,
+      "unit": "currency_minor_units",
+      "reference_metric": null,
+      "scope": {
+        "entity": "Lantern Works",
+        "currency": "USD",
+        "minor_unit_exponent": 2
+      },
+      "period": [
+        "2025-03-01",
+        "2025-04-01"
+      ],
+      "inputs": [],
+      "effective_period_basis": "half-open calendar interval; planning assumptions anchored to source month",
+      "known_since": "2025-04-09",
+      "replaces": null,
+      "source_ref": {
+        "row": "March-file",
+        "source": "fictional-revenue-register",
+        "source_file_sha256": "df22ef2580401b4ed1e404f81fe14c6e75a1eb1d77d60561371d66ef73fb4b31",
+        "bytes": [
+          292,
+          587
+        ],
+        "row_sha256": "0858b098f28664afeab828c5b855c9a0740d8064ed611df89c3a5cfd958f22d8",
+        "filed_or_recorded_at": "2025-04-09",
+        "quote": "Filed March 2025 recognized revenue for Lantern Works: USD 100,000.00."
+      },
+      "financial_authority": false
+    },
+    "rate": {
+      "id": "sha256:e1c2af58e8ddee6cf9f93ce2a210b273348d10302abebe87719261c17617911c",
+      "kind": "checked_computation",
+      "rule": "annualized-month-pace/1",
+      "quantity_type": "annualized_run_rate",
+      "value": 120000000,
+      "unit": "currency_minor_units_per_annualized_year",
+      "scope": {
+        "entity": "Lantern Works",
+        "currency": "USD",
+        "minor_unit_exponent": 2
+      },
+      "base_period": [
+        "2025-03-01",
+        "2025-04-01"
+      ],
+      "recognized_fiscal_period": null,
+      "constant_pace_assumption": "sha256:82d00340dad6412bcdf0832469152880bacd5c0d7d971cc5a82e428f058d7284",
+      "known_since": "2025-04-09",
+      "inputs": [
+        "sha256:3ae6418ffa24324e410556062d8324ff7921fb05ce1d0fc4091358d5f102a267",
+        "sha256:82d00340dad6412bcdf0832469152880bacd5c0d7d971cc5a82e428f058d7284"
+      ],
+      "input_types": [
+        "recognized_month_revenue",
+        "months_at_constant_March_pace"
+      ],
+      "operation": "exact_integer_multiply",
+      "rounding": "none",
+      "financial_authority": false
+    },
+    "threshold": {
+      "id": "sha256:0828ecb53936631bf7f047c25ff9395ea7759f6f110ed7a335ab45861822375e",
+      "kind": "source",
+      "quantity_type": "run_rate_review_threshold",
+      "value": 110000000,
+      "unit": "currency_minor_units_per_annualized_year",
+      "reference_metric": "annualized_run_rate",
+      "scope": {
+        "entity": "Lantern Works",
+        "currency": "USD",
+        "minor_unit_exponent": 2
+      },
+      "period": [
+        "2025-03-01",
+        "2025-04-01"
+      ],
+      "inputs": [],
+      "effective_period_basis": "half-open calendar interval; planning assumptions anchored to source month",
+      "known_since": "2025-04-09",
+      "replaces": null,
+      "source_ref": {
+        "row": "threshold",
+        "source": "fictional-planning-register",
+        "source_file_sha256": "df22ef2580401b4ed1e404f81fe14c6e75a1eb1d77d60561371d66ef73fb4b31",
+        "bytes": [
+          972,
+          1368
+        ],
+        "row_sha256": "9816f43e1c80f10224c3c9f3b6720f870a1ab2f014209d4cd9f66d5cc386d6f7",
+        "filed_or_recorded_at": "2025-04-09",
+        "quote": "Flag for planning review if the March-based annualized run rate reaches USD 1,100,000.00. This marker does not authorize spending."
+      },
+      "financial_authority": false
+    },
+    "fy24": {
+      "id": "sha256:7a78c99a913aaf23a18fc251f219784bf3669475adee4da6d9a96f262e846584",
+      "kind": "source",
+      "quantity_type": "recognized_fiscal_year_revenue",
+      "value": 120000000,
+      "unit": "currency_minor_units",
+      "reference_metric": null,
+      "scope": {
+        "entity": "Lantern Works",
+        "currency": "USD",
+        "minor_unit_exponent": 2
+      },
+      "period": [
+        "2024-01-01",
+        "2025-01-01"
+      ],
+      "inputs": [],
+      "effective_period_basis": "half-open calendar interval; planning assumptions anchored to source month",
+      "known_since": "2025-02-15",
+      "replaces": null,
+      "source_ref": {
+        "row": "FY24-file",
+        "source": "fictional-revenue-register",
+        "source_file_sha256": "df22ef2580401b4ed1e404f81fe14c6e75a1eb1d77d60561371d66ef73fb4b31",
+        "bytes": [
+          0,
+          292
+        ],
+        "row_sha256": "cdeac13743d55caad76d4ecffa636527fb466591802ebcd5ae4dbf900d0d2ca2",
+        "filed_or_recorded_at": "2025-02-15",
+        "quote": "Filed FY2024 recognized revenue for Lantern Works: USD 1,200,000.00."
+      },
+      "financial_authority": false
+    },
+    "nodes": {
+      "sha256:7a78c99a913aaf23a18fc251f219784bf3669475adee4da6d9a96f262e846584": {
+        "id": "sha256:7a78c99a913aaf23a18fc251f219784bf3669475adee4da6d9a96f262e846584",
+        "kind": "source",
+        "quantity_type": "recognized_fiscal_year_revenue",
+        "value": 120000000,
+        "unit": "currency_minor_units",
+        "reference_metric": null,
+        "scope": {
+          "entity": "Lantern Works",
+          "currency": "USD",
+          "minor_unit_exponent": 2
+        },
+        "period": [
+          "2024-01-01",
+          "2025-01-01"
+        ],
+        "inputs": [],
+        "effective_period_basis": "half-open calendar interval; planning assumptions anchored to source month",
+        "known_since": "2025-02-15",
+        "replaces": null,
+        "source_ref": {
+          "row": "FY24-file",
+          "source": "fictional-revenue-register",
+          "source_file_sha256": "df22ef2580401b4ed1e404f81fe14c6e75a1eb1d77d60561371d66ef73fb4b31",
+          "bytes": [
+            0,
+            292
+          ],
+          "row_sha256": "cdeac13743d55caad76d4ecffa636527fb466591802ebcd5ae4dbf900d0d2ca2",
+          "filed_or_recorded_at": "2025-02-15",
+          "quote": "Filed FY2024 recognized revenue for Lantern Works: USD 1,200,000.00."
+        },
+        "financial_authority": false
+      },
+      "sha256:3ae6418ffa24324e410556062d8324ff7921fb05ce1d0fc4091358d5f102a267": {
+        "id": "sha256:3ae6418ffa24324e410556062d8324ff7921fb05ce1d0fc4091358d5f102a267",
+        "kind": "source",
+        "quantity_type": "recognized_month_revenue",
+        "value": 10000000,
+        "unit": "currency_minor_units",
+        "reference_metric": null,
+        "scope": {
+          "entity": "Lantern Works",
+          "currency": "USD",
+          "minor_unit_exponent": 2
+        },
+        "period": [
+          "2025-03-01",
+          "2025-04-01"
+        ],
+        "inputs": [],
+        "effective_period_basis": "half-open calendar interval; planning assumptions anchored to source month",
+        "known_since": "2025-04-09",
+        "replaces": null,
+        "source_ref": {
+          "row": "March-file",
+          "source": "fictional-revenue-register",
+          "source_file_sha256": "df22ef2580401b4ed1e404f81fe14c6e75a1eb1d77d60561371d66ef73fb4b31",
+          "bytes": [
+            292,
+            587
+          ],
+          "row_sha256": "0858b098f28664afeab828c5b855c9a0740d8064ed611df89c3a5cfd958f22d8",
+          "filed_or_recorded_at": "2025-04-09",
+          "quote": "Filed March 2025 recognized revenue for Lantern Works: USD 100,000.00."
+        },
+        "financial_authority": false
+      },
+      "sha256:82d00340dad6412bcdf0832469152880bacd5c0d7d971cc5a82e428f058d7284": {
+        "id": "sha256:82d00340dad6412bcdf0832469152880bacd5c0d7d971cc5a82e428f058d7284",
+        "kind": "source",
+        "quantity_type": "months_at_constant_March_pace",
+        "value": 12,
+        "unit": "months_per_annualized_year",
+        "reference_metric": null,
+        "scope": {
+          "entity": "Lantern Works",
+          "currency": "USD",
+          "minor_unit_exponent": 2
+        },
+        "period": [
+          "2025-03-01",
+          "2025-04-01"
+        ],
+        "inputs": [],
+        "effective_period_basis": "half-open calendar interval; planning assumptions anchored to source month",
+        "known_since": "2025-04-09",
+        "replaces": null,
+        "source_ref": {
+          "row": "pace-assumption",
+          "source": "fictional-planning-register",
+          "source_file_sha256": "df22ef2580401b4ed1e404f81fe14c6e75a1eb1d77d60561371d66ef73fb4b31",
+          "bytes": [
+            587,
+            972
+          ],
+          "row_sha256": "a635d567a3e4c1c70eac4a1a966c4f0e1fc039bfcdc82e52135c73d380a329a8",
+          "filed_or_recorded_at": "2025-04-09",
+          "quote": "Only for the planning run rate: assume each of twelve months repeats the recognized revenue in March 2025. This is not an actual annual filing or forecast."
+        },
+        "financial_authority": false
+      },
+      "sha256:0828ecb53936631bf7f047c25ff9395ea7759f6f110ed7a335ab45861822375e": {
+        "id": "sha256:0828ecb53936631bf7f047c25ff9395ea7759f6f110ed7a335ab45861822375e",
+        "kind": "source",
+        "quantity_type": "run_rate_review_threshold",
+        "value": 110000000,
+        "unit": "currency_minor_units_per_annualized_year",
+        "reference_metric": "annualized_run_rate",
+        "scope": {
+          "entity": "Lantern Works",
+          "currency": "USD",
+          "minor_unit_exponent": 2
+        },
+        "period": [
+          "2025-03-01",
+          "2025-04-01"
+        ],
+        "inputs": [],
+        "effective_period_basis": "half-open calendar interval; planning assumptions anchored to source month",
+        "known_since": "2025-04-09",
+        "replaces": null,
+        "source_ref": {
+          "row": "threshold",
+          "source": "fictional-planning-register",
+          "source_file_sha256": "df22ef2580401b4ed1e404f81fe14c6e75a1eb1d77d60561371d66ef73fb4b31",
+          "bytes": [
+            972,
+            1368
+          ],
+          "row_sha256": "9816f43e1c80f10224c3c9f3b6720f870a1ab2f014209d4cd9f66d5cc386d6f7",
+          "filed_or_recorded_at": "2025-04-09",
+          "quote": "Flag for planning review if the March-based annualized run rate reaches USD 1,100,000.00. This marker does not authorize spending."
+        },
+        "financial_authority": false
+      },
+      "sha256:e1c2af58e8ddee6cf9f93ce2a210b273348d10302abebe87719261c17617911c": {
+        "id": "sha256:e1c2af58e8ddee6cf9f93ce2a210b273348d10302abebe87719261c17617911c",
+        "kind": "checked_computation",
+        "rule": "annualized-month-pace/1",
+        "quantity_type": "annualized_run_rate",
+        "value": 120000000,
+        "unit": "currency_minor_units_per_annualized_year",
+        "scope": {
+          "entity": "Lantern Works",
+          "currency": "USD",
+          "minor_unit_exponent": 2
+        },
+        "base_period": [
+          "2025-03-01",
+          "2025-04-01"
+        ],
+        "recognized_fiscal_period": null,
+        "constant_pace_assumption": "sha256:82d00340dad6412bcdf0832469152880bacd5c0d7d971cc5a82e428f058d7284",
+        "known_since": "2025-04-09",
+        "inputs": [
+          "sha256:3ae6418ffa24324e410556062d8324ff7921fb05ce1d0fc4091358d5f102a267",
+          "sha256:82d00340dad6412bcdf0832469152880bacd5c0d7d971cc5a82e428f058d7284"
+        ],
+        "input_types": [
+          "recognized_month_revenue",
+          "months_at_constant_March_pace"
+        ],
+        "operation": "exact_integer_multiply",
+        "rounding": "none",
+        "financial_authority": false
+      }
+    }
+  },
+  "current": {
+    "as_known": "2025-04-23",
+    "active_march": {
+      "id": "sha256:ae8f29a885fd94c80f5f3ccdfe785ff52757c48c156a655c1270f45b0d71ff04",
+      "kind": "source",
+      "quantity_type": "recognized_month_revenue",
+      "value": 9000000,
+      "unit": "currency_minor_units",
+      "reference_metric": null,
+      "scope": {
+        "entity": "Lantern Works",
+        "currency": "USD",
+        "minor_unit_exponent": 2
+      },
+      "period": [
+        "2025-03-01",
+        "2025-04-01"
+      ],
+      "inputs": [],
+      "effective_period_basis": "half-open calendar interval; planning assumptions anchored to source month",
+      "known_since": "2025-04-22",
+      "replaces": "March-file",
+      "source_ref": {
+        "row": "March-correction",
+        "source": "fictional-revenue-register",
+        "source_file_sha256": "df22ef2580401b4ed1e404f81fe14c6e75a1eb1d77d60561371d66ef73fb4b31",
+        "bytes": [
+          1368,
+          1751
+        ],
+        "row_sha256": "cd707b1a12e4a8908d5309489cd612d44c875252c726eb470048bbf1edde1c2e",
+        "filed_or_recorded_at": "2025-04-22",
+        "quote": "Correction to the March 2025 filing for Lantern Works: recognized revenue was USD 90,000.00 instead of USD 100,000.00."
+      },
+      "financial_authority": false
+    },
+    "rate": {
+      "id": "sha256:681ed572728441c137228cd8378df866a49b33c474ef07c3e018201295360ee5",
+      "kind": "checked_computation",
+      "rule": "annualized-month-pace/1",
+      "quantity_type": "annualized_run_rate",
+      "value": 108000000,
+      "unit": "currency_minor_units_per_annualized_year",
+      "scope": {
+        "entity": "Lantern Works",
+        "currency": "USD",
+        "minor_unit_exponent": 2
+      },
+      "base_period": [
+        "2025-03-01",
+        "2025-04-01"
+      ],
+      "recognized_fiscal_period": null,
+      "constant_pace_assumption": "sha256:82d00340dad6412bcdf0832469152880bacd5c0d7d971cc5a82e428f058d7284",
+      "known_since": "2025-04-22",
+      "inputs": [
+        "sha256:ae8f29a885fd94c80f5f3ccdfe785ff52757c48c156a655c1270f45b0d71ff04",
+        "sha256:82d00340dad6412bcdf0832469152880bacd5c0d7d971cc5a82e428f058d7284"
+      ],
+      "input_types": [
+        "recognized_month_revenue",
+        "months_at_constant_March_pace"
+      ],
+      "operation": "exact_integer_multiply",
+      "rounding": "none",
+      "financial_authority": false
+    },
+    "threshold": {
+      "id": "sha256:0828ecb53936631bf7f047c25ff9395ea7759f6f110ed7a335ab45861822375e",
+      "kind": "source",
+      "quantity_type": "run_rate_review_threshold",
+      "value": 110000000,
+      "unit": "currency_minor_units_per_annualized_year",
+      "reference_metric": "annualized_run_rate",
+      "scope": {
+        "entity": "Lantern Works",
+        "currency": "USD",
+        "minor_unit_exponent": 2
+      },
+      "period": [
+        "2025-03-01",
+        "2025-04-01"
+      ],
+      "inputs": [],
+      "effective_period_basis": "half-open calendar interval; planning assumptions anchored to source month",
+      "known_since": "2025-04-09",
+      "replaces": null,
+      "source_ref": {
+        "row": "threshold",
+        "source": "fictional-planning-register",
+        "source_file_sha256": "df22ef2580401b4ed1e404f81fe14c6e75a1eb1d77d60561371d66ef73fb4b31",
+        "bytes": [
+          972,
+          1368
+        ],
+        "row_sha256": "9816f43e1c80f10224c3c9f3b6720f870a1ab2f014209d4cd9f66d5cc386d6f7",
+        "filed_or_recorded_at": "2025-04-09",
+        "quote": "Flag for planning review if the March-based annualized run rate reaches USD 1,100,000.00. This marker does not authorize spending."
+      },
+      "financial_authority": false
+    },
+    "fy24": {
+      "id": "sha256:7a78c99a913aaf23a18fc251f219784bf3669475adee4da6d9a96f262e846584",
+      "kind": "source",
+      "quantity_type": "recognized_fiscal_year_revenue",
+      "value": 120000000,
+      "unit": "currency_minor_units",
+      "reference_metric": null,
+      "scope": {
+        "entity": "Lantern Works",
+        "currency": "USD",
+        "minor_unit_exponent": 2
+      },
+      "period": [
+        "2024-01-01",
+        "2025-01-01"
+      ],
+      "inputs": [],
+      "effective_period_basis": "half-open calendar interval; planning assumptions anchored to source month",
+      "known_since": "2025-02-15",
+      "replaces": null,
+      "source_ref": {
+        "row": "FY24-file",
+        "source": "fictional-revenue-register",
+        "source_file_sha256": "df22ef2580401b4ed1e404f81fe14c6e75a1eb1d77d60561371d66ef73fb4b31",
+        "bytes": [
+          0,
+          292
+        ],
+        "row_sha256": "cdeac13743d55caad76d4ecffa636527fb466591802ebcd5ae4dbf900d0d2ca2",
+        "filed_or_recorded_at": "2025-02-15",
+        "quote": "Filed FY2024 recognized revenue for Lantern Works: USD 1,200,000.00."
+      },
+      "financial_authority": false
+    },
+    "nodes": {
+      "sha256:7a78c99a913aaf23a18fc251f219784bf3669475adee4da6d9a96f262e846584": {
+        "id": "sha256:7a78c99a913aaf23a18fc251f219784bf3669475adee4da6d9a96f262e846584",
+        "kind": "source",
+        "quantity_type": "recognized_fiscal_year_revenue",
+        "value": 120000000,
+        "unit": "currency_minor_units",
+        "reference_metric": null,
+        "scope": {
+          "entity": "Lantern Works",
+          "currency": "USD",
+          "minor_unit_exponent": 2
+        },
+        "period": [
+          "2024-01-01",
+          "2025-01-01"
+        ],
+        "inputs": [],
+        "effective_period_basis": "half-open calendar interval; planning assumptions anchored to source month",
+        "known_since": "2025-02-15",
+        "replaces": null,
+        "source_ref": {
+          "row": "FY24-file",
+          "source": "fictional-revenue-register",
+          "source_file_sha256": "df22ef2580401b4ed1e404f81fe14c6e75a1eb1d77d60561371d66ef73fb4b31",
+          "bytes": [
+            0,
+            292
+          ],
+          "row_sha256": "cdeac13743d55caad76d4ecffa636527fb466591802ebcd5ae4dbf900d0d2ca2",
+          "filed_or_recorded_at": "2025-02-15",
+          "quote": "Filed FY2024 recognized revenue for Lantern Works: USD 1,200,000.00."
+        },
+        "financial_authority": false
+      },
+      "sha256:3ae6418ffa24324e410556062d8324ff7921fb05ce1d0fc4091358d5f102a267": {
+        "id": "sha256:3ae6418ffa24324e410556062d8324ff7921fb05ce1d0fc4091358d5f102a267",
+        "kind": "source",
+        "quantity_type": "recognized_month_revenue",
+        "value": 10000000,
+        "unit": "currency_minor_units",
+        "reference_metric": null,
+        "scope": {
+          "entity": "Lantern Works",
+          "currency": "USD",
+          "minor_unit_exponent": 2
+        },
+        "period": [
+          "2025-03-01",
+          "2025-04-01"
+        ],
+        "inputs": [],
+        "effective_period_basis": "half-open calendar interval; planning assumptions anchored to source month",
+        "known_since": "2025-04-09",
+        "replaces": null,
+        "source_ref": {
+          "row": "March-file",
+          "source": "fictional-revenue-register",
+          "source_file_sha256": "df22ef2580401b4ed1e404f81fe14c6e75a1eb1d77d60561371d66ef73fb4b31",
+          "bytes": [
+            292,
+            587
+          ],
+          "row_sha256": "0858b098f28664afeab828c5b855c9a0740d8064ed611df89c3a5cfd958f22d8",
+          "filed_or_recorded_at": "2025-04-09",
+          "quote": "Filed March 2025 recognized revenue for Lantern Works: USD 100,000.00."
+        },
+        "financial_authority": false
+      },
+      "sha256:82d00340dad6412bcdf0832469152880bacd5c0d7d971cc5a82e428f058d7284": {
+        "id": "sha256:82d00340dad6412bcdf0832469152880bacd5c0d7d971cc5a82e428f058d7284",
+        "kind": "source",
+        "quantity_type": "months_at_constant_March_pace",
+        "value": 12,
+        "unit": "months_per_annualized_year",
+        "reference_metric": null,
+        "scope": {
+          "entity": "Lantern Works",
+          "currency": "USD",
+          "minor_unit_exponent": 2
+        },
+        "period": [
+          "2025-03-01",
+          "2025-04-01"
+        ],
+        "inputs": [],
+        "effective_period_basis": "half-open calendar interval; planning assumptions anchored to source month",
+        "known_since": "2025-04-09",
+        "replaces": null,
+        "source_ref": {
+          "row": "pace-assumption",
+          "source": "fictional-planning-register",
+          "source_file_sha256": "df22ef2580401b4ed1e404f81fe14c6e75a1eb1d77d60561371d66ef73fb4b31",
+          "bytes": [
+            587,
+            972
+          ],
+          "row_sha256": "a635d567a3e4c1c70eac4a1a966c4f0e1fc039bfcdc82e52135c73d380a329a8",
+          "filed_or_recorded_at": "2025-04-09",
+          "quote": "Only for the planning run rate: assume each of twelve months repeats the recognized revenue in March 2025. This is not an actual annual filing or forecast."
+        },
+        "financial_authority": false
+      },
+      "sha256:0828ecb53936631bf7f047c25ff9395ea7759f6f110ed7a335ab45861822375e": {
+        "id": "sha256:0828ecb53936631bf7f047c25ff9395ea7759f6f110ed7a335ab45861822375e",
+        "kind": "source",
+        "quantity_type": "run_rate_review_threshold",
+        "value": 110000000,
+        "unit": "currency_minor_units_per_annualized_year",
+        "reference_metric": "annualized_run_rate",
+        "scope": {
+          "entity": "Lantern Works",
+          "currency": "USD",
+          "minor_unit_exponent": 2
+        },
+        "period": [
+          "2025-03-01",
+          "2025-04-01"
+        ],
+        "inputs": [],
+        "effective_period_basis": "half-open calendar interval; planning assumptions anchored to source month",
+        "known_since": "2025-04-09",
+        "replaces": null,
+        "source_ref": {
+          "row": "threshold",
+          "source": "fictional-planning-register",
+          "source_file_sha256": "df22ef2580401b4ed1e404f81fe14c6e75a1eb1d77d60561371d66ef73fb4b31",
+          "bytes": [
+            972,
+            1368
+          ],
+          "row_sha256": "9816f43e1c80f10224c3c9f3b6720f870a1ab2f014209d4cd9f66d5cc386d6f7",
+          "filed_or_recorded_at": "2025-04-09",
+          "quote": "Flag for planning review if the March-based annualized run rate reaches USD 1,100,000.00. This marker does not authorize spending."
+        },
+        "financial_authority": false
+      },
+      "sha256:ae8f29a885fd94c80f5f3ccdfe785ff52757c48c156a655c1270f45b0d71ff04": {
+        "id": "sha256:ae8f29a885fd94c80f5f3ccdfe785ff52757c48c156a655c1270f45b0d71ff04",
+        "kind": "source",
+        "quantity_type": "recognized_month_revenue",
+        "value": 9000000,
+        "unit": "currency_minor_units",
+        "reference_metric": null,
+        "scope": {
+          "entity": "Lantern Works",
+          "currency": "USD",
+          "minor_unit_exponent": 2
+        },
+        "period": [
+          "2025-03-01",
+          "2025-04-01"
+        ],
+        "inputs": [],
+        "effective_period_basis": "half-open calendar interval; planning assumptions anchored to source month",
+        "known_since": "2025-04-22",
+        "replaces": "March-file",
+        "source_ref": {
+          "row": "March-correction",
+          "source": "fictional-revenue-register",
+          "source_file_sha256": "df22ef2580401b4ed1e404f81fe14c6e75a1eb1d77d60561371d66ef73fb4b31",
+          "bytes": [
+            1368,
+            1751
+          ],
+          "row_sha256": "cd707b1a12e4a8908d5309489cd612d44c875252c726eb470048bbf1edde1c2e",
+          "filed_or_recorded_at": "2025-04-22",
+          "quote": "Correction to the March 2025 filing for Lantern Works: recognized revenue was USD 90,000.00 instead of USD 100,000.00."
+        },
+        "financial_authority": false
+      },
+      "sha256:681ed572728441c137228cd8378df866a49b33c474ef07c3e018201295360ee5": {
+        "id": "sha256:681ed572728441c137228cd8378df866a49b33c474ef07c3e018201295360ee5",
+        "kind": "checked_computation",
+        "rule": "annualized-month-pace/1",
+        "quantity_type": "annualized_run_rate",
+        "value": 108000000,
+        "unit": "currency_minor_units_per_annualized_year",
+        "scope": {
+          "entity": "Lantern Works",
+          "currency": "USD",
+          "minor_unit_exponent": 2
+        },
+        "base_period": [
+          "2025-03-01",
+          "2025-04-01"
+        ],
+        "recognized_fiscal_period": null,
+        "constant_pace_assumption": "sha256:82d00340dad6412bcdf0832469152880bacd5c0d7d971cc5a82e428f058d7284",
+        "known_since": "2025-04-22",
+        "inputs": [
+          "sha256:ae8f29a885fd94c80f5f3ccdfe785ff52757c48c156a655c1270f45b0d71ff04",
+          "sha256:82d00340dad6412bcdf0832469152880bacd5c0d7d971cc5a82e428f058d7284"
+        ],
+        "input_types": [
+          "recognized_month_revenue",
+          "months_at_constant_March_pace"
+        ],
+        "operation": "exact_integer_multiply",
+        "rounding": "none",
+        "financial_authority": false
+      }
+    }
+  },
+  "previous_plan": {
+    "id": "sha256:b5399f50aa46630a52e9ef6e78b1499c61be11efaf5761ca500b62687399d9c0",
+    "kind": "plan_receipt",
+    "rule": "flag-if-March-annualized-pace-at-least-threshold/1",
+    "scope": {
+      "entity": "Lantern Works",
+      "currency": "USD",
+      "minor_unit_exponent": 2
+    },
+    "base_period": [
+      "2025-03-01",
+      "2025-04-01"
+    ],
+    "inputs": [
+      "sha256:e1c2af58e8ddee6cf9f93ce2a210b273348d10302abebe87719261c17617911c",
+      "sha256:0828ecb53936631bf7f047c25ff9395ea7759f6f110ed7a335ab45861822375e"
+    ],
+    "comparison": ">=",
+    "result": "FLAG_FOR_PLANNING_REVIEW",
+    "known_since": "2025-04-09",
+    "financial_authority": false
+  },
+  "updated_plan": {
+    "id": "sha256:055364e475931bc0ea67f9ad78e43e855fb0e9824b1f6ab86b131f3f39f17677",
+    "kind": "plan_receipt",
+    "rule": "flag-if-March-annualized-pace-at-least-threshold/1",
+    "scope": {
+      "entity": "Lantern Works",
+      "currency": "USD",
+      "minor_unit_exponent": 2
+    },
+    "base_period": [
+      "2025-03-01",
+      "2025-04-01"
+    ],
+    "inputs": [
+      "sha256:681ed572728441c137228cd8378df866a49b33c474ef07c3e018201295360ee5",
+      "sha256:0828ecb53936631bf7f047c25ff9395ea7759f6f110ed7a335ab45861822375e"
+    ],
+    "comparison": ">=",
+    "result": "BELOW_REVIEW_MARKER",
+    "known_since": "2025-04-22",
+    "financial_authority": false
+  },
+  "registered_input_refs": {
+    "planning-threshold": [
+      "sha256:e1c2af58e8ddee6cf9f93ce2a210b273348d10302abebe87719261c17617911c",
+      "sha256:0828ecb53936631bf7f047c25ff9395ea7759f6f110ed7a335ab45861822375e"
+    ],
+    "filed-FY2024-report": [
+      "sha256:7a78c99a913aaf23a18fc251f219784bf3669475adee4da6d9a96f262e846584"
+    ],
+    "FY2025-recognized-total": null
+  },
+  "impact": {
+    "planning-threshold": "RECOMPUTED",
+    "filed-FY2024-report": "RETAINED_NO_MARCH_DEPENDENCY",
+    "FY2025-recognized-total": "UNKNOWN_NO_FY2025_FILING_IN_ENROLLED_RECORDS"
+  },
+  "consumer_calls": [
+    {
+      "consumer": "planning-threshold",
+      "cut": "2025-04-10"
+    },
+    {
+      "consumer": "planning-threshold",
+      "cut": "2025-04-23"
+    }
+  ],
+  "fy24_retained_receipt_sha256": "bb3653872164f8004eb2edf0e21254d455f5eaa039bca884e3aae15d38142ded",
+  "fy24_equals_old_pace_numerically": true,
+  "current_FY2025_recognized_revenue": null,
+  "financial_effects": [],
+  "scope_assurance": "public, synthetic closed source register; no real-world issuer verification"
+}

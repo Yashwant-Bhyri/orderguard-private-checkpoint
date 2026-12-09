@@ -1,0 +1,65 @@
+{
+  "owner_retains": {
+    "request_kind": "use_current_rule",
+    "scope": "HAVEN",
+    "opening": 92,
+    "settled_adjustments": [
+      -4,
+      -4,
+      -4,
+      -4
+    ],
+    "asked": 8,
+    "before": 76,
+    "after": 68,
+    "floor": 70,
+    "floor_source": "899846d9405863",
+    "floor_source_role": "owner-signed",
+    "later_text_role": "owner-signed",
+    "headroom": -2,
+    "covered_by_floor": false,
+    "dispatch_authority": false
+  },
+  "owner_changes": {
+    "request_kind": "use_current_rule",
+    "scope": "HAVEN",
+    "opening": 92,
+    "settled_adjustments": [
+      -4,
+      -4,
+      -4,
+      -4
+    ],
+    "asked": 8,
+    "before": 76,
+    "after": 68,
+    "floor": 65,
+    "floor_source": "899846d9405863",
+    "floor_source_role": "owner-signed",
+    "later_text_role": "owner-signed",
+    "headroom": 3,
+    "covered_by_floor": true,
+    "dispatch_authority": false
+  },
+  "identical_text_unverified_desk": {
+    "request_kind": "use_current_rule",
+    "scope": "HAVEN",
+    "opening": 92,
+    "settled_adjustments": [
+      -4,
+      -4,
+      -4,
+      -4
+    ],
+    "asked": 8,
+    "before": 76,
+    "after": 68,
+    "floor": 70,
+    "floor_source": "18be2cff9bb5e3",
+    "floor_source_role": "owner-signed",
+    "later_text_role": "unverified-desk",
+    "headroom": -2,
+    "covered_by_floor": false,
+    "dispatch_authority": false
+  }
+}

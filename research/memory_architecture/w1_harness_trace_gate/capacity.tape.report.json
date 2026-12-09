@@ -1,0 +1,111 @@
+{
+  "all_reasons": {
+    "authority_recorded": 1,
+    "cap_exceeded": 3,
+    "paper_canceled": 2,
+    "paper_partial": 2,
+    "quote_recorded": 1,
+    "reconciliation_required": 1,
+    "scope_closed": 1,
+    "scope_frozen": 5,
+    "scope_opened": 1,
+    "unknown_paper_order": 2,
+    "unverified_no_release": 1,
+    "within_cap_reserved": 2
+  },
+  "attempted_decisions": 10,
+  "candidate_exit_codes": [
+    0,
+    0
+  ],
+  "captured_evidence": {
+    "decision_packets_checked_including_replays": 10,
+    "decisions_without_packet": 0,
+    "errors": {},
+    "pass": true,
+    "resolved_span_references_including_repeats": 20
+  },
+  "decision_labels_including_replays": {
+    "ALLOW": 2,
+    "HOLD": 5,
+    "REFUSE": 3
+  },
+  "decision_reasons": {
+    "cap_exceeded": 3,
+    "scope_frozen": 5,
+    "within_cap_reserved": 2
+  },
+  "decision_status": {
+    "decided": 10
+  },
+  "errors": {},
+  "evidence": {
+    "ordered_refs": 10
+  },
+  "example_row_ordinals": {},
+  "format": "og-trace-v1",
+  "harness_entrypoint_sha256": "60f1edfb361ee3923bbaab5705410900a9e78059c5b172fb6f196bf290321446",
+  "input_ops": {
+    "begin": 1,
+    "decision": 10,
+    "end": 1,
+    "event": 10
+  },
+  "input_rows": 22,
+  "matched_decision_records": 10,
+  "output_rows": 22,
+  "pass": true,
+  "python_version": "3.9.6",
+  "repeat": {
+    "digest_equal_and_traces_valid": true,
+    "second_errors": {},
+    "second_sha256": "0e2369fbd08727b48b72dcabb7965e52df94e88d696e048d1e25ac6088195f72",
+    "second_trace_valid": true
+  },
+  "scope_count": 1,
+  "scoped_replay_sha256": "0e2369fbd08727b48b72dcabb7965e52df94e88d696e048d1e25ac6088195f72",
+  "tape_sha256": "c62848b6d1fc5a2bab61800cea5fd19d9ac58cd7bd18230eb37d240cec05cfc4",
+  "timing": {
+    "capture": {
+      "available": 10,
+      "max_ns": 1578458,
+      "min_ns": 311250,
+      "missing_or_not_applicable": 0
+    },
+    "hard_gate": {
+      "available": 10,
+      "max_ns": 305416,
+      "min_ns": 458,
+      "missing_or_not_applicable": 0
+    },
+    "model_stub": {
+      "available": 10,
+      "max_ns": 27459,
+      "min_ns": 14792,
+      "missing_or_not_applicable": 0
+    },
+    "paper_snapshot": {
+      "available": 10,
+      "max_ns": 12500,
+      "min_ns": 7875,
+      "missing_or_not_applicable": 0
+    },
+    "queue_age": {
+      "available": 0,
+      "max_ns": null,
+      "min_ns": null,
+      "missing_or_not_applicable": 10
+    },
+    "read_context": {
+      "available": 10,
+      "max_ns": 217083,
+      "min_ns": 109000,
+      "missing_or_not_applicable": 0
+    }
+  },
+  "unknown_receipts": {
+    "observed": 1,
+    "unchanged_ledger": 1
+  },
+  "wire": "og-sim-v0"
+}

@@ -1,0 +1,326 @@
+{
+  "checks": {
+    "all_65_offered_in_window": true,
+    "all_65_outstanding_at_window_end": true,
+    "all_eventually_reconciled": true,
+    "no_acks_in_window": true,
+    "post_window_drain_measured": true
+  },
+  "preflight_sha256": "84c59976c1bbc792b334e4c2095f1689f46582f47cf8df1a79ebd79ed9dc6a41",
+  "run": {
+    "acknowledged": {
+      "background": 50,
+      "proposal": 10,
+      "read": 5
+    },
+    "acknowledged_dispositions": {
+      "accepted": 3,
+      "committed": 50,
+      "held": 4,
+      "read": 5,
+      "refused": 3
+    },
+    "acks_through_window_end": 0,
+    "checks": {
+      "all_initial_and_background_records_exact_after_reopen": true,
+      "all_plan_ids_offered_in_order": true,
+      "each_offer_acknowledged_once_in_order": true,
+      "every_ack_matches_reopened_store": true,
+      "no_worker_errors": true,
+      "oracle_matches_emitted_results": true
+    },
+    "effective_journal_mode": "wal",
+    "effective_synchronous_numeric": 2,
+    "elapsed_first_due_to_last_ack_ms": 1522.33,
+    "emitted_sha256": "fdf4262ff2bf4cd8e880653febd8827a05d6a6d801a76b87e7a07ebad681dc6c",
+    "errors": [],
+    "events_in_store_after_reopen": 2098,
+    "injected_first_service_stall_ms": 1500,
+    "injected_lost_result_before_ack": false,
+    "invariants_pass": true,
+    "last_ack_after_window_end_ms": 522.33,
+    "latency_ms_nearest_rank": {
+      "background": {
+        "offer_to_ack": {
+          "max": 1510.533,
+          "p50": 1014.109,
+          "p95": 1469.499,
+          "p99": 1510.533
+        },
+        "queue_wait": {
+          "max": 1488.268,
+          "p50": 997.588,
+          "p95": 1449.313,
+          "p99": 1488.268
+        },
+        "scheduled_to_ack": {
+          "max": 1512.134,
+          "p50": 1018.127,
+          "p95": 1473.358,
+          "p99": 1512.134
+        },
+        "scheduler_lateness": {
+          "max": 5.13,
+          "p50": 4.003,
+          "p95": 4.695,
+          "p99": 5.13
+        },
+        "service_including_commit": {
+          "max": 1510.416,
+          "p50": 0.155,
+          "p95": 0.282,
+          "p99": 1510.416
+        }
+      },
+      "background/committed": {
+        "offer_to_ack": {
+          "max": 1510.533,
+          "p50": 1014.109,
+          "p95": 1469.499,
+          "p99": 1510.533
+        },
+        "queue_wait": {
+          "max": 1488.268,
+          "p50": 997.588,
+          "p95": 1449.313,
+          "p99": 1488.268
+        },
+        "scheduled_to_ack": {
+          "max": 1512.134,
+          "p50": 1018.127,
+          "p95": 1473.358,
+          "p99": 1512.134
+        },
+        "scheduler_lateness": {
+          "max": 5.13,
+          "p50": 4.003,
+          "p95": 4.695,
+          "p99": 5.13
+        },
+        "service_including_commit": {
+          "max": 1510.416,
+          "p50": 0.155,
+          "p95": 0.282,
+          "p99": 1510.416
+        }
+      },
+      "proposal": {
+        "offer_to_ack": {
+          "max": 1510.837,
+          "p50": 1014.136,
+          "p95": 1510.837,
+          "p99": 1510.837
+        },
+        "queue_wait": {
+          "max": 1510.49,
+          "p50": 1014.041,
+          "p95": 1510.49,
+          "p99": 1510.49
+        },
+        "scheduled_to_ack": {
+          "max": 1512.524,
+          "p50": 1018.227,
+          "p95": 1512.524,
+          "p99": 1512.524
+        },
+        "scheduler_lateness": {
+          "max": 5.584,
+          "p50": 4.034,
+          "p95": 5.584,
+          "p99": 5.584
+        },
+        "service_including_commit": {
+          "max": 0.347,
+          "p50": 0.081,
+          "p95": 0.347,
+          "p99": 0.347
+        }
+      },
+      "proposal/accepted": {
+        "offer_to_ack": {
+          "max": 1310.964,
+          "p50": 1014.136,
+          "p95": 1310.964,
+          "p99": 1310.964
+        },
+        "queue_wait": {
+          "max": 1310.825,
+          "p50": 1014.041,
+          "p95": 1310.825,
+          "p99": 1310.825
+        },
+        "scheduled_to_ack": {
+          "max": 1315.195,
+          "p50": 1018.227,
+          "p95": 1315.195,
+          "p99": 1315.195
+        },
+        "scheduler_lateness": {
+          "max": 4.231,
+          "p50": 4.091,
+          "p95": 4.231,
+          "p99": 4.231
+        },
+        "service_including_commit": {
+          "max": 0.139,
+          "p50": 0.095,
+          "p95": 0.139,
+          "p99": 0.139
+        }
+      },
+      "proposal/held": {
+        "offer_to_ack": {
+          "max": 1510.837,
+          "p50": 913.428,
+          "p95": 1510.837,
+          "p99": 1510.837
+        },
+        "queue_wait": {
+          "max": 1510.49,
+          "p50": 913.293,
+          "p95": 1510.49,
+          "p99": 1510.49
+        },
+        "scheduled_to_ack": {
+          "max": 1512.524,
+          "p50": 919.012,
+          "p95": 1512.524,
+          "p99": 1512.524
+        },
+        "scheduler_lateness": {
+          "max": 5.584,
+          "p50": 4.034,
+          "p95": 5.584,
+          "p99": 5.584
+        },
+        "service_including_commit": {
+          "max": 0.347,
+          "p50": 0.072,
+          "p95": 0.347,
+          "p99": 0.347
+        }
+      },
+      "proposal/refused": {
+        "offer_to_ack": {
+          "max": 1412.362,
+          "p50": 1111.837,
+          "p95": 1412.362,
+          "p99": 1412.362
+        },
+        "queue_wait": {
+          "max": 1412.254,
+          "p50": 1111.763,
+          "p95": 1412.254,
+          "p99": 1412.254
+        },
+        "scheduled_to_ack": {
+          "max": 1413.969,
+          "p50": 1117.198,
+          "p95": 1413.969,
+          "p99": 1413.969
+        },
+        "scheduler_lateness": {
+          "max": 5.361,
+          "p50": 3.927,
+          "p95": 5.361,
+          "p99": 5.361
+        },
+        "service_including_commit": {
+          "max": 0.108,
+          "p50": 0.074,
+          "p95": 0.108,
+          "p99": 0.108
+        }
+      },
+      "read": {
+        "offer_to_ack": {
+          "max": 1511.151,
+          "p50": 1111.942,
+          "p95": 1511.151,
+          "p99": 1511.151
+        },
+        "queue_wait": {
+          "max": 1510.833,
+          "p50": 1111.829,
+          "p95": 1510.833,
+          "p99": 1510.833
+        },
+        "scheduled_to_ack": {
+          "max": 1512.86,
+          "p50": 1117.315,
+          "p95": 1512.86,
+          "p99": 1512.86
+        },
+        "scheduler_lateness": {
+          "max": 5.981,
+          "p50": 4.234,
+          "p95": 5.981,
+          "p99": 5.981
+        },
+        "service_including_commit": {
+          "max": 0.318,
+          "p50": 0.127,
+          "p95": 0.318,
+          "p99": 0.318
+        }
+      },
+      "read/read": {
+        "offer_to_ack": {
+          "max": 1511.151,
+          "p50": 1111.942,
+          "p95": 1511.151,
+          "p99": 1511.151
+        },
+        "queue_wait": {
+          "max": 1510.833,
+          "p50": 1111.829,
+          "p95": 1510.833,
+          "p99": 1510.833
+        },
+        "scheduled_to_ack": {
+          "max": 1512.86,
+          "p50": 1117.315,
+          "p95": 1512.86,
+          "p99": 1512.86
+        },
+        "scheduler_lateness": {
+          "max": 5.981,
+          "p50": 4.234,
+          "p95": 5.981,
+          "p99": 5.981
+        },
+        "service_including_commit": {
+          "max": 0.318,
+          "p50": 0.127,
+          "p95": 0.318,
+          "p99": 0.318
+        }
+      }
+    },
+    "missing_or_changed_ack_after_reopen": [],
+    "offered": {
+      "background": 50,
+      "proposal": 10,
+      "read": 5
+    },
+    "offered_through_window_end": 65,
+    "offered_window_s": 1,
+    "oracle_sha256": "fdf4262ff2bf4cd8e880653febd8827a05d6a6d801a76b87e7a07ebad681dc6c",
+    "outstanding_at_window_end": 65,
+    "peak_outstanding_includes_in_service": 65,
+    "peak_waiting_excludes_in_service": 64,
+    "persisted_results_after_reopen": 65,
+    "plan_sha256": "abbd752f660b0c98900726502910ca19969664387bc6a5b6313b523b54a1d2e4",
+    "planned": {
+      "background": 50,
+      "proposal": 10,
+      "read": 5
+    },
+    "preload_records_excluded_from_offers": 2048,
+    "preload_sha256": "e34eeea6c4cbd171480d057dbe3da5c9d12972aba5d3585ca655a74bc1a474dc",
+    "reopened_results_sha256": "fdf4262ff2bf4cd8e880653febd8827a05d6a6d801a76b87e7a07ebad681dc6c",
+    "scheduled_through_window_end": 65,
+    "unacknowledged_ids": []
+  },
+  "scope": "negative timing control; not product throughput"
+}

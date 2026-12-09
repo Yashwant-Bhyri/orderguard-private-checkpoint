@@ -1,0 +1,11 @@
+{
+  "format": "orderguard/synthetic-native-observation-frontier.v1",
+  "scope": "g1a-synthetic-A",
+  "kind": "fixture native head observed on local reopen; not a signed source or venue acknowledgement",
+  "origin": "../w1_native_s0_evidence_reader/frozen/observations.json#observations.native_reopen",
+  "origin_sha256": "8a6ebfe80fa3c43c9867302cbdc0db0bfb079b655a27e652ce8e13835914b67e",
+  "heads": [
+    {"seq": 1, "hash": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c"},
+    {"seq": 2, "hash": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1"}
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "og.paper.review-reason-history/v1",
+  "scope": {
+    "tenant": "DEMO",
+    "book": "A",
+    "mandate_id": "demo-lifecycle-A",
+    "receiver_order_id": "og_b5a44ed73b365a23",
+    "client_id": "paper-40",
+    "proposal_revision": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+    "case_revision": "paper-review/1"
+  },
+  "paper_stage": 3,
+  "source_note": "Native HELD fact, separate staged desk questions; no native hold-cause attribution.",
+  "intake_witness_sha256": "3e24d729bcf4b1cb8bf4bd478588aff0b3decb291ad568e421aa3a9f12380b92",
+  "native_scope_sha256": "b19328a22bb166f57155ee89716a87c3a2462446016c134c56d0e777428729ba",
+  "history": [
+    {
+      "stage": 1,
+      "event": "two desk review questions opened; not historical reasons for the native hold",
+      "priority": {
+        "source": "fixed paper opinion; no model",
+        "queue_priority_key": 300.0,
+        "authority": "advice_only",
+        "opinion_suggestion": "hold",
+        "tighten_only_result": "hold"
+      },
+      "open_questions": [
+        "requested_quantity",
+        "actor_authority"
+      ]
+    },
+    {
+      "stage": 2,
+      "event": "separate synthetic advisory triage now ranks this case less urgently",
+      "priority": {
+        "source": "fixed paper opinion; no model",
+        "queue_priority_key": 20.0,
+        "authority": "advice_only",
+        "opinion_suggestion": "none",
+        "tighten_only_result": "hold"
+      },
+      "open_questions": [
+        "requested_quantity",
+        "actor_authority"
+      ]
+    },
+    {
+      "stage": 3,
+      "event": "matched receipt answered only requested_quantity",
+      "result": "local_quantity_reproduced",
+      "open_questions": [
+        "actor_authority"
+      ]
+    }
+  ],
+  "review_questions": {
+    "requested_quantity": {
+      "state": "answered_in_this_review",
+      "question": "How many units were actually recorded on this exact native held proposal?",
+      "next_step": null,
+      "finding": "Local record and event agree on 40 units.",
+      "receipt_sha256": "147a89437b365768158481de2a80bf12d43138becff2b5aae845fd1de9a59531"
+    },
+    "actor_authority": {
+      "state": "open",
+      "question": "Was the requesting actor authorized for this proposal revision?",
+      "next_step": "Mandate reviewer: check a current actor-to-mandate delegation for this exact proposal. None is in this intake."
+    }
+  },
+  "native_order_state": "held",
+  "original_native_hold_cause": "not_in_witness",
+  "queue_advice_contract": "Advice only: it orders the review queue and can add a warning or a hold. It never approves an order, releases a hold or signs or widens a mandate.",
+  "hold_release": "no_release_path",
+  "cash_or_order_permission": "not_conferred",
+  "notifications_sent": false
+}

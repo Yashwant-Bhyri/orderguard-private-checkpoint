@@ -1,0 +1,18 @@
+{
+  "scope": "development-only frozen PL1 B1 feature transfer; 48 unique decisions and two views",
+  "pred_sha": "bcfefbaf63ec3ebd98c5525c4eeb6c63e7ee27f0e8536114a4e775eef19dedc4",
+  "dev_key_sha": "dc2a1062489f71bb86ae1b13246fe8f0fff3d28fc015c2eba9475d180d5be911",
+  "prediction_distribution": {
+    "investigate": 96
+  },
+  "acceptable_by_presentation": {
+    "log": [
+      8,
+      48
+    ],
+    "letter": [
+      8,
+      48
+    ]
+  }
+}

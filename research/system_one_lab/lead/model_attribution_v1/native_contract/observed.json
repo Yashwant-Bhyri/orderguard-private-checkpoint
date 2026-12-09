@@ -1,0 +1,48 @@
+{
+  "injected": {
+    "advice": {
+      "authority": "advice_only",
+      "available": true,
+      "error": null,
+      "model": "typesafe/jev-1.14",
+      "origin": {
+        "attested_served_revision": null,
+        "cached_declared_model": null,
+        "cached_declared_provider": null,
+        "cached_request_matches": null,
+        "configured_model": "typesafe/jev-1.14",
+        "live_model_inference_this_call": null,
+        "request_model": null,
+        "route": "unverified_caller",
+        "schema": "og.advice-origin/v1"
+      },
+      "suggested_action": "none"
+    },
+    "match_probability": 0.92,
+    "mismatch_probability": 0.08,
+    "suggested_action": "none"
+  },
+  "recorded": {
+    "advice": {
+      "authority": "advice_only",
+      "available": true,
+      "error": null,
+      "model": "typesafe/jev-1.14",
+      "origin": {
+        "attested_served_revision": null,
+        "cached_declared_model": "typesafe/jev-1.14-20261014",
+        "cached_declared_provider": "TypeSafe",
+        "cached_request_matches": true,
+        "configured_model": "typesafe/jev-1.14",
+        "live_model_inference_this_call": false,
+        "request_model": "typesafe/jev-1.14",
+        "route": "local_cache_read",
+        "schema": "og.advice-origin/v1"
+      },
+      "suggested_action": "none"
+    },
+    "match_probability": 0.92,
+    "mismatch_probability": 0.08,
+    "suggested_action": "none"
+  }
+}

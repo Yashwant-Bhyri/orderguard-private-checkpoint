@@ -1,0 +1,10 @@
+{
+  "delivered": [
+    {
+      "body": "Operations matched the local cancellation to corrected desk reference CXL-14.\nDesk finding (synthetic): {\"action_sha256\":\"5f992f4c7aea8e472f68cf2ffcaaf5df873869ef4f5b115f60c62d389d57391e\",\"client_order_id\":\"O1\",\"creation_event_sha256\":\"8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c\",\"desk_reference\":\"CXL-14\",\"finding\":\"MATCHED\",\"mandate\":\"g1a-synthetic-A\",\"native_order_id\":\"og_30daf82873a0a64d\",\"observed_head_sha256\":\"27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1\",\"schema\":\"og.fixture.ops-finding/1\",\"scope\":\"T/A\",\"ticket\":\"OGT-01\"}\nSupersedes any earlier desk finding for this ticket.",
+      "scope": "T/A",
+      "source_id": "OGT-01/ops/r2",
+      "source_sha256": "6e8fdad290e7bfc2ed05334980dc9028f5f05e82321a588cb6c0b41636c1d1c9"
+    }
+  ]
+}

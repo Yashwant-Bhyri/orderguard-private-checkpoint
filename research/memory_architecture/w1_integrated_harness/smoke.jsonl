@@ -1,0 +1,8 @@
+{"v":"og-sim-v0","tenant":"T","book":"A","seq":1,"op":"begin","cap_cents":1000,"position_cents":100}
+{"v":"og-sim-v0","tenant":"T","book":"A","seq":2,"op":"event","id":"mandate","kind":"authority","active":true}
+{"v":"og-sim-v0","tenant":"T","book":"A","seq":3,"op":"event","id":"mark","kind":"quote","price_cents":100,"asof_ms":10,"max_age_ms":20}
+{"v":"og-sim-v0","tenant":"T","book":"A","seq":4,"op":"decision","request_id":"d1","now_ms":10,"units":9}
+{"v":"og-sim-v0","tenant":"T","book":"A","seq":5,"op":"event","id":"u","kind":"receipt","request_id":"d1","state":"unknown","cumulative_units":0}
+{"v":"og-sim-v0","tenant":"T","book":"A","seq":6,"op":"decision","request_id":"d2","now_ms":12,"units":1}
+{"v":"og-sim-v0","tenant":"T","book":"A","seq":7,"op":"decision","request_id":"d3","now_ms":32,"units":1}
+{"v":"og-sim-v0","tenant":"T","book":"A","seq":8,"op":"end"}

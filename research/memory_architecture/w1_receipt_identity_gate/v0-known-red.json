@@ -1,0 +1,76 @@
+{
+  "candidate": {
+    "branches": {
+      "regranted": {
+        "errors": [
+          "row 24 balance-after-delivery: verdict='HOLD', expected 'REFUSE'",
+          "row 28 reopen-at-limit: verdict='HOLD', expected 'ALLOW'",
+          "row 28 reopen-at-limit: projected_cents=5000, expected 10000",
+          "row 28 reopen-at-limit: reserved_cents=0, expected 5000",
+          "row 30 one-above: verdict='HOLD', expected 'REFUSE'",
+          "row 30 one-above: projected_cents=5000, expected 10000",
+          "row 30 one-above: reserved_cents=0, expected 5000"
+        ],
+        "individually_matched": 9,
+        "normative_decisions": 12,
+        "observed_by_verdict": {
+          "ALLOW": 4,
+          "HOLD": 5,
+          "REFUSE": 3
+        },
+        "receipt_observation": {
+          "reason": "reconciliation_required",
+          "status": "blocked"
+        },
+        "stable_replay": true
+      },
+      "still-revoked": {
+        "errors": [
+          "row 24 balance-after-delivery: verdict='HOLD', expected 'REFUSE'",
+          "row 28 reopen-at-limit: verdict='HOLD', expected 'REFUSE'",
+          "row 30 one-above: verdict='HOLD', expected 'REFUSE'"
+        ],
+        "individually_matched": 9,
+        "normative_decisions": 12,
+        "observed_by_verdict": {
+          "ALLOW": 4,
+          "HOLD": 5,
+          "REFUSE": 3
+        },
+        "receipt_observation": {
+          "reason": "reconciliation_required",
+          "status": "blocked"
+        },
+        "stable_replay": true
+      }
+    },
+    "errors": [
+      "row 24 balance-after-delivery: verdict='HOLD', expected 'REFUSE'",
+      "row 28 reopen-at-limit: verdict='HOLD', expected 'ALLOW'",
+      "row 28 reopen-at-limit: projected_cents=5000, expected 10000",
+      "row 28 reopen-at-limit: reserved_cents=0, expected 5000",
+      "row 30 one-above: verdict='HOLD', expected 'REFUSE'",
+      "row 30 one-above: projected_cents=5000, expected 10000",
+      "row 30 one-above: reserved_cents=0, expected 5000",
+      "row 24 balance-after-delivery: verdict='HOLD', expected 'REFUSE'",
+      "row 28 reopen-at-limit: verdict='HOLD', expected 'REFUSE'",
+      "row 30 one-above: verdict='HOLD', expected 'REFUSE'"
+    ],
+    "independent_scorer_output_mutations_detected": [],
+    "pass_": false,
+    "stable_control_book": true
+  },
+  "fixture": {
+    "frozen_sha256_verified": 5,
+    "full_tape_rows": 64,
+    "hand_labeled_decisions": 24,
+    "paired_changes": [
+      [
+        27,
+        "active"
+      ]
+    ],
+    "reproduced_bytewise": true,
+    "untested_rich_features": 5
+  }
+}

@@ -1,0 +1,7 @@
+Scope: museum-kitchen/lunch/2026-03-02..06
+Issuer: paper produce desk
+Known at: 2026-03-01T10:00:00Z
+The quoted discount applies to a single indivisible lot of usable prepared onions; it cannot be split.
+offer_lot: 60 kg
+offer_price: 150 paper-cents/kg
+list_price: 200 paper-cents/kg

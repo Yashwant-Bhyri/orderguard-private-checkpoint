@@ -1,0 +1,11 @@
+{
+  "cut": "admission_only",
+  "capture": "initial-admission-only.json",
+  "observed": {
+    "accepted_units": 40,
+    "executed_units": 0,
+    "arithmetic_unfilled_units": 40,
+    "execution_effects": {}
+  },
+  "finding": "Acceptance-only JSON represented zero current executions and 40 unfilled; no execution report was observed. Referred to builder. This record is a one-cut finding."
+}

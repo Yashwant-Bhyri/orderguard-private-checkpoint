@@ -1,0 +1,16 @@
+{
+  "gates": 11,
+  "passed": [
+    "typed native HELD is a real $600 reservation",
+    "no pin means unknown, not zero",
+    "same sequence wrong hash is not a matching cut",
+    "same ID different mandate is unavailable",
+    "failed approval not a release",
+    "older verified prefix is not current even before cancellation",
+    "clean fill is not misreported as hold",
+    "new pin sees holding unchanged",
+    "old pin cannot report pre-cancel balance as current",
+    "current cancelled local row + verified revoke produces release basis",
+    "changed cut during read cannot produce a report"
+  ]
+}

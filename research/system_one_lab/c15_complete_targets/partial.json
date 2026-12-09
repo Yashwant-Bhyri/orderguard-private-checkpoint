@@ -1,0 +1,37 @@
+{
+  "by_reason": {
+    "no_target_tokens": 1,
+    "partial_target_at_cutoff": 1
+  },
+  "decisions": [
+    {
+      "case_id": "nursery-dev-1",
+      "complete_row_length": 533,
+      "decision": "drop",
+      "first_target_index": 518,
+      "line": 1,
+      "native_would_keep": true,
+      "reason": "partial_target_at_cutoff",
+      "required_target_tokens": 15,
+      "retained_target_tokens": 7
+    },
+    {
+      "case_id": "nursery-dev-2",
+      "complete_row_length": 665,
+      "decision": "drop",
+      "first_target_index": 646,
+      "line": 2,
+      "native_would_keep": false,
+      "reason": "no_target_tokens",
+      "required_target_tokens": 19,
+      "retained_target_tokens": 0
+    }
+  ],
+  "dropped": 2,
+  "kept": 0,
+  "max_len": 525,
+  "rows": 2,
+  "schema": "og.dev-complete-target-admission/v1",
+  "split": "dev_only",
+  "training_started": false
+}

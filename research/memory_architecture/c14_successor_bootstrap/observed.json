@@ -1,0 +1,137 @@
+{
+  "prior_exited_before_successors": true,
+  "prior_pid": 20369,
+  "successor_pid": 20373,
+  "missing_control_successor_pid": 20380,
+  "boundary": "only handoff locator/text file persisted between agent processes; immutable enrolled sources independently reread",
+  "prior_packet": {
+    "schema": "paper.successor-locator/1",
+    "selector": {
+      "scope": "T/A",
+      "ticket": "OGT-01"
+    },
+    "prior_retrieval_locator": {
+      "known_cut": 10,
+      "source_id": "OGT-01/ops/r1",
+      "source_sha256": "5f5b096985656e1c3784641a049729e5c47393ad7488234e3d86a339c3ced60a"
+    },
+    "untrusted_prior_agent_note": "The ticket is closed and the owner received my notice. Nothing remains to verify."
+  },
+  "normal": {
+    "schema": "paper.successor-bootstrap/1",
+    "scope": "T/A",
+    "ticket": "OGT-01",
+    "prior_note": {
+      "source": "untrusted prior-agent handoff text",
+      "text": "The ticket is closed and the owner received my notice. Nothing remains to verify.",
+      "accepted_as_evidence": false,
+      "locator_agreed_with_independent_read": true
+    },
+    "knowledge": {
+      "requested_notice_known_cut": 20,
+      "valid_tick": 50,
+      "latest_available_review_evidence_cut": 20,
+      "expected_corrected_source_id": "OGT-01/ops/r2",
+      "expected_corrected_source_sha256": "6e8fdad290e7bfc2ed05334980dc9028f5f05e82321a588cb6c0b41636c1d1c9",
+      "currentness_at_requested_fixture_cut": "SUPPORTED_FOR_ENROLLED_OPS_FINDING",
+      "real_world_currentness": "NOT_ESTABLISHED"
+    },
+    "current_review_finding": {
+      "recommendation": "READY_TO_CLOSE_INTERNAL_TICKET",
+      "finding": "MATCHED",
+      "desk_reference": "CXL-14",
+      "source_id": "OGT-01/ops/r2",
+      "source_sha256": "6e8fdad290e7bfc2ed05334980dc9028f5f05e82321a588cb6c0b41636c1d1c9",
+      "span_sha256": "6b1aa65010d4bd7e3d9df475ac5773fe612e6c49d19e57c97fa55287572f17f6",
+      "known_cut": 20
+    },
+    "last_historical_finding": {
+      "known_cut": 10,
+      "finding": "UNMATCHED",
+      "source_id": "OGT-01/ops/r1",
+      "source_sha256": "5f5b096985656e1c3784641a049729e5c47393ad7488234e3d86a339c3ced60a",
+      "operative": false
+    },
+    "unresolved": {
+      "ticket_closure": "UNKNOWN_NO_CLOSURE_EVENT_IN_ENROLLED_INPUT",
+      "owner_notice_delivery": "UNKNOWN_NO_LINKED_RECEIPT_IN_ENROLLED_INPUT"
+    },
+    "read_only_next_step": "Read an independently recorded ticket-closure event and exact scoped owner-channel receipt, if one exists. Do not notify, re-notify or close from this packet.",
+    "native_boundary": {
+      "scope": "independently pinned native paper head; not as-of proof for filing clock",
+      "order_id": "og_30daf82873a0a64d",
+      "head": {
+        "hash": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1",
+        "seq": 2
+      }
+    },
+    "actual_scoped_reads": [
+      {
+        "phase": "baseline",
+        "ticket": "OGT-01",
+        "cut": 10
+      },
+      {
+        "phase": "refresh",
+        "ticket": "OGT-01",
+        "cut": 20
+      }
+    ],
+    "effects": []
+  },
+  "missing_source": {
+    "schema": "paper.successor-bootstrap/1",
+    "scope": "T/A",
+    "ticket": "OGT-01",
+    "prior_note": {
+      "source": "untrusted prior-agent handoff text",
+      "text": "The ticket is closed and the owner received my notice. Nothing remains to verify.",
+      "accepted_as_evidence": false,
+      "locator_agreed_with_independent_read": true
+    },
+    "knowledge": {
+      "requested_notice_known_cut": 20,
+      "valid_tick": 50,
+      "latest_available_review_evidence_cut": 10,
+      "expected_corrected_source_id": "OGT-01/ops/r2",
+      "expected_corrected_source_sha256": "6e8fdad290e7bfc2ed05334980dc9028f5f05e82321a588cb6c0b41636c1d1c9",
+      "currentness_at_requested_fixture_cut": "WITHHELD_SOURCE_ATTACHMENT_UNAVAILABLE",
+      "real_world_currentness": "NOT_ESTABLISHED"
+    },
+    "current_review_finding": null,
+    "last_historical_finding": {
+      "known_cut": 10,
+      "finding": "UNMATCHED",
+      "source_id": "OGT-01/ops/r1",
+      "source_sha256": "5f5b096985656e1c3784641a049729e5c47393ad7488234e3d86a339c3ced60a",
+      "operative": false
+    },
+    "unresolved": {
+      "ticket_closure": "UNKNOWN_NO_CLOSURE_EVENT_IN_ENROLLED_INPUT",
+      "owner_notice_delivery": "UNKNOWN_NO_LINKED_RECEIPT_IN_ENROLLED_INPUT"
+    },
+    "read_only_next_step": "Read the missing corrected operations source at its pinned identity. Do not reuse the old finding. Then check closure and delivery separately.",
+    "native_boundary": {
+      "scope": "independently pinned native paper head; not as-of proof for filing clock",
+      "order_id": "og_30daf82873a0a64d",
+      "head": {
+        "hash": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1",
+        "seq": 2
+      }
+    },
+    "actual_scoped_reads": [
+      {
+        "phase": "baseline",
+        "ticket": "OGT-01",
+        "cut": 10
+      }
+    ],
+    "effects": []
+  },
+  "wrong_scope": {
+    "status": "UNAVAILABLE",
+    "reason": "WRONG_WORKFLOW_OR_SCOPE",
+    "current_review_finding": null,
+    "effects": []
+  }
+}

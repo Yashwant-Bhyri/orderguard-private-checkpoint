@@ -1,0 +1,19 @@
+{
+  "cases_checked": [
+    "unknown-ack",
+    "accepted",
+    "first-fill",
+    "partial",
+    "replay",
+    "cancel-requested",
+    "cancel-confirmed",
+    "corrected",
+    "conflict"
+  ],
+  "case_count": 9,
+  "same_native_before_and_after": true,
+  "frozen_tape_sha256": "7a2d403ffc2e23090280cfbac8e6ac090e5eb297bd8e0ca7654d7e09e1d60658",
+  "native_sha256": "6f8a7ecd2da55d44e108cd9a0a4724cb81f900f7f6bb098c51198b96fb078f34",
+  "execution_environment": "macOS sandbox, child processes included; file writes and networking denied",
+  "open_material_issues": []
+}

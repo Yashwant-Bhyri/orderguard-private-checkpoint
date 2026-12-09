@@ -1,0 +1,18 @@
+{
+  "authorizes_action": false,
+  "candidate_refs": [],
+  "corpus_completeness": "NOT_ESTABLISHED",
+  "known_cut": {
+    "clock": "fixture-knowledge-cut",
+    "tick": 16
+  },
+  "proves_operative_version": false,
+  "role_binding": "caller_supplied_ingress_not_verified_by_adapter",
+  "schema": "orderguard.scoped-link-candidates/v1",
+  "scope": "fictional/room-0",
+  "status": "VALIDITY_TRANSITION_UNRESOLVED",
+  "valid_at": {
+    "clock": "fixture-valid-day",
+    "tick": 8
+  }
+}

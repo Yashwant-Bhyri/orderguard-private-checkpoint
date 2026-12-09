@@ -1,0 +1,201 @@
+{
+  "views": [
+    {
+      "action": "none",
+      "active_quantity_question": {
+        "active_finding": null,
+        "next_step": "Review desk: obtain a fresh scoped confirmation of the recorded quantity before reusing that answer.",
+        "state": "reopened"
+      },
+      "authority_question_reassessed": false,
+      "cash_or_order_permission": "not_conferred",
+      "historical_resolution": {
+        "raw_source_sha256": "9b3fbdb9b14a1270c1b11f8b381a505db632aac2e078e1c188a42b68bcb006a8",
+        "reason": {
+          "finding": "Local record and event agree on 40 units.",
+          "next_step": null,
+          "question": "How many units were actually recorded on this exact native held proposal?",
+          "receipt_sha256": "147a89437b365768158481de2a80bf12d43138becff2b5aae845fd1de9a59531",
+          "state": "answered_in_this_review"
+        },
+        "stage": 3
+      },
+      "independent_authority_question": {
+        "next_step": "Mandate reviewer: check a current actor-to-mandate delegation for this exact proposal. None is in this intake.",
+        "question": "Was the requesting actor authorized for this proposal revision?",
+        "state": "open"
+      },
+      "knowledge_stage": 4,
+      "mode": "withdrawn",
+      "native_held_state_as_last_observed": "held",
+      "new_native_state_read": false,
+      "quantity_evidence_status": "explicitly_withdrawn_for_this_review",
+      "quantity_or_execution_changed": "not_inferred",
+      "reason_history": [
+        {
+          "event": "two desk review questions opened; not historical reasons for the native hold",
+          "open_questions": [
+            "requested_quantity",
+            "actor_authority"
+          ],
+          "priority": {
+            "authority": "advice_only",
+            "opinion_suggestion": "hold",
+            "queue_priority_key": 300.0,
+            "source": "fixed paper opinion; no model",
+            "tighten_only_result": "hold"
+          },
+          "stage": 1
+        },
+        {
+          "event": "separate synthetic advisory triage now ranks this case less urgently",
+          "open_questions": [
+            "requested_quantity",
+            "actor_authority"
+          ],
+          "priority": {
+            "authority": "advice_only",
+            "opinion_suggestion": "none",
+            "queue_priority_key": 20.0,
+            "source": "fixed paper opinion; no model",
+            "tighten_only_result": "hold"
+          },
+          "stage": 2
+        },
+        {
+          "event": "matched receipt answered only requested_quantity",
+          "open_questions": [
+            "actor_authority"
+          ],
+          "result": "local_quantity_reproduced",
+          "stage": 3
+        },
+        {
+          "change": "reopened_only_requested_quantity",
+          "reason_id": "requested_quantity",
+          "source_sha256": "450777329e8c193280f4a7cd182100f614329d1687b8d5a0ebf12e78e2b024ed",
+          "stage": 4,
+          "target_receipt_sha256": "147a89437b365768158481de2a80bf12d43138becff2b5aae845fd1de9a59531"
+        }
+      ],
+      "reservation_change": "not_performed_or_inferred",
+      "schema": "og.paper.c13-evidence-reopen/v1",
+      "scope": {
+        "book": "A",
+        "case_revision": "paper-review/1",
+        "client_id": "paper-40",
+        "mandate_id": "demo-lifecycle-A",
+        "proposal_revision": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+        "receiver_order_id": "og_b5a44ed73b365a23",
+        "tenant": "DEMO"
+      },
+      "unrelated_case": {
+        "after_record_sha256": "56e8a3dacf666faa64b31dca2a97906eb17f17cbfadf21390279e2c7ff89b522",
+        "as_of_its_own_cut": 20,
+        "before_record_sha256": "56e8a3dacf666faa64b31dca2a97906eb17f17cbfadf21390279e2c7ff89b522",
+        "id": "OGT-02",
+        "reassessed": false,
+        "recommendation": "ASK_OPERATIONS",
+        "scope": "T/B"
+      }
+    },
+    {
+      "action": "none",
+      "active_quantity_question": {
+        "active_finding": null,
+        "next_step": "Review desk: retrieve the existing receipt, or ask the custodian for its status. Do not infer a withdrawal.",
+        "state": "historically_answered_current_support_unavailable"
+      },
+      "authority_question_reassessed": false,
+      "cash_or_order_permission": "not_conferred",
+      "historical_resolution": {
+        "raw_source_sha256": "9b3fbdb9b14a1270c1b11f8b381a505db632aac2e078e1c188a42b68bcb006a8",
+        "reason": {
+          "finding": "Local record and event agree on 40 units.",
+          "next_step": null,
+          "question": "How many units were actually recorded on this exact native held proposal?",
+          "receipt_sha256": "147a89437b365768158481de2a80bf12d43138becff2b5aae845fd1de9a59531",
+          "state": "answered_in_this_review"
+        },
+        "stage": 3
+      },
+      "independent_authority_question": {
+        "next_step": "Mandate reviewer: check a current actor-to-mandate delegation for this exact proposal. None is in this intake.",
+        "question": "Was the requesting actor authorized for this proposal revision?",
+        "state": "open"
+      },
+      "knowledge_stage": 4,
+      "mode": "missing",
+      "native_held_state_as_last_observed": "held",
+      "new_native_state_read": false,
+      "quantity_evidence_status": "current_evidence_unavailable_not_withdrawn",
+      "quantity_or_execution_changed": "not_inferred",
+      "reason_history": [
+        {
+          "event": "two desk review questions opened; not historical reasons for the native hold",
+          "open_questions": [
+            "requested_quantity",
+            "actor_authority"
+          ],
+          "priority": {
+            "authority": "advice_only",
+            "opinion_suggestion": "hold",
+            "queue_priority_key": 300.0,
+            "source": "fixed paper opinion; no model",
+            "tighten_only_result": "hold"
+          },
+          "stage": 1
+        },
+        {
+          "event": "separate synthetic advisory triage now ranks this case less urgently",
+          "open_questions": [
+            "requested_quantity",
+            "actor_authority"
+          ],
+          "priority": {
+            "authority": "advice_only",
+            "opinion_suggestion": "none",
+            "queue_priority_key": 20.0,
+            "source": "fixed paper opinion; no model",
+            "tighten_only_result": "hold"
+          },
+          "stage": 2
+        },
+        {
+          "event": "matched receipt answered only requested_quantity",
+          "open_questions": [
+            "actor_authority"
+          ],
+          "result": "local_quantity_reproduced",
+          "stage": 3
+        },
+        {
+          "change": "current_evidence_unavailable_no_withdrawal_seen",
+          "intake_sha256": "e50e3d066a7c30b82b044776b26c0f8ee8a80824afdd4b820ecdcae0c109bf8c",
+          "reason_id": "requested_quantity",
+          "stage": 4
+        }
+      ],
+      "reservation_change": "not_performed_or_inferred",
+      "schema": "og.paper.c13-evidence-reopen/v1",
+      "scope": {
+        "book": "A",
+        "case_revision": "paper-review/1",
+        "client_id": "paper-40",
+        "mandate_id": "demo-lifecycle-A",
+        "proposal_revision": "16306887970fae1cf15373531f96af21ca56e653ac0cbd14c4217bc9b53b58e1",
+        "receiver_order_id": "og_b5a44ed73b365a23",
+        "tenant": "DEMO"
+      },
+      "unrelated_case": {
+        "after_record_sha256": "56e8a3dacf666faa64b31dca2a97906eb17f17cbfadf21390279e2c7ff89b522",
+        "as_of_its_own_cut": 20,
+        "before_record_sha256": "56e8a3dacf666faa64b31dca2a97906eb17f17cbfadf21390279e2c7ff89b522",
+        "id": "OGT-02",
+        "reassessed": false,
+        "recommendation": "ASK_OPERATIONS",
+        "scope": "T/B"
+      }
+    }
+  ]
+}

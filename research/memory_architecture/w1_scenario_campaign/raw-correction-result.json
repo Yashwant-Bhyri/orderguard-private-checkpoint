@@ -1,0 +1,64 @@
+{
+  "checker": "independent raw-fixture self-consistency (not candidate Memory)",
+  "records": 44,
+  "background": 0,
+  "outside_focal_book": 9,
+  "checks": [
+    {
+      "case": "UTF-8 byte span and exact due time",
+      "got": [
+        "\u5907\u7528\u91d1",
+        1801584000000
+      ],
+      "expected": [
+        "\u5907\u7528\u91d1",
+        1801584000000
+      ]
+    },
+    {
+      "case": "D048 historical read for D046",
+      "got": 25,
+      "expected": 25
+    },
+    {
+      "case": "D051 historical read for D046",
+      "got": 15,
+      "expected": 15
+    },
+    {
+      "case": "Report remains immutable after correction",
+      "got": "ref-v1",
+      "expected": "ref-v1"
+    },
+    {
+      "case": "Self-report cannot close duty",
+      "got": "open",
+      "expected": "open"
+    },
+    {
+      "case": "At deadline no verified delivery",
+      "got": "due",
+      "expected": "due"
+    },
+    {
+      "case": "After deadline before receiver proof",
+      "got": "late_open",
+      "expected": "late_open"
+    },
+    {
+      "case": "Receipt closes late, not on time",
+      "got": "closed_late",
+      "expected": "closed_late"
+    },
+    {
+      "case": "Correction wakes only linked current dependents",
+      "got": [
+        "plan-46"
+      ],
+      "expected": [
+        "plan-46"
+      ]
+    }
+  ],
+  "passed": true
+}

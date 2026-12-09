@@ -1,0 +1,18 @@
+{
+  "errors": [],
+  "gold_label_distribution": {
+    "abrupt": 8,
+    "clear": 40,
+    "gradual": 12
+  },
+  "negative_proof_controls": {
+    "authentic_but_superseded": [
+      "wrong revision or missing as-of winner"
+    ],
+    "same_number_wrong_byte_occurrence": [
+      "wrong span/value"
+    ]
+  },
+  "ranked_traces": 840,
+  "validated_gold_spans_across_queries": 228
+}

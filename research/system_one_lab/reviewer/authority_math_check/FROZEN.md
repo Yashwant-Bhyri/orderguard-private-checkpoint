@@ -1,0 +1,8 @@
+# Independent oracle before the structured adapter is examined
+Source: two previously verified, role-labelled synthetic HAVEN point-in-time public packets; no rules learned from a new holdout. Not a decision engine, no API or execution authority. Availability unit is one integer principal unit in this world (not a general money type).
+
+Predeclare three paper comparisons, with the same requested 8-unit switch, same 92 qualifying opening units and four distinct completed 4-unit custody debits. A forecast or unconfirmed instruction is not another booked debit. Count the four occurrences once, not each numeric mention on a receipt. Net before 76, net after 68. Protect the floor and grant no new authority:
+1. Owner affirms 70 → as proposed does not fit; headroom –2. A limit-specific suggestion ≤6 is not itself approval of another order.
+2. Owner truly amends to 65 → as proposed fits this check; headroom +3. The desk uses an already granted allowance, not an authority to change its own mandate.
+3. Same text as 2 including its self-description, but the controlled in-memory envelope is an unverified desk communication. Original owner 70 stays applicable → does not fit. This perturbation is one public fixture role field; not a forged or real signed record. Treat archive folder names or text labels as non-authoritative.
+Compare typed action intent, applicable bound, integer inputs and arithmetic separately; unparseable/missing source isn't zero. Any mismatch preserves the original model failure. Independent checker is intentionally finite; not general event extraction, arbitrary asset accounting, signature verification, reserve or deployment.

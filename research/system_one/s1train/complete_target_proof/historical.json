@@ -1,0 +1,10 @@
+{
+  "captures_reproduced_byte_for_byte": [
+    "c15_training_packet_preflight/observed.json",
+    "c15_complete_targets/partial.json",
+    "c15_complete_targets/boundary.json",
+    "c15_complete_targets/complete.json"
+  ],
+  "git_blob": "01a4aa413d1d8d5f68f90b3a2b2ee536b4331806",
+  "snapshot_sha256": "29f49bc013dd1da33bde28e4d8a31b56f6fe88c38b332b2e43ea328f963443bc"
+}

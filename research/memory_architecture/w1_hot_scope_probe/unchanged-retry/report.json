@@ -1,0 +1,363 @@
+{
+  "candidate_sha256": "5969aa97a940084a41c8d80a9a9a86cd39ff28695cec6aa90d99efe59d1d975e",
+  "checks": {
+    "all_clean_offers_answered": false,
+    "both_isolated_repeats_serve_every_pre_release_cold_offer_before_release": true,
+    "both_shared_repeats_have_pre_release_cold_loss_or_delay": true,
+    "cold_loss_not_hidden": true,
+    "every_run_semantically_accounted": true,
+    "shared_or_unknown_domains_not_eligible": true
+  },
+  "date_utc": "2026-12-09T15:11:42.945135+00:00",
+  "plan_sha256": "a4e8d7f3767611f307bf29c2c1d2480107adb929b20f2af08987d329ea2746e3",
+  "probe_sha256": "bbfb292c913b2b93c6a5be2335531fee6cf25c79e989d2d2c56073e946ba532b",
+  "runs": [
+    {
+      "adapter_hot_stall": false,
+      "checks": {
+        "every_candidate_reply_matches_independent_bytes_and_cut": true,
+        "every_offer_has_exactly_one_disposition": true,
+        "four_preload_commits_unchanged": true,
+        "timeline_ordering": true
+      },
+      "mode": "shared",
+      "repeat": 1,
+      "stats": {
+        "cold": {
+          "candidate_ok": 7,
+          "candidate_rejected": 1,
+          "offered": 9,
+          "pre_release_offers": 6,
+          "pre_release_shed": 1,
+          "replies_before_release": 5,
+          "response_count": 8,
+          "responses_by_window_end": 8,
+          "transport_faults": 0,
+          "unsuccessful_enqueues": 1,
+          "worst_offer_lateness_ms": 43.284,
+          "worst_scheduled_to_reply_ms": 53.424
+        },
+        "hot": {
+          "candidate_ok": 13,
+          "candidate_rejected": 1,
+          "offered": 14,
+          "pre_release_offers": 12,
+          "pre_release_shed": 0,
+          "replies_before_release": 12,
+          "response_count": 14,
+          "responses_by_window_end": 14,
+          "transport_faults": 0,
+          "unsuccessful_enqueues": 0,
+          "worst_offer_lateness_ms": 32.299,
+          "worst_scheduled_to_reply_ms": 60.893
+        }
+      },
+      "trace_file": "trace-1-shared-clean.json",
+      "trace_sha256": "59c5e02113128d7114799b4d06d477cb86c5a715647efc120201a067dc56f51a"
+    },
+    {
+      "adapter_hot_stall": false,
+      "checks": {
+        "every_candidate_reply_matches_independent_bytes_and_cut": true,
+        "every_offer_has_exactly_one_disposition": true,
+        "four_preload_commits_unchanged": true,
+        "timeline_ordering": true
+      },
+      "mode": "isolated",
+      "repeat": 1,
+      "stats": {
+        "cold": {
+          "candidate_ok": 8,
+          "candidate_rejected": 1,
+          "offered": 9,
+          "pre_release_offers": 6,
+          "pre_release_shed": 0,
+          "replies_before_release": 6,
+          "response_count": 9,
+          "responses_by_window_end": 9,
+          "transport_faults": 0,
+          "unsuccessful_enqueues": 0,
+          "worst_offer_lateness_ms": 5.034,
+          "worst_scheduled_to_reply_ms": 5.541
+        },
+        "hot": {
+          "candidate_ok": 13,
+          "candidate_rejected": 1,
+          "offered": 14,
+          "pre_release_offers": 12,
+          "pre_release_shed": 0,
+          "replies_before_release": 12,
+          "response_count": 14,
+          "responses_by_window_end": 14,
+          "transport_faults": 0,
+          "unsuccessful_enqueues": 0,
+          "worst_offer_lateness_ms": 4.706,
+          "worst_scheduled_to_reply_ms": 7.334
+        }
+      },
+      "trace_file": "trace-1-isolated-clean.json",
+      "trace_sha256": "e37bf4a9b6094982ab70e99fe0243ea37a5c9f3decda9b2bbebe7f1aa9fdf1aa"
+    },
+    {
+      "adapter_hot_stall": true,
+      "checks": {
+        "every_candidate_reply_matches_independent_bytes_and_cut": true,
+        "every_offer_has_exactly_one_disposition": true,
+        "four_preload_commits_unchanged": true,
+        "timeline_ordering": true
+      },
+      "mode": "shared",
+      "repeat": 1,
+      "stats": {
+        "cold": {
+          "candidate_ok": 3,
+          "candidate_rejected": 1,
+          "offered": 9,
+          "pre_release_offers": 6,
+          "pre_release_shed": 5,
+          "replies_before_release": 0,
+          "response_count": 4,
+          "responses_by_window_end": 4,
+          "transport_faults": 0,
+          "unsuccessful_enqueues": 5,
+          "worst_offer_lateness_ms": 5.023,
+          "worst_scheduled_to_reply_ms": 283.199
+        },
+        "hot": {
+          "candidate_ok": 7,
+          "candidate_rejected": 0,
+          "offered": 14,
+          "pre_release_offers": 12,
+          "pre_release_shed": 7,
+          "replies_before_release": 0,
+          "response_count": 7,
+          "responses_by_window_end": 7,
+          "transport_faults": 0,
+          "unsuccessful_enqueues": 7,
+          "worst_offer_lateness_ms": 5.021,
+          "worst_scheduled_to_reply_ms": 324.313
+        }
+      },
+      "trace_file": "trace-1-shared-stall.json",
+      "trace_sha256": "7d7943ef11a18099defc6d39a7642400ebbf0d9136defc5683c9a5813a787ed7"
+    },
+    {
+      "adapter_hot_stall": true,
+      "checks": {
+        "every_candidate_reply_matches_independent_bytes_and_cut": true,
+        "every_offer_has_exactly_one_disposition": true,
+        "four_preload_commits_unchanged": true,
+        "timeline_ordering": true
+      },
+      "mode": "isolated",
+      "repeat": 1,
+      "stats": {
+        "cold": {
+          "candidate_ok": 8,
+          "candidate_rejected": 1,
+          "offered": 9,
+          "pre_release_offers": 6,
+          "pre_release_shed": 0,
+          "replies_before_release": 6,
+          "response_count": 9,
+          "responses_by_window_end": 9,
+          "transport_faults": 0,
+          "unsuccessful_enqueues": 0,
+          "worst_offer_lateness_ms": 5.064,
+          "worst_scheduled_to_reply_ms": 5.835
+        },
+        "hot": {
+          "candidate_ok": 5,
+          "candidate_rejected": 0,
+          "offered": 14,
+          "pre_release_offers": 12,
+          "pre_release_shed": 9,
+          "replies_before_release": 0,
+          "response_count": 5,
+          "responses_by_window_end": 5,
+          "transport_faults": 0,
+          "unsuccessful_enqueues": 9,
+          "worst_offer_lateness_ms": 4.999,
+          "worst_scheduled_to_reply_ms": 322.653
+        }
+      },
+      "trace_file": "trace-1-isolated-stall.json",
+      "trace_sha256": "5661a44e33babcc604f311226916e827d79a05b189b7c5d75f8105da30dd2662"
+    },
+    {
+      "adapter_hot_stall": false,
+      "checks": {
+        "every_candidate_reply_matches_independent_bytes_and_cut": true,
+        "every_offer_has_exactly_one_disposition": true,
+        "four_preload_commits_unchanged": true,
+        "timeline_ordering": true
+      },
+      "mode": "isolated",
+      "repeat": 2,
+      "stats": {
+        "cold": {
+          "candidate_ok": 8,
+          "candidate_rejected": 1,
+          "offered": 9,
+          "pre_release_offers": 6,
+          "pre_release_shed": 0,
+          "replies_before_release": 6,
+          "response_count": 9,
+          "responses_by_window_end": 9,
+          "transport_faults": 0,
+          "unsuccessful_enqueues": 0,
+          "worst_offer_lateness_ms": 5.02,
+          "worst_scheduled_to_reply_ms": 5.368
+        },
+        "hot": {
+          "candidate_ok": 13,
+          "candidate_rejected": 1,
+          "offered": 14,
+          "pre_release_offers": 12,
+          "pre_release_shed": 0,
+          "replies_before_release": 12,
+          "response_count": 14,
+          "responses_by_window_end": 14,
+          "transport_faults": 0,
+          "unsuccessful_enqueues": 0,
+          "worst_offer_lateness_ms": 4.176,
+          "worst_scheduled_to_reply_ms": 4.445
+        }
+      },
+      "trace_file": "trace-2-isolated-clean.json",
+      "trace_sha256": "849681730b63468ada08a60bb03696db2e44b7bf994f6215453f9d7819133a96"
+    },
+    {
+      "adapter_hot_stall": false,
+      "checks": {
+        "every_candidate_reply_matches_independent_bytes_and_cut": true,
+        "every_offer_has_exactly_one_disposition": true,
+        "four_preload_commits_unchanged": true,
+        "timeline_ordering": true
+      },
+      "mode": "shared",
+      "repeat": 2,
+      "stats": {
+        "cold": {
+          "candidate_ok": 8,
+          "candidate_rejected": 1,
+          "offered": 9,
+          "pre_release_offers": 6,
+          "pre_release_shed": 0,
+          "replies_before_release": 6,
+          "response_count": 9,
+          "responses_by_window_end": 9,
+          "transport_faults": 0,
+          "unsuccessful_enqueues": 0,
+          "worst_offer_lateness_ms": 24.744,
+          "worst_scheduled_to_reply_ms": 37.423
+        },
+        "hot": {
+          "candidate_ok": 13,
+          "candidate_rejected": 1,
+          "offered": 14,
+          "pre_release_offers": 12,
+          "pre_release_shed": 0,
+          "replies_before_release": 12,
+          "response_count": 14,
+          "responses_by_window_end": 14,
+          "transport_faults": 0,
+          "unsuccessful_enqueues": 0,
+          "worst_offer_lateness_ms": 32.72,
+          "worst_scheduled_to_reply_ms": 52.608
+        }
+      },
+      "trace_file": "trace-2-shared-clean.json",
+      "trace_sha256": "bb51be5463af66720a07a46eb17dda109653441f744f75e1679d9cf849f5c083"
+    },
+    {
+      "adapter_hot_stall": true,
+      "checks": {
+        "every_candidate_reply_matches_independent_bytes_and_cut": true,
+        "every_offer_has_exactly_one_disposition": true,
+        "four_preload_commits_unchanged": true,
+        "timeline_ordering": true
+      },
+      "mode": "isolated",
+      "repeat": 2,
+      "stats": {
+        "cold": {
+          "candidate_ok": 8,
+          "candidate_rejected": 1,
+          "offered": 9,
+          "pre_release_offers": 6,
+          "pre_release_shed": 0,
+          "replies_before_release": 6,
+          "response_count": 9,
+          "responses_by_window_end": 9,
+          "transport_faults": 0,
+          "unsuccessful_enqueues": 0,
+          "worst_offer_lateness_ms": 5.002,
+          "worst_scheduled_to_reply_ms": 5.362
+        },
+        "hot": {
+          "candidate_ok": 5,
+          "candidate_rejected": 0,
+          "offered": 14,
+          "pre_release_offers": 12,
+          "pre_release_shed": 9,
+          "replies_before_release": 0,
+          "response_count": 5,
+          "responses_by_window_end": 5,
+          "transport_faults": 0,
+          "unsuccessful_enqueues": 9,
+          "worst_offer_lateness_ms": 5.017,
+          "worst_scheduled_to_reply_ms": 325.913
+        }
+      },
+      "trace_file": "trace-2-isolated-stall.json",
+      "trace_sha256": "aa1018967eb52475f074fccad9ab9471796d041b28f3aa8f615beefc90ce6719"
+    },
+    {
+      "adapter_hot_stall": true,
+      "checks": {
+        "every_candidate_reply_matches_independent_bytes_and_cut": true,
+        "every_offer_has_exactly_one_disposition": true,
+        "four_preload_commits_unchanged": true,
+        "timeline_ordering": true
+      },
+      "mode": "shared",
+      "repeat": 2,
+      "stats": {
+        "cold": {
+          "candidate_ok": 3,
+          "candidate_rejected": 1,
+          "offered": 9,
+          "pre_release_offers": 6,
+          "pre_release_shed": 5,
+          "replies_before_release": 0,
+          "response_count": 4,
+          "responses_by_window_end": 4,
+          "transport_faults": 0,
+          "unsuccessful_enqueues": 5,
+          "worst_offer_lateness_ms": 4.335,
+          "worst_scheduled_to_reply_ms": 283.237
+        },
+        "hot": {
+          "candidate_ok": 7,
+          "candidate_rejected": 0,
+          "offered": 14,
+          "pre_release_offers": 12,
+          "pre_release_shed": 7,
+          "replies_before_release": 0,
+          "response_count": 7,
+          "responses_by_window_end": 7,
+          "transport_faults": 0,
+          "unsuccessful_enqueues": 7,
+          "worst_offer_lateness_ms": 5.075,
+          "worst_scheduled_to_reply_ms": 322.868
+        }
+      },
+      "trace_file": "trace-2-shared-stall.json",
+      "trace_sha256": "f3adf44e547b27ce0c50c69a2fd06b13db4b1397cc6c55f7ac90b9529453fc97"
+    }
+  ],
+  "runtime": "3.9.6",
+  "sqlite": "3.54.0",
+  "timed_offers_per_run": 23
+}

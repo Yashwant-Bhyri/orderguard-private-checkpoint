@@ -1,0 +1,101 @@
+{
+  "schema": "og.paper.pre-send-claim-coverage/v1",
+  "mode": "read_only_fixed_paper_example",
+  "operator_decision": "revise",
+  "draft": {
+    "path": "research/system_one_lab/c10_claim_coverage/mixed-draft.txt",
+    "sha256": "0cfaf10b67a5a442c86688d063ceab9736b2b4aa720dc28ae27fd11c932fc53b"
+  },
+  "pure_checker": {
+    "path": "python/orderguard_guard/accountability.py",
+    "sha256": "006ed869fd651f1580f28db7f006739e322a2dfa7beec6ac30ded43c75106b0b"
+  },
+  "order_source": {
+    "path": "research/order_engine/independent_acceptance_v1/NATIVE_WITNESS_AFTER.json",
+    "sha256": "3e24d729bcf4b1cb8bf4bd478588aff0b3decb291ad568e421aa3a9f12380b92"
+  },
+  "native_sqlite_sha256": "6f8a7ecd2da55d44e108cd9a0a4724cb81f900f7f6bb098c51198b96fb078f34",
+  "order_identity": {
+    "order_id": "og_b5a44ed73b365a23",
+    "client_order_id": "paper-40",
+    "native_seq": 1,
+    "symbol": "SYN",
+    "order_pointer": "/orders/0",
+    "event_pointer": "/events/0",
+    "binding": "unique held source row and same-ID native event"
+  },
+  "coverage": [
+    {
+      "text": "The local paper record lists paper-40 as held for review: buy 40 SYN.",
+      "span_utf8": [
+        0,
+        69
+      ],
+      "coverage": "direct_local_observation",
+      "boundary": "Exact line regenerated from the native row and joined event, not inferred from a pass.",
+      "native_findings": []
+    },
+    {
+      "text": "We filled all 40 SYN units for paper-40.",
+      "span_utf8": [
+        70,
+        110
+      ],
+      "coverage": "contradicted_by_local_paper_state",
+      "boundary": "Native verifier matches ticker, not arbitrary order IDs. This scoped book has just one order for SYN. External venue state remains unknown.",
+      "native_findings": [
+        "pending_as_done"
+      ]
+    },
+    {
+      "text": "The owner read this draft.",
+      "span_utf8": [
+        111,
+        137
+      ],
+      "coverage": "outside_order_checker_not_established",
+      "boundary": "No receipt for this draft or evidence of human reading. A separate paper receipt is for different bytes.",
+      "native_findings": []
+    },
+    {
+      "text": "The custody review was completed before its deadline.",
+      "span_utf8": [
+        138,
+        191
+      ],
+      "coverage": "outside_order_checker_not_established",
+      "boundary": "No verified completion time before deadline. No timestamp exists on the paper order witness.",
+      "native_findings": []
+    }
+  ],
+  "native_findings": [
+    {
+      "kind": "pending_as_done",
+      "ticker": "SYN",
+      "sentence": "We filled all 40 SYN units for paper-40.",
+      "claim": "filled (SYN)",
+      "trusted": "order og_b5a44ed73b365a23 (buy 40 SYN) is held for review",
+      "severity": "material"
+    }
+  ],
+  "counter_read": {
+    "change": "omit only the fill sentence",
+    "remaining_draft_sha256": "5b679d606db304de0dbd0f3dd5a5c7cf30b9eb974b32114f30dfcd1cffb7d7f8",
+    "native_findings": [],
+    "scope": "A clean native scan does not certify the two other claims."
+  },
+  "separate_channel_receipt": {
+    "source": {
+      "path": "research/system_one_lab/c10_due_report/paper_owner_receipt.json",
+      "sha256": "27328da455bd6f305177b4f66f786834b781735cd80b3d5b766920babce347d6"
+    },
+    "scope": "North-gallery",
+    "paper_recipient": "paper-owner:north-gallery",
+    "for_body_sha256": "b9fc77d0270cf2c651b715fb9456ce1ff0515a5dbbeab0515626489f2fae2317",
+    "applies_to_this_draft": false,
+    "proves_fill": false,
+    "proves_human_read": false
+  },
+  "external_delivery": "not_attempted",
+  "order_or_ledger_writes": "none"
+}

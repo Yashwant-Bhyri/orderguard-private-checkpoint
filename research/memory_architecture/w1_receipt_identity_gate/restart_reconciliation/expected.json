@@ -1,0 +1,21 @@
+{
+  "premises": "A is durably unresolved after a lost acknowledgement; synthetic receiver has one actual A effect. B was separately enrolled. Caller has a locally pinned trusted lookup snapshot identity and query challenge/cut, independent of subsequently delivered artifacts.",
+  "columns": ["fixture","expected_resolution_reason","A_state_after","new_confirmations","A_dispatches","A_receiver_effects"],
+  "cases": [
+    ["exact_link","confirmed_exact_local_receipt","confirmed",1,1,1],
+    ["authenticated_unscoped_absence","no_correlated_final_receipt","unresolved",0,1,1],
+    ["prior_cut","stale_or_wrong_cut","unresolved",0,1,1],
+    ["wrong_receiver","source_mismatch","unresolved",0,1,1],
+    ["other_order_incarnation","order_link_mismatch","unresolved",0,1,1],
+    ["other_book","order_link_mismatch","unresolved",0,1,1],
+    ["other_client_id","order_link_mismatch","unresolved",0,1,1],
+    ["changed_request_body","order_link_mismatch","unresolved",0,1,1],
+    ["other_reservation_generation","order_link_mismatch","unresolved",0,1,1],
+    ["not_final","no_correlated_final_receipt","unresolved",0,1,1],
+    ["wrong_quantity","effect_mismatch","unresolved",0,1,1],
+    ["source_bytes_modified_in_transit","untrusted_snapshot","unresolved",0,1,1],
+    ["previous_lookup_challenge","lookup_mismatch","unresolved",0,1,1]
+  ],
+  "recovery_replay": "Repeating the same snapshot in a second clean recovery process cannot create another confirmation or economic effect. Every condition then executes the explicitly disjoint B control exactly once; A's original dispatch count stays 1.",
+  "release": "This test resolves only knowledge of a mock historical effect. No reservation is released here, nor is a new command submitted for A."
+}

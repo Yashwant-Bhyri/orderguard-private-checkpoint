@@ -1,0 +1,28 @@
+{
+  "stimulus": "mutate one genuine candidate stdout field in memory (no actual order or candidate mutation)",
+  "seq": 25,
+  "field": "verdict",
+  "original": "REFUSE",
+  "mutant": "ALLOW",
+  "checker_passed_mutant": false,
+  "failed_cases": [
+    {
+      "request": [
+        "T00",
+        "A",
+        "O5"
+      ],
+      "expected": [
+        "REFUSE",
+        2300000,
+        9700000
+      ],
+      "actual": [
+        "ALLOW",
+        2300000,
+        9700000
+      ],
+      "passed": false
+    }
+  ]
+}

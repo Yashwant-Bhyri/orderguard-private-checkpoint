@@ -1,0 +1,1 @@
+G-31/T1 only: release its remainder after matched IX-742. No instruction about the next tranche.

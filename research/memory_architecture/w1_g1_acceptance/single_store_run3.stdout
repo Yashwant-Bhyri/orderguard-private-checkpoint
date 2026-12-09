@@ -1,0 +1,35 @@
+{
+  "label": "SINGLE_STORE_SCRATCH_CANDIDATE_ONLY",
+  "entrypoint_sha256": "6bca1406614fccc2e4fc124fdad17a0af22d2e965836fb6f7c82cf9de69c7379",
+  "paper_primitives": "not composed; no real signatures or external Memory binding",
+  "winner": "W0",
+  "loser": "W1",
+  "direct_post_race": {
+    "reserved": 3900,
+    "position": 2400,
+    "decisions": 2,
+    "commitment_rows": 1,
+    "pending_gen": 1,
+    "authority_gen": 7
+  },
+  "retry_same": "replayed",
+  "retry_changed": "conflict",
+  "fresh_over_cap": "REFUSE",
+  "fresh_exact_cap": "ALLOW",
+  "revoke_interleave": {
+    "paused_os_pid": 83934,
+    "os_stop_confirmed": true,
+    "paused_ns": 1246037500,
+    "admin_commit_returned_ns": 1288898083,
+    "resumed_ns": 1290006166,
+    "verdict": "HOLD",
+    "reason": "expected_vector_mismatch",
+    "new_reservation": false,
+    "spare_cents_before_stale_attempt": 2600,
+    "attempt_cents": 100,
+    "scope": "paused before processing input; not an instrumented in-transaction check"
+  },
+  "disjoint": "ALLOW",
+  "state_filename": "durable_snapshots.json",
+  "limits": "SQLite lock and OS descriptor observation exclude simultaneous commit and prove overlapping client processes; do not reveal two checks inside the same internal transaction. No terminal receipts, crash windows, signed ingress or historical rereads tested."
+}

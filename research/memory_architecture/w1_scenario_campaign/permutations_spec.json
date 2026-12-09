@@ -1,0 +1,7 @@
+{
+  "revision":1,
+  "cases":"All 24 commit orders for four overlapping requests; deterministic serialized order, not a real multithreaded race.",
+  "expected_in_rank_order":[["ALLOW",900000,7900000],["ALLOW",1800000,8800000],["ALLOW",2700000,9700000],["REFUSE",2700000,9700000]],
+  "expected_cross_scope":[["T00","B","ALLOW",900000,900000],["T01","A","ALLOW",400000,500000]],
+  "allowed_request_ids":["O1","O2","O3","O4"]
+}

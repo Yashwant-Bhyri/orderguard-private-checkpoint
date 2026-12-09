@@ -1,0 +1,7 @@
+{
+  "pass": true,
+  "input_rows": 16,
+  "decision_count": 6,
+  "observation_rows": 16,
+  "failures": []
+}

@@ -1,0 +1,166 @@
+{
+  "authorizes_action": false,
+  "immutable_review_observations": [
+    {
+      "active_at_review": {
+        "at_known_cut": 14,
+        "proof_id": "1810545e7a3489cd84fa4a5ff838e3a97973059e2d69738e5d3e57384024990a",
+        "values": [
+          [
+            "probe",
+            "v1",
+            "900"
+          ],
+          [
+            "brief",
+            "b1",
+            "用核定读数"
+          ]
+        ]
+      },
+      "case": "A",
+      "known_cut": 14,
+      "status": "EVIDENCE_RESOLVED",
+      "unresolved_key": null
+    },
+    {
+      "active_at_review": {
+        "at_known_cut": 14,
+        "proof_id": "4f90b8e1e802678774f07ac0046b21a10879f358cb5a06360b7db4335965815b",
+        "values": [
+          [
+            "future",
+            "f1",
+            "启用"
+          ]
+        ]
+      },
+      "case": "B",
+      "known_cut": 14,
+      "status": "EVIDENCE_RESOLVED",
+      "unresolved_key": null
+    },
+    {
+      "active_at_review": null,
+      "case": "A",
+      "known_cut": 15,
+      "status": "SUPERSEDED",
+      "unresolved_key": "probe"
+    },
+    {
+      "active_at_review": {
+        "at_known_cut": 16,
+        "proof_id": "b6018f45caee17de7442e62a49d96f6e30a77b83dba29df2b2170e18a2c6886c",
+        "values": [
+          [
+            "probe",
+            "v2",
+            "450"
+          ],
+          [
+            "brief",
+            "b2",
+            "用更正读数"
+          ]
+        ]
+      },
+      "case": "A",
+      "known_cut": 16,
+      "status": "EVIDENCE_RESOLVED",
+      "unresolved_key": null
+    }
+  ],
+  "limits": "Only supplied change notices and declared, previously observed dependencies are modeled. No native event feed, polling/recovery guarantee, scope-completeness claim or current authorization. No repair notice leaves the affected question open until revalidated.",
+  "main_events": [
+    {
+      "changed_keys": [
+        "brief",
+        "future"
+      ],
+      "event": "initial reviews",
+      "known_cut": 14,
+      "reviewed": [
+        "A",
+        "B"
+      ],
+      "state": {
+        "A": {
+          "last_review_cut": 14,
+          "status": "supported_at_last_review_cut"
+        },
+        "B": {
+          "last_review_cut": 14,
+          "status": "supported_at_last_review_cut"
+        }
+      }
+    },
+    {
+      "changed_keys": [
+        "probe"
+      ],
+      "event": "corrected sensor reading is known; brief not yet repaired",
+      "known_cut": 15,
+      "reviewed": [
+        "A"
+      ],
+      "state": {
+        "A": {
+          "last_review_cut": 15,
+          "status": "open_awaiting_evidence"
+        },
+        "B": {
+          "last_review_cut": 14,
+          "status": "supported_at_last_review_cut"
+        }
+      }
+    },
+    {
+      "changed_keys": [
+        "brief"
+      ],
+      "event": "brief amended to cite the corrected revision",
+      "known_cut": 16,
+      "reviewed": [
+        "A"
+      ],
+      "state": {
+        "A": {
+          "last_review_cut": 16,
+          "status": "supported_at_last_review_cut"
+        },
+        "B": {
+          "last_review_cut": 14,
+          "status": "supported_at_last_review_cut"
+        }
+      }
+    }
+  ],
+  "missing_repair_control": {
+    "changed_keys": [],
+    "event": "no repair notification delivered",
+    "known_cut": 16,
+    "reviewed": [],
+    "state": {
+      "A": {
+        "last_review_cut": 15,
+        "status": "open_awaiting_evidence"
+      },
+      "B": {
+        "last_review_cut": 14,
+        "status": "supported_at_last_review_cut"
+      }
+    }
+  },
+  "native_coverage": "NOT_REPRESENTED",
+  "scope": "synthetic paper review only",
+  "unrelated_independent_control": {
+    "case": "B",
+    "desk_last_review_cut": 14,
+    "rechecked_outside_desk_at": [
+      15,
+      16
+    ],
+    "same_proof_as_at_14": true
+  },
+  "valid_tick": 85
+}

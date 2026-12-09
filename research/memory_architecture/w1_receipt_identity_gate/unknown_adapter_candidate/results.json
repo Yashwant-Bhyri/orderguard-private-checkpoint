@@ -1,0 +1,266 @@
+{
+  "case_count": 16,
+  "cases": [
+    {
+      "case": "not_sent_single",
+      "outcome": {
+        "expected_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074",
+        "ledger_effect": "none",
+        "message": "This attempt did not establish a connection. Keep the reservation pending.",
+        "reservation_action": "retain",
+        "status": "not_sent",
+        "submitted_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074"
+      },
+      "sent": 1,
+      "statuses": [
+        "not_sent"
+      ]
+    },
+    {
+      "case": "lost_response_single",
+      "outcome": {
+        "expected_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074",
+        "ledger_effect": "none",
+        "message": "The request may already have applied. Keep the reservation and reconcile this exact request before acting.",
+        "reservation_action": "retain",
+        "status": "may_have_applied",
+        "submitted_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074"
+      },
+      "sent": 1,
+      "statuses": [
+        "may_have_applied"
+      ]
+    },
+    {
+      "case": "server_error_after_send",
+      "outcome": {
+        "expected_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074",
+        "ledger_effect": "none",
+        "message": "The request may already have applied. Keep the reservation and reconcile this exact request before acting.",
+        "reservation_action": "retain",
+        "status": "may_have_applied",
+        "submitted_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074"
+      },
+      "sent": 1,
+      "statuses": [
+        "may_have_applied"
+      ]
+    },
+    {
+      "case": "non_json_after_send",
+      "outcome": {
+        "expected_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074",
+        "ledger_effect": "none",
+        "message": "The request may already have applied. Keep the reservation and reconcile this exact request before acting.",
+        "reservation_action": "retain",
+        "status": "may_have_applied",
+        "submitted_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074"
+      },
+      "sent": 1,
+      "statuses": [
+        "may_have_applied"
+      ]
+    },
+    {
+      "case": "invalid_state_after_send",
+      "outcome": {
+        "expected_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074",
+        "ledger_effect": "none",
+        "message": "The request may already have applied. Keep the reservation and reconcile this exact request before acting.",
+        "reservation_action": "retain",
+        "status": "may_have_applied",
+        "submitted_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074"
+      },
+      "sent": 1,
+      "statuses": [
+        "may_have_applied"
+      ]
+    },
+    {
+      "case": "incomplete_success_after_send",
+      "outcome": {
+        "expected_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074",
+        "ledger_effect": "none",
+        "message": "The request may already have applied. Keep the reservation and reconcile this exact request before acting.",
+        "reservation_action": "retain",
+        "status": "may_have_applied",
+        "submitted_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074"
+      },
+      "sent": 1,
+      "statuses": [
+        "may_have_applied"
+      ]
+    },
+    {
+      "case": "valid_local_reply_not_settlement",
+      "outcome": {
+        "expected_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074",
+        "ledger_effect": "none",
+        "message": "A receiver response was observed. This is not verified settlement; keep the reservation pending.",
+        "reservation_action": "retain",
+        "status": "reply_observed",
+        "submitted_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074"
+      },
+      "sent": 1,
+      "statuses": [
+        "reply_observed"
+      ]
+    },
+    {
+      "case": "bad_request_zero_qty",
+      "outcome": {
+        "expected_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074",
+        "ledger_effect": "none",
+        "message": "Invalid request; no dispatch was attempted.",
+        "reservation_action": "retain",
+        "status": "invalid_request",
+        "submitted_identity": null
+      },
+      "sent": 0,
+      "statuses": [
+        "invalid_request"
+      ]
+    },
+    {
+      "case": "bad_request_blank_client_key",
+      "outcome": {
+        "expected_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074",
+        "ledger_effect": "none",
+        "message": "Invalid request; no dispatch was attempted.",
+        "reservation_action": "retain",
+        "status": "invalid_request",
+        "submitted_identity": null
+      },
+      "sent": 0,
+      "statuses": [
+        "invalid_request"
+      ]
+    },
+    {
+      "case": "connection_failed_after_prior_ambiguity",
+      "outcome": {
+        "expected_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074",
+        "ledger_effect": "none",
+        "message": "The request may already have applied. Keep the reservation and reconcile this exact request before acting.",
+        "reservation_action": "retain",
+        "status": "may_have_applied",
+        "submitted_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074"
+      },
+      "sent": 2,
+      "statuses": [
+        "may_have_applied",
+        "may_have_applied"
+      ]
+    },
+    {
+      "case": "claimed_reply_after_ambiguity",
+      "outcome": {
+        "expected_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074",
+        "ledger_effect": "none",
+        "message": "The request may already have applied. Keep the reservation and reconcile this exact request before acting.",
+        "reservation_action": "retain",
+        "status": "may_have_applied",
+        "submitted_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074"
+      },
+      "sent": 2,
+      "statuses": [
+        "may_have_applied",
+        "may_have_applied"
+      ]
+    },
+    {
+      "case": "changed_payload_same_key",
+      "outcome": {
+        "expected_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074",
+        "ledger_effect": "none",
+        "message": "The request does not match the enrolled reservation and command; this dispatch was blocked.",
+        "reservation_action": "retain",
+        "status": "correlation_blocked",
+        "submitted_identity": null
+      },
+      "sent": 0,
+      "statuses": [
+        "correlation_blocked"
+      ]
+    },
+    {
+      "case": "changed_book",
+      "outcome": {
+        "expected_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074",
+        "ledger_effect": "none",
+        "message": "The request does not match the enrolled reservation and command; this dispatch was blocked.",
+        "reservation_action": "retain",
+        "status": "correlation_blocked",
+        "submitted_identity": null
+      },
+      "sent": 0,
+      "statuses": [
+        "correlation_blocked"
+      ]
+    },
+    {
+      "case": "changed_client_key",
+      "outcome": {
+        "expected_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074",
+        "ledger_effect": "none",
+        "message": "The request does not match the enrolled reservation and command; this dispatch was blocked.",
+        "reservation_action": "retain",
+        "status": "correlation_blocked",
+        "submitted_identity": null
+      },
+      "sent": 0,
+      "statuses": [
+        "correlation_blocked"
+      ]
+    },
+    {
+      "case": "changed_reservation_generation",
+      "outcome": {
+        "expected_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074",
+        "ledger_effect": "none",
+        "message": "The request does not match the enrolled reservation and command; this dispatch was blocked.",
+        "reservation_action": "retain",
+        "status": "correlation_blocked",
+        "submitted_identity": null
+      },
+      "sent": 0,
+      "statuses": [
+        "correlation_blocked"
+      ]
+    },
+    {
+      "case": "opaque_native_retry_configuration",
+      "outcome": {
+        "expected_identity": "84563a36a5a5aff13d05e1402bc13e75bbf8cd45873a12698d4431736703a074",
+        "ledger_effect": "none",
+        "message": "Internal retries hide individual attempts; this dispatch was blocked.",
+        "reservation_action": "retain",
+        "status": "opaque_retries_blocked",
+        "submitted_identity": null
+      },
+      "sent": 0,
+      "statuses": [
+        "opaque_retries_blocked"
+      ]
+    }
+  ],
+  "contrary_controls": {
+    "actual_legacy_broker": {
+      "reference_fallback": "insufficient_evidence",
+      "text_matches_retained_red": true,
+      "type": "Reject"
+    },
+    "native_implicit_retries_lost_then_connect": {
+      "attempt_count": 2,
+      "outcome_unknown": false,
+      "transient": true
+    },
+    "native_malformed_response": {
+      "attempt_count": 1,
+      "outcome_unknown": false,
+      "transient": false
+    }
+  },
+  "expected_sha256": "134c50865d1d3384d5ac64425645f4299a0ead64f62ed9bae507bdcd60fd2d40",
+  "status": "detached_reference_only"
+}

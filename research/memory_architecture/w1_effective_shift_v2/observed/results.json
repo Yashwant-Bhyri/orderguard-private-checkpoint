@@ -1,0 +1,182 @@
+{
+  "ambiguous_fork": {
+    "authorizes_action": false,
+    "coverage_basis": "unverified",
+    "key": "meter.calibration-window",
+    "known_cut": 14,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "proof": null,
+    "schema": "orderguard.memory.effective-claim/v2",
+    "scope": "fictional/warehouse-Q",
+    "status": "AMBIGUOUS_LINEAGE",
+    "valid_at": 15
+  },
+  "beyond_issuer_watermark": {
+    "authorizes_action": false,
+    "coverage_basis": "unverified",
+    "key": "meter.calibration-window",
+    "known_cut": 21,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "proof": null,
+    "schema": "orderguard.memory.effective-claim/v2",
+    "scope": "fictional/warehouse-Q",
+    "status": "COVERAGE_GAP",
+    "valid_at": 15
+  },
+  "corrected_at_new_start": {
+    "authorizes_action": false,
+    "catalog_sha256": "3195209d5a4039722ae10c8d11c19bf3e78b98f8e356c44fa8fc49179baeec1c",
+    "coverage_basis": "externally_pinned_complete_single_key_lineage",
+    "key": "meter.calibration-window",
+    "known_cut": 12,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "proof": {
+      "body_sha256": "0ffa27a5b3b4a728ba10ad5226bc058ea697bd3097a9e6b1134c0e2780eb4a48",
+      "encoding": "UTF-8",
+      "end": 75,
+      "field": "body",
+      "id": "certificate/reissued",
+      "key": "meter.calibration-window",
+      "known_from": 12,
+      "quote": "valid ticks [20,40)",
+      "revision": "corrected",
+      "span_sha256": "10d4044d580b94b0b715f9bef8881ce19b25ebf2e4ebfa1d7eb3b4d0c1075d9e",
+      "start": 56,
+      "valid_interval": [
+        20,
+        40
+      ]
+    },
+    "schema": "orderguard.memory.effective-claim/v2",
+    "scope": "fictional/warehouse-Q",
+    "snapshot_sha256": "36de06f9501404546d3041f4508d9f887b9d54821b46b1bf7f842790c81be9b1",
+    "status": "EVIDENCE_RESOLVED",
+    "valid_at": 20
+  },
+  "corrected_before_new_start": {
+    "absence_scope": "only_the_declared_claim_in_the_pinned_catalog",
+    "authorizes_action": false,
+    "catalog_sha256": "3195209d5a4039722ae10c8d11c19bf3e78b98f8e356c44fa8fc49179baeec1c",
+    "coverage_basis": "externally_pinned_complete_single_key_lineage",
+    "key": "meter.calibration-window",
+    "known_cut": 12,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "proof": null,
+    "schema": "orderguard.memory.effective-claim/v2",
+    "scope": "fictional/warehouse-Q",
+    "snapshot_sha256": "36de06f9501404546d3041f4508d9f887b9d54821b46b1bf7f842790c81be9b1",
+    "status": "NO_APPLICABLE_EVIDENCE",
+    "valid_at": 15
+  },
+  "corrected_inside": {
+    "authorizes_action": false,
+    "catalog_sha256": "3195209d5a4039722ae10c8d11c19bf3e78b98f8e356c44fa8fc49179baeec1c",
+    "coverage_basis": "externally_pinned_complete_single_key_lineage",
+    "key": "meter.calibration-window",
+    "known_cut": 14,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "proof": {
+      "body_sha256": "0ffa27a5b3b4a728ba10ad5226bc058ea697bd3097a9e6b1134c0e2780eb4a48",
+      "encoding": "UTF-8",
+      "end": 75,
+      "field": "body",
+      "id": "certificate/reissued",
+      "key": "meter.calibration-window",
+      "known_from": 12,
+      "quote": "valid ticks [20,40)",
+      "revision": "corrected",
+      "span_sha256": "10d4044d580b94b0b715f9bef8881ce19b25ebf2e4ebfa1d7eb3b4d0c1075d9e",
+      "start": 56,
+      "valid_interval": [
+        20,
+        40
+      ]
+    },
+    "schema": "orderguard.memory.effective-claim/v2",
+    "scope": "fictional/warehouse-Q",
+    "snapshot_sha256": "36de06f9501404546d3041f4508d9f887b9d54821b46b1bf7f842790c81be9b1",
+    "status": "EVIDENCE_RESOLVED",
+    "valid_at": 30
+  },
+  "exclusive_end": {
+    "absence_scope": "only_the_declared_claim_in_the_pinned_catalog",
+    "authorizes_action": false,
+    "catalog_sha256": "3195209d5a4039722ae10c8d11c19bf3e78b98f8e356c44fa8fc49179baeec1c",
+    "coverage_basis": "externally_pinned_complete_single_key_lineage",
+    "key": "meter.calibration-window",
+    "known_cut": 20,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "proof": null,
+    "schema": "orderguard.memory.effective-claim/v2",
+    "scope": "fictional/warehouse-Q",
+    "snapshot_sha256": "36de06f9501404546d3041f4508d9f887b9d54821b46b1bf7f842790c81be9b1",
+    "status": "NO_APPLICABLE_EVIDENCE",
+    "valid_at": 40
+  },
+  "historical_before_correction": {
+    "authorizes_action": false,
+    "catalog_sha256": "3195209d5a4039722ae10c8d11c19bf3e78b98f8e356c44fa8fc49179baeec1c",
+    "coverage_basis": "externally_pinned_complete_single_key_lineage",
+    "key": "meter.calibration-window",
+    "known_cut": 11,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "proof": {
+      "body_sha256": "8c47c2b044c1007243e5db2a829b54de0f0f36dfd4b15652fef8558f8bbd0757",
+      "encoding": "UTF-8",
+      "end": 75,
+      "field": "body",
+      "id": "certificate/original",
+      "key": "meter.calibration-window",
+      "known_from": 5,
+      "quote": "valid ticks [10,40)",
+      "revision": "original",
+      "span_sha256": "3601bdab72ba10b4b6b4bcf8c6a686b06817fe3565001b6e051bf8bc3db419d4",
+      "start": 56,
+      "valid_interval": [
+        10,
+        40
+      ]
+    },
+    "schema": "orderguard.memory.effective-claim/v2",
+    "scope": "fictional/warehouse-Q",
+    "snapshot_sha256": "36de06f9501404546d3041f4508d9f887b9d54821b46b1bf7f842790c81be9b1",
+    "status": "EVIDENCE_RESOLVED",
+    "valid_at": 15
+  },
+  "missing_predecessor": {
+    "authorizes_action": false,
+    "coverage_basis": "unverified",
+    "key": "meter.calibration-window",
+    "known_cut": 14,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "proof": null,
+    "schema": "orderguard.memory.effective-claim/v2",
+    "scope": "fictional/warehouse-Q",
+    "status": "LINEAGE_INCOMPLETE",
+    "valid_at": 15
+  },
+  "missing_source": {
+    "authorizes_action": false,
+    "coverage_basis": "unverified",
+    "key": "meter.calibration-window",
+    "known_cut": 14,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "proof": null,
+    "schema": "orderguard.memory.effective-claim/v2",
+    "scope": "fictional/warehouse-Q",
+    "status": "SOURCE_MISSING",
+    "valid_at": 15
+  },
+  "partial_prior_interval": {
+    "authorizes_action": false,
+    "coverage_basis": "unverified",
+    "key": "meter.calibration-window",
+    "known_cut": 14,
+    "native_bitemporal_coverage": "NOT_REPRESENTED",
+    "proof": null,
+    "schema": "orderguard.memory.effective-claim/v2",
+    "scope": "fictional/warehouse-Q",
+    "status": "SUPERSESSION_MISMATCH",
+    "valid_at": 15
+  }
+}

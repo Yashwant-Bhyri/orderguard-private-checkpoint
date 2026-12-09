@@ -1,0 +1,73 @@
+{
+  "result": "PAPER_PENDING_VIEW",
+  "scope": "demo/desk-A",
+  "cut": {
+    "fixture_clock": "t-close-07",
+    "enrolled_stream": "paper-stream/shared/inc-001",
+    "seq": 6,
+    "hash": "b7fbb42dba6b9798eebf62bbb0a0012b34d25c215810de75fdc34f2cb6b7d928"
+  },
+  "coverage": "closed enrolled fixture only; no production or source completeness",
+  "delivery_count": 8,
+  "deduplicated_observations": 2,
+  "unique_native_events": 6,
+  "retained_working_originals": [
+    {
+      "id": [
+        "paper-stream/shared/inc-001",
+        "O1"
+      ],
+      "reservation_id": "firm/A/amber#1:O1",
+      "original_idempotency_key": "original/O1",
+      "agent": "amber",
+      "node": "firm/A/amber",
+      "native_state": "uncertain",
+      "native_remaining_units": 50.0,
+      "native_reserved_major_USD": 50,
+      "unknown_ack": true
+    },
+    {
+      "id": [
+        "paper-stream/shared/inc-001",
+        "O2"
+      ],
+      "reservation_id": "firm/A/blue#1:O2",
+      "original_idempotency_key": "original/O2",
+      "agent": "blue",
+      "node": "firm/A/blue",
+      "native_state": "acknowledged",
+      "native_remaining_units": 40.0,
+      "native_reserved_major_USD": 40,
+      "unknown_ack": false
+    }
+  ],
+  "per_agent_reserved_major_USD": {
+    "amber": 50,
+    "blue": 40
+  },
+  "pending_reserved_major_USD": 90,
+  "native_pending_position_bounds_by_symbol_in_shares": {
+    "SYN": [
+      0.0,
+      90.0
+    ]
+  },
+  "comparison_cap_major_USD": 100,
+  "scenario_only": {
+    "extra_by_agent_major_USD": {
+      "amber": 10,
+      "blue": 10
+    },
+    "each_agent_if_considered_alone": {
+      "amber": 60,
+      "blue": 50
+    },
+    "shared_committed_plus_one": {
+      "amber": 100,
+      "blue": 100
+    },
+    "shared_committed_plus_all": 110,
+    "over_comparison_cap_by": 10
+  },
+  "admission_or_release": "NONE; comparison only; no reservation created"
+}

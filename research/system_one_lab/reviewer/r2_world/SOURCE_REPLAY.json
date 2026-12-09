@@ -1,0 +1,54 @@
+{
+  "material_full": {
+    "n": [
+      139,
+      139
+    ],
+    "changed": [
+      "899846d9405863"
+    ],
+    "same_ordered_evidence": false,
+    "same_keyless_packet": false,
+    "same_complete_packet": false
+  },
+  "material_lexical": {
+    "n": [
+      12,
+      12
+    ],
+    "changed": [],
+    "same_ordered_evidence": true,
+    "same_keyless_packet": true,
+    "same_complete_packet": false
+  },
+  "disjoint_full": {
+    "n": [
+      82,
+      82
+    ],
+    "changed": [],
+    "same_ordered_evidence": true,
+    "same_keyless_packet": true,
+    "same_complete_packet": true
+  },
+  "disjoint_lexical": {
+    "n": [
+      12,
+      12
+    ],
+    "changed": [],
+    "same_ordered_evidence": true,
+    "same_keyless_packet": true,
+    "same_complete_packet": true
+  },
+  "c259c72e1e6c01.full.missing_decisive_ids": [],
+  "c259c72e1e6c01.lexical.missing_decisive_ids": [
+    "51d65ce0358adc",
+    "899846d9405863"
+  ],
+  "96d9a16a997400.full.missing_decisive_ids": [],
+  "96d9a16a997400.lexical.missing_decisive_ids": [
+    "51d65ce0358adc",
+    "899846d9405863"
+  ]
+}

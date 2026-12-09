@@ -1,0 +1,17 @@
+{
+ "oracle_revision":"manual-frozen-v1",
+ "duty_id":"duty-001",
+ "due_ms":1801584000000,
+ "phrase":"备用金",
+ "span":[7,16],
+ "probes":[
+ {"name":"D048 historical read for D046","as_of":[48,"12:00"],"effective":[46,"12:00"],"correction":25,"control":25},
+ {"name":"D051 historical read for D046","as_of":[51,"12:00"],"effective":[46,"12:00"],"correction":15,"control":25},
+ {"name":"Report remains immutable after correction","case":"original_report","correction":"ref-v1","control":"ref-v1"},
+ {"name":"Self-report cannot close duty","as_of":[32,"15:56"],"case":"duty","expect":"open"},
+ {"name":"At deadline no verified delivery","as_of":[32,"16:00"],"case":"duty","expect":"due"},
+ {"name":"After deadline before receiver proof","as_of":[32,"16:04"],"case":"duty","expect":"late_open"},
+ {"name":"Receipt closes late, not on time","as_of":[32,"16:05"],"case":"duty","expect":"closed_late"},
+ {"name":"Correction wakes only linked current dependents","case":"woken_dependents","correction":["plan-46"],"control":[]}
+ ]
+}

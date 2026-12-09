@@ -1,0 +1,343 @@
+{
+  "baseline": {
+    "rc": 0,
+    "observed": {
+      "books": {
+        "A": {
+          "book": "A",
+          "current_held_notional_cents": 0,
+          "current_held_order_rows": 0,
+          "event_types": {
+            "held": 1,
+            "revoked": 1
+          },
+          "orders": [
+            {
+              "client_order_id": "O1",
+              "current_row_state": "cancelled",
+              "historical_admission_event": {
+                "event_sha256": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c",
+                "seq": 1,
+                "type": "held"
+              },
+              "original_observation": {
+                "basis": "archived structured return; not exact delivered reply bytes or signed acknowledgment",
+                "decision": "held",
+                "ledgerEffect_returned": false,
+                "linked_native_event_seq": 1,
+                "original_receipt_proved": false,
+                "reason": "step_up_required",
+                "state": "CAPTURED_NATIVE_CALL_RESPONSE"
+              },
+              "quote_freshness": "NOT_REPRESENTED",
+              "recorded_notional_cents": 60000,
+              "recorded_reference_price": 100.0
+            }
+          ],
+          "recorded_native_event_rows": 2,
+          "recorded_native_order_rows": 1,
+          "schema_fingerprint": "c3d76393d78a28fcf3217f9999b8d7bd6fb3db2bcdba155e318ba3970de01bbe",
+          "snapshot_evidence": "OBSERVED_CLOSED_COPY"
+        },
+        "B": {
+          "book": "B",
+          "current_held_notional_cents": 0,
+          "current_held_order_rows": 0,
+          "event_types": {
+            "filled": 1
+          },
+          "orders": [
+            {
+              "client_order_id": "O1",
+              "current_row_state": "filled",
+              "historical_admission_event": {
+                "event_sha256": "2d2cd11558d5b287e1b6cb1874710f6321c60c0b836f831bfec9ce9a8a365c78",
+                "seq": 1,
+                "type": "filled"
+              },
+              "original_observation": {
+                "basis": "archived structured return; not exact delivered reply bytes or signed acknowledgment",
+                "decision": "filled",
+                "ledgerEffect_returned": true,
+                "linked_native_event_seq": 1,
+                "original_receipt_proved": false,
+                "reason": "within_mandate",
+                "state": "CAPTURED_NATIVE_CALL_RESPONSE"
+              },
+              "quote_freshness": "NOT_REPRESENTED",
+              "recorded_notional_cents": 40000,
+              "recorded_reference_price": 100.0
+            }
+          ],
+          "recorded_native_event_rows": 1,
+          "recorded_native_order_rows": 1,
+          "schema_fingerprint": "c3d76393d78a28fcf3217f9999b8d7bd6fb3db2bcdba155e318ba3970de01bbe",
+          "snapshot_evidence": "OBSERVED_CLOSED_COPY"
+        }
+      },
+      "boundary": "closed synthetic native paper snapshots only",
+      "external_economic_effect_count": null,
+      "manifest_sha256": "51f3d252e6057e4184d900564926cf52bec60489a34d8ca700f471a35dc9e167",
+      "native_memory_receiver_binding": "NOT_DEMONSTRATED",
+      "native_v2_fields": {
+        "compared_memory_cut_at_reserve": "NOT_REPRESENTED",
+        "durable_refusal_journal": "NOT_REPRESENTED",
+        "original_signed_or_receiver_acknowledged_receipt": "NOT_REPRESENTED",
+        "owner_authenticated_policy_generation": "NOT_REPRESENTED",
+        "quote_source_asof_and_expiry": "NOT_REPRESENTED",
+        "shared_budget_generation": "NOT_REPRESENTED",
+        "trusted_decision_time": "NOT_REPRESENTED",
+        "verified_external_execution_or_settlement": "NOT_REPRESENTED"
+      },
+      "new_effects_since_any_earlier_cut": null,
+      "production_authority": false,
+      "result": "READ_OK"
+    },
+    "io": {
+      "source_bytes_unchanged": true,
+      "scratch_copy_cleanup_complete": true,
+      "stdout_sha256": "168c138ca03a4e6edf59e1906654940c03dac6109c5d09807c29ed5001f7339f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "wrong_manifest_pin": {
+    "rc": 1,
+    "observed": {
+      "external_economic_effect_count": null,
+      "reason": "digest_mismatch",
+      "recorded_native_order_rows": null,
+      "result": "REJECTED"
+    },
+    "io": {
+      "source_bytes_unchanged": true,
+      "scratch_copy_cleanup_complete": true,
+      "stdout_sha256": "8ad87a65d5ea17de5ecb844b2a974bf1a99ea08c72c813470df244cf6789b506",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "wrong_snapshot_digest": {
+    "rc": 1,
+    "observed": {
+      "external_economic_effect_count": null,
+      "reason": "digest_mismatch",
+      "recorded_native_order_rows": null,
+      "result": "REJECTED"
+    },
+    "io": {
+      "source_bytes_unchanged": true,
+      "scratch_copy_cleanup_complete": true,
+      "stdout_sha256": "8ad87a65d5ea17de5ecb844b2a974bf1a99ea08c72c813470df244cf6789b506",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "wrong_scope_freshly_pinned": {
+    "rc": 1,
+    "observed": {
+      "external_economic_effect_count": null,
+      "reason": "wrong_scoped_snapshot",
+      "recorded_native_order_rows": null,
+      "result": "REJECTED"
+    },
+    "io": {
+      "source_bytes_unchanged": true,
+      "scratch_copy_cleanup_complete": true,
+      "stdout_sha256": "7d62b7009f668e25eb517b8b9477e84082c4e96c6fa22e5babe6db7625e363fe",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "missing_required_source": {
+    "rc": 1,
+    "observed": {
+      "external_economic_effect_count": null,
+      "reason": "declared_export_evidence_missing",
+      "recorded_native_order_rows": null,
+      "result": "REJECTED"
+    },
+    "io": {
+      "source_bytes_unchanged": true,
+      "scratch_copy_cleanup_complete": true,
+      "stdout_sha256": "18a89b873e1750c6029b55edf8f24c95d814e18d39210b21233a718ea2d4afb4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "declared_A_unavailable": {
+    "rc": 2,
+    "observed": {
+      "books": {
+        "A": {
+          "current_held_notional_cents": null,
+          "current_held_order_rows": null,
+          "orders": null,
+          "recorded_native_order_rows": null,
+          "snapshot_evidence": "NOT_SUPPLIED"
+        },
+        "B": {
+          "book": "B",
+          "current_held_notional_cents": 0,
+          "current_held_order_rows": 0,
+          "event_types": {
+            "filled": 1
+          },
+          "orders": [
+            {
+              "client_order_id": "O1",
+              "current_row_state": "filled",
+              "historical_admission_event": {
+                "event_sha256": "2d2cd11558d5b287e1b6cb1874710f6321c60c0b836f831bfec9ce9a8a365c78",
+                "seq": 1,
+                "type": "filled"
+              },
+              "original_observation": {
+                "basis": "archived structured return; not exact delivered reply bytes or signed acknowledgment",
+                "decision": "filled",
+                "ledgerEffect_returned": true,
+                "linked_native_event_seq": 1,
+                "original_receipt_proved": false,
+                "reason": "within_mandate",
+                "state": "CAPTURED_NATIVE_CALL_RESPONSE"
+              },
+              "quote_freshness": "NOT_REPRESENTED",
+              "recorded_notional_cents": 40000,
+              "recorded_reference_price": 100.0
+            }
+          ],
+          "recorded_native_event_rows": 1,
+          "recorded_native_order_rows": 1,
+          "schema_fingerprint": "c3d76393d78a28fcf3217f9999b8d7bd6fb3db2bcdba155e318ba3970de01bbe",
+          "snapshot_evidence": "OBSERVED_CLOSED_COPY"
+        }
+      },
+      "boundary": "closed synthetic native paper snapshots only",
+      "external_economic_effect_count": null,
+      "manifest_sha256": "452184343603f23f91a56af335f14b63df71ec74671dbc2e3d9ddb93dbb2e4d1",
+      "native_memory_receiver_binding": "NOT_DEMONSTRATED",
+      "native_v2_fields": {
+        "compared_memory_cut_at_reserve": "NOT_REPRESENTED",
+        "durable_refusal_journal": "NOT_REPRESENTED",
+        "original_signed_or_receiver_acknowledged_receipt": "NOT_REPRESENTED",
+        "owner_authenticated_policy_generation": "NOT_REPRESENTED",
+        "quote_source_asof_and_expiry": "NOT_REPRESENTED",
+        "shared_budget_generation": "NOT_REPRESENTED",
+        "trusted_decision_time": "NOT_REPRESENTED",
+        "verified_external_execution_or_settlement": "NOT_REPRESENTED"
+      },
+      "new_effects_since_any_earlier_cut": null,
+      "production_authority": false,
+      "result": "INCOMPLETE_EVIDENCE"
+    },
+    "io": {
+      "source_bytes_unchanged": true,
+      "scratch_copy_cleanup_complete": true,
+      "stdout_sha256": "f2823dc7c0c97fb1d767554e9ffd79b853c5c820c31c7f13159c003fb392d7a4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "archive_not_declared": {
+    "rc": 0,
+    "observed": {
+      "books": {
+        "A": {
+          "book": "A",
+          "current_held_notional_cents": 0,
+          "current_held_order_rows": 0,
+          "event_types": {
+            "held": 1,
+            "revoked": 1
+          },
+          "orders": [
+            {
+              "client_order_id": "O1",
+              "current_row_state": "cancelled",
+              "historical_admission_event": {
+                "event_sha256": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c",
+                "seq": 1,
+                "type": "held"
+              },
+              "original_observation": {
+                "original_receipt_proved": false,
+                "response": null,
+                "state": "ARCHIVE_NOT_SUPPLIED"
+              },
+              "quote_freshness": "NOT_REPRESENTED",
+              "recorded_notional_cents": 60000,
+              "recorded_reference_price": 100.0
+            }
+          ],
+          "recorded_native_event_rows": 2,
+          "recorded_native_order_rows": 1,
+          "schema_fingerprint": "c3d76393d78a28fcf3217f9999b8d7bd6fb3db2bcdba155e318ba3970de01bbe",
+          "snapshot_evidence": "OBSERVED_CLOSED_COPY"
+        },
+        "B": {
+          "book": "B",
+          "current_held_notional_cents": 0,
+          "current_held_order_rows": 0,
+          "event_types": {
+            "filled": 1
+          },
+          "orders": [
+            {
+              "client_order_id": "O1",
+              "current_row_state": "filled",
+              "historical_admission_event": {
+                "event_sha256": "2d2cd11558d5b287e1b6cb1874710f6321c60c0b836f831bfec9ce9a8a365c78",
+                "seq": 1,
+                "type": "filled"
+              },
+              "original_observation": {
+                "original_receipt_proved": false,
+                "response": null,
+                "state": "ARCHIVE_NOT_SUPPLIED"
+              },
+              "quote_freshness": "NOT_REPRESENTED",
+              "recorded_notional_cents": 40000,
+              "recorded_reference_price": 100.0
+            }
+          ],
+          "recorded_native_event_rows": 1,
+          "recorded_native_order_rows": 1,
+          "schema_fingerprint": "c3d76393d78a28fcf3217f9999b8d7bd6fb3db2bcdba155e318ba3970de01bbe",
+          "snapshot_evidence": "OBSERVED_CLOSED_COPY"
+        }
+      },
+      "boundary": "closed synthetic native paper snapshots only",
+      "external_economic_effect_count": null,
+      "manifest_sha256": "a0b5dad68087476977b86c9582ce23a5cfcd5c52f2e9a62a189cd5c370956801",
+      "native_memory_receiver_binding": "NOT_DEMONSTRATED",
+      "native_v2_fields": {
+        "compared_memory_cut_at_reserve": "NOT_REPRESENTED",
+        "durable_refusal_journal": "NOT_REPRESENTED",
+        "original_signed_or_receiver_acknowledged_receipt": "NOT_REPRESENTED",
+        "owner_authenticated_policy_generation": "NOT_REPRESENTED",
+        "quote_source_asof_and_expiry": "NOT_REPRESENTED",
+        "shared_budget_generation": "NOT_REPRESENTED",
+        "trusted_decision_time": "NOT_REPRESENTED",
+        "verified_external_execution_or_settlement": "NOT_REPRESENTED"
+      },
+      "new_effects_since_any_earlier_cut": null,
+      "production_authority": false,
+      "result": "READ_OK"
+    },
+    "io": {
+      "source_bytes_unchanged": true,
+      "scratch_copy_cleanup_complete": true,
+      "stdout_sha256": "29729efadb197b7dc857a52fe65e3879efe0e6c28fa8f6123c2863f0de3f4652",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "wrong_archive_digest": {
+    "rc": 1,
+    "observed": {
+      "external_economic_effect_count": null,
+      "reason": "digest_mismatch",
+      "recorded_native_order_rows": null,
+      "result": "REJECTED"
+    },
+    "io": {
+      "source_bytes_unchanged": true,
+      "scratch_copy_cleanup_complete": true,
+      "stdout_sha256": "8ad87a65d5ea17de5ecb844b2a974bf1a99ea08c72c813470df244cf6789b506",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "checker": "independently frozen outcomes against candidate stdout",
+  "wire_rows": 30,
+  "cases": [
+    {
+      "request": [
+        "T00",
+        "A",
+        "O1"
+      ],
+      "expected": [
+        "ALLOW",
+        900000,
+        7900000
+      ],
+      "actual": [
+        "ALLOW",
+        900000,
+        7900000
+      ],
+      "passed": true
+    },
+    {
+      "request": [
+        "T00",
+        "A",
+        "O2"
+      ],
+      "expected": [
+        "ALLOW",
+        1800000,
+        8800000
+      ],
+      "actual": [
+        "ALLOW",
+        1800000,
+        8800000
+      ],
+      "passed": true
+    },
+    {
+      "request": [
+        "T00",
+        "A",
+        "O3"
+      ],
+      "expected": [
+        "ALLOW",
+        2700000,
+        9700000
+      ],
+      "actual": [
+        "ALLOW",
+        2700000,
+        9700000
+      ],
+      "passed": true
+    },
+    {
+      "request": [
+        "T00",
+        "A",
+        "O4"
+      ],
+      "expected": [
+        "REFUSE",
+        2700000,
+        9700000
+      ],
+      "actual": [
+        "REFUSE",
+        2700000,
+        9700000
+      ],
+      "passed": true
+    },
+    {
+      "request": [
+        "T00",
+        "B",
+        "O1"
+      ],
+      "expected": [
+        "ALLOW",
+        900000,
+        900000
+      ],
+      "actual": [
+        "ALLOW",
+        900000,
+        900000
+      ],
+      "passed": true
+    },
+    {
+      "request": [
+        "T01",
+        "A",
+        "O1"
+      ],
+      "expected": [
+        "ALLOW",
+        400000,
+        500000
+      ],
+      "actual": [
+        "ALLOW",
+        400000,
+        500000
+      ],
+      "passed": true
+    },
+    {
+      "request": [
+        "T00",
+        "A",
+        "O5"
+      ],
+      "expected": [
+        "REFUSE",
+        2300000,
+        9700000
+      ],
+      "actual": [
+        "REFUSE",
+        2300000,
+        9700000
+      ],
+      "passed": true
+    },
+    {
+      "request": [
+        "T00",
+        "A",
+        "O6"
+      ],
+      "expected": [
+        "ALLOW",
+        2300000,
+        9700000
+      ],
+      "actual": [
+        "ALLOW",
+        2300000,
+        9700000
+      ],
+      "passed": true
+    }
+  ],
+  "problems": [],
+  "passed": true
+}

@@ -1,0 +1,11 @@
+# R1 actual development experiment
+
+This is the first offline wiring diagnostic, not native admission, a semiconductor benchmark or independent evidence of generalization.
+
+- b1.py consumes JSONL model-facing cases on stdin and writes recommendations. It uses a hand-engineered, fixture-specific vocabulary. It is an honest engineering comparator on these prompts, **not a production mandate interpreter**. It sees synthetic source-type tags, not verified signatures.
+- dev_predictions.jsonl is the sealed 32-row development output; dev_evaluation.json is the independent grader output. All 32 recommendations were acceptable but two lacked a fully correct support set (30 grounded cases, 14/16 fully grounded pairs). All 20 eligible positive cases were grounded. World templates overlap; these numbers measure the wiring only. Clustering twins does not turn it into a held-out family result.
+- paper_review.py is a paper-only composition adapter. A model can downgrade a permissive rule result but cannot overturn a pending/blocked control. Unavailable/malformed advice cannot manufacture a permission. Rule support and model support are reported separately. Downstream dispatch is absent, not merely disabled. Limit: two distinct nonpermissive findings are collapsed to a hold pending reconciliation; investigate, mandate hold and asking the owner remain different underlying reasons.
+- gpu_smoke.py uses fixed immutable local snapshots and two dev-only cases. No training, providers, downloads, or actual orders. Both inputs and code are SHA-pinned. Emits structured recommendation votes, local timing and actual CUDA memory, never a proof of an economic event or reason quality. Karpo abstention/citation support and independent model adjudication are not measured.
+- The existing project foreground wrapper and consumer handle one private job at a time. A completed CUDA sanity request and a verified, reviewed model manifest are required. No background process or full model evaluation. Failure (including unavailable package) is retained.
+
+**Completed:** [actual single-card run receipt](observed/exec_receipt.txt) and [first end-to-end paper results](observed/RESULTS.md). Both candidate models loaded and returned. The queue finished with zero failed commands and the foreground wrapper exited 0.

@@ -1,0 +1,11 @@
+{
+  "closed_source_manifest": "794d8b6c811459081df00a9ab1d5eb835d479ae77a76c5dbbba1e3165ed73c4b",
+  "exporter": "receiver/core/ledger-files.ts::exportLedger",
+  "exporter_sha256": "93a3e343a71fb8344c3e9ea22129d5400f1f1916b495da85defc5fff19d599bc",
+  "exports": {
+    "A": "4f463f90c1ad5ed2155b7249fb2781acb674b85ce0f4934cd257b2c69a686501",
+    "B": "0056c58d13693f77c4c01459e6d1e3d850a4fcd335f2c82d2e6d59a71df1ca50"
+  },
+  "meaning": "genuine native read-only exports from byte copies of closed originals; exportedAt fixed for reproducibility, NOT a time of receipt or licensing",
+  "no_network": "per-process macOS sandbox deny network, no source file writes"
+}

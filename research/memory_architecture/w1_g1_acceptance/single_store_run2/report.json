@@ -1,0 +1,185 @@
+{
+  "label": "SINGLE_STORE_SCRATCH_CANDIDATE_ONLY",
+  "entrypoint_sha256": "6bca1406614fccc2e4fc124fdad17a0af22d2e965836fb6f7c82cf9de69c7379",
+  "paper_primitives": "not composed; no real signatures or external Memory binding",
+  "os_workers": [
+    {
+      "os_pid": 82946,
+      "invoked_ns": 668977041,
+      "request_id": "W0",
+      "opened_same_db_before_release": true,
+      "alive_at_release": true,
+      "release_ns": 704710541,
+      "observed_complete_ns": 708421625,
+      "exit": 0,
+      "response": {
+        "new_reservation": true,
+        "reason": "within_cap_reserved",
+        "receipt": {
+          "book": "F0",
+          "cap_cents": 8900,
+          "checked": {
+            "authority_gen": 7,
+            "incarnation": "synthetic-v1-F0",
+            "pending_gen": 0,
+            "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+          },
+          "checked_active": true,
+          "checked_now_ms": 1000,
+          "cost_cents": 3900,
+          "evidence_is_authority": false,
+          "evidence_ref": "metadata-pointer-only",
+          "expected": {
+            "authority_gen": 7,
+            "incarnation": "synthetic-v1-F0",
+            "pending_gen": 0,
+            "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+          },
+          "format": "g1-local-receipt/1",
+          "post_pending_gen": 1,
+          "pre_position_cents": 2400,
+          "pre_reserved_cents": 0,
+          "reason": "within_cap_reserved",
+          "receipt_sha256": "9527a1e661d61f5800e7816e9965d2b32658989723a929483390ee5a2def7734",
+          "request_id": "W0",
+          "request_sha256": "610f257e9a4ed779e58d3695ce645c42f2e6b61addc581c184618ecc43f9cc9a",
+          "tenant": "G1-T",
+          "units": 39,
+          "verdict": "ALLOW"
+        },
+        "state": {
+          "active": true,
+          "asof_ms": 900,
+          "book": "F0",
+          "cap_cents": 8900,
+          "max_age_ms": 100,
+          "now_ms": 1000,
+          "position_cents": 2400,
+          "price_cents": 100,
+          "projected_cents": 6300,
+          "reserved_cents": 3900,
+          "tenant": "G1-T",
+          "vector": {
+            "authority_gen": 7,
+            "incarnation": "synthetic-v1-F0",
+            "pending_gen": 1,
+            "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+          }
+        },
+        "status": "decided",
+        "verdict": "ALLOW"
+      }
+    },
+    {
+      "os_pid": 82947,
+      "invoked_ns": 670275541,
+      "request_id": "W1",
+      "opened_same_db_before_release": true,
+      "alive_at_release": true,
+      "release_ns": 704710541,
+      "observed_complete_ns": 713188916,
+      "exit": 0,
+      "response": {
+        "new_reservation": false,
+        "reason": "expected_vector_mismatch",
+        "receipt": {
+          "book": "F0",
+          "cap_cents": 8900,
+          "checked": {
+            "authority_gen": 7,
+            "incarnation": "synthetic-v1-F0",
+            "pending_gen": 1,
+            "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+          },
+          "checked_active": true,
+          "checked_now_ms": 1000,
+          "cost_cents": null,
+          "evidence_is_authority": false,
+          "evidence_ref": "metadata-pointer-only",
+          "expected": {
+            "authority_gen": 7,
+            "incarnation": "synthetic-v1-F0",
+            "pending_gen": 0,
+            "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+          },
+          "format": "g1-local-receipt/1",
+          "post_pending_gen": 1,
+          "pre_position_cents": 2400,
+          "pre_reserved_cents": 3900,
+          "reason": "expected_vector_mismatch",
+          "receipt_sha256": "68dd9d8b30840a1b328013750e430a263eda2b67290583a6b00b72549bbd24c1",
+          "request_id": "W1",
+          "request_sha256": "32ce43bd88dee4082b1355c2960cab8dfcfe54fee7ea35d566b5ee4bb5a59324",
+          "tenant": "G1-T",
+          "units": 39,
+          "verdict": "HOLD"
+        },
+        "state": {
+          "active": true,
+          "asof_ms": 900,
+          "book": "F0",
+          "cap_cents": 8900,
+          "max_age_ms": 100,
+          "now_ms": 1000,
+          "position_cents": 2400,
+          "price_cents": 100,
+          "projected_cents": 6300,
+          "reserved_cents": 3900,
+          "tenant": "G1-T",
+          "vector": {
+            "authority_gen": 7,
+            "incarnation": "synthetic-v1-F0",
+            "pending_gen": 1,
+            "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+          }
+        },
+        "status": "decided",
+        "verdict": "HOLD"
+      }
+    }
+  ],
+  "expected_vectors": [
+    {
+      "authority_gen": 7,
+      "incarnation": "synthetic-v1-F0",
+      "pending_gen": 0,
+      "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+    },
+    {
+      "authority_gen": 7,
+      "incarnation": "synthetic-v1-F0",
+      "pending_gen": 0,
+      "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+    }
+  ],
+  "winner": "W0",
+  "loser": "W1",
+  "direct_post_race": {
+    "reserved": 3900,
+    "position": 2400,
+    "decisions": 2,
+    "commitment_rows": 1,
+    "pending_gen": 1,
+    "authority_gen": 7
+  },
+  "retry_same": "replayed",
+  "retry_changed": "conflict",
+  "fresh_over_cap": "REFUSE",
+  "fresh_exact_cap": "ALLOW",
+  "revoke_interleave": {
+    "paused_os_pid": 82972,
+    "os_stop_confirmed": true,
+    "paused_ns": 891948625,
+    "admin_commit_returned_ns": 929988833,
+    "resumed_ns": 930878000,
+    "verdict": "HOLD",
+    "reason": "expected_vector_mismatch",
+    "new_reservation": false,
+    "spare_cents_before_stale_attempt": 2600,
+    "attempt_cents": 100,
+    "scope": "paused before processing input; not an instrumented in-transaction check"
+  },
+  "disjoint": "ALLOW",
+  "state_filename": "durable_snapshots.json",
+  "limits": "SQLite lock and OS descriptor observation exclude simultaneous commit and prove overlapping client processes; do not reveal two checks inside the same internal transaction. No terminal receipts, crash windows, signed ingress or historical rereads tested."
+}

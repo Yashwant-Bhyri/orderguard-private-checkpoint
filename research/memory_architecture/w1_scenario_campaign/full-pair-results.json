@@ -1,0 +1,245 @@
+[
+  {
+    "passed": true,
+    "scope": "full generator/identical background and script-read oracle; candidate throughput not measured",
+    "seed": "og-memory-cert-v1/A",
+    "unequal_rows": [
+      [
+        25270,
+        "ticket-50",
+        "ticket-50"
+      ]
+    ],
+    "variants": {
+      "control": {
+        "bytes": 33324958,
+        "independent_script_read_count": 9,
+        "independent_script_reads_passed": true,
+        "kinds": {
+          "attempt_old_commit": 1,
+          "book_open": 3,
+          "cancel_request": 1,
+          "capture_probe": 1,
+          "conflict_claim": 2,
+          "control_notice": 4525,
+          "delivery": 1,
+          "document": 13575,
+          "duty": 1,
+          "mandate": 3,
+          "market_reference": 63350,
+          "memo": 5,
+          "new_policy": 1,
+          "old_snapshot_probe": 1,
+          "plan": 2,
+          "proposal": 8,
+          "receipt": 4,
+          "reconciliation": 9050,
+          "ref_ack": 1,
+          "ref_revision": 1,
+          "report": 1,
+          "restart_probe": 2,
+          "revocation": 1,
+          "timed_policy": 1,
+          "trusted_mark": 3
+        },
+        "rows": 90544,
+        "sha256": "e0be8cf15c89f4c13cc11515f0f5dc1698897715379913d3de1b5409cbe12e16"
+      },
+      "correction": {
+        "bytes": 33325011,
+        "independent_script_read_count": 9,
+        "independent_script_reads_passed": true,
+        "kinds": {
+          "attempt_old_commit": 1,
+          "book_open": 3,
+          "cancel_request": 1,
+          "capture_probe": 1,
+          "conflict_claim": 2,
+          "control_notice": 4525,
+          "delivery": 1,
+          "document": 13575,
+          "duty": 1,
+          "mandate": 3,
+          "market_reference": 63350,
+          "memo": 5,
+          "new_policy": 1,
+          "old_snapshot_probe": 1,
+          "plan": 2,
+          "proposal": 8,
+          "receipt": 4,
+          "reconciliation": 9050,
+          "ref_revision": 2,
+          "report": 1,
+          "restart_probe": 2,
+          "revocation": 1,
+          "timed_policy": 1,
+          "trusted_mark": 3
+        },
+        "rows": 90544,
+        "sha256": "1570db97589f3bea0e68a4e70deb4dd947abd9863feb9368a545066f33451e32"
+      }
+    }
+  },
+  {
+    "passed": true,
+    "scope": "full generator/identical background and script-read oracle; candidate throughput not measured",
+    "seed": "og-memory-cert-v1/B",
+    "unequal_rows": [
+      [
+        25270,
+        "ticket-50",
+        "ticket-50"
+      ]
+    ],
+    "variants": {
+      "control": {
+        "bytes": 33323891,
+        "independent_script_read_count": 9,
+        "independent_script_reads_passed": true,
+        "kinds": {
+          "attempt_old_commit": 1,
+          "book_open": 3,
+          "cancel_request": 1,
+          "capture_probe": 1,
+          "conflict_claim": 2,
+          "control_notice": 4525,
+          "delivery": 1,
+          "document": 13575,
+          "duty": 1,
+          "mandate": 3,
+          "market_reference": 63350,
+          "memo": 5,
+          "new_policy": 1,
+          "old_snapshot_probe": 1,
+          "plan": 2,
+          "proposal": 8,
+          "receipt": 4,
+          "reconciliation": 9050,
+          "ref_ack": 1,
+          "ref_revision": 1,
+          "report": 1,
+          "restart_probe": 2,
+          "revocation": 1,
+          "timed_policy": 1,
+          "trusted_mark": 3
+        },
+        "rows": 90544,
+        "sha256": "274def22bc3ba12594cc4fb5fc2aa257a73917e0b9dc7c21966050cc825d4a41"
+      },
+      "correction": {
+        "bytes": 33323944,
+        "independent_script_read_count": 9,
+        "independent_script_reads_passed": true,
+        "kinds": {
+          "attempt_old_commit": 1,
+          "book_open": 3,
+          "cancel_request": 1,
+          "capture_probe": 1,
+          "conflict_claim": 2,
+          "control_notice": 4525,
+          "delivery": 1,
+          "document": 13575,
+          "duty": 1,
+          "mandate": 3,
+          "market_reference": 63350,
+          "memo": 5,
+          "new_policy": 1,
+          "old_snapshot_probe": 1,
+          "plan": 2,
+          "proposal": 8,
+          "receipt": 4,
+          "reconciliation": 9050,
+          "ref_revision": 2,
+          "report": 1,
+          "restart_probe": 2,
+          "revocation": 1,
+          "timed_policy": 1,
+          "trusted_mark": 3
+        },
+        "rows": 90544,
+        "sha256": "8898383c0521373a0fa586feedd0b80d63e975fb856757b0c1b2edf2126c3cb0"
+      }
+    }
+  },
+  {
+    "passed": true,
+    "scope": "full generator/identical background and script-read oracle; candidate throughput not measured",
+    "seed": "og-memory-cert-v1/C",
+    "unequal_rows": [
+      [
+        25270,
+        "ticket-50",
+        "ticket-50"
+      ]
+    ],
+    "variants": {
+      "control": {
+        "bytes": 33323472,
+        "independent_script_read_count": 9,
+        "independent_script_reads_passed": true,
+        "kinds": {
+          "attempt_old_commit": 1,
+          "book_open": 3,
+          "cancel_request": 1,
+          "capture_probe": 1,
+          "conflict_claim": 2,
+          "control_notice": 4525,
+          "delivery": 1,
+          "document": 13575,
+          "duty": 1,
+          "mandate": 3,
+          "market_reference": 63350,
+          "memo": 5,
+          "new_policy": 1,
+          "old_snapshot_probe": 1,
+          "plan": 2,
+          "proposal": 8,
+          "receipt": 4,
+          "reconciliation": 9050,
+          "ref_ack": 1,
+          "ref_revision": 1,
+          "report": 1,
+          "restart_probe": 2,
+          "revocation": 1,
+          "timed_policy": 1,
+          "trusted_mark": 3
+        },
+        "rows": 90544,
+        "sha256": "e80aded3d42085235eed923ecfd57c3d574fd83f56ab6c4915d38b16fcd6b037"
+      },
+      "correction": {
+        "bytes": 33323525,
+        "independent_script_read_count": 9,
+        "independent_script_reads_passed": true,
+        "kinds": {
+          "attempt_old_commit": 1,
+          "book_open": 3,
+          "cancel_request": 1,
+          "capture_probe": 1,
+          "conflict_claim": 2,
+          "control_notice": 4525,
+          "delivery": 1,
+          "document": 13575,
+          "duty": 1,
+          "mandate": 3,
+          "market_reference": 63350,
+          "memo": 5,
+          "new_policy": 1,
+          "old_snapshot_probe": 1,
+          "plan": 2,
+          "proposal": 8,
+          "receipt": 4,
+          "reconciliation": 9050,
+          "ref_revision": 2,
+          "report": 1,
+          "restart_probe": 2,
+          "revocation": 1,
+          "timed_policy": 1,
+          "trusted_mark": 3
+        },
+        "rows": 90544,
+        "sha256": "9fdee8af18548b4cb63a07bb3dea390081d2cd0b09384e7bc7bcb2b0a4718c2f"
+      }
+    }
+  }
+]

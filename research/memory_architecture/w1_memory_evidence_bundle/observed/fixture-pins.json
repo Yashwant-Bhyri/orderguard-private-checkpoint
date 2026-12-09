@@ -1,0 +1,6 @@
+{
+  "catalog_id": "manifest/fictional/preview-v1",
+  "catalog_sha256": "fd2854f5c7d6588186fdf6b2c6a2e1aea947db6964cf0ec55cf2ab8e34c70ff9",
+  "scope": "fictional/tenant-A/book-A",
+  "snapshot_sha256": "3e8ff4685185d0877fa07789092a7f54de811ec46b990735017e31d67b9297a9"
+}

@@ -1,0 +1,17 @@
+{
+  "status": "demonstrated_v0_input_collision_not_a_v1_implementation",
+  "worlds": {
+    "old_delivery": {
+      "late_report_receiver_seq": 41,
+      "proposed_v1_disposition": "ignore older transport observation; do not mutate ledger",
+      "terminal_receiver_seq": 42,
+      "v0_sha256": "80f44be20d9da58720e4b01c29bd59ea81e15ff52f22bfe24ec52875304e5cb5"
+    },
+    "post_terminal_contradiction": {
+      "late_report_receiver_seq": 43,
+      "proposed_v1_disposition": "hold for reconciliation; do not mutate ledger",
+      "terminal_receiver_seq": 42,
+      "v0_sha256": "80f44be20d9da58720e4b01c29bd59ea81e15ff52f22bfe24ec52875304e5cb5"
+    }
+  }
+}

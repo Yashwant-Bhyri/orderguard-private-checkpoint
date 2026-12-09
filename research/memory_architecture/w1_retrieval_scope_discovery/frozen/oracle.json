@@ -1,0 +1,69 @@
+{
+  "q0/after": {
+    "required_candidate_ids": [
+      "folio-7"
+    ],
+    "status": "candidate_found"
+  },
+  "q0/before": {
+    "required_candidate_ids": [
+      "bulletin-0"
+    ],
+    "status": "candidate_found"
+  },
+  "q0/before-effective": {
+    "required_candidate_ids": [
+      "bulletin-0"
+    ],
+    "status": "candidate_found"
+  },
+  "q0/no-anchor": {
+    "required_candidate_ids": [],
+    "status": "needs_dependency_binding"
+  },
+  "q1/after": {
+    "required_candidate_ids": [
+      "folio-7"
+    ],
+    "status": "candidate_found"
+  },
+  "q1/before": {
+    "required_candidate_ids": [
+      "bulletin-0"
+    ],
+    "status": "candidate_found"
+  },
+  "q1/before-effective": {
+    "required_candidate_ids": [
+      "bulletin-0"
+    ],
+    "status": "candidate_found"
+  },
+  "q1/no-anchor": {
+    "required_candidate_ids": [],
+    "status": "needs_dependency_binding"
+  },
+  "q2/after": {
+    "required_candidate_ids": [
+      "folio-7",
+      "folio-11"
+    ],
+    "status": "competing_candidates"
+  },
+  "q2/before": {
+    "required_candidate_ids": [
+      "bulletin-0"
+    ],
+    "status": "candidate_found"
+  },
+  "q2/before-effective": {
+    "required_candidate_ids": [
+      "bulletin-0"
+    ],
+    "status": "candidate_found"
+  },
+  "q2/no-anchor": {
+    "required_candidate_ids": [],
+    "status": "needs_dependency_binding"
+  }
+}

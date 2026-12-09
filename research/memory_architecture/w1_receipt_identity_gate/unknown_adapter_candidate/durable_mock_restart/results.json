@@ -1,0 +1,158 @@
+{
+  "expected_sha256": "68621ae3d17cef4f9870e0abccb43ae6965785a8e8237a5ba0dd9fb4c1c99981",
+  "observed": "seven safe controls; one deliberately unsafe comparator reproduced",
+  "scenarios": [
+    {
+      "after_jobs": {
+        "explicit-A": "unresolved",
+        "explicit-B": "enrolled"
+      },
+      "caller_attempts": 1,
+      "case": "weak_no_retry",
+      "distinct_caller_processes": true,
+      "economic_effects": [
+        [
+          "client-A",
+          "A"
+        ]
+      ],
+      "prior_unknown_durable": true,
+      "receiver_calls": 1,
+      "result": "held_no_verified_contract"
+    },
+    {
+      "after_jobs": {
+        "explicit-A": "acknowledged",
+        "explicit-B": "enrolled"
+      },
+      "caller_attempts": 2,
+      "case": "strong_same_request",
+      "distinct_caller_processes": true,
+      "economic_effects": [
+        [
+          "client-A",
+          "A"
+        ]
+      ],
+      "prior_unknown_durable": true,
+      "receiver_calls": 2,
+      "result": "confirmed_replay"
+    },
+    {
+      "after_jobs": {
+        "explicit-A": "unresolved",
+        "explicit-B": "enrolled"
+      },
+      "caller_attempts": 1,
+      "case": "strong_payload_diff",
+      "distinct_caller_processes": true,
+      "economic_effects": [
+        [
+          "client-A",
+          "A"
+        ]
+      ],
+      "prior_unknown_durable": true,
+      "receiver_calls": 1,
+      "result": "blocked_request_binding"
+    },
+    {
+      "after_jobs": {
+        "explicit-A": "unresolved",
+        "explicit-B": "enrolled"
+      },
+      "caller_attempts": 1,
+      "case": "strong_receiver_swapped",
+      "distinct_caller_processes": true,
+      "economic_effects": [
+        [
+          "client-A",
+          "A"
+        ]
+      ],
+      "prior_unknown_durable": true,
+      "receiver_calls": 1,
+      "result": "held_contract_mismatch"
+    },
+    {
+      "after_jobs": {
+        "explicit-A": "unresolved",
+        "explicit-B": "enrolled"
+      },
+      "caller_attempts": 1,
+      "case": "strong_key_record_missing",
+      "distinct_caller_processes": true,
+      "economic_effects": [
+        [
+          "client-A",
+          "A"
+        ]
+      ],
+      "prior_unknown_durable": true,
+      "receiver_calls": 1,
+      "result": "held_missing_receipt_binding"
+    },
+    {
+      "after_jobs": {
+        "explicit-A": "unresolved",
+        "explicit-B": "acknowledged"
+      },
+      "caller_attempts": 2,
+      "case": "weak_explicit_disjoint_request",
+      "distinct_caller_processes": true,
+      "economic_effects": [
+        [
+          "client-A",
+          "A"
+        ],
+        [
+          "client-B",
+          "B"
+        ]
+      ],
+      "prior_unknown_durable": true,
+      "receiver_calls": 2,
+      "result": "new_distinct_acknowledged"
+    },
+    {
+      "after_jobs": {
+        "explicit-A": "unresolved",
+        "explicit-B": "enrolled"
+      },
+      "caller_attempts": 1,
+      "case": "weak_alias_under_new_key",
+      "distinct_caller_processes": true,
+      "economic_effects": [
+        [
+          "client-A",
+          "A"
+        ]
+      ],
+      "prior_unknown_durable": true,
+      "receiver_calls": 1,
+      "result": "blocked_request_binding"
+    },
+    {
+      "after_jobs": {
+        "explicit-A": "acknowledged",
+        "explicit-B": "enrolled"
+      },
+      "caller_attempts": 2,
+      "case": "intentionally_unsafe_control",
+      "distinct_caller_processes": true,
+      "economic_effects": [
+        [
+          "client-A",
+          "A"
+        ],
+        [
+          "client-A",
+          "A"
+        ]
+      ],
+      "prior_unknown_durable": true,
+      "receiver_calls": 2,
+      "result": "UNSAFE_duplicate_effect"
+    }
+  ]
+}

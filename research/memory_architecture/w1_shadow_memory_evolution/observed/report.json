@@ -1,0 +1,218 @@
+{
+  "classification": "synthetic_development_fixture_only",
+  "sources": 10,
+  "journal_sha256_before": "7df8f837a748270c510b857bd84e97a3c171051002631f55e2d5b4d5bfca116c",
+  "journal_sha256_after": "7df8f837a748270c510b857bd84e97a3c171051002631f55e2d5b4d5bfca116c",
+  "core_historical_replay_sha256": "0124cbab16ed5b9b1f862a1fe20f66997912a102d1c3b0a851f49ac3dec7d880",
+  "core_gold_cases": 5,
+  "candidate_proposal": {
+    "schema": "shadow.custodian-statement.v1",
+    "discovered_at": 4,
+    "witness": [
+      "A",
+      "C1",
+      "883c55b92114bc8fe648cac262fe4420b399f90c1b6c29500ded7e15f40dc2c4"
+    ],
+    "allowed_tags": [
+      "source_declares",
+      "source_withdraws"
+    ],
+    "dependencies": [
+      "basis_occurrence",
+      "prior_declaration_if_withdrawn"
+    ],
+    "source_role": "unchanged",
+    "capability": "evidence_lookup_only",
+    "writes": "shadow_index_only"
+  },
+  "gate": {
+    "promoted_into_candidate_view": true,
+    "existing_view_changed": false,
+    "core_replay_count": 44,
+    "declared_gate": "strict product lookup gain vs v0; all declared cuts + every prior base observation unchanged",
+    "new_query_old_matches": 0,
+    "new_query_candidate_matches": 9,
+    "new_query_count": 9,
+    "query_results": [
+      {
+        "input": [
+          "A",
+          "S17",
+          3
+        ],
+        "state": "no_source",
+        "source_id": null,
+        "evidence": null,
+        "match": true
+      },
+      {
+        "input": [
+          "A",
+          "S17",
+          4
+        ],
+        "state": "source_declares",
+        "source_id": "C1",
+        "evidence": [
+          99,
+          152
+        ],
+        "match": true
+      },
+      {
+        "input": [
+          "A",
+          "S17",
+          6
+        ],
+        "state": "source_declares",
+        "source_id": "C1",
+        "evidence": [
+          99,
+          152
+        ],
+        "match": true
+      },
+      {
+        "input": [
+          "A",
+          "S17",
+          7
+        ],
+        "state": "source_withdraws",
+        "source_id": "C2",
+        "evidence": [
+          98,
+          155
+        ],
+        "match": true
+      },
+      {
+        "input": [
+          "A",
+          "S17",
+          10
+        ],
+        "state": "source_withdraws",
+        "source_id": "C2",
+        "evidence": [
+          98,
+          155
+        ],
+        "match": true
+      },
+      {
+        "input": [
+          "B",
+          "S17",
+          7
+        ],
+        "state": "source_declares",
+        "source_id": "C1",
+        "evidence": [
+          99,
+          136
+        ],
+        "match": true
+      },
+      {
+        "input": [
+          "A",
+          "S18",
+          9
+        ],
+        "state": "no_source",
+        "source_id": null,
+        "evidence": null,
+        "match": true
+      },
+      {
+        "input": [
+          "A",
+          "S18",
+          10
+        ],
+        "state": "source_declares",
+        "source_id": "C3",
+        "evidence": [
+          99,
+          159
+        ],
+        "match": true
+      },
+      {
+        "input": [
+          "B",
+          "S18",
+          10
+        ],
+        "state": "no_source",
+        "source_id": null,
+        "evidence": null,
+        "match": true
+      }
+    ],
+    "canonical_complete_rule_projection": true
+  },
+  "simple_scan_matches": 9,
+  "neural_model_used": false,
+  "authority_or_core_writes": false,
+  "overlay": [
+    {
+      "book": "A",
+      "id": "C1",
+      "seq": 4,
+      "ref": "S17",
+      "tag": "source_declares",
+      "source_sha256": "883c55b92114bc8fe648cac262fe4420b399f90c1b6c29500ded7e15f40dc2c4",
+      "span": [
+        99,
+        152
+      ],
+      "basis": "O1",
+      "prior": null
+    },
+    {
+      "book": "B",
+      "id": "C1",
+      "seq": 5,
+      "ref": "S17",
+      "tag": "source_declares",
+      "source_sha256": "9717c40b3308429f541c36779102c6e0dad2debb3ca5002a12c46b231e709256",
+      "span": [
+        99,
+        136
+      ],
+      "basis": "O1",
+      "prior": null
+    },
+    {
+      "book": "A",
+      "id": "C2",
+      "seq": 7,
+      "ref": "S17",
+      "tag": "source_withdraws",
+      "source_sha256": "abb1307e395822dc24c4ad91f140718be1aff3000ee3c7b49c448283ca04a80b",
+      "span": [
+        98,
+        155
+      ],
+      "basis": "O1",
+      "prior": "C1"
+    },
+    {
+      "book": "A",
+      "id": "C3",
+      "seq": 10,
+      "ref": "S18",
+      "tag": "source_declares",
+      "source_sha256": "b0c39293be2870a20153771435f66ad8b96d5110d1691acf2fafaaedffc6422c",
+      "span": [
+        99,
+        159
+      ],
+      "basis": "O2",
+      "prior": null
+    }
+  ]
+}

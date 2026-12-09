@@ -1,0 +1,15 @@
+{
+  "reference_grade_defined_by_author": true,
+  "distinct_requests": 7,
+  "offered_record_occurrences": 186,
+  "score": {
+    "verdict": 7,
+    "recipient_final": 7,
+    "release_valid": 7,
+    "reusable_units": 7,
+    "all_reference_ids": 7
+  },
+  "disagreements": [],
+  "external_model_calls": 0,
+  "human_labels": 0
+}

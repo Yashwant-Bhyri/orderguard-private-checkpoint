@@ -1,0 +1,36 @@
+{
+  "scope": "local SQL-error rollback and lost-consumer-response; not native service or power-loss certification",
+  "candidate_sha256": "6bca1406614fccc2e4fc124fdad17a0af22d2e965836fb6f7c82cf9de69c7379",
+  "pass": true,
+  "checks": [
+    {
+      "fault": "after-decision",
+      "committed_counts": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "fault": "after-reservation",
+      "committed_counts": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "fault": "consumer never read committed response; producer killed; authority now inactive",
+      "historical_verdict": "ALLOW",
+      "new_reservation": false,
+      "committed_counts": [
+        1,
+        1,
+        1,
+        400
+      ]
+    }
+  ]
+}

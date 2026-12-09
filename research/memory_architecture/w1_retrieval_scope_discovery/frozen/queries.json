@@ -1,0 +1,116 @@
+[
+  {
+    "dependency_seed_occurrences": [
+      "bulletin-0"
+    ],
+    "known_cut": 12,
+    "qid": "q0/before",
+    "scope": "fictional/room-0",
+    "user_words": "return freezer rack after maintenance",
+    "valid_at": 12
+  },
+  {
+    "dependency_seed_occurrences": [
+      "bulletin-0"
+    ],
+    "known_cut": 20,
+    "qid": "q0/after",
+    "scope": "fictional/room-0",
+    "user_words": "return freezer rack after maintenance",
+    "valid_at": 12
+  },
+  {
+    "dependency_seed_occurrences": [
+      "bulletin-0"
+    ],
+    "known_cut": 20,
+    "qid": "q0/before-effective",
+    "scope": "fictional/room-0",
+    "user_words": "return freezer rack after maintenance",
+    "valid_at": 8
+  },
+  {
+    "dependency_seed_occurrences": [],
+    "known_cut": 20,
+    "qid": "q0/no-anchor",
+    "scope": "fictional/room-0",
+    "user_words": "return freezer rack after maintenance",
+    "valid_at": 12
+  },
+  {
+    "dependency_seed_occurrences": [
+      "bulletin-0"
+    ],
+    "known_cut": 12,
+    "qid": "q1/before",
+    "scope": "fictional/room-1",
+    "user_words": "send welcome package to new tenant",
+    "valid_at": 12
+  },
+  {
+    "dependency_seed_occurrences": [
+      "bulletin-0"
+    ],
+    "known_cut": 20,
+    "qid": "q1/after",
+    "scope": "fictional/room-1",
+    "user_words": "send welcome package to new tenant",
+    "valid_at": 12
+  },
+  {
+    "dependency_seed_occurrences": [
+      "bulletin-0"
+    ],
+    "known_cut": 20,
+    "qid": "q1/before-effective",
+    "scope": "fictional/room-1",
+    "user_words": "send welcome package to new tenant",
+    "valid_at": 8
+  },
+  {
+    "dependency_seed_occurrences": [],
+    "known_cut": 20,
+    "qid": "q1/no-anchor",
+    "scope": "fictional/room-1",
+    "user_words": "send welcome package to new tenant",
+    "valid_at": 12
+  },
+  {
+    "dependency_seed_occurrences": [
+      "bulletin-0"
+    ],
+    "known_cut": 12,
+    "qid": "q2/before",
+    "scope": "fictional/room-2",
+    "user_words": "clear parcel for night loading",
+    "valid_at": 12
+  },
+  {
+    "dependency_seed_occurrences": [
+      "bulletin-0"
+    ],
+    "known_cut": 20,
+    "qid": "q2/after",
+    "scope": "fictional/room-2",
+    "user_words": "clear parcel for night loading",
+    "valid_at": 12
+  },
+  {
+    "dependency_seed_occurrences": [
+      "bulletin-0"
+    ],
+    "known_cut": 20,
+    "qid": "q2/before-effective",
+    "scope": "fictional/room-2",
+    "user_words": "clear parcel for night loading",
+    "valid_at": 8
+  },
+  {
+    "dependency_seed_occurrences": [],
+    "known_cut": 20,
+    "qid": "q2/no-anchor",
+    "scope": "fictional/room-2",
+    "user_words": "clear parcel for night loading",
+    "valid_at": 12
+  }
+]

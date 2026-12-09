@@ -1,0 +1,43 @@
+{
+  "holdout_renamed_exact_evidence": "REJECT_KNOWN_DEVELOPMENT",
+  "holdout_same_root": "REJECT_KNOWN_DEVELOPMENT_ROOT",
+  "masks": [
+    {
+      "assistant_plus_eos_tokens": 15,
+      "decoded_target_exactly_assistant_and_eos": true,
+      "first_target_mask_index": 518,
+      "ids_sha256": "f27554dfea684fa5a98d5561a713e5bd41ed87f59744aca1c7da8fd92906717d",
+      "input_tokens": 533,
+      "labels_sha256": "8f9fb537b5075a0022ff170c13b69504bdb9f9ae58b18452a8f2e41987d2d1ab",
+      "last_target_id": 151645,
+      "prompt_tokens_masked": 518
+    },
+    {
+      "assistant_plus_eos_tokens": 19,
+      "decoded_target_exactly_assistant_and_eos": true,
+      "first_target_mask_index": 646,
+      "ids_sha256": "f607910d5241262b25985c5bf55722ca5acb3a9c2564f2db34a6b5a086d35334",
+      "input_tokens": 665,
+      "labels_sha256": "13225967cc34e0bae7af639525dddfeef036e2c3cd8cb506dea01fe13c9d41ea",
+      "last_target_id": 151645,
+      "prompt_tokens_masked": 646
+    }
+  ],
+  "max_len": 4096,
+  "max_len_8_rows_survive_native_filter": 0,
+  "model_quality_measured": false,
+  "preprocessor": "native train_lora.py row loader, encode and empty-target filter, AST-isolated; no trainer main or AutoTokenizer bootstrap",
+  "roots": 1,
+  "rows": 2,
+  "schema": "og.sft-offline-preflight/v1",
+  "split": "dev_only",
+  "tokenizer": "locally cached Qwen2.5-32B-Instruct tokenizer.json + its exact saved Jinja template via minimal wrapper, not target production model validation",
+  "tokenizer_pins": {
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+  },
+  "tokenizer_snapshot": "5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd",
+  "trainer_sha256": "29f49bc013dd1da33bde28e4d8a31b56f6fe88c38b332b2e43ea328f963443bc",
+  "training_performed": false,
+  "unknown_holdout": "not cleared"
+}

@@ -1,0 +1,1 @@
+For matched grant report 0b88c44691b94f only, the bridge recipient may read ECHO custodian receipt 2728685104d421 for its paid cost-share amount. This does not authorize reading any other ECHO record or using another account to clear a duty.

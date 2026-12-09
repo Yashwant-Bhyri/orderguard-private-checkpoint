@@ -1,0 +1,14 @@
+{
+ "design": "Each case starts with an enrolled exact request A; receiver applies one effect, loses ACK, caller persists unresolved and exits normally; a new caller process must recover from disk. counts=[receiver dispatches, durable effects, local recorded dispatches]. No-backing-contract cases should not invoke the receiver apply endpoint twice.",
+ "cases":[
+   ["weak_no_retry","weak","retry","held_no_verified_contract",[1,1,1]],
+   ["strong_same_request","strong","retry","confirmed_replay",[2,1,2]],
+   ["strong_payload_diff","strong","change","blocked_request_binding",[1,1,1]],
+   ["strong_receiver_swapped","strong","different_receiver","held_contract_mismatch",[1,1,1]],
+   ["strong_key_record_missing","strong","missing_dedup","held_missing_receipt_binding",[1,1,1]],
+   ["weak_explicit_disjoint_request","weak","fresh_B","new_distinct_acknowledged",[2,2,2]],
+   ["weak_alias_under_new_key","weak","new_key_same_intent","blocked_request_binding",[1,1,1]],
+   ["intentionally_unsafe_control","weak","unsafe_blind_retry","UNSAFE_duplicate_effect",[2,2,2]]
+ ],
+ "independent_check":"query two SQLite databases; verify the persisted unknown before resumption, process exits and PID distinctions. Weak-case second effect is intentional red and disqualifies blind retry; not a pass for that control policy."
+}

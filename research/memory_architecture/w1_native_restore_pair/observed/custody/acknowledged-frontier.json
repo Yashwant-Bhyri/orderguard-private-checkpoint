@@ -1,0 +1,15 @@
+{
+  "format": "orderguard/synthetic-native-observation-frontier.v1",
+  "scope": "restore-test/single-paper-book/595c5a7d-c363-484c-ba52-31015828359d",
+  "kind": "parent-captured local native paper-return and verified head only",
+  "heads": [
+    {
+      "seq": 1,
+      "hash": "d8802836ba3c10f41a9c11ca7b2bd0128d4c1208a3e96c5a3de61fcb6fb078ba"
+    },
+    {
+      "seq": 2,
+      "hash": "d7796aa47dc5f00664c5e7fa7ff7c76c9e3b3893e9a30e0fede2fad72b74b689"
+    }
+  ]
+}

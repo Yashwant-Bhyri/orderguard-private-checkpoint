@@ -1,0 +1,3 @@
+{"disposition":"ALLOW","op_id":"p1","phases":{"decision":{"elapsed":3,"end":13,"start":10,"state":"measured"},"queue":{"elapsed":0,"end":10,"start":10,"state":"measured"}},"run_id":"demo-fixture-r1"}
+{"disposition":"HOLD","op_id":"p2","phases":{"decision":{"elapsed":2,"end":22,"start":20,"state":"measured"},"queue":{"elapsed":null,"end":null,"start":null,"state":"missing"}},"run_id":"demo-fixture-r1"}
+{"disposition":"ALLOW","op_id":"p3","phases":{"decision":{"elapsed":1,"end":31,"start":30,"state":"measured"},"queue":{"elapsed":null,"end":null,"start":null,"state":"skipped"}},"run_id":"demo-fixture-r1"}

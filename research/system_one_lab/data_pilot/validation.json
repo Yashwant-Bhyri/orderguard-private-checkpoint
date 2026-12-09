@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "development": 32,
+    "reviewer": 32
+  },
+  "file_sha256": {
+    "model_inputs/development_inputs.jsonl": "bb3148aab53175954a22ee4918402d3b2dd5c2bba91675e113882f47d022daa4",
+    "model_inputs/reviewer_inputs.jsonl": "b4809c1b2f15d66e9be9036bd1c7c8ab5454d3757a33e2b5c16b83353a1f1a3e",
+    "scoring/development_key.jsonl": "e3870e571a36b358ee9330d5dd797fd0b5ff9144eae7c35224b194d0b32e72bf",
+    "scoring/development_world.jsonl": "a41f5db0ec8ac70acb029b843ae25eacab06bce8fa45c719ec9815ffc7589266",
+    "scoring/reviewer_key.jsonl": "5661dcd2d036d28d8f061a3a5dc05f6808da65ab696ba280adcdd0850799818b",
+    "scoring/reviewer_world.jsonl": "71535a5ce8994ad09334e11048a9e5a722968373d94fd7bff41711d71b4769ff"
+  },
+  "future_reinstatements_withheld": 4,
+  "human_adjudicated_labels": 0,
+  "independent_mission_floor_recalculations": 8,
+  "irrelevant_change_pairs_preserve_verdict": 4,
+  "model_runs": 0,
+  "one_field_pairs": 32,
+  "verdict_counts": {
+    "ask_owner": 4,
+    "hold": 12,
+    "investigate": 4,
+    "proceed": 36,
+    "proceed_and_notify": 4,
+    "revise": 4
+  },
+  "world_roots": 32
+}

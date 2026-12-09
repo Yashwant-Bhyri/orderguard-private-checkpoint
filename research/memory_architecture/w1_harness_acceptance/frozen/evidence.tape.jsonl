@@ -1,0 +1,16 @@
+{"book":"RED","cap_cents":10000,"op":"begin","position_cents":0,"seq":1,"tenant":"TA","v":"og-sim-v0"}
+{"book":"BLUE","cap_cents":10000,"op":"begin","position_cents":0,"seq":2,"tenant":"TA","v":"og-sim-v0"}
+{"active":true,"book":"BLUE","id":"M-BLUE","kind":"authority","op":"event","seq":3,"tenant":"TA","v":"og-sim-v0"}
+{"asof_ms":100,"book":"BLUE","id":"Q-BLUE","kind":"quote","max_age_ms":100,"op":"event","price_cents":10,"seq":4,"tenant":"TA","v":"og-sim-v0"}
+{"book":"RED","id":"N-RED","kind":"note","op":"event","seq":5,"tenant":"TA","text":"A descriptive note. Fictional administrative status only.","v":"og-sim-v0"}
+{"book":"RED","now_ms":105,"op":"decision","request_id":"MISSING","seq":6,"tenant":"TA","units":1,"v":"og-sim-v0"}
+{"active":true,"book":"RED","id":"M-RED-V1","kind":"authority","op":"event","seq":7,"tenant":"TA","v":"og-sim-v0"}
+{"book":"RED","now_ms":105,"op":"decision","request_id":"NO-PRICE","seq":8,"tenant":"TA","units":1,"v":"og-sim-v0"}
+{"asof_ms":100,"book":"RED","id":"Q-OLD","kind":"quote","max_age_ms":20,"op":"event","price_cents":100,"seq":9,"tenant":"TA","v":"og-sim-v0"}
+{"book":"RED","now_ms":110,"op":"decision","request_id":"ON-TIME","seq":10,"tenant":"TA","units":1,"v":"og-sim-v0"}
+{"book":"RED","now_ms":130,"op":"decision","request_id":"STALE","seq":11,"tenant":"TA","units":1,"v":"og-sim-v0"}
+{"asof_ms":109,"book":"RED","id":"Q-LATE","kind":"quote","max_age_ms":100,"op":"event","price_cents":40,"seq":12,"tenant":"TA","v":"og-sim-v0"}
+{"book":"RED","now_ms":130,"op":"decision","read_cut":10,"request_id":"BEFORE-INGEST","seq":13,"tenant":"TA","units":1,"v":"og-sim-v0"}
+{"book":"RED","now_ms":130,"op":"decision","request_id":"NOW-FRESH","seq":14,"tenant":"TA","units":1,"v":"og-sim-v0"}
+{"book":"BLUE","now_ms":130,"op":"decision","request_id":"SEPARATE-BOOK","seq":15,"tenant":"TA","units":1,"v":"og-sim-v0"}
+{"book":"RED","op":"end","seq":16,"tenant":"TA","v":"og-sim-v0"}

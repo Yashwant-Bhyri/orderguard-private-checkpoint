@@ -1,0 +1,30 @@
+{
+  "scope":"hand-calculated independently of event generator/resolver; cents; archival report values not rewritten",
+  "ledger_fields":["held_cents","pending_cents","constrained_cents","distinct_partial_receipts","O2_state","last_proposal","accepted"],
+  "cuts":[
+    ["before","2027-03-20T09:59:59Z",[7000000,0,7000000,0,"absent",null,null],[1000000,0,1000000,0,"absent",null,null]],
+    ["proposals","2027-03-20T10:00:00Z",[7000000,2700000,9700000,0,"reserved","O4",false],[1000000,3600000,4600000,0,"reserved","O4",true]],
+    ["partial","2027-03-20T10:01:00Z",[7400000,2300000,9700000,1,"reserved","O4",false],[1400000,3200000,4600000,1,"reserved","O4",true]],
+    ["cancel_requested","2027-03-20T10:02:00Z",[7400000,2300000,9700000,1,"cancel_pending","O4",false],[1400000,3200000,4600000,1,"cancel_pending","O4",true]],
+    ["duplicate","2027-03-20T10:02:30Z",[7400000,2300000,9700000,1,"cancel_pending","O4",false],[1400000,3200000,4600000,1,"cancel_pending","O4",true]],
+    ["before_terminal","2027-03-20T10:02:45Z",[7400000,2300000,9700000,1,"cancel_pending","O5",false],[1400000,4100000,5500000,1,"cancel_pending","O5",true]],
+    ["terminal","2027-03-20T10:03:00Z",[7400000,1400000,8800000,1,"canceled","O5",false],[1400000,3200000,4600000,1,"canceled","O5",true]],
+    ["final","2027-03-20T10:04:00Z",[7400000,2300000,9700000,1,"canceled","O6",true],[1400000,4100000,5500000,1,"canceled","O6",true]]
+  ],
+  "temporal_fields":["value","revision","archived_report_value","archived_report_cited_revision","report_delivered_at_cut"],
+  "temporal":[
+    ["too_early","2027-02-16T12:00:00Z","2027-02-15T07:59:59Z",[null,null,null,null,false],[null,null,null,null,false]],
+    ["issued","2027-02-16T12:00:00Z","2027-02-18T08:30:00Z",[25,1,25,1,false],[91,1,91,1,false]],
+    ["historic","2027-02-16T12:00:00Z","2027-02-18T12:00:00Z",[25,1,25,1,true],[91,1,91,1,true]],
+    ["seen_not_committed","2027-02-16T12:00:00Z","2027-02-20T12:00:00Z",[25,1,25,1,true],[91,1,91,1,true]],
+    ["correction_committed","2027-02-16T12:00:00Z","2027-02-20T12:00:01Z",[15,2,25,1,true],[81,2,91,1,true]],
+    ["corrected","2027-02-16T12:00:00Z","2027-02-21T12:00:00Z",[15,2,25,1,true],[81,2,91,1,true]],
+    ["exclusive_end","2027-03-02T00:00:00Z","2027-03-02T01:00:00Z",[null,null,25,1,true],[null,null,91,1,true]]
+  ],
+  "twin_overrides":{"corrected:T00":[25,1,25,1,true],"correction_committed:T00":[25,1,25,1,true]},
+  "scope_controls":[
+    ["other_book","T00","B","2027-02-16T12:00:00Z","2027-02-21T12:00:00Z",[25,1,null,null,false]],
+    ["unknown_scope","T01","B","2027-02-16T12:00:00Z","2027-02-21T12:00:00Z",[null,null,null,null,false]]
+  ],
+  "proposal_tie_pilot":{"order":["O1","O2","O3","O4"],"T00":[true,true,true,false],"T01":[true,true,true,true]}
+}

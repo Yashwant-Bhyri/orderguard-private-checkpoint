@@ -1,0 +1,25 @@
+{
+  "label": "PASS_READ_ONLY_SHADOW_PREVIEW_ONLY",
+  "entrypoint": "receiver/bridge/paper-v2-shadow.mjs",
+  "source": {
+    "paper-v2-shadow.mjs": "30eca6093857e560300942b6e4f72a5106197d12f342591e777f3cd244577327",
+    "paper-v2-shadow.ts": "3d043837e29dbe5025f46d79cb1e0849fafebc76c0d0e5951f07bee97b8caf24"
+  },
+  "base_oracle_sha256": "d9ec5331e44fc9e7253ee0e653622bba9f140b932ede8abacd7c0d04545f7ef0",
+  "local_read_scope_addendum_sha256": "8f698426c38170f302fd4d95db2f9e9ef13a07e8e1e1467b763ac6eb1dad1d24",
+  "cases": {
+    "A_MATCH": "held 60000 -> cancelled",
+    "B_MATCH": "filled 40000 -> filled",
+    "NO_PRIOR": "no_attributable_order_evidence",
+    "MISMATCH_ACTION": "action_binding_mismatch",
+    "WRONG_MANDATE": "fixture_read_scope_unproved",
+    "ARBITRARY_ROUTE_LABELS": "fixture_read_scope_unproved",
+    "WRONG_EXPECTED_FILE_DIGEST": "rejected; no trusted stdout",
+    "NO_READ_SCOPE": "fixture_read_scope_unproved",
+    "CONFIG_SCOPE_MISMATCH": "fixture_read_scope_unproved",
+    "CONFIG_DIGEST_MISMATCH": "fixture_read_scope_unproved"
+  },
+  "distinct_cases": 10,
+  "reopened_sqlite_business_tables_unchanged_for_all": true,
+  "untested": "No native admission, shared limit update, authenticated issuer, real-time quote, ACK reconstruction, live traffic, exchange or external side effect. Local fixture read authorization is not a portfolio capability."
+}

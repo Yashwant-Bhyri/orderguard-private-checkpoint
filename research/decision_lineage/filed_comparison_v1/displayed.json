@@ -1,0 +1,50 @@
+{
+  "result": "VERIFIED_AGAINST_PINNED_LOCAL_FIGURES",
+  "as_known": "2024-11-01",
+  "requested_measure": "absolute_change_in_reported_fiscal_year_revenue",
+  "value_major_USD": 7750000000,
+  "receipt_id": "sha256:2477af310907a5c0ec5a4b7fb3f6de1cc3bbdc4765567fdd3731e2dab7eab535",
+  "direction": "increase",
+  "operands": [
+    {
+      "id": "sha256:61c3a89df6262e0f4d30a69ca40cce00c2823721164295db0a7a07f473c4ae61",
+      "value": 391035000000,
+      "source": {
+        "form": "10-K",
+        "accession": "0000320193-24-000123",
+        "index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/0000320193-24-000123-index.htm",
+        "source_record_sha256": "bc54d4547e793eccafd53b0b79b426c5dcfdc6c7ed001102685c924854ded70c",
+        "closed_native_db_sha256": "cf2f04c88714ca57712e7805301c3dbb154015eb67c582f81de47e920266addf",
+        "note": "original filing"
+      },
+      "fiscal_period": {
+        "label": "FY2024",
+        "duration": "FY",
+        "end_inclusive": "2024-09-28",
+        "start": null
+      },
+      "filing_public_day": "2024-11-01"
+    },
+    {
+      "id": "sha256:af97303649e4149da5bdcc8ee888e50a4b7b2216541d911ce02bf830968fedfb",
+      "value": 383285000000,
+      "source": {
+        "form": "10-K",
+        "accession": "0000320193-23-000106",
+        "index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/0000320193-23-000106-index.htm",
+        "source_record_sha256": "c71fed6f948ee6fc5d7933ee7fc0b50934add492855492499faf7386e1853fb2",
+        "closed_native_db_sha256": "cf2f04c88714ca57712e7805301c3dbb154015eb67c582f81de47e920266addf",
+        "note": "original filing"
+      },
+      "fiscal_period": {
+        "label": "FY2023",
+        "duration": "FY",
+        "end_inclusive": "2023-09-30",
+        "start": null
+      },
+      "filing_public_day": "2023-11-03"
+    }
+  ],
+  "origin": "two locally pinned 10-K-derived records; not independently authenticated",
+  "period_adjustment": "none; this is not per-week-normalized growth or actual revenue for a single FY"
+}

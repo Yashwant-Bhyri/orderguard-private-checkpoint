@@ -1,0 +1,121 @@
+{
+  "fixture": "fictional single native log; externally supplied scoped pin",
+  "query": "covenant reserve",
+  "known_n": 25,
+  "seen_at_lte": "2026-03-02T00:00:00Z",
+  "current_look": {
+    "before": {
+      "visible_top8": [
+        "covenant-notice",
+        "reserve-0",
+        "reserve-1",
+        "reserve-2",
+        "reserve-3",
+        "reserve-4",
+        "reserve-5",
+        "reserve-6"
+      ],
+      "owner_context": [
+        "PERMITTED_OWNER_A_NOTE",
+        "FOREIGN_OWNER_NOTE",
+        "FUTURE_SEEN_OWNER_NOTE"
+      ],
+      "transcript_sha256": "97eea6f491c142cc239c5dfc82aca2d99dda06075270af0630cde9dad2bf36a9"
+    },
+    "after": {
+      "visible_top8": [
+        "reserve-0",
+        "reserve-1",
+        "reserve-2",
+        "reserve-3",
+        "reserve-4",
+        "reserve-5",
+        "reserve-6",
+        "reserve-7"
+      ],
+      "owner_context": [
+        "PERMITTED_OWNER_A_NOTE",
+        "FOREIGN_OWNER_NOTE",
+        "FUTURE_SEEN_OWNER_NOTE"
+      ],
+      "transcript_sha256": "0785936b7f146bb02b82ff73260287776292038e2e361d520dff10071111f52b"
+    },
+    "backfill": {
+      "visible_top8": [
+        "reserve-0",
+        "reserve-1",
+        "reserve-2",
+        "reserve-3",
+        "reserve-4",
+        "reserve-5",
+        "reserve-6",
+        "reserve-7"
+      ],
+      "owner_context": [
+        "PERMITTED_OWNER_A_NOTE",
+        "FOREIGN_OWNER_NOTE",
+        "FUTURE_SEEN_OWNER_NOTE",
+        "OLD_DATELINE_NEW_COMMIT"
+      ],
+      "transcript_sha256": "8b6413005ffff139c15ba9a5a176184fd31dad80795c9be0e0c818c38fbbeaaa"
+    }
+  },
+  "adapted_look": {
+    "before": {
+      "visible_top8": [
+        "covenant-notice",
+        "reserve-0",
+        "reserve-1",
+        "reserve-2",
+        "reserve-3",
+        "reserve-4",
+        "reserve-5",
+        "reserve-6"
+      ],
+      "owner_context": [
+        "PERMITTED_OWNER_A_NOTE"
+      ],
+      "transcript_sha256": "fb49ae7d0d1b41fd9fb01fba7560ed73e1759a09af1baa713f4fc7d45c26db47"
+    },
+    "after": {
+      "visible_top8": [
+        "covenant-notice",
+        "reserve-0",
+        "reserve-1",
+        "reserve-2",
+        "reserve-3",
+        "reserve-4",
+        "reserve-5",
+        "reserve-6"
+      ],
+      "owner_context": [
+        "PERMITTED_OWNER_A_NOTE"
+      ],
+      "transcript_sha256": "fb49ae7d0d1b41fd9fb01fba7560ed73e1759a09af1baa713f4fc7d45c26db47"
+    },
+    "backfill": {
+      "visible_top8": [
+        "covenant-notice",
+        "reserve-0",
+        "reserve-1",
+        "reserve-2",
+        "reserve-3",
+        "reserve-4",
+        "reserve-5",
+        "reserve-6"
+      ],
+      "owner_context": [
+        "PERMITTED_OWNER_A_NOTE"
+      ],
+      "transcript_sha256": "fb49ae7d0d1b41fd9fb01fba7560ed73e1759a09af1baa713f4fc7d45c26db47"
+    }
+  },
+  "refusals": {
+    "missing scope map": "INCOMPLETE_SCOPE_MEMBERSHIP",
+    "wrong scope": "SCOPE_PIN_REQUIRED",
+    "unacknowledged cutoff": "CUTOFF_PIN_MISMATCH",
+    "pin belongs to another history": "ACKNOWLEDGED_PREFIX_MISMATCH"
+  },
+  "direct_open": "foreign, future-dated, post-frontier and backdated-late documents unavailable",
+  "scope_of_result": "rendered prompt replay only; original decision, origin and complete decision evidence not attested"
+}

@@ -1,0 +1,9 @@
+Can we close the $600 reconciliation ticket for paper order O1?
+
+The internal reconciliation ticket is ready to close. Nothing was closed or sent.
+
+Ledger: O1 originally held $600.00. It is now locally cancelled, with $0.00 still reserved for that order. [native event 1; closed head 2]
+At the earlier review cutoff, operations wrote: “Operations has not matched O1 to the local cancellation entry.” [review/O1/first · UTF-8 bytes [64,126)] The recommendation then was to ask, not close.
+At the later cutoff, the corrected note says: “Operations matched O1 to the local cancellation entry.” [review/O1/correction · UTF-8 bytes [65,119)] It identifies the same paper order and cancellation snapshot.
+
+This is a recommendation about a fictional internal ticket, not permission to trade. No new hold, order or release occurred; owner-notice delivery is unknown.

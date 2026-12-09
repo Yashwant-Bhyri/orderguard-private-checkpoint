@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "aliases": [
+        "OGT-01",
+        "release-check",
+        "O1"
+      ],
+      "binding": {
+        "action_sha256": "5f992f4c7aea8e472f68cf2ffcaaf5df873869ef4f5b115f60c62d389d57391e",
+        "client_order_id": "O1",
+        "creation_event_sha256": "8745b545daac6d3b62a9b5c4673fbb11b6d15296275a1e430d086ca040c7995c",
+        "mandate": "g1a-synthetic-A",
+        "native_order_id": "og_30daf82873a0a64d",
+        "observed_head_sha256": "27f321a8b27d684d6fda597862dd71a5fa780f152725e731fe206268f4254cc1",
+        "scope": "T/A",
+        "ticket": "OGT-01"
+      },
+      "catalog_id": "OGT-01/ops/catalog",
+      "catalog_pin": "2e05ae43aca08f38bac537eab539f2c1c2869d69c39648e0efe1a2ee7be93c99",
+      "memory_pin": "15337c5a2c436ef73983ef4b7f4fde4e1e0d98fc12b97a23f70c1165e8440cd5",
+      "native_action": {
+        "limit_price": 100,
+        "quantity": 6,
+        "side": "buy",
+        "symbol": "SYN"
+      },
+      "native_artifact": "native-A",
+      "required_native_creation": "held",
+      "required_native_current": "cancelled",
+      "snapshot_pin": "d9a7d2bb9931837bd6a5838c0c91d72ed44293fcc3ca402e65238961c1deb7ac"
+    },
+    {
+      "aliases": [
+        "OGT-02",
+        "fill-check",
+        "O2"
+      ],
+      "binding": {
+        "action_sha256": "6673633bd376f98cc90181245e22af67db485f0db4791e7cd05313443e523850",
+        "client_order_id": "O1",
+        "creation_event_sha256": "2d2cd11558d5b287e1b6cb1874710f6321c60c0b836f831bfec9ce9a8a365c78",
+        "mandate": "g1a-synthetic-B",
+        "native_order_id": "og_53c1441d2d43df55",
+        "observed_head_sha256": "2d2cd11558d5b287e1b6cb1874710f6321c60c0b836f831bfec9ce9a8a365c78",
+        "scope": "T/B",
+        "ticket": "OGT-02"
+      },
+      "catalog_id": "OGT-02/ops/catalog",
+      "catalog_pin": "b0212e00c237849227484a2bb9cb37740e3dadde7e268d3516581df89c8315b0",
+      "memory_pin": "9d15ea8afe25c8ffaf422296bdbfd45bcfe77f0d6a8222acea8fac7b28d336ed",
+      "native_action": {
+        "limit_price": 100,
+        "quantity": 4,
+        "side": "buy",
+        "symbol": "SYN"
+      },
+      "native_artifact": "native-B",
+      "required_native_creation": "filled",
+      "required_native_current": "filled",
+      "snapshot_pin": "bcdb70c1e170c5a387f191af9ea74b9c847364a80941383ac3f7dd2a2046a20b"
+    }
+  ],
+  "format": "og.local-ticket-registry/1"
+}

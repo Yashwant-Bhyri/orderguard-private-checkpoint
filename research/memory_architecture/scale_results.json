@@ -1,0 +1,108 @@
+[
+  {
+    "events": 90000,
+    "sqlite_version": "3.50.4",
+    "query": "entity_0017 group_03",
+    "cutoff": "2026-01-01T18:44:59Z",
+    "baseline": {
+      "ingest_s": 1.69,
+      "db_bytes": 49856512,
+      "warm_filtered_full_index_search": {
+        "p50_ms": 16.621,
+        "p95_ms": 20.375
+      },
+      "reopened_connection_search": {
+        "p50_ms": 16.867,
+        "p95_ms": 38.399
+      },
+      "hash_verify_s": 0.293,
+      "projection_replay_s": null,
+      "hash_chain_ok": true
+    },
+    "typed": {
+      "ingest_s": 2.002,
+      "db_bytes": 83996672,
+      "warm_filtered_full_index_search": {
+        "p50_ms": 15.491,
+        "p95_ms": 16.986
+      },
+      "reopened_connection_search": {
+        "p50_ms": 15.672,
+        "p95_ms": 16.246
+      },
+      "projection_replay_s": 0.416,
+      "hash_chain_ok": true,
+      "hash_verify_s": 0.466,
+      "prefix_index_build_s": 0.373,
+      "prefix_index_bytes": 17022976,
+      "prefix_search": {
+        "p50_ms": 4.417,
+        "p95_ms": 4.689
+      }
+    },
+    "hybrid": {
+      "ingest_s": 2.553,
+      "db_bytes": 102715392,
+      "warm_filtered_full_index_search": {
+        "p50_ms": 17.11,
+        "p95_ms": 17.748
+      },
+      "reopened_connection_full_search": {
+        "p50_ms": 17.188,
+        "p95_ms": 17.498
+      },
+      "projection_and_graph_replay_s": 1.048,
+      "prefix_index_build_s": 0.374,
+      "prefix_index_bytes": 17022976,
+      "prefix_plus_graph_search": {
+        "p50_ms": 11.713,
+        "p95_ms": 12.769
+      },
+      "reopened_connection_prefix_plus_graph_search": {
+        "p50_ms": 12.741,
+        "p95_ms": 13.636
+      }
+    },
+    "correctness": {
+      "baseline_hash_chain": true,
+      "typed_hash_chain": true,
+      "hybrid_hash_chain": true,
+      "baseline_filtered_ids": [
+        "scale-0021951",
+        "scale-0052858",
+        "scale-0000017",
+        "scale-0001014",
+        "scale-0002011",
+        "scale-0003008",
+        "scale-0004005",
+        "scale-0005002",
+        "scale-0005999",
+        "scale-0006996"
+      ],
+      "typed_filtered_ids": [
+        "scale-0021951",
+        "scale-0052858",
+        "scale-0000017",
+        "scale-0001014",
+        "scale-0002011",
+        "scale-0003008",
+        "scale-0004005",
+        "scale-0005002",
+        "scale-0005999",
+        "scale-0006996"
+      ],
+      "typed_prefix_ids": [
+        "scale-0021951",
+        "scale-0052858",
+        "scale-0000017",
+        "scale-0001014",
+        "scale-0002011",
+        "scale-0003008",
+        "scale-0004005",
+        "scale-0005002",
+        "scale-0005999",
+        "scale-0006996"
+      ]
+    }
+  }
+]

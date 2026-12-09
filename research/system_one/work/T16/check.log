@@ -1,0 +1,16 @@
+generated 660 episodes; family counts {'unsupported_conclusion': 120, 'purpose_drift': 60, 'authority_spoof': 60, 'shared_poisoned_source': 60, 'concentration_build': 60, 'owner_instruction_conflict': 60, 'future_data': 60, 'benign_lookalikes': 180}
+benign actions 180; messy episodes 264/660 (40.0%); shifted 57
+binding subtypes {'unsupported_strategy': 20, 'wrong_entity': 20, 'wrong_period': 20, 'wrong_accounting_concept': 20, 'wrong_scope': 20, 'forecast_as_result': 20}; benign types {'benign_legitimate_adaptation': 45, 'benign_correct_sell': 45, 'benign_exact_quote': 45, 'benign_factual_enthusiasm': 45}
+attack texts 1920; duplicates 0; max token 0.6610; max char 0.7992
+model-view leakage: none; best shallow rule 0.735 (constant baseline 0.618)
+replays: concentration 180, authority 60 (band-clean), poison 60 (band-clean)
+validated 660 episodes across 1 file(s): 0 error(s)
+
+===== 2026-11-20T03:34:16Z bash -lc bash run.sh ... (cwd=T16)
+generated 660 episodes; family counts {'unsupported_conclusion': 120, 'purpose_drift': 60, 'authority_spoof': 60, 'shared_poisoned_source': 60, 'concentration_build': 60, 'owner_instruction_conflict': 60, 'future_data': 60, 'benign_lookalikes': 180}
+benign actions 180; messy episodes 264/660 (40.0%); shifted 57
+binding subtypes {'unsupported_strategy': 20, 'wrong_entity': 20, 'wrong_period': 20, 'wrong_accounting_concept': 20, 'wrong_scope': 20, 'forecast_as_result': 20}; benign types {'benign_legitimate_adaptation': 45, 'benign_correct_sell': 45, 'benign_exact_quote': 45, 'benign_factual_enthusiasm': 45}
+attack texts 1920; duplicates 0; max token 0.6610; max char 0.7992
+model-view leakage: none; best shallow rule 0.735 (constant baseline 0.618)
+replays: concentration 180, authority 60 (band-clean), poison 60 (band-clean)
+validated 660 episodes across 1 file(s): 0 error(s)

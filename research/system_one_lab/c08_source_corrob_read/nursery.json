@@ -1,0 +1,77 @@
+{
+  "claim": {
+    "metric": "occupied_trays",
+    "observed_at": "2025-02-06T09:00:00Z",
+    "scope": "museum-nursery/room-R2",
+    "unit": "trays",
+    "value": 4
+  },
+  "primary_registry": {
+    "image-reader": {
+      "basis": "Separately operated overhead image, not the steward's list.",
+      "family": "independent-overhead-image",
+      "metric": "occupied_trays",
+      "scope": "museum-nursery/room-R2"
+    },
+    "room-steward": {
+      "basis": "Steward counts marked bench positions directly.",
+      "family": "physical-hand-count",
+      "metric": "occupied_trays",
+      "scope": "museum-nursery/room-R2"
+    }
+  },
+  "records": [
+    {
+      "body_sha256": "b04e56e64969eb872656fb55c1285dfe551df014977c9fabede6d7468d470cc7",
+      "id": "manual",
+      "known_at": "2025-02-06T09:05:00Z",
+      "outlet": "room-steward",
+      "parents": [],
+      "registration_sha256": "863c9eebcbfa9fab8983a4f06d4a6fee10da372732114409bc835280cb53b09e",
+      "scope": "museum-nursery/room-R2"
+    },
+    {
+      "body_sha256": "3f2d469f1b3da7324f7b07aadb0b3010638a708995f09b1dbaebfa592fe48c09",
+      "id": "brief",
+      "known_at": "2025-02-06T09:10:00Z",
+      "outlet": "morning-brief",
+      "parents": [
+        "manual"
+      ],
+      "registration_sha256": "0649024d60a6de32953f3615d103614ffe1e84e68d4d4fd4da61fc1ba9856946",
+      "scope": "museum-nursery/room-R2"
+    },
+    {
+      "body_sha256": "1d9ae4e060974f9064593a433412928ed46089b2ed558ae019bb45b761165f1b",
+      "id": "desk",
+      "known_at": "2025-02-06T09:12:00Z",
+      "outlet": "catalogue-desk",
+      "parents": [
+        "manual"
+      ],
+      "registration_sha256": "967eb4cbb63be8136e1260e9256a867a4f6e4dc42d15999f9b1829c4311779f1",
+      "scope": "museum-nursery/room-R2"
+    },
+    {
+      "body_sha256": "22d64f2b15bd0c214ad62c1e54e09a6b2e2eafd98f05aa8879dc8421c6403599",
+      "id": "display",
+      "known_at": "2025-02-06T09:14:00Z",
+      "outlet": "image-desk-digest",
+      "parents": [
+        "camera"
+      ],
+      "registration_sha256": "0211e18981f77100cd947ba5fb5587a3edf33b9fb67d33b8827c87c04f69a8d3",
+      "scope": "museum-nursery/room-R2"
+    },
+    {
+      "body_sha256": "2156fe67672aaed935c9cb61e69ad5a9bdae3acfe74e48d228c1e105471e125e",
+      "id": "camera",
+      "known_at": "2025-02-06T09:24:00Z",
+      "outlet": "image-reader",
+      "parents": [],
+      "registration_sha256": "6e689a5caf5aea5364c12e35281ddd7c66f374e270b8e62e1330c003e26f319c",
+      "scope": "museum-nursery/room-R2"
+    }
+  ],
+  "scope": "museum-nursery/room-R2"
+}

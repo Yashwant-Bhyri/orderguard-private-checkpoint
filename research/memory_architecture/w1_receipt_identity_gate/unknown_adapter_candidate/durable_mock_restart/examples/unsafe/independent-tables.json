@@ -1,0 +1,69 @@
+{
+  "caller": {
+    "attempts": [
+      {
+        "digest": "26a36518ec41771426851533423fdbbb1bbdd2c00e3bdbae24f59573c65404cb",
+        "intent": "explicit-A",
+        "k": "client-A",
+        "n": 1,
+        "pid": 83713
+      },
+      {
+        "digest": "26a36518ec41771426851533423fdbbb1bbdd2c00e3bdbae24f59573c65404cb",
+        "intent": "explicit-A",
+        "k": "client-A",
+        "n": 2,
+        "pid": 83718
+      }
+    ],
+    "jobs": [
+      {
+        "body": "{\"book\":\"A\",\"generation\":1,\"intent\":\"explicit-A\",\"key\":\"client-A\",\"price_cents\":1000,\"quantity\":2,\"reservation\":\"r-A\",\"sku\":\"X\",\"tenant\":\"sim\"}",
+        "contract": "{\"id\":\"receiver-one\",\"impl\":\"176eda17c47bb274214cd13cdf91fd9b31c588741616dbf80616b5bc50f67ef8\",\"mode\":\"weak\",\"protocol\":\"fixture-v1\"}",
+        "digest": "26a36518ec41771426851533423fdbbb1bbdd2c00e3bdbae24f59573c65404cb",
+        "intent": "explicit-A",
+        "status": "acknowledged"
+      },
+      {
+        "body": "{\"book\":\"B\",\"generation\":1,\"intent\":\"explicit-B\",\"key\":\"client-B\",\"price_cents\":1000,\"quantity\":2,\"reservation\":\"r-B\",\"sku\":\"X\",\"tenant\":\"sim\"}",
+        "contract": "{\"id\":\"receiver-one\",\"impl\":\"176eda17c47bb274214cd13cdf91fd9b31c588741616dbf80616b5bc50f67ef8\",\"mode\":\"weak\",\"protocol\":\"fixture-v1\"}",
+        "digest": "c7c9945ea6a7bed9c915e334b0a2d9f6ca4c952032f1031488c8fea7f3d63d49",
+        "intent": "explicit-B",
+        "status": "enrolled"
+      }
+    ]
+  },
+  "receiver": {
+    "bindings": [],
+    "calls": [
+      {
+        "digest": "26a36518ec41771426851533423fdbbb1bbdd2c00e3bdbae24f59573c65404cb",
+        "k": "client-A",
+        "n": 1
+      },
+      {
+        "digest": "26a36518ec41771426851533423fdbbb1bbdd2c00e3bdbae24f59573c65404cb",
+        "k": "client-A",
+        "n": 2
+      }
+    ],
+    "effects": [
+      {
+        "body": "{\"book\":\"A\",\"generation\":1,\"intent\":\"explicit-A\",\"key\":\"client-A\",\"price_cents\":1000,\"quantity\":2,\"reservation\":\"r-A\",\"sku\":\"X\",\"tenant\":\"sim\"}",
+        "k": "client-A",
+        "n": 1
+      },
+      {
+        "body": "{\"book\":\"A\",\"generation\":1,\"intent\":\"explicit-A\",\"key\":\"client-A\",\"price_cents\":1000,\"quantity\":2,\"reservation\":\"r-A\",\"sku\":\"X\",\"tenant\":\"sim\"}",
+        "k": "client-A",
+        "n": 2
+      }
+    ],
+    "meta": [
+      {
+        "id": "receiver-one",
+        "mode": "weak"
+      }
+    ]
+  }
+}

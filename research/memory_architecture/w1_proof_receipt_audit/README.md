@@ -1,0 +1,24 @@
+# W1-EVID-CUT-01: independent proof-of-receipt assessor
+
+**Decision: narrow generated deck passes after repairing the verifier. Not a production or whole-component pass.** This is the external, CLI-only assessor of the isolated Python/SQLite candidate. It did not import its implementation, use product data, network/model services, GPU, real acknowledgments or external accounts. The executable was hashed as opaque bytes. Inputs and oracle are generated, deterministic, public-to-the-project, and not a statistical holdout. All identifiers, clock values and the local receiver key are synthetic.
+
+## Evidence and chronology
+
+1. Froze the raw literals and expected relations before running candidate code: `FROZEN_CASES.r1.json`, SHA-256 `dd457930be8c530115a342b56c4407277504c8f18a50d66297abdcb9258fe4f9`. The fixture's descriptive “transport” capture maps to the published enum `owner_output`; `send` and authenticated `ack` are distinct later API calls. An event's commit is a returned identifier, not a magic fixture number: the independent expected relationship binds each result to the matching successful insertion recorded on the wire.
+2. First run: 21/21 on 43 requests plus a process restart. A seeded wire adapter trimming white space from the historical payload failed the intended check (20/21). An additional seeded defect which substituted Amber's source commit in Cedar's otherwise identical-looking evidence **escaped** this verifier (21/21). See `RUN.1.json`, `SEEDED.1.json`, `ESCAPED_SCOPE.1.json`. No green was discarded. This was a checker defect, not a finding that the actual candidate shared data.
+3. Froze `FROZEN_ADDENDUM.r2.json`, SHA-256 `eba720945db997207d616398efd704f4872b8d3de2ece8e5a8c7404fdc7c198c`, before checking the strengthened assertions. Original fixture unchanged. Plain control and mutant operations use the same synthetic sequence. The oracle now binds both the independently fetched field and its origin to the exact scoped source commit; two pre-filing raw byte lookups and two wrong-scope attempts complete the addendum. In the negative cases, an error means no affirmative result was returned, **not** proof no duty exists.
+4. Candidate SHA-256 `5969aa97a940084a41c8d80a9a9a86cd39ff28695cec6aa90d99efe59d1d975e`: **25/25, 47 requests across two real CLI processes and one on-disk temporary database**. Same result on a fresh second run. Seeded packet-trimming mutant: **24/25**, failed only literal payload. Seeded cross-book source-commit mutant: **23/25**, failed both control-book source checks. The second simulator intentionally uses the constant 1, the first source commit on this known fresh scratch DB. Positive receipts require a valid synthetic MAC, and even a confirmed transport status leaves human-read unknown. A legitimate ACK in another book, an undelivered ACK and the other attempt did not confirm the primary attempt.
+
+Raw request/response traces and failed check names are in the run JSONs; the commands below can regenerate them (temporary outputs avoid overwriting recorded evidence). Toolchain details and digests of the executable and verifier are in each JSON. Baseline fork HEAD when frozen: `28714a04d755740e80d2ffd954a5454ef9a927d9`. The scratch prototype is outside that commit; use its specific hash above and `ARTIFACTS.sha256` for local evidence. No test on another architecture or toolchain is implied.
+
+## Reproduce from this directory
+
+```sh
+shasum -a 256 -c ARTIFACTS.sha256
+python3 -B verify.py ../w1_proof_receipt/candidate.py --output /tmp/orderguard-independent-clean.json
+python3 -B verify.py ../w1_proof_receipt/candidate.py --mutant --output /tmp/orderguard-independent-trim.json     # expected exit: 1
+python3 -B verify.py seeded_scope_candidate.py --output /tmp/orderguard-independent-scope.json                  # expected exit: 1
+python3 -B verify.r1.py seeded_scope_candidate.py --output /tmp/orderguard-independent-r1-false-green.json        # expected exit: 0; historical checker defect
+```
+
+**Limits.** Covers one late due-only correction at fixed effective instant, repeated UTF-8 quote bytes and scope/occurrence identity, exact packet bytes, one orderly subprocess restart, wrong-book/attempt correlation and a clean book. 'No-op control' here is a book with **no field correction**, not an explicit no-op re-extraction. One approved input pair is not evidence of a real end-to-end capture in OpenCode or of receiver-side reading, receipt ingestion integrity, crash durability, complete empty-stream negative proofs, conflict/corruption policy, authorization, tolerance of stale inputs or search quality. No retrieval configuration comparison, historical software build replication, exchange/production deployment, portfolio claim or load benchmark. These stay open in the component's promotion criteria.

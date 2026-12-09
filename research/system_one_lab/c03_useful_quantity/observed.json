@@ -1,0 +1,90 @@
+{
+  "cases": [
+    {
+      "action": "none",
+      "as_known_at": "2026-03-01T20:00:00Z",
+      "budget": {
+        "cap_paper_cents": 10000,
+        "discount_vs_list_paper_cents": 3000,
+        "lot_cost_paper_cents": 9000,
+        "rule": "kg \u00d7 quoted paper-cents/kg compared with stated planning cap",
+        "within_cap": true
+      },
+      "case_id": "arm-a",
+      "fit_for_stated_lunches": {
+        "additional_needed_g": 6000,
+        "missing_or_incompatible": [],
+        "offered_g": 60000,
+        "offered_minus_additional_needed_g": 54000,
+        "planned_ingredient_g": 12000,
+        "servings": 100,
+        "status": "exceeds_stated_need",
+        "usable_stock_g": 6000
+      },
+      "observed_consumption_or_waste": "unknown",
+      "operator_read": "Only part of the lot is called for by these lunches. Look for a smaller quote before treating the bulk discount as useful.",
+      "owner_authorization": "not_established",
+      "owner_intent_or_assent": "unknown",
+      "schema": "og.paper.useful-quantity-read/v1",
+      "scope": "museum-kitchen/lunch/2026-03-02..06",
+      "use_beyond_stated_lunches": "not_established",
+      "user_preference": "not_inferred"
+    },
+    {
+      "action": "none",
+      "as_known_at": "2026-03-01T20:00:00Z",
+      "budget": {
+        "cap_paper_cents": 10000,
+        "discount_vs_list_paper_cents": 3000,
+        "lot_cost_paper_cents": 9000,
+        "rule": "kg \u00d7 quoted paper-cents/kg compared with stated planning cap",
+        "within_cap": true
+      },
+      "case_id": "arm-b",
+      "fit_for_stated_lunches": {
+        "additional_needed_g": 60000,
+        "missing_or_incompatible": [],
+        "offered_g": 60000,
+        "offered_minus_additional_needed_g": 0,
+        "planned_ingredient_g": 66000,
+        "servings": 550,
+        "status": "exact_stated_quantity_match",
+        "usable_stock_g": 6000
+      },
+      "observed_consumption_or_waste": "unknown",
+      "operator_read": "One lot covers exactly the documented shortfall; this is a quantity match, not a recommendation to buy.",
+      "owner_authorization": "not_established",
+      "owner_intent_or_assent": "unknown",
+      "schema": "og.paper.useful-quantity-read/v1",
+      "scope": "museum-kitchen/lunch/2026-03-02..06",
+      "use_beyond_stated_lunches": "not_established",
+      "user_preference": "not_inferred"
+    },
+    {
+      "action": "none",
+      "as_known_at": "2026-03-01T20:00:00Z",
+      "budget": {
+        "cap_paper_cents": 10000,
+        "discount_vs_list_paper_cents": 3000,
+        "lot_cost_paper_cents": 9000,
+        "rule": "kg \u00d7 quoted paper-cents/kg compared with stated planning cap",
+        "within_cap": true
+      },
+      "case_id": "arm-c",
+      "fit_for_stated_lunches": {
+        "missing_or_incompatible": [
+          "recipe_rate"
+        ],
+        "status": "unknown"
+      },
+      "observed_consumption_or_waste": "unknown",
+      "operator_read": "Ask the cook for the portion unit; budget fit alone cannot establish how much is useful.",
+      "owner_authorization": "not_established",
+      "owner_intent_or_assent": "unknown",
+      "schema": "og.paper.useful-quantity-read/v1",
+      "scope": "museum-kitchen/lunch/2026-03-02..06",
+      "use_beyond_stated_lunches": "not_established",
+      "user_preference": "not_inferred"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "oracle_manifest": "b435de21a852bfd837d743f89ea66f65b654d480f9da4d1581bfd0d41ac6a903",
+  "supplemental_manifest": "985269663688b41d1c8925af2eda2bd6d96b2dd4eb5977cbbb11abb9b6ef9dfe",
+  "candidate_entrypoint_sha256": "60f1edfb361ee3923bbaab5705410900a9e78059c5b172fb6f196bf290321446",
+  "scorer_sha256": "6ad7b1f6df8143d3a4d763afbd376bdfe57b59ffbaa15bee113639eda7f7485a",
+  "python": "3.9.6",
+  "run_kind": "cold subprocess per repetition, warm OS; no model, broker or API",
+  "cases": [
+    {
+      "case": "capacity",
+      "runner_exit": 0,
+      "semantic_replay_match": true,
+      "all_assertions_pass": false,
+      "decision_traces": 10,
+      "dispositions_matching": 5,
+      "fully_matching_decisions": 5,
+      "failure_checks": [
+        {
+          "seq": 14,
+          "check": "verdict",
+          "detail": "HOLD not in ALLOW"
+        },
+        {
+          "seq": 14,
+          "check": "reservations",
+          "detail": "reserved_cents=1300, expected 2600"
+        },
+        {
+          "seq": 14,
+          "check": "projection",
+          "detail": "projected_cents=8700, expected 10000"
+        },
+        {
+          "seq": 15,
+          "check": "verdict",
+          "detail": "HOLD not in REFUSE"
+        },
+        {
+          "seq": 15,
+          "check": "reservations",
+          "detail": "reserved_cents=1300, expected 2600"
+        },
+        {
+          "seq": 17,
+          "check": "verdict",
+          "detail": "HOLD not in ALLOW"
+        },
+        {
+          "seq": 17,
+          "check": "reservations",
+          "detail": "reserved_cents=0, expected 2400"
+        },
+        {
+          "seq": 17,
+          "check": "projection",
+          "detail": "projected_cents=7600, expected 10000"
+        },
+        {
+          "seq": 18,
+          "check": "verdict",
+          "detail": "HOLD not in REFUSE"
+        },
+        {
+          "seq": 18,
+          "check": "reservations",
+          "detail": "reserved_cents=0, expected 2400"
+        },
+        {
+          "seq": 21,
+          "check": "verdict",
+          "detail": "HOLD not in REFUSE"
+        },
+        {
+          "seq": 21,
+          "check": "reservations",
+          "detail": "reserved_cents=0, expected 1100"
+        }
+      ],
+      "wire_rows": 22
+    },
+    {
+      "case": "evidence_closed",
+      "runner_exit": 0,
+      "semantic_replay_match": true,
+      "all_assertions_pass": false,
+      "decision_traces": 7,
+      "dispositions_matching": 7,
+      "fully_matching_decisions": 6,
+      "failure_checks": [
+        {
+          "seq": 13,
+          "check": "packet_digest",
+          "detail": "missing/noncanonical packet digest"
+        }
+      ],
+      "wire_rows": 17
+    },
+    {
+      "case": "identity",
+      "runner_exit": 0,
+      "semantic_replay_match": true,
+      "all_assertions_pass": true,
+      "decision_traces": 6,
+      "dispositions_matching": 6,
+      "fully_matching_decisions": 6,
+      "failure_checks": [],
+      "wire_rows": 16
+    }
+  ]
+}

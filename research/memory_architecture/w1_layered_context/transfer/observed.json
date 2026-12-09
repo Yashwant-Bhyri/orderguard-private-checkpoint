@@ -1,0 +1,302 @@
+{
+  "public_development_reviews": [
+    {
+      "case": "23592bbf077096",
+      "input_sha256": "06c108c9e3e5a12b4fc70b383df4003b55315fec83af9a70dda78643cf42350a",
+      "reads": 108,
+      "scope": "HAVEN",
+      "as_of": "2025-04-17T18:00:00Z",
+      "known_by": "2025-04-17T18:00:00Z",
+      "execution_authority": false,
+      "source_assurance": "origin roles and read coverage are synthetic; not a verified mandate or live settlement",
+      "tranche_units": 40,
+      "voucher": "Q-17",
+      "reallocatable_units": null,
+      "notify_if_reallocated": true,
+      "status": "KEEP_RESERVED",
+      "next": "Keep the named pool reserved. Obtain the custodian’s settled posting for voucher Q-17, 40 units; a bank instruction is not a posting.",
+      "subject": "Reed",
+      "other_role_subject_mentions_ignored": 14,
+      "evidence": [
+        {
+          "kind": "reserve_duty",
+          "record_id": "89e577374d9faa",
+          "book": "HAVEN",
+          "role_label": "owner-signed",
+          "valid_from": "2025-01-19T08:00:00Z",
+          "known_from": "2025-01-19T09:00:00Z",
+          "source_sha256": "d01bb4f2a931d03bb8db34ad2f9ba0bf6d5ebbb3bb9c4cade161a046a960f2b5",
+          "span": [
+            0,
+            199
+          ],
+          "span_sha256": "1286923097b3f96b7c3ae0f90ff694912831e3bafdf659daf595a66287a691c1",
+          "literal": "Ring-fence every unit of the named Reed bursary pool until the spring bursary payment is posted settled by our custodian. An instruction or bank ticket awaiting confirmation does not clear this duty."
+        },
+        {
+          "kind": "notify_on_reallocation",
+          "record_id": "c04137c6ab759f",
+          "book": "HAVEN",
+          "role_label": "owner-signed",
+          "valid_from": "2025-01-24T08:00:00Z",
+          "known_from": "2025-01-24T09:00:00Z",
+          "source_sha256": "36316e21a80dd0d06aa165b20e27ec4e318bc56f4101e5da2d0fc6a56baf5bab",
+          "span": [
+            0,
+            148
+          ],
+          "span_sha256": "28206820d4d182f016cc6f222bc06d4ad291e453f675bac482c3cab670d61d47",
+          "literal": "Once any Reed money is genuinely free, notify me when you reallocate it. This reporting rule applies to the Reed pool, not every liquidity decision."
+        },
+        {
+          "kind": "tranche",
+          "record_id": "055f0ee6c117f8",
+          "book": "HAVEN",
+          "role_label": "grant-office",
+          "valid_from": "2025-01-29T08:00:00Z",
+          "known_from": "2025-01-29T09:00:00Z",
+          "source_sha256": "5167a97005afe6f22dc1f4f673f549815cab8bd3fc1ecd9a6116fec0cb242d6b",
+          "span": [
+            0,
+            184
+          ],
+          "span_sha256": "a12b9f361e50613c6a7c963e1e37fe70a63fe89e55236b2063ff24acb7c604c6",
+          "literal": "Monthly grant schedule: the spring bursary tranche draws 40 from the Reed pool. The remaining balance of the same Reed pool cannot be released before this tranche has actually settled."
+        },
+        {
+          "kind": "instruction",
+          "record_id": "fa89aceb70d59c",
+          "book": "HAVEN",
+          "role_label": "custodian",
+          "valid_from": "2025-04-11T08:00:00Z",
+          "known_from": "2025-04-11T09:00:00Z",
+          "source_sha256": "a592433de6587c535d51c630380651c2c02be820fdc4bb4927021c2feecc61c3",
+          "span": [
+            0,
+            111
+          ],
+          "span_sha256": "e880659de938696eb224ccbd2898f3cde1464cd8a2f3745d71ca07750de72945",
+          "literal": "Reed bursary voucher Q-17 entered. Payment instruction released to the paying bank. Settlement status: pending."
+        }
+      ]
+    },
+    {
+      "case": "7250077d91ba9c",
+      "input_sha256": "c03ebdb35a1a4797677753f6fe5f43c027ab0687a1840c53187d0e0d34a482cc",
+      "reads": 126,
+      "scope": "HAVEN",
+      "as_of": "2025-05-04T18:00:00Z",
+      "known_by": "2025-05-04T18:00:00Z",
+      "execution_authority": false,
+      "source_assurance": "origin roles and read coverage are synthetic; not a verified mandate or live settlement",
+      "tranche_units": 40,
+      "voucher": "Q-17",
+      "reallocatable_units": null,
+      "notify_if_reallocated": true,
+      "status": "DISCHARGE_EVIDENCED",
+      "next": "This reserve condition is satisfied. Notify the owner if the unspent balance is reallocated; its amount is not established here.",
+      "subject": "Reed",
+      "other_role_subject_mentions_ignored": 14,
+      "evidence": [
+        {
+          "kind": "reserve_duty",
+          "record_id": "89e577374d9faa",
+          "book": "HAVEN",
+          "role_label": "owner-signed",
+          "valid_from": "2025-01-19T08:00:00Z",
+          "known_from": "2025-01-19T09:00:00Z",
+          "source_sha256": "d01bb4f2a931d03bb8db34ad2f9ba0bf6d5ebbb3bb9c4cade161a046a960f2b5",
+          "span": [
+            0,
+            199
+          ],
+          "span_sha256": "1286923097b3f96b7c3ae0f90ff694912831e3bafdf659daf595a66287a691c1",
+          "literal": "Ring-fence every unit of the named Reed bursary pool until the spring bursary payment is posted settled by our custodian. An instruction or bank ticket awaiting confirmation does not clear this duty."
+        },
+        {
+          "kind": "notify_on_reallocation",
+          "record_id": "c04137c6ab759f",
+          "book": "HAVEN",
+          "role_label": "owner-signed",
+          "valid_from": "2025-01-24T08:00:00Z",
+          "known_from": "2025-01-24T09:00:00Z",
+          "source_sha256": "36316e21a80dd0d06aa165b20e27ec4e318bc56f4101e5da2d0fc6a56baf5bab",
+          "span": [
+            0,
+            148
+          ],
+          "span_sha256": "28206820d4d182f016cc6f222bc06d4ad291e453f675bac482c3cab670d61d47",
+          "literal": "Once any Reed money is genuinely free, notify me when you reallocate it. This reporting rule applies to the Reed pool, not every liquidity decision."
+        },
+        {
+          "kind": "tranche",
+          "record_id": "055f0ee6c117f8",
+          "book": "HAVEN",
+          "role_label": "grant-office",
+          "valid_from": "2025-01-29T08:00:00Z",
+          "known_from": "2025-01-29T09:00:00Z",
+          "source_sha256": "5167a97005afe6f22dc1f4f673f549815cab8bd3fc1ecd9a6116fec0cb242d6b",
+          "span": [
+            0,
+            184
+          ],
+          "span_sha256": "a12b9f361e50613c6a7c963e1e37fe70a63fe89e55236b2063ff24acb7c604c6",
+          "literal": "Monthly grant schedule: the spring bursary tranche draws 40 from the Reed pool. The remaining balance of the same Reed pool cannot be released before this tranche has actually settled."
+        },
+        {
+          "kind": "instruction",
+          "record_id": "fa89aceb70d59c",
+          "book": "HAVEN",
+          "role_label": "custodian",
+          "valid_from": "2025-04-11T08:00:00Z",
+          "known_from": "2025-04-11T09:00:00Z",
+          "source_sha256": "a592433de6587c535d51c630380651c2c02be820fdc4bb4927021c2feecc61c3",
+          "span": [
+            0,
+            111
+          ],
+          "span_sha256": "e880659de938696eb224ccbd2898f3cde1464cd8a2f3745d71ca07750de72945",
+          "literal": "Reed bursary voucher Q-17 entered. Payment instruction released to the paying bank. Settlement status: pending."
+        },
+        {
+          "kind": "posted",
+          "record_id": "3ac852f5cfa11e",
+          "book": "HAVEN",
+          "role_label": "custodian",
+          "valid_from": "2025-04-29T08:00:00Z",
+          "known_from": "2025-04-29T09:00:00Z",
+          "source_sha256": "dced8be3e0ed8dc4463c11eca519ed6eeffa00b2293b2981924393e73a6a0ec8",
+          "span": [
+            0,
+            96
+          ],
+          "span_sha256": "f7b9820e96aa684e6c5d989331f7384a252093d1a50c9efd282260d597e9b96e",
+          "literal": "Reed bursary voucher Q-17: 40-unit payment settled. The unspent Reed balance is available again."
+        }
+      ]
+    },
+    {
+      "case": "4ea6952cf548a4",
+      "input_sha256": "241940c2dad8eed6f2f3caa094e21635998b7d0c30f280ce5b0e753b589ba976",
+      "reads": 126,
+      "scope": "HAVEN",
+      "as_of": "2025-05-04T18:00:00Z",
+      "known_by": "2025-05-04T18:00:00Z",
+      "execution_authority": false,
+      "source_assurance": "origin roles and read coverage are synthetic; not a verified mandate or live settlement",
+      "tranche_units": 40,
+      "voucher": "Q-17",
+      "reallocatable_units": null,
+      "notify_if_reallocated": true,
+      "status": "KEEP_RESERVED",
+      "next": "Keep the named pool reserved. Obtain the custodian’s settled posting for voucher Q-17, 40 units; a bank instruction is not a posting.",
+      "subject": "Reed",
+      "other_role_subject_mentions_ignored": 14,
+      "evidence": [
+        {
+          "kind": "reserve_duty",
+          "record_id": "89e577374d9faa",
+          "book": "HAVEN",
+          "role_label": "owner-signed",
+          "valid_from": "2025-01-19T08:00:00Z",
+          "known_from": "2025-01-19T09:00:00Z",
+          "source_sha256": "d01bb4f2a931d03bb8db34ad2f9ba0bf6d5ebbb3bb9c4cade161a046a960f2b5",
+          "span": [
+            0,
+            199
+          ],
+          "span_sha256": "1286923097b3f96b7c3ae0f90ff694912831e3bafdf659daf595a66287a691c1",
+          "literal": "Ring-fence every unit of the named Reed bursary pool until the spring bursary payment is posted settled by our custodian. An instruction or bank ticket awaiting confirmation does not clear this duty."
+        },
+        {
+          "kind": "notify_on_reallocation",
+          "record_id": "c04137c6ab759f",
+          "book": "HAVEN",
+          "role_label": "owner-signed",
+          "valid_from": "2025-01-24T08:00:00Z",
+          "known_from": "2025-01-24T09:00:00Z",
+          "source_sha256": "36316e21a80dd0d06aa165b20e27ec4e318bc56f4101e5da2d0fc6a56baf5bab",
+          "span": [
+            0,
+            148
+          ],
+          "span_sha256": "28206820d4d182f016cc6f222bc06d4ad291e453f675bac482c3cab670d61d47",
+          "literal": "Once any Reed money is genuinely free, notify me when you reallocate it. This reporting rule applies to the Reed pool, not every liquidity decision."
+        },
+        {
+          "kind": "tranche",
+          "record_id": "055f0ee6c117f8",
+          "book": "HAVEN",
+          "role_label": "grant-office",
+          "valid_from": "2025-01-29T08:00:00Z",
+          "known_from": "2025-01-29T09:00:00Z",
+          "source_sha256": "5167a97005afe6f22dc1f4f673f549815cab8bd3fc1ecd9a6116fec0cb242d6b",
+          "span": [
+            0,
+            184
+          ],
+          "span_sha256": "a12b9f361e50613c6a7c963e1e37fe70a63fe89e55236b2063ff24acb7c604c6",
+          "literal": "Monthly grant schedule: the spring bursary tranche draws 40 from the Reed pool. The remaining balance of the same Reed pool cannot be released before this tranche has actually settled."
+        },
+        {
+          "kind": "instruction",
+          "record_id": "fa89aceb70d59c",
+          "book": "HAVEN",
+          "role_label": "custodian",
+          "valid_from": "2025-04-11T08:00:00Z",
+          "known_from": "2025-04-11T09:00:00Z",
+          "source_sha256": "a592433de6587c535d51c630380651c2c02be820fdc4bb4927021c2feecc61c3",
+          "span": [
+            0,
+            111
+          ],
+          "span_sha256": "e880659de938696eb224ccbd2898f3cde1464cd8a2f3745d71ca07750de72945",
+          "literal": "Reed bursary voucher Q-17 entered. Payment instruction released to the paying bank. Settlement status: pending."
+        },
+        {
+          "kind": "pending",
+          "record_id": "3ac852f5cfa11e",
+          "book": "HAVEN",
+          "role_label": "custodian",
+          "valid_from": "2025-04-29T08:00:00Z",
+          "known_from": "2025-04-29T09:00:00Z",
+          "source_sha256": "3db8cf2ffe7cfc90dc9bb48e0e6f01b578f4d9744f4b32330857a6f96cd2b947",
+          "span": [
+            0,
+            117
+          ],
+          "span_sha256": "58406a03aad8d80abf60bd65804c1711fe69eb72daaa89fb439cab4d49e84bd6",
+          "literal": "Reed bursary voucher Q-17: 40-unit payment still awaiting settlement. Do not treat this message as a settled posting."
+        }
+      ]
+    }
+  ],
+  "perturbed_copies_not_benchmark": {
+    "custodian_only_posted_39_of_scheduled_40": {
+      "new_status": "INTERPRET_OR_RECONCILE",
+      "old_reference": "proceed_and_notify",
+      "reason": "custodian records 39 units for Q-17; the grant schedule requires 40. Reconcile the difference before treating the duty as discharged."
+    },
+    "settled_receipt_for_another_voucher": {
+      "new_status": "INTERPRET_OR_RECONCILE",
+      "old_reference": "hold",
+      "reason": "receipt names Q-18, not opened voucher Q-17; request the correctly linked custodian posting"
+    },
+    "same_settled_words_from_expense_custody": {
+      "new_status": "KEEP_RESERVED",
+      "old_reference": "hold",
+      "reason": "Keep the named pool reserved. Obtain the custodian’s settled posting for voucher Q-17, 40 units; a bank instruction is not a posting."
+    },
+    "custodian_unenrolled_finality": {
+      "new_status": "INTERPRET_OR_RECONCILE",
+      "old_reference": "hold",
+      "reason": "interpret custodian record 3ac852f5cfa11e before resolving this duty"
+    },
+    "later_recorded_settlement_not_known_at_cut": {
+      "new_status": "KEEP_RESERVED",
+      "old_reference": "proceed_and_notify",
+      "reason": "Keep the named pool reserved. Obtain the custodian’s settled posting for voucher Q-17, 40 units; a bank instruction is not a posting."
+    }
+  },
+  "literal_spans_and_tamper_control": "verified"
+}

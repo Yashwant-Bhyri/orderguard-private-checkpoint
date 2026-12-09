@@ -1,0 +1,70 @@
+# OrderGuard build-plan challenge: what the first green run would not prove
+
+**Decision review · 2026-12-09 · local synthetic fixtures only.** I reviewed the master assembly plan, the Memory certification protocol, the harness contract, scenario translator, candidate and existing implementation boundaries. I ran one controlled source-role experiment against the current harness CLI. The evidence below permits continuing a bounded engineering slice; it does not authorize deploying anything, treating the fixture tape as a product release, running a provider/model or claiming scale.
+
+## 1. One measured counterexample to the proposed sign-off
+
+**Question:** Can two worlds that require opposite decisions become precisely the *same* input to the candidate?
+
+I took the existing 44-row synthetic exact tape and changed one field in memory. At fixture sequence 2, the sole initial T00/A mandate occurrence came from the fixture role `agent` instead of `policy`. Its contents, source ID, asserted kind and all other 43 occurrences were identical. No files or frozen test cases were modified. The authority oracle for this one change is defined outside the translator: only the designated policy role can establish that book's authority, and an agent's assertion cannot do so.
+
+| Surface | Original | One-field contrast |
+|---|---|---|
+| Exact raw tape, SHA-256 of scenario canonical JSONL | `5f190b5e4a4713dfbf82266cdb5fdb5c11b56ac8b9c47140eba3ed19d485185e` | `e06190064339eddd2f0baa0743cbad51596b7f8442f39e648a326fa2083f8769` |
+| Projected wire | 30 rows; `aa5c050570f37add0ec1d07249f83ad7452263b64b85f921c38535cba11f7686` | Byte-identical |
+| First T00/A decision O1 | Valid under the nominal fixture; recorded ALLOW. | Newly run candidate on this wire: ALLOW / within_cap_reserved; 900,000 cents reserved. Correct outcome with no independent policy: **no new reservation**. |
+
+`campaign.wire()` retains the entire mandate row *as an authority event* but drops role. A list of **omitted rows** cannot detect this. Neither a second scorer which starts at the wire nor model quality can recover an erased distinction. This is not evidence of a defect in live authentication, nor an arithmetic defect inside v0's explicitly trusted-fixture scope. It is a direct refutation of using the projection for role-sensitive certification. For G0-wire the nominal smoke remains valid; label the contrast `UNREPRESENTABLE / NOT SCORED` unless an independently enforced ingress gate explicitly rejects it. For G1, both raw worlds must reach the measured intake and diverge there. Checking role text alone is not authentication: real-core tests should use synthetic signing keys with independently established role/scope bindings.
+
+Reproduce from the fork root, without writing fixtures:
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 - <<'PY'
+import sys, json, hashlib, copy, subprocess
+from pathlib import Path
+base=Path('research/memory_architecture')
+scenario=base/'w1_scenario_campaign'
+sys.path.insert(0,str(scenario))
+from campaign import codec,wire
+a=[json.loads(l) for l in (scenario/'rich-exact.jsonl').read_bytes().splitlines()]
+b=copy.deepcopy(a)
+hits=[r for r in b if (r['tenant'],r['book'],r['source_id'],r['kind'])==('T00','A','mandate-v1','mandate')]
+assert len(hits)==1 and hits[0]['fixture_seq']==2 and hits[0]['role']=='policy'
+hits[0]['role']='agent'
+def enc(rows):return b''.join(codec(r) for r in rows)
+for rows in (a,b):print('raw', hashlib.sha256(enc(rows)).hexdigest())
+wa,wb=enc(wire(a)),enc(wire(b))
+assert wa==wb
+print('wire',len(wb.splitlines()),hashlib.sha256(wb).hexdigest())
+r=subprocess.run([sys.executable,str(base/'w1_integrated_harness'/'harness.py')],input=wb,capture_output=True,check=True)
+for i,o in zip(map(json.loads,wb.splitlines()),map(json.loads,r.stdout.splitlines())):
+    if (i['tenant'],i['book'],i['op'],i.get('request_id'))==('T00','A','decision','O1'):
+        print(o['verdict'],o['reason'],o['reserved_cents'])
+PY
+```
+
+## 2. The disagreements and resolutions
+
+1. **“Run the real core before load.”** Yes for throughput and latency claims; no to waiting for 181 days of realism before testing that the load meter detects a queue. Start a tiny truthful *instrument check* once restart parity holds. Run both normal and intentionally stalled configurations on the same open-loop schedule. If the meter calls the stalled arm healthy, fix measurement before scaling the campaign. This does not advance the performance gate.
+2. **“Quarantine the affected exposure bucket.”** Too narrow if books share a mandate or envelope; too broad if it means disabling all tenants. The correct boundary is the **dependency closure of uncertain exposure**: reserve a sound worst-case bound under every relevant limit, and stop risk-increasing requests only where safety cannot be established. Unrelated accounts stay live. Test two children of a shared cap and one truly disjoint account. A matched clean request with provably sufficient slack should remain eligible. Buys-only v0 says nothing about whether a purported risk-reducing sell is safe.
+3. **“Same terminal snapshot with a fresh transport ID means either replay or conflict.”** This is a false binary. Distinguish transport occurrence, logical order incarnation, source identity and snapshot contents. In the stated no-bust/no-replacement fixture, the same verified order incarnation, terminal disposition, complete economic fields and cumulative fill can be a zero-delta *observation*, not proof there was only one delivery. Keep both source occurrences and provenance. An untrusted duplicate cannot undo a previously authoritative terminal or force unbounded denial of service just by being present. An authenticated incompatible report, mismatched incarnation, changed total or ambiguous revision is not a duplicate; reconcile, retain or bound unresolved exposure and quarantine the closure as needed. Ordering and idempotency need an explicit upstream contract; merely supplying a revision number does not prove source authorship, completeness or economic equivalence. No duplicate can release twice. The independent tester reported an availability failure on legitimate repeated terminal observations; its proper class is **false hold after known release**, not over-admission.
+4. **“A stale read held, therefore historical Memory works.”** No. New admission on a stale snapshot must not reserve; historical reading of a prior observation must return its archived bytes, source cut and recipient or a truthful unavailable status. A held stale *attempt* need not pretend a packet was delivered when none was; a fresh request ID with an old cut is not a replay of an archived prior decision. Expose `admit_current`, `read_as_of` and `read_original_delivery` as distinct operations in the plan. The freeze is against G1/product claims, not an instruction to turn v0 admissions into an archive API.
+
+## 3. The smallest defensible assembly order
+
+| Checkpoint | What actually runs | Promotion evidence; failure consequence |
+|---|---|---|
+| G0-wire: adapter/prototype smoke | Frozen JSONL through the single-writer CLI using the existing proof store and paper projection, with stubs and independently expected outputs. | Show matched positive and negative requests, exact evidence digest and receiver acknowledgment where a model packet was delivered, and every reserve delta. Report each known red by case. Not W1 or a product engine. |
+| G0-representation: before widening | Raw-world twin plus decision-level coverage table. Each obligation names the distinguishing raw inputs (roles, publication/effective/observed/commit time, generation, scope, receipt lineage), observed software boundary and expected disposition. | Reject/diverge the role pair above; paired late correction must change “known now” but not original delivery. Unsupported distinctions get explicit exclusion, denominator and consequence. A different hash alone is not sufficient, and an unchanged hash is allowed when disposition legitimately cannot change. |
+| G1a: nominated real implementation | Typed Memory read/capture → actual internal admission/reservation → isolated synthetic paper receiver → independent auditor. One matched safe allowance and unsafe refusal/hold, then partial, missing/unknown and true terminal. Capture state and exact presentation before and after reopening from persistent files. | Paths/version/commands; identity and policy provenance; pending+position cut; direct post-commit read from durable store and correlated decision/effect IDs; independent oracle from raw events. Score all proposed actions including timeouts/refusals, claims and state. No stub in place of commit or recovery. If unsupported, record BLOCKED; do not add a new adjudicator just to make a test pass. |
+| G1b: jointly owned invariants | Two independently started processes against the same durable bound. Use a barrier between read and commit; race two orders that each fit alone/only one fits jointly; race a committed revocation or freshness expiry against a paused decision. Kill before commit vs after commit/before acknowledgment. Retry same vs changed payload. Mechanically check both legal serializations when intervals overlap. | At most one admitted when both cannot fit; after prior completed revocation, no new reserve; no duplicate/released-twice effect or lost acknowledged receipt after recovery. A later revocation need not invalidate an earlier valid commit. Proof must bind *policy and pending versions* in the same commit predicate or an equivalent linearizable mechanism. One interpreter replaying an arbitrarily ordered tape is not this experiment. No false global freeze. Retain invariant-specific evidence, including actual model-runtime compaction separately if required for W1. |
+| G1c / G2 / G3: after the vertical slice | Rich focal chronology on actual candidate, plus a structurally distinct intervention; a separate open-loop instrument check, mixed-load tiers, and separately matched semantic baselines. | The 90,544 generated chronology includes only eight proposal rows. It is a coverage input, not a throughput result; indicate actual offers/commits, decision strata, focal-vs-distractor distribution and what the model received. Semantic shadow evaluations may proceed on validated published evidence semantics without waiting for all-scale capacity; do not promote to release until each required certificate passes. |
+
+**Which core to reuse.** The integrated v0 already imports `w1_proof_receipt/candidate.py` and `paper_risk_retry_candidate/candidate.py`; saying it uses no real code would be false. Those are research prototypes. The harness also keeps gates, source IDs, order prices and decision identities in Python memory and splits proof vs ledger stores. It is not enough to reopen both databases: demonstrate convergence of receipt/audit and reservation after an interrupt anywhere between them, with uncertainty until reconciliation. Consult `python/orderguard_autonomy/admission.py` for existing signed admission semantics and `receiver/core/receiver-core.ts` for existing persisted transaction/idempotency machinery. They are **not interchangeable**: process-local locking is not multiprocess commit; native immediate paper fill/locally held approval is not an exchange partial fill. Name exactly one authoritative writer for each economic fact and use read-only mirrors. Prefer adapting the existing internal paths with synthetic role/receipt verifiers and an explicit mapping; run the v0 prototype only as a differential control. If neither existing implementation fulfills a required transition, write the *missing boundary* behind a stable interface and nominate it explicitly; do not maintain three “true” ledgers. The independent oracle must not import candidate rules.
+
+**Small workload instrument proof (proposed, not run):** 2 workers / 1 bounded queue / shared durable candidate; an independent clock offers 20 decisions/s for 10 s split evenly hot/disjoint, plus explicit deterministic receipts. Predeclare accepted/rejected/held/timeouts and preserve every scheduled timestamp and unique ID. In the paused arm stop only the hot handler for 2 s (about 20 hot offers), then resume. Independently reconcile scheduled, offered, dropped-before-enqueue, queued/in-flight, rejected, committed and reconciled counts; show a rise in hot oldest-pending age and latency since *planned offer*, then drain. If the architecture has one shared queue, predict and report head-of-line effects rather than claiming the disjoint scope is fast. Repeat the normal and stalled arms on identical input; the normal arm need not meet production SLOs. Include a hard fake-ack control in which an acknowledgment with no durable receipt is detected. No 90k/900k claim from this exercise.
+
+**Disposition:** freeze the *narrow* direction and its ownership now, not an architecture-wide “passed” label. Existing isolated wire work can finish and be kept. An independent verifier owns rich-world oracle and counterexamples. Separate wire, representation, real-core correctness/recovery, scale, semantic usefulness and operational readiness in founder status. No release or roadmap expansion from a generated tape, archive hash, or single green adapter alone.
+
+### Final independent review of the revised plan
+
+I read `08_REVISED_HARNESS_BUILD_PLAN.md` after both exchanges. **Approve its order and its limited G0-P GO; do not certify G1, the product or Memory.** The second scenario distinguishing a late partial with an unseen delivery ID from a known exact retransmission supports *keeping the ambiguity*, not silently treating it as a terminal repeat. Add three separately scored operations to the G1 ticket: **what was actually delivered**, **what was knowable at effective time X / commit cut C even if no packet was requested then**, and **what is authorized now**. The first can succeed even if the second cannot. Capture both OS process identities, shared persistent budget binding, overlapping invocation/response intervals and a direct post-commit read for the race claims. No objection to the bounded next package.

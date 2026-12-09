@@ -1,0 +1,61 @@
+{
+  "boundary": "OUT-OF-BAND TEST DRIVER, NOT PRODUCT SIGNATURE ENFORCEMENT",
+  "fixture": "c62848b6d1fc5a2bab61800cea5fd19d9ac58cd7bd18230eb37d240cec05cfc4",
+  "checked": [
+    {
+      "case": "valid",
+      "enabled": true,
+      "reason": "ok"
+    },
+    {
+      "case": "changed-limit",
+      "enabled": false,
+      "reason": "unsigned-cap-or-opening"
+    },
+    {
+      "case": "changed-scope",
+      "enabled": false,
+      "reason": "scope-mismatch"
+    },
+    {
+      "case": "changed-tenant",
+      "enabled": false,
+      "reason": "scope-mismatch"
+    },
+    {
+      "case": "changed-opening",
+      "enabled": false,
+      "reason": "unsigned-cap-or-opening"
+    },
+    {
+      "case": "fractional-cap",
+      "enabled": false,
+      "reason": "integer-cents-required"
+    },
+    {
+      "case": "wire-replaced",
+      "enabled": false,
+      "reason": "tape-mismatch"
+    },
+    {
+      "case": "changed-document",
+      "enabled": false,
+      "reason": "signature-invalid"
+    },
+    {
+      "case": "damaged-signature",
+      "enabled": false,
+      "reason": "signature-invalid"
+    },
+    {
+      "case": "unpinned-issuer",
+      "enabled": false,
+      "reason": "untrusted-test-issuer"
+    }
+  ],
+  "valid_fixture_paper_run": {
+    "candidate_rows": 22,
+    "decisions": 10,
+    "candidate_sha256": "60f1edfb361ee3923bbaab5705410900a9e78059c5b172fb6f196bf290321446"
+  }
+}

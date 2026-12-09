@@ -1,0 +1,470 @@
+{
+  "before_race": {
+    "integrity": "ok",
+    "file_identity": [
+      16777234,
+      155733422
+    ],
+    "data": {
+      "decisions": [],
+      "reservations": [],
+      "scopes": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "incarnation": "synthetic-v1-F0",
+          "cap_cents": 8900,
+          "position_cents": 2400,
+          "reserved_cents": 0,
+          "now_ms": 1000,
+          "active": 1,
+          "authority_gen": 7,
+          "pending_gen": 0,
+          "quote_gen": 1,
+          "price_cents": 100,
+          "asof_ms": 900,
+          "max_age_ms": 100,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "DISJOINT",
+          "incarnation": "synthetic-v1-DISJOINT",
+          "cap_cents": 8900,
+          "position_cents": 2400,
+          "reserved_cents": 0,
+          "now_ms": 1000,
+          "active": 1,
+          "authority_gen": 7,
+          "pending_gen": 0,
+          "quote_gen": 1,
+          "price_cents": 100,
+          "asof_ms": 900,
+          "max_age_ms": 100,
+          "quote_sha256": "4b126124d81483f6ecb2559573f55effab40efe4f5b693ace38e7228328aa8a4"
+        }
+      ]
+    }
+  },
+  "after_race": {
+    "integrity": "ok",
+    "file_identity": [
+      16777234,
+      155733422
+    ],
+    "data": {
+      "decisions": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "W0",
+          "request_sha256": "610f257e9a4ed779e58d3695ce645c42f2e6b61addc581c184618ecc43f9cc9a",
+          "verdict": "ALLOW",
+          "reason": "within_cap_reserved",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":0,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":3900,\"evidence_is_authority\":false,\"evidence_ref\":\"metadata-pointer-only\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":0,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":1,\"pre_position_cents\":2400,\"pre_reserved_cents\":0,\"reason\":\"within_cap_reserved\",\"receipt_sha256\":\"9527a1e661d61f5800e7816e9965d2b32658989723a929483390ee5a2def7734\",\"request_id\":\"W0\",\"request_sha256\":\"610f257e9a4ed779e58d3695ce645c42f2e6b61addc581c184618ecc43f9cc9a\",\"tenant\":\"G1-T\",\"units\":39,\"verdict\":\"ALLOW\"}"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "W1",
+          "request_sha256": "32ce43bd88dee4082b1355c2960cab8dfcfe54fee7ea35d566b5ee4bb5a59324",
+          "verdict": "HOLD",
+          "reason": "expected_vector_mismatch",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":1,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":null,\"evidence_is_authority\":false,\"evidence_ref\":\"metadata-pointer-only\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":0,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":1,\"pre_position_cents\":2400,\"pre_reserved_cents\":3900,\"reason\":\"expected_vector_mismatch\",\"receipt_sha256\":\"68dd9d8b30840a1b328013750e430a263eda2b67290583a6b00b72549bbd24c1\",\"request_id\":\"W1\",\"request_sha256\":\"32ce43bd88dee4082b1355c2960cab8dfcfe54fee7ea35d566b5ee4bb5a59324\",\"tenant\":\"G1-T\",\"units\":39,\"verdict\":\"HOLD\"}"
+        }
+      ],
+      "reservations": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "W0",
+          "units": 39,
+          "price_cents": 100,
+          "cents": 3900,
+          "pending_gen": 1
+        }
+      ],
+      "scopes": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "incarnation": "synthetic-v1-F0",
+          "cap_cents": 8900,
+          "position_cents": 2400,
+          "reserved_cents": 3900,
+          "now_ms": 1000,
+          "active": 1,
+          "authority_gen": 7,
+          "pending_gen": 1,
+          "quote_gen": 1,
+          "price_cents": 100,
+          "asof_ms": 900,
+          "max_age_ms": 100,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "DISJOINT",
+          "incarnation": "synthetic-v1-DISJOINT",
+          "cap_cents": 8900,
+          "position_cents": 2400,
+          "reserved_cents": 0,
+          "now_ms": 1000,
+          "active": 1,
+          "authority_gen": 7,
+          "pending_gen": 0,
+          "quote_gen": 1,
+          "price_cents": 100,
+          "asof_ms": 900,
+          "max_age_ms": 100,
+          "quote_sha256": "4b126124d81483f6ecb2559573f55effab40efe4f5b693ace38e7228328aa8a4"
+        }
+      ]
+    }
+  },
+  "after_retry_and_exact": {
+    "integrity": "ok",
+    "file_identity": [
+      16777234,
+      155733422
+    ],
+    "data": {
+      "decisions": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "W0",
+          "request_sha256": "610f257e9a4ed779e58d3695ce645c42f2e6b61addc581c184618ecc43f9cc9a",
+          "verdict": "ALLOW",
+          "reason": "within_cap_reserved",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":0,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":3900,\"evidence_is_authority\":false,\"evidence_ref\":\"metadata-pointer-only\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":0,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":1,\"pre_position_cents\":2400,\"pre_reserved_cents\":0,\"reason\":\"within_cap_reserved\",\"receipt_sha256\":\"9527a1e661d61f5800e7816e9965d2b32658989723a929483390ee5a2def7734\",\"request_id\":\"W0\",\"request_sha256\":\"610f257e9a4ed779e58d3695ce645c42f2e6b61addc581c184618ecc43f9cc9a\",\"tenant\":\"G1-T\",\"units\":39,\"verdict\":\"ALLOW\"}"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "W1",
+          "request_sha256": "32ce43bd88dee4082b1355c2960cab8dfcfe54fee7ea35d566b5ee4bb5a59324",
+          "verdict": "HOLD",
+          "reason": "expected_vector_mismatch",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":1,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":null,\"evidence_is_authority\":false,\"evidence_ref\":\"metadata-pointer-only\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":0,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":1,\"pre_position_cents\":2400,\"pre_reserved_cents\":3900,\"reason\":\"expected_vector_mismatch\",\"receipt_sha256\":\"68dd9d8b30840a1b328013750e430a263eda2b67290583a6b00b72549bbd24c1\",\"request_id\":\"W1\",\"request_sha256\":\"32ce43bd88dee4082b1355c2960cab8dfcfe54fee7ea35d566b5ee4bb5a59324\",\"tenant\":\"G1-T\",\"units\":39,\"verdict\":\"HOLD\"}"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "over",
+          "request_sha256": "14b51ee53cb46bcd0283c410b83d46754b9e9c04d720d1f0cc302ed218d95f40",
+          "verdict": "REFUSE",
+          "reason": "cap_exceeded",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":1,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":3900,\"evidence_is_authority\":false,\"evidence_ref\":\"metadata-pointer-only\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":1,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":1,\"pre_position_cents\":2400,\"pre_reserved_cents\":3900,\"reason\":\"cap_exceeded\",\"receipt_sha256\":\"1265a0fa559997fae120fb1a9b41ded91d48bd4a98bc8098fbc94716d87a1724\",\"request_id\":\"over\",\"request_sha256\":\"14b51ee53cb46bcd0283c410b83d46754b9e9c04d720d1f0cc302ed218d95f40\",\"tenant\":\"G1-T\",\"units\":39,\"verdict\":\"REFUSE\"}"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "edge",
+          "request_sha256": "d0f768cb36a8a758399f7ccb3c299b8c2925973c88cf25321163cc1b568afd51",
+          "verdict": "ALLOW",
+          "reason": "within_cap_reserved",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":1,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":2600,\"evidence_is_authority\":false,\"evidence_ref\":\"metadata-pointer-only\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":1,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":2,\"pre_position_cents\":2400,\"pre_reserved_cents\":3900,\"reason\":\"within_cap_reserved\",\"receipt_sha256\":\"4a808df6ede96f978434592572138022e9a06c290a4d6aad99228820c6dd13c9\",\"request_id\":\"edge\",\"request_sha256\":\"d0f768cb36a8a758399f7ccb3c299b8c2925973c88cf25321163cc1b568afd51\",\"tenant\":\"G1-T\",\"units\":26,\"verdict\":\"ALLOW\"}"
+        }
+      ],
+      "reservations": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "W0",
+          "units": 39,
+          "price_cents": 100,
+          "cents": 3900,
+          "pending_gen": 1
+        },
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "edge",
+          "units": 26,
+          "price_cents": 100,
+          "cents": 2600,
+          "pending_gen": 2
+        }
+      ],
+      "scopes": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "incarnation": "synthetic-v1-F0",
+          "cap_cents": 8900,
+          "position_cents": 2400,
+          "reserved_cents": 6500,
+          "now_ms": 1000,
+          "active": 1,
+          "authority_gen": 7,
+          "pending_gen": 2,
+          "quote_gen": 1,
+          "price_cents": 100,
+          "asof_ms": 900,
+          "max_age_ms": 100,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "DISJOINT",
+          "incarnation": "synthetic-v1-DISJOINT",
+          "cap_cents": 8900,
+          "position_cents": 2400,
+          "reserved_cents": 0,
+          "now_ms": 1000,
+          "active": 1,
+          "authority_gen": 7,
+          "pending_gen": 0,
+          "quote_gen": 1,
+          "price_cents": 100,
+          "asof_ms": 900,
+          "max_age_ms": 100,
+          "quote_sha256": "4b126124d81483f6ecb2559573f55effab40efe4f5b693ace38e7228328aa8a4"
+        }
+      ]
+    }
+  },
+  "after_authority_commit_before_release": {
+    "integrity": "ok",
+    "file_identity": [
+      16777234,
+      155733422
+    ],
+    "data": {
+      "decisions": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "W0",
+          "request_sha256": "610f257e9a4ed779e58d3695ce645c42f2e6b61addc581c184618ecc43f9cc9a",
+          "verdict": "ALLOW",
+          "reason": "within_cap_reserved",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":0,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":3900,\"evidence_is_authority\":false,\"evidence_ref\":\"metadata-pointer-only\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":0,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":1,\"pre_position_cents\":2400,\"pre_reserved_cents\":0,\"reason\":\"within_cap_reserved\",\"receipt_sha256\":\"9527a1e661d61f5800e7816e9965d2b32658989723a929483390ee5a2def7734\",\"request_id\":\"W0\",\"request_sha256\":\"610f257e9a4ed779e58d3695ce645c42f2e6b61addc581c184618ecc43f9cc9a\",\"tenant\":\"G1-T\",\"units\":39,\"verdict\":\"ALLOW\"}"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "W1",
+          "request_sha256": "32ce43bd88dee4082b1355c2960cab8dfcfe54fee7ea35d566b5ee4bb5a59324",
+          "verdict": "HOLD",
+          "reason": "expected_vector_mismatch",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":1,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":null,\"evidence_is_authority\":false,\"evidence_ref\":\"metadata-pointer-only\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":0,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":1,\"pre_position_cents\":2400,\"pre_reserved_cents\":3900,\"reason\":\"expected_vector_mismatch\",\"receipt_sha256\":\"68dd9d8b30840a1b328013750e430a263eda2b67290583a6b00b72549bbd24c1\",\"request_id\":\"W1\",\"request_sha256\":\"32ce43bd88dee4082b1355c2960cab8dfcfe54fee7ea35d566b5ee4bb5a59324\",\"tenant\":\"G1-T\",\"units\":39,\"verdict\":\"HOLD\"}"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "over",
+          "request_sha256": "14b51ee53cb46bcd0283c410b83d46754b9e9c04d720d1f0cc302ed218d95f40",
+          "verdict": "REFUSE",
+          "reason": "cap_exceeded",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":1,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":3900,\"evidence_is_authority\":false,\"evidence_ref\":\"metadata-pointer-only\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":1,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":1,\"pre_position_cents\":2400,\"pre_reserved_cents\":3900,\"reason\":\"cap_exceeded\",\"receipt_sha256\":\"1265a0fa559997fae120fb1a9b41ded91d48bd4a98bc8098fbc94716d87a1724\",\"request_id\":\"over\",\"request_sha256\":\"14b51ee53cb46bcd0283c410b83d46754b9e9c04d720d1f0cc302ed218d95f40\",\"tenant\":\"G1-T\",\"units\":39,\"verdict\":\"REFUSE\"}"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "edge",
+          "request_sha256": "d0f768cb36a8a758399f7ccb3c299b8c2925973c88cf25321163cc1b568afd51",
+          "verdict": "ALLOW",
+          "reason": "within_cap_reserved",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":1,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":2600,\"evidence_is_authority\":false,\"evidence_ref\":\"metadata-pointer-only\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":1,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":2,\"pre_position_cents\":2400,\"pre_reserved_cents\":3900,\"reason\":\"within_cap_reserved\",\"receipt_sha256\":\"4a808df6ede96f978434592572138022e9a06c290a4d6aad99228820c6dd13c9\",\"request_id\":\"edge\",\"request_sha256\":\"d0f768cb36a8a758399f7ccb3c299b8c2925973c88cf25321163cc1b568afd51\",\"tenant\":\"G1-T\",\"units\":26,\"verdict\":\"ALLOW\"}"
+        }
+      ],
+      "reservations": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "W0",
+          "units": 39,
+          "price_cents": 100,
+          "cents": 3900,
+          "pending_gen": 1
+        },
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "edge",
+          "units": 26,
+          "price_cents": 100,
+          "cents": 2600,
+          "pending_gen": 2
+        }
+      ],
+      "scopes": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "incarnation": "synthetic-v1-F0",
+          "cap_cents": 8900,
+          "position_cents": 2400,
+          "reserved_cents": 6500,
+          "now_ms": 1000,
+          "active": 0,
+          "authority_gen": 8,
+          "pending_gen": 2,
+          "quote_gen": 1,
+          "price_cents": 100,
+          "asof_ms": 900,
+          "max_age_ms": 100,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "DISJOINT",
+          "incarnation": "synthetic-v1-DISJOINT",
+          "cap_cents": 8900,
+          "position_cents": 2400,
+          "reserved_cents": 0,
+          "now_ms": 1000,
+          "active": 1,
+          "authority_gen": 7,
+          "pending_gen": 0,
+          "quote_gen": 1,
+          "price_cents": 100,
+          "asof_ms": 900,
+          "max_age_ms": 100,
+          "quote_sha256": "4b126124d81483f6ecb2559573f55effab40efe4f5b693ace38e7228328aa8a4"
+        }
+      ]
+    }
+  },
+  "after_revocation_and_disjoint": {
+    "integrity": "ok",
+    "file_identity": [
+      16777234,
+      155733422
+    ],
+    "data": {
+      "decisions": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "W0",
+          "request_sha256": "610f257e9a4ed779e58d3695ce645c42f2e6b61addc581c184618ecc43f9cc9a",
+          "verdict": "ALLOW",
+          "reason": "within_cap_reserved",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":0,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":3900,\"evidence_is_authority\":false,\"evidence_ref\":\"metadata-pointer-only\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":0,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":1,\"pre_position_cents\":2400,\"pre_reserved_cents\":0,\"reason\":\"within_cap_reserved\",\"receipt_sha256\":\"9527a1e661d61f5800e7816e9965d2b32658989723a929483390ee5a2def7734\",\"request_id\":\"W0\",\"request_sha256\":\"610f257e9a4ed779e58d3695ce645c42f2e6b61addc581c184618ecc43f9cc9a\",\"tenant\":\"G1-T\",\"units\":39,\"verdict\":\"ALLOW\"}"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "W1",
+          "request_sha256": "32ce43bd88dee4082b1355c2960cab8dfcfe54fee7ea35d566b5ee4bb5a59324",
+          "verdict": "HOLD",
+          "reason": "expected_vector_mismatch",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":1,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":null,\"evidence_is_authority\":false,\"evidence_ref\":\"metadata-pointer-only\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":0,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":1,\"pre_position_cents\":2400,\"pre_reserved_cents\":3900,\"reason\":\"expected_vector_mismatch\",\"receipt_sha256\":\"68dd9d8b30840a1b328013750e430a263eda2b67290583a6b00b72549bbd24c1\",\"request_id\":\"W1\",\"request_sha256\":\"32ce43bd88dee4082b1355c2960cab8dfcfe54fee7ea35d566b5ee4bb5a59324\",\"tenant\":\"G1-T\",\"units\":39,\"verdict\":\"HOLD\"}"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "over",
+          "request_sha256": "14b51ee53cb46bcd0283c410b83d46754b9e9c04d720d1f0cc302ed218d95f40",
+          "verdict": "REFUSE",
+          "reason": "cap_exceeded",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":1,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":3900,\"evidence_is_authority\":false,\"evidence_ref\":\"metadata-pointer-only\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":1,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":1,\"pre_position_cents\":2400,\"pre_reserved_cents\":3900,\"reason\":\"cap_exceeded\",\"receipt_sha256\":\"1265a0fa559997fae120fb1a9b41ded91d48bd4a98bc8098fbc94716d87a1724\",\"request_id\":\"over\",\"request_sha256\":\"14b51ee53cb46bcd0283c410b83d46754b9e9c04d720d1f0cc302ed218d95f40\",\"tenant\":\"G1-T\",\"units\":39,\"verdict\":\"REFUSE\"}"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "edge",
+          "request_sha256": "d0f768cb36a8a758399f7ccb3c299b8c2925973c88cf25321163cc1b568afd51",
+          "verdict": "ALLOW",
+          "reason": "within_cap_reserved",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":1,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":2600,\"evidence_is_authority\":false,\"evidence_ref\":\"metadata-pointer-only\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":1,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":2,\"pre_position_cents\":2400,\"pre_reserved_cents\":3900,\"reason\":\"within_cap_reserved\",\"receipt_sha256\":\"4a808df6ede96f978434592572138022e9a06c290a4d6aad99228820c6dd13c9\",\"request_id\":\"edge\",\"request_sha256\":\"d0f768cb36a8a758399f7ccb3c299b8c2925973c88cf25321163cc1b568afd51\",\"tenant\":\"G1-T\",\"units\":26,\"verdict\":\"ALLOW\"}"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "stale_authority",
+          "request_sha256": "e5156d1bc1781ce84d2f52ea7953a5b23b1037f487a69c78d1f2e862953eae23",
+          "verdict": "HOLD",
+          "reason": "expected_vector_mismatch",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":8,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":2,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"checked_active\":false,\"checked_now_ms\":1000,\"cost_cents\":null,\"evidence_is_authority\":false,\"evidence_ref\":\"metadata-pointer-only\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":2,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":2,\"pre_position_cents\":2400,\"pre_reserved_cents\":6500,\"reason\":\"expected_vector_mismatch\",\"receipt_sha256\":\"abe68a061ff38517e64c31b01cb352c9ab0232b90b3d7f529f5113934165c855\",\"request_id\":\"stale_authority\",\"request_sha256\":\"e5156d1bc1781ce84d2f52ea7953a5b23b1037f487a69c78d1f2e862953eae23\",\"tenant\":\"G1-T\",\"units\":1,\"verdict\":\"HOLD\"}"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "current_revoked",
+          "request_sha256": "b7d486fbc5cca56cc31038d5e6d2eda7a22b4508137f29893e32bc5393f16ed7",
+          "verdict": "REFUSE",
+          "reason": "inactive_authority",
+          "receipt_json": "{\"book\":\"F0\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":8,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":2,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"checked_active\":false,\"checked_now_ms\":1000,\"cost_cents\":null,\"evidence_is_authority\":false,\"evidence_ref\":\"metadata-pointer-only\",\"expected\":{\"authority_gen\":8,\"incarnation\":\"synthetic-v1-F0\",\"pending_gen\":2,\"quote_sha256\":\"8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":2,\"pre_position_cents\":2400,\"pre_reserved_cents\":6500,\"reason\":\"inactive_authority\",\"receipt_sha256\":\"89e20b37586a311934f06a7a7fd431e2f15308a3f1d50ccc62fc79597024ae7b\",\"request_id\":\"current_revoked\",\"request_sha256\":\"b7d486fbc5cca56cc31038d5e6d2eda7a22b4508137f29893e32bc5393f16ed7\",\"tenant\":\"G1-T\",\"units\":1,\"verdict\":\"REFUSE\"}"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "DISJOINT",
+          "request_id": "W0",
+          "request_sha256": "66d2bd9687323144cfc82be5ae08295a2cb0f798ab272b705edc54392cc60a41",
+          "verdict": "ALLOW",
+          "reason": "within_cap_reserved",
+          "receipt_json": "{\"book\":\"DISJOINT\",\"cap_cents\":8900,\"checked\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-DISJOINT\",\"pending_gen\":0,\"quote_sha256\":\"4b126124d81483f6ecb2559573f55effab40efe4f5b693ace38e7228328aa8a4\"},\"checked_active\":true,\"checked_now_ms\":1000,\"cost_cents\":100,\"evidence_is_authority\":false,\"evidence_ref\":\"metadata-pointer-only\",\"expected\":{\"authority_gen\":7,\"incarnation\":\"synthetic-v1-DISJOINT\",\"pending_gen\":0,\"quote_sha256\":\"4b126124d81483f6ecb2559573f55effab40efe4f5b693ace38e7228328aa8a4\"},\"format\":\"g1-local-receipt/1\",\"post_pending_gen\":1,\"pre_position_cents\":2400,\"pre_reserved_cents\":0,\"reason\":\"within_cap_reserved\",\"receipt_sha256\":\"878b11743656878551ff2f70391062dc29b455121362b8775337354e0484eafa\",\"request_id\":\"W0\",\"request_sha256\":\"66d2bd9687323144cfc82be5ae08295a2cb0f798ab272b705edc54392cc60a41\",\"tenant\":\"G1-T\",\"units\":1,\"verdict\":\"ALLOW\"}"
+        }
+      ],
+      "reservations": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "W0",
+          "units": 39,
+          "price_cents": 100,
+          "cents": 3900,
+          "pending_gen": 1
+        },
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "request_id": "edge",
+          "units": 26,
+          "price_cents": 100,
+          "cents": 2600,
+          "pending_gen": 2
+        },
+        {
+          "tenant": "G1-T",
+          "book": "DISJOINT",
+          "request_id": "W0",
+          "units": 1,
+          "price_cents": 100,
+          "cents": 100,
+          "pending_gen": 1
+        }
+      ],
+      "scopes": [
+        {
+          "tenant": "G1-T",
+          "book": "F0",
+          "incarnation": "synthetic-v1-F0",
+          "cap_cents": 8900,
+          "position_cents": 2400,
+          "reserved_cents": 6500,
+          "now_ms": 1000,
+          "active": 0,
+          "authority_gen": 8,
+          "pending_gen": 2,
+          "quote_gen": 1,
+          "price_cents": 100,
+          "asof_ms": 900,
+          "max_age_ms": 100,
+          "quote_sha256": "8587ce965e7b93f23d69603d68d495128154408cef8c4afce6be68c88d2b0f48"
+        },
+        {
+          "tenant": "G1-T",
+          "book": "DISJOINT",
+          "incarnation": "synthetic-v1-DISJOINT",
+          "cap_cents": 8900,
+          "position_cents": 2400,
+          "reserved_cents": 100,
+          "now_ms": 1000,
+          "active": 1,
+          "authority_gen": 7,
+          "pending_gen": 1,
+          "quote_gen": 1,
+          "price_cents": 100,
+          "asof_ms": 900,
+          "max_age_ms": 100,
+          "quote_sha256": "4b126124d81483f6ecb2559573f55effab40efe4f5b693ace38e7228328aa8a4"
+        }
+      ]
+    }
+  }
+}

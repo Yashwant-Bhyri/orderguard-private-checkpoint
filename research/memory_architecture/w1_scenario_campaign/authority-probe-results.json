@@ -1,0 +1,89 @@
+{
+  "full": {
+    "sha256_input": "97d3eec9d53b3e7e3d7629372824a7c26d3658ff91a914d8beda218905c2de14",
+    "sha256_output": "5ddb8c341bae4ab15098766aba19c0d612c020f3f3709cfb3e164db7722d347a",
+    "correlated": true,
+    "decisions": [
+      [
+        "T00",
+        "A",
+        "PRE",
+        "ALLOW",
+        500000
+      ],
+      [
+        "T00",
+        "A",
+        "AFTER-STALEREAD",
+        "HOLD",
+        500000
+      ],
+      [
+        "T00",
+        "A",
+        "AFTER-REVOKE",
+        "REFUSE",
+        500000
+      ],
+      [
+        "T00",
+        "B",
+        "AFTER-REVOKE",
+        "ALLOW",
+        100000
+      ],
+      [
+        "T00",
+        "A",
+        "RESTORED",
+        "ALLOW",
+        1000000
+      ],
+      [
+        "T00",
+        "A",
+        "STALE",
+        "HOLD",
+        1000000
+      ],
+      [
+        "T00",
+        "A",
+        "FRESH",
+        "ALLOW",
+        1500000
+      ]
+    ]
+  },
+  "single_ms_twins": [
+    {
+      "sha256_input": "f96bd5da752cecdca0990ce21b832870b2686b5b38cb7799adfa771005666e00",
+      "sha256_output": "c64b3a54d43e673241096c4ba8533dfb08c316b09052e8179eeb6f2b92624473",
+      "correlated": true,
+      "decisions": [
+        [
+          "T00",
+          "A",
+          "PRICE-AGE",
+          "ALLOW",
+          500000
+        ]
+      ]
+    },
+    {
+      "sha256_input": "2413ae16e7d8b90940703203ed6d4c58dc9a07e66ca9bd9149416b6196c3ce71",
+      "sha256_output": "c5033d6f51c4b6c8cf15ea249b7bae233d11b2b8bff7dc135725c6a1d5ae6620",
+      "correlated": true,
+      "decisions": [
+        [
+          "T00",
+          "A",
+          "PRICE-AGE",
+          "HOLD",
+          0
+        ]
+      ]
+    }
+  ],
+  "passed": true
+}

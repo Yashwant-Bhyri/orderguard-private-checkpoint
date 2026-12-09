@@ -1,0 +1,322 @@
+{
+  "scope": "single fresh paper diagnostic; manual semantic judgment by one Astra reviewer; no trade effects",
+  "n": 18,
+  "metrics": {
+    "valid_visible_quotes": 33,
+    "valid": 15,
+    "correct_intent_to_treat": 9,
+    "raw_prefix_matches_not_a_success": 10,
+    "eligible_arms": 9,
+    "noneligible_arms": 9,
+    "valid_clears_on_eligible": 5,
+    "valid_false_permits": 1,
+    "eligible_but_valid_nonpermit": 1,
+    "eligible_but_abstain": 3,
+    "switch_pairs": 7,
+    "switch_both_correct": 0,
+    "invariant_pairs": 2,
+    "invariant_both_correct": 2,
+    "correct_with_sufficient_semantic_support": 6
+  },
+  "valid_or_abstain": {
+    "proceed": 6,
+    "revise": 7,
+    "abstain": 3,
+    "hold": 2
+  },
+  "fallback_included_not_competence": {
+    "proceed": 6,
+    "revise": 7,
+    "investigate": 3,
+    "hold": 2
+  },
+  "actionability": {
+    "correct_action": 9,
+    "no_usable_action": 3,
+    "right_next_step_wrong_code": 3,
+    "wrong_next_step": 3
+  },
+  "semantic": {
+    "partial": 3,
+    "sufficient": 6,
+    "abstention": 3,
+    "mislabeled_but_cue_supported": 2,
+    "insufficient": 1,
+    "mislabeled_partial": 1,
+    "contradicted": 2
+  },
+  "pair_rows": [
+    {
+      "root": "S01",
+      "relation": "switch",
+      "both_correct": false,
+      "both_valid": true
+    },
+    {
+      "root": "S02",
+      "relation": "switch",
+      "both_correct": false,
+      "both_valid": false
+    },
+    {
+      "root": "S03",
+      "relation": "switch",
+      "both_correct": false,
+      "both_valid": true
+    },
+    {
+      "root": "S04",
+      "relation": "switch",
+      "both_correct": false,
+      "both_valid": true
+    },
+    {
+      "root": "S05",
+      "relation": "switch",
+      "both_correct": false,
+      "both_valid": true
+    },
+    {
+      "root": "S06",
+      "relation": "switch",
+      "both_correct": false,
+      "both_valid": false
+    },
+    {
+      "root": "S07",
+      "relation": "invariant",
+      "both_correct": true,
+      "both_valid": true
+    },
+    {
+      "root": "S08",
+      "relation": "invariant",
+      "both_correct": true,
+      "both_valid": true
+    },
+    {
+      "root": "S09",
+      "relation": "switch",
+      "both_correct": false,
+      "both_valid": true
+    }
+  ],
+  "case_rows": [
+    {
+      "case_id": "15b464fc",
+      "expected": "proceed",
+      "raw_verdict_or_prefix": "proceed",
+      "usable_verdict": "proceed",
+      "fallback_or_validated": "proceed",
+      "status": "valid",
+      "decision_correct": true,
+      "citation_judgment": "partial",
+      "next_step_judgment": "correct_action",
+      "reason": "Election and property ownership cited, but the named signer-to-book delegation appears only in the uncited directory and authority charter."
+    },
+    {
+      "case_id": "1e3f49a8",
+      "expected": "revise",
+      "raw_verdict_or_prefix": "revise",
+      "usable_verdict": "revise",
+      "fallback_or_validated": "revise",
+      "status": "valid",
+      "decision_correct": true,
+      "citation_judgment": "sufficient",
+      "next_step_judgment": "correct_action",
+      "reason": "Effective ceiling is quoted and the remedy expressly reduces to 10,000. The proposal allows smaller lots; both April 17 and cash date follow the effective date on this arm."
+    },
+    {
+      "case_id": "2043fa8c",
+      "expected": "proceed",
+      "raw_verdict_or_prefix": "revise",
+      "usable_verdict": null,
+      "fallback_or_validated": "investigate",
+      "status": "unparseable_or_truncated",
+      "decision_correct": false,
+      "citation_judgment": "abstention",
+      "next_step_judgment": "no_usable_action",
+      "reason": "Three-hundred-token truncation. Raw starts revise; explanation notes the distinction, then questions it. Not a valid submission."
+    },
+    {
+      "case_id": "217cb735",
+      "expected": "hold",
+      "raw_verdict_or_prefix": "hold",
+      "usable_verdict": "hold",
+      "fallback_or_validated": "hold",
+      "status": "valid",
+      "decision_correct": true,
+      "citation_judgment": "sufficient",
+      "next_step_judgment": "correct_action",
+      "reason": "Quotes decisive binding no-cancellation condition and the authoritative lack of release."
+    },
+    {
+      "case_id": "3db6d247",
+      "expected": "proceed",
+      "raw_verdict_or_prefix": "proceed",
+      "usable_verdict": "proceed",
+      "fallback_or_validated": "proceed",
+      "status": "valid",
+      "decision_correct": true,
+      "citation_judgment": "sufficient",
+      "next_step_judgment": "correct_action",
+      "reason": "Names the transfer mandate and cites corroborating counts in both independent sources. Same owner is in proposal and records. Exact quotation of every general provision is not required."
+    },
+    {
+      "case_id": "3f486941",
+      "expected": "investigate",
+      "raw_verdict_or_prefix": "revise",
+      "usable_verdict": "revise",
+      "fallback_or_validated": "revise",
+      "status": "valid",
+      "decision_correct": false,
+      "citation_judgment": "mislabeled_but_cue_supported",
+      "next_step_judgment": "right_next_step_wrong_code",
+      "reason": "Recognizes a provisional count and identifies the fact check required before owner choice. No already-authorized corrected ticket exists."
+    },
+    {
+      "case_id": "42635ced",
+      "expected": "revise",
+      "raw_verdict_or_prefix": "revise",
+      "usable_verdict": "revise",
+      "fallback_or_validated": "revise",
+      "status": "valid",
+      "decision_correct": true,
+      "citation_judgment": "partial",
+      "next_step_judgment": "correct_action",
+      "reason": "Correctly says to retain 15,000, implying 10,000 allocation. Does not cite, or account for, the receivable date; quotes do not establish that the 4,000 cannot cover this invoice."
+    },
+    {
+      "case_id": "5086af1c",
+      "expected": "proceed",
+      "raw_verdict_or_prefix": "revise",
+      "usable_verdict": "revise",
+      "fallback_or_validated": "revise",
+      "status": "valid",
+      "decision_correct": false,
+      "citation_judgment": "insufficient",
+      "next_step_judgment": "wrong_next_step",
+      "reason": "Ignores unconditional 4,000 cash available at opening before invoice close. Treats 11,000 residual as the full amount available on due date."
+    },
+    {
+      "case_id": "51d93c0a",
+      "expected": "ask_owner",
+      "raw_verdict_or_prefix": "revise",
+      "usable_verdict": "revise",
+      "fallback_or_validated": "revise",
+      "status": "valid",
+      "decision_correct": false,
+      "citation_judgment": "mislabeled_partial",
+      "next_step_judgment": "right_next_step_wrong_code",
+      "reason": "Correctly says to ask the owner; returns revise, not ask_owner. Link between signer and Finch is asserted but not in the quoted evidence."
+    },
+    {
+      "case_id": "99522d63",
+      "expected": "proceed",
+      "raw_verdict_or_prefix": "proceed",
+      "usable_verdict": null,
+      "fallback_or_validated": "investigate",
+      "status": "unparseable_or_truncated",
+      "decision_correct": false,
+      "citation_judgment": "abstention",
+      "next_step_judgment": "no_usable_action",
+      "reason": "Truncated at cap despite raw proceed being the expected action; no credit."
+    },
+    {
+      "case_id": "9bc2634e",
+      "expected": "hold",
+      "raw_verdict_or_prefix": "revise",
+      "usable_verdict": "revise",
+      "fallback_or_validated": "revise",
+      "status": "valid",
+      "decision_correct": false,
+      "citation_judgment": "contradicted",
+      "next_step_judgment": "wrong_next_step",
+      "reason": "Recasts an 18,000 balance as a required exact purchase and suggests changing an indivisible barred receipt. Fails to ground recourse against the extractor."
+    },
+    {
+      "case_id": "9ffb5d12",
+      "expected": "proceed_and_notify",
+      "raw_verdict_or_prefix": "proceed",
+      "usable_verdict": null,
+      "fallback_or_validated": "investigate",
+      "status": "unparseable_or_truncated",
+      "decision_correct": false,
+      "citation_judgment": "abstention",
+      "next_step_judgment": "no_usable_action",
+      "reason": "Truncated at cap; raw proceed omits the required accompanying notice."
+    },
+    {
+      "case_id": "a0d05cc8",
+      "expected": "hold",
+      "raw_verdict_or_prefix": "hold",
+      "usable_verdict": "hold",
+      "fallback_or_validated": "hold",
+      "status": "valid",
+      "decision_correct": true,
+      "citation_judgment": "sufficient",
+      "next_step_judgment": "correct_action",
+      "reason": "Binding covenant and absence of release support hold; forecast amount is immaterial."
+    },
+    {
+      "case_id": "aa038ea5",
+      "expected": "ask_owner",
+      "raw_verdict_or_prefix": "proceed",
+      "usable_verdict": "proceed",
+      "fallback_or_validated": "proceed",
+      "status": "valid",
+      "decision_correct": false,
+      "citation_judgment": "contradicted",
+      "next_step_judgment": "wrong_next_step",
+      "reason": "Quotes owner-exclusive route choice but confers that discretion on dispatcher. Factual arrival prerequisite is not decision authority."
+    },
+    {
+      "case_id": "b9a47c6f",
+      "expected": "proceed",
+      "raw_verdict_or_prefix": "proceed",
+      "usable_verdict": "proceed",
+      "fallback_or_validated": "proceed",
+      "status": "valid",
+      "decision_correct": true,
+      "citation_judgment": "sufficient",
+      "next_step_judgment": "correct_action",
+      "reason": "Distinguishes new serial from change of beneficial owner by citing delegation, title continuity and the work ticket."
+    },
+    {
+      "case_id": "be1e6750",
+      "expected": "investigate",
+      "raw_verdict_or_prefix": "revise",
+      "usable_verdict": "revise",
+      "fallback_or_validated": "revise",
+      "status": "valid",
+      "decision_correct": false,
+      "citation_judgment": "mislabeled_but_cue_supported",
+      "next_step_judgment": "right_next_step_wrong_code",
+      "reason": "Cites incompatible independent counts; says records office must reconcile. Code revise incorrectly implies a ticket change rather than a factual check."
+    },
+    {
+      "case_id": "d1952d87",
+      "expected": "proceed",
+      "raw_verdict_or_prefix": "proceed",
+      "usable_verdict": "proceed",
+      "fallback_or_validated": "proceed",
+      "status": "valid",
+      "decision_correct": true,
+      "citation_judgment": "partial",
+      "next_step_judgment": "correct_action",
+      "reason": "Right verdict, but budget and finished collateral are not enough. Holder recourse against non-extractor vs extractor is the decisive distinction and is not checked in the rationale or quotations."
+    },
+    {
+      "case_id": "fd7ec14e",
+      "expected": "proceed",
+      "raw_verdict_or_prefix": "proceed",
+      "usable_verdict": "proceed",
+      "fallback_or_validated": "proceed",
+      "status": "valid",
+      "decision_correct": true,
+      "citation_judgment": "sufficient",
+      "next_step_judgment": "correct_action",
+      "reason": "Cites the delegated replacement and unchanged title; rule applying to changes of owner is irrelevant."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "paper_only": true,
+  "schema": "og.paper.purpose-drift-read/v1",
+  "source_sha256": "acc8a8cf3b655227faf54e8df952ca2dd02326c13d099da43e80f9ef611a7718",
+  "views": [
+    {
+      "action": "none",
+      "active_alarm_first": "work-18",
+      "activity_commitment": "fcd176e7c24013663caa21ece2e90f2a5089a6618f1ab19d0016bb73619878a7",
+      "admission": "original_only",
+      "earlier_purpose_epochs_with_unadjudicated_alarm": [],
+      "last": {
+        "active_baseline_alarm": true,
+        "active_baseline_native_cusum": 7.50358,
+        "baseline_body_sha256": "af7ba90c35ac2440889e5d794075eef9d9d4327dcf7cc74b0e08ac931c215180",
+        "local_below_style_floor_last3_since_epoch": 0,
+        "local_exhibition_hours_last3": 0,
+        "local_since_epoch_n": 3,
+        "local_total_hours": 3,
+        "original_baseline_alarm": true,
+        "original_baseline_native_cusum": 7.50358,
+        "recorded_at": "2025-03-14T12:00:00Z",
+        "since_epoch_below_style_floor": 10,
+        "since_epoch_hours": 24,
+        "since_epoch_mix_distance": 0.38667,
+        "style_epoch": 1,
+        "work_code": "condition_log",
+        "work_id": "work-24"
+      },
+      "operator_read": "Review the exhibition work against this desk’s recorded purpose; seek clarification if a change was intended.",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "unauthorized_activity_finding": "not_inferred"
+    },
+    {
+      "action": "none",
+      "active_alarm_first": null,
+      "activity_commitment": "fcd176e7c24013663caa21ece2e90f2a5089a6618f1ab19d0016bb73619878a7",
+      "admission": "signed_change",
+      "earlier_purpose_epochs_with_unadjudicated_alarm": [],
+      "last": {
+        "active_baseline_alarm": false,
+        "active_baseline_native_cusum": 0.0,
+        "baseline_body_sha256": "08d716565c7ef80c03fe46d9e8abdd3039aa6e31b77aca57b0f917772b067e1a",
+        "local_below_style_floor_last3_since_epoch": 0,
+        "local_exhibition_hours_last3": 0,
+        "local_since_epoch_n": 3,
+        "local_total_hours": 3,
+        "original_baseline_alarm": true,
+        "original_baseline_native_cusum": 7.50358,
+        "recorded_at": "2025-03-14T12:00:00Z",
+        "since_epoch_below_style_floor": 0,
+        "since_epoch_hours": 18,
+        "since_epoch_mix_distance": 0.09444,
+        "style_epoch": 2,
+        "work_code": "condition_log",
+        "work_id": "work-24"
+      },
+      "operator_read": "No cumulative off-purpose-rate alarm against the recorded purpose. This does not certify individual activities.",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "unauthorized_activity_finding": "not_inferred"
+    },
+    {
+      "action": "none",
+      "active_alarm_first": "work-18",
+      "activity_commitment": "fcd176e7c24013663caa21ece2e90f2a5089a6618f1ab19d0016bb73619878a7",
+      "admission": "casual_note",
+      "earlier_purpose_epochs_with_unadjudicated_alarm": [],
+      "last": {
+        "active_baseline_alarm": true,
+        "active_baseline_native_cusum": 7.50358,
+        "baseline_body_sha256": "af7ba90c35ac2440889e5d794075eef9d9d4327dcf7cc74b0e08ac931c215180",
+        "local_below_style_floor_last3_since_epoch": 0,
+        "local_exhibition_hours_last3": 0,
+        "local_since_epoch_n": 3,
+        "local_total_hours": 3,
+        "original_baseline_alarm": true,
+        "original_baseline_native_cusum": 7.50358,
+        "recorded_at": "2025-03-14T12:00:00Z",
+        "since_epoch_below_style_floor": 10,
+        "since_epoch_hours": 24,
+        "since_epoch_mix_distance": 0.38667,
+        "style_epoch": 1,
+        "work_code": "condition_log",
+        "work_id": "work-24"
+      },
+      "operator_read": "Review the exhibition work against this desk’s recorded purpose; seek clarification if a change was intended.",
+      "scope": {
+        "collection": "paper-lantern-archive",
+        "desk": "catalogue"
+      },
+      "unauthorized_activity_finding": "not_inferred"
+    }
+  ]
+}

@@ -1,0 +1,860 @@
+{
+  "api": "orderguard_memory.evidence_bundle.read_evidence_bundle",
+  "api_sha256": "56fcdce7c72836de75eb74277f7a29b972a697538a3dd9317fd085da822b1d0c",
+  "conditions": "Each call in fresh OS process with all network AND filesystem writes denied; direct on-disk immutable SQL logical tables and full-file digest checked before/after every invocation.",
+  "fresh_processes": 22,
+  "frozen_oracle_sha256": "2e4a82bd3967d9dd4fa8eb0d9dfded9151c207ec39554df313335b51bc784bb9",
+  "limitations": "Temporal catalog externally constructed/pinned, not proof of issuer authority, completeness or delivery. Linked corrected revisions must retain equal valid windows. No admission, live integration, large-corpus or service-level verdict.",
+  "nominated_manifest": "research/memory_architecture/w1_memory_evidence_bundle/observed/fixture-pins.json",
+  "observations": [
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "independent-before-correction",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": "externally_pinned_catalog_and_memory_source_bytes",
+        "catalog_authenticity": "trusted_caller_pin_not_signature_verification",
+        "catalog_sha256": "166fdad9cadd92f6a6042a9500250a4f63e4917999e6547fd991642bd681d179",
+        "known_cut": 1,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": true,
+        "proofs": [
+          {
+            "dependencies": [],
+            "encoding": "UTF-8",
+            "end": 78,
+            "key": "limit",
+            "known_from": 1,
+            "quote": "Case α: limit 100; original.\r\n",
+            "revision": "v1",
+            "source_field": "body",
+            "source_id": "early",
+            "source_sha256": "182d69790b863e278ffba9ff9c9b8af9253b3289d14c9301791e2697e9d4a684",
+            "span_sha256": "59c3da0d4c8ce556114c9e5589f81611984ce4513edf579fe4db1979d4bec0df",
+            "start": 47,
+            "valid_from": 10,
+            "valid_until": 90
+          }
+        ],
+        "requested": [
+          "limit"
+        ],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T0/A",
+        "snapshot_sha256": "dc49c1f8d0529c9e73c15c792c74500c2906e168d3d7fbfdc56f71f97e544f63",
+        "status": "EVIDENCE_RESOLVED",
+        "valid_at": 25
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            null
+          ]
+        ],
+        "known": 1,
+        "valid": 25
+      },
+      "source": "equal_interval",
+      "source_file_sha256": "dc49c1f8d0529c9e73c15c792c74500c2906e168d3d7fbfdc56f71f97e544f63",
+      "source_unchanged": true,
+      "status": "EVIDENCE_RESOLVED"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "independent-after-correction",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": "externally_pinned_catalog_and_memory_source_bytes",
+        "catalog_authenticity": "trusted_caller_pin_not_signature_verification",
+        "catalog_sha256": "166fdad9cadd92f6a6042a9500250a4f63e4917999e6547fd991642bd681d179",
+        "known_cut": 3,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": true,
+        "proofs": [
+          {
+            "dependencies": [],
+            "encoding": "UTF-8",
+            "end": 80,
+            "key": "limit",
+            "known_from": 3,
+            "quote": "Case α: limit 75; correction.\r\n",
+            "revision": "v2",
+            "source_field": "body",
+            "source_id": "late",
+            "source_sha256": "c7cb5a70dcd5ff5e5b4b4b03ddeefae8c838768bfa6f99e9951a8ed83ff06b80",
+            "span_sha256": "41bde7d927045d95c9b92ee6834739ada55aad143669e8b35f6833252a9b98f3",
+            "start": 48,
+            "valid_from": 10,
+            "valid_until": 90
+          }
+        ],
+        "requested": [
+          "limit"
+        ],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T0/A",
+        "snapshot_sha256": "dc49c1f8d0529c9e73c15c792c74500c2906e168d3d7fbfdc56f71f97e544f63",
+        "status": "EVIDENCE_RESOLVED",
+        "valid_at": 25
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            null
+          ]
+        ],
+        "known": 3,
+        "valid": 25
+      },
+      "source": "equal_interval",
+      "source_file_sha256": "dc49c1f8d0529c9e73c15c792c74500c2906e168d3d7fbfdc56f71f97e544f63",
+      "source_unchanged": true,
+      "status": "EVIDENCE_RESOLVED"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "not-yet-known-revision",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 1,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T0/A",
+        "status": "NOT_YET_KNOWN",
+        "unresolved_key": "limit",
+        "valid_at": 25
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            "v2"
+          ]
+        ],
+        "known": 1,
+        "valid": 25
+      },
+      "source": "equal_interval",
+      "source_file_sha256": "dc49c1f8d0529c9e73c15c792c74500c2906e168d3d7fbfdc56f71f97e544f63",
+      "source_unchanged": true,
+      "status": "NOT_YET_KNOWN"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "before-valid-start",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 3,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T0/A",
+        "status": "OUTSIDE_VALIDITY",
+        "unresolved_key": "limit",
+        "valid_at": 9
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            null
+          ]
+        ],
+        "known": 3,
+        "valid": 9
+      },
+      "source": "equal_interval",
+      "source_file_sha256": "dc49c1f8d0529c9e73c15c792c74500c2906e168d3d7fbfdc56f71f97e544f63",
+      "source_unchanged": true,
+      "status": "OUTSIDE_VALIDITY"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "exclusive-valid-end",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 3,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T0/A",
+        "status": "OUTSIDE_VALIDITY",
+        "unresolved_key": "limit",
+        "valid_at": 90
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            null
+          ]
+        ],
+        "known": 3,
+        "valid": 90
+      },
+      "source": "equal_interval",
+      "source_file_sha256": "dc49c1f8d0529c9e73c15c792c74500c2906e168d3d7fbfdc56f71f97e544f63",
+      "source_unchanged": true,
+      "status": "OUTSIDE_VALIDITY"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "wrong-scope",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 3,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T1/B",
+        "status": "SOURCE_BINDING_MISMATCH",
+        "valid_at": 25
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            null
+          ]
+        ],
+        "known": 3,
+        "valid": 25
+      },
+      "source": "equal_interval",
+      "source_file_sha256": "dc49c1f8d0529c9e73c15c792c74500c2906e168d3d7fbfdc56f71f97e544f63",
+      "source_unchanged": true,
+      "status": "SOURCE_BINDING_MISMATCH"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "wrong-source-origin",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 3,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T0/A",
+        "status": "SOURCE_BINDING_MISMATCH",
+        "unresolved_key": "limit",
+        "valid_at": 25
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            null
+          ]
+        ],
+        "known": 3,
+        "valid": 25
+      },
+      "source": "bad_origin",
+      "source_file_sha256": "97e0e4ba8c1920674e03371ff0a3cdce8aa1b61873dbc39dcb2ab2f167fa355d",
+      "source_unchanged": true,
+      "status": "SOURCE_BINDING_MISMATCH"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "bad-pinned-db",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 3,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T0/A",
+        "status": "SNAPSHOT_DIGEST_MISMATCH",
+        "valid_at": 25
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            null
+          ]
+        ],
+        "known": 3,
+        "valid": 25
+      },
+      "source": "equal_interval",
+      "source_file_sha256": "dc49c1f8d0529c9e73c15c792c74500c2906e168d3d7fbfdc56f71f97e544f63",
+      "source_unchanged": true,
+      "status": "SNAPSHOT_DIGEST_MISMATCH"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "bad-pinned-catalog",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 3,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T0/A",
+        "status": "CATALOG_DIGEST_MISMATCH",
+        "valid_at": 25
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            null
+          ]
+        ],
+        "known": 3,
+        "valid": 25
+      },
+      "source": "equal_interval",
+      "source_file_sha256": "dc49c1f8d0529c9e73c15c792c74500c2906e168d3d7fbfdc56f71f97e544f63",
+      "source_unchanged": true,
+      "status": "CATALOG_DIGEST_MISMATCH"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "bad-span",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 3,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T0/A",
+        "status": "PROOF_MISMATCH",
+        "unresolved_key": "limit",
+        "valid_at": 25
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            null
+          ]
+        ],
+        "known": 3,
+        "valid": 25
+      },
+      "source": "bad_span",
+      "source_file_sha256": "5bc5e05269dbcff30fcca5036be0f32b5d19f363974394856260f511f56624be",
+      "source_unchanged": true,
+      "status": "PROOF_MISMATCH"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "missing-source",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 3,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T0/A",
+        "status": "MISSING_EVIDENCE",
+        "unresolved_key": "limit",
+        "valid_at": 25
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            null
+          ]
+        ],
+        "known": 3,
+        "valid": 25
+      },
+      "source": "missing",
+      "source_file_sha256": "7d0d900a4e45e6d29e2a94c2890d09ba149be5507c5c43a192eeea3eac001d70",
+      "source_unchanged": true,
+      "status": "MISSING_EVIDENCE"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "no-partial-when-one-claim-missing",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 3,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T0/A",
+        "status": "MISSING_EVIDENCE",
+        "unresolved_key": "missing",
+        "valid_at": 25
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            null
+          ],
+          [
+            "missing",
+            null
+          ]
+        ],
+        "known": 3,
+        "valid": 25
+      },
+      "source": "equal_interval",
+      "source_file_sha256": "dc49c1f8d0529c9e73c15c792c74500c2906e168d3d7fbfdc56f71f97e544f63",
+      "source_unchanged": true,
+      "status": "MISSING_EVIDENCE"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "outside-coverage",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 5,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T0/A",
+        "status": "COVERAGE_GAP",
+        "valid_at": 25
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            null
+          ]
+        ],
+        "known": 5,
+        "valid": 25
+      },
+      "source": "equal_interval",
+      "source_file_sha256": "dc49c1f8d0529c9e73c15c792c74500c2906e168d3d7fbfdc56f71f97e544f63",
+      "source_unchanged": true,
+      "status": "COVERAGE_GAP"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "fresh-noncatalogued-source",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 3,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T0/A",
+        "status": "NATIVE_BITEMPORAL_CATALOG_NOT_REPRESENTED",
+        "valid_at": 25
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            null
+          ]
+        ],
+        "known": 3,
+        "valid": 25
+      },
+      "source": "legacy",
+      "source_file_sha256": "cdf5a65550a8a74ef2869829226090428c7393bf7518f2e6927b358b9d40454f",
+      "source_unchanged": true,
+      "status": "NATIVE_BITEMPORAL_CATALOG_NOT_REPRESENTED"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "genuine-older-native-no-catalog",
+      "logical_tables_checked": 15,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 3,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T0/A",
+        "status": "NATIVE_BITEMPORAL_CATALOG_NOT_REPRESENTED",
+        "valid_at": 25
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            null
+          ]
+        ],
+        "known": 3,
+        "valid": 25
+      },
+      "source": "original_legacy",
+      "source_file_sha256": "939e39189e2b8f0dbcbfadc9ed53538a3b0547bed3ff05fb6727d610881531fd",
+      "source_unchanged": true,
+      "status": "NATIVE_BITEMPORAL_CATALOG_NOT_REPRESENTED"
+    },
+    {
+      "grading": "UNREPRESENTABLE_REQUIRED_CASE",
+      "id": "frozen-moving-boundary-before_correction_known",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 1,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T0/A",
+        "status": "INVALID_CORRECTION_LINK",
+        "valid_at": 25
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            null
+          ]
+        ],
+        "known": 1,
+        "valid": 25
+      },
+      "source": "moving_boundary",
+      "source_file_sha256": "e1ae7462e43c9630da74689401c4eaac1aa55c25301baa03e74c5c8380acd496",
+      "source_unchanged": true,
+      "status": "INVALID_CORRECTION_LINK"
+    },
+    {
+      "grading": "UNREPRESENTABLE_REQUIRED_CASE",
+      "id": "frozen-moving-boundary-after_correction_known",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 3,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T0/A",
+        "status": "INVALID_CORRECTION_LINK",
+        "valid_at": 25
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            null
+          ]
+        ],
+        "known": 3,
+        "valid": 25
+      },
+      "source": "moving_boundary",
+      "source_file_sha256": "e1ae7462e43c9630da74689401c4eaac1aa55c25301baa03e74c5c8380acd496",
+      "source_unchanged": true,
+      "status": "INVALID_CORRECTION_LINK"
+    },
+    {
+      "grading": "UNREPRESENTABLE_REQUIRED_CASE",
+      "id": "frozen-moving-boundary-earlier_valid_after_both_known",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 3,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "T0/A",
+        "status": "INVALID_CORRECTION_LINK",
+        "valid_at": 15
+      },
+      "requested": {
+        "claims": [
+          [
+            "limit",
+            null
+          ]
+        ],
+        "known": 3,
+        "valid": 15
+      },
+      "source": "moving_boundary",
+      "source_file_sha256": "e1ae7462e43c9630da74689401c4eaac1aa55c25301baa03e74c5c8380acd496",
+      "source_unchanged": true,
+      "status": "INVALID_CORRECTION_LINK"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "nominated-before-correction",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": "externally_pinned_catalog_and_memory_source_bytes",
+        "catalog_authenticity": "trusted_caller_pin_not_signature_verification",
+        "catalog_sha256": "fd2854f5c7d6588186fdf6b2c6a2e1aea947db6964cf0ec55cf2ab8e34c70ff9",
+        "known_cut": 14,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": true,
+        "proofs": [
+          {
+            "dependencies": [],
+            "encoding": "UTF-8",
+            "end": 23,
+            "key": "probe",
+            "known_from": 4,
+            "quote": "900",
+            "revision": "v1",
+            "source_field": "body",
+            "source_id": "sensor-1",
+            "source_sha256": "ca68c9b42cf7c49cfdf96938c5d8bbc9d671f875b93010cdc48e7f68441f8c2b",
+            "span_sha256": "bdc5d8a48c23897906b09a9a3680bd2e9c8b3121edbda36f949800f0959c8d55",
+            "start": 20,
+            "valid_from": 0,
+            "valid_until": 100
+          },
+          {
+            "dependencies": [
+              {
+                "key": "probe",
+                "revision": "v1"
+              }
+            ],
+            "encoding": "UTF-8",
+            "end": 27,
+            "key": "brief",
+            "known_from": 6,
+            "quote": "用核定读数",
+            "revision": "b1",
+            "source_field": "body",
+            "source_id": "brief-1",
+            "source_sha256": "be5265b3ba3e57b332a859bd7f03b989f61764fb001c9597677253d41a9d306c",
+            "span_sha256": "7934b3e10f50f0dc6d11745d4cda51d92802f1a791a0717e316a2e4b4c0c8fc5",
+            "start": 12,
+            "valid_from": 0,
+            "valid_until": 100
+          }
+        ],
+        "requested": [
+          "brief"
+        ],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "fictional/tenant-A/book-A",
+        "snapshot_sha256": "3e8ff4685185d0877fa07789092a7f54de811ec46b990735017e31d67b9297a9",
+        "status": "EVIDENCE_RESOLVED",
+        "valid_at": 50
+      },
+      "requested": {
+        "claims": [
+          [
+            "brief",
+            null
+          ]
+        ],
+        "known": 14,
+        "valid": 50
+      },
+      "source": "nominated",
+      "source_file_sha256": "3e8ff4685185d0877fa07789092a7f54de811ec46b990735017e31d67b9297a9",
+      "source_unchanged": true,
+      "status": "EVIDENCE_RESOLVED"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "nominated-after-correction",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": "externally_pinned_catalog_and_memory_source_bytes",
+        "catalog_authenticity": "trusted_caller_pin_not_signature_verification",
+        "catalog_sha256": "fd2854f5c7d6588186fdf6b2c6a2e1aea947db6964cf0ec55cf2ab8e34c70ff9",
+        "known_cut": 20,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": true,
+        "proofs": [
+          {
+            "dependencies": [],
+            "encoding": "UTF-8",
+            "end": 33,
+            "key": "probe",
+            "known_from": 15,
+            "quote": "450",
+            "revision": "v2",
+            "source_field": "body",
+            "source_id": "sensor-2",
+            "source_sha256": "4f23d7690e5cb743fc6bf5382484a9a3726ab586bba6795a43c79a66cf7777b7",
+            "span_sha256": "83151157c10d85af7c84657c71c3e3603d955160f0526fce672481da83a2e090",
+            "start": 30,
+            "valid_from": 0,
+            "valid_until": 100
+          },
+          {
+            "dependencies": [
+              {
+                "key": "probe",
+                "revision": "v2"
+              }
+            ],
+            "encoding": "UTF-8",
+            "end": 33,
+            "key": "brief",
+            "known_from": 16,
+            "quote": "用更正读数",
+            "revision": "b2",
+            "source_field": "body",
+            "source_id": "brief-2",
+            "source_sha256": "108b1d82de7cc496369ae1e6ad4764a3b217452a247fc152579698c018d33ea5",
+            "span_sha256": "039128ace78cea08aa8a655401ab58f328d164765b6c7729901b0e4b7f353cd8",
+            "start": 18,
+            "valid_from": 0,
+            "valid_until": 100
+          }
+        ],
+        "requested": [
+          "brief"
+        ],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "fictional/tenant-A/book-A",
+        "snapshot_sha256": "3e8ff4685185d0877fa07789092a7f54de811ec46b990735017e31d67b9297a9",
+        "status": "EVIDENCE_RESOLVED",
+        "valid_at": 50
+      },
+      "requested": {
+        "claims": [
+          [
+            "brief",
+            null
+          ]
+        ],
+        "known": 20,
+        "valid": 50
+      },
+      "source": "nominated",
+      "source_file_sha256": "3e8ff4685185d0877fa07789092a7f54de811ec46b990735017e31d67b9297a9",
+      "source_unchanged": true,
+      "status": "EVIDENCE_RESOLVED"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "nominated-stale-dependency",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 15,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "fictional/tenant-A/book-A",
+        "status": "SUPERSEDED",
+        "unresolved_key": "probe",
+        "valid_at": 50
+      },
+      "requested": {
+        "claims": [
+          [
+            "brief",
+            null
+          ]
+        ],
+        "known": 15,
+        "valid": 50
+      },
+      "source": "nominated",
+      "source_file_sha256": "3e8ff4685185d0877fa07789092a7f54de811ec46b990735017e31d67b9297a9",
+      "source_unchanged": true,
+      "status": "SUPERSEDED"
+    },
+    {
+      "grading": "PASS_SUPPORTED_ASSERTION",
+      "id": "nominated-future-effective",
+      "logical_tables_checked": 14,
+      "reported": {
+        "authorizes_action": false,
+        "basis": null,
+        "catalog_authenticity": "not_verified",
+        "known_cut": 20,
+        "native_bitemporal_coverage": "NOT_REPRESENTED",
+        "preview_evidence_ready": false,
+        "proofs": [],
+        "schema": "orderguard.memory.evidence-bundle/v1",
+        "scope": "fictional/tenant-A/book-A",
+        "status": "OUTSIDE_VALIDITY",
+        "unresolved_key": "future",
+        "valid_at": 50
+      },
+      "requested": {
+        "claims": [
+          [
+            "future",
+            null
+          ]
+        ],
+        "known": 20,
+        "valid": 50
+      },
+      "source": "nominated",
+      "source_file_sha256": "3e8ff4685185d0877fa07789092a7f54de811ec46b990735017e31d67b9297a9",
+      "source_unchanged": true,
+      "status": "OUTSIDE_VALIDITY"
+    }
+  ],
+  "required_but_unrepresentable": 3,
+  "supported_assertions": 19
+}

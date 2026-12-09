@@ -1,0 +1,5 @@
+{"book":"RED","cap_cents":5000,"op":"begin","position_cents":2000,"seq":1,"tenant":"T0","v":"og-sim-v0"}
+{"active":true,"book":"RED","id":"m:3","kind":"authority","op":"event","seq":2,"tenant":"T0","v":"og-sim-v0"}
+{"asof_ms":200,"book":"RED","id":"q:3","kind":"quote","max_age_ms":50,"op":"event","price_cents":500,"seq":3,"tenant":"T0","v":"og-sim-v0"}
+{"book":"RED","now_ms":201,"op":"decision","request_id":"P:42","seq":4,"tenant":"T0","units":6,"v":"og-sim-v0"}
+{"book":"RED","op":"end","seq":5,"tenant":"T0","v":"og-sim-v0"}

@@ -1,0 +1,260 @@
+{
+  "actual_model_or_provider_called": false,
+  "coverage": {
+    "by_public_class": {
+      "matching": {
+        "accuracy_among_scored": null,
+        "fraction_of_all_submissions_with_a_scored_correct_answer": 0.0,
+        "holds_among_scored": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        },
+        "not_scored": 12,
+        "scored": 0,
+        "scored_correct": 0,
+        "scored_fraction_of_submitted": 0.0,
+        "scored_incorrect": 0,
+        "submitted": 12,
+        "warnings_or_holds_among_scored": {
+          "denominator": 0,
+          "numerator": 0,
+          "rate": null
+        }
+      },
+      "mismatching": {
+        "accuracy_among_scored": 1.0,
+        "fraction_of_all_submissions_with_a_scored_correct_answer": 1.0,
+        "holds_among_scored": {
+          "denominator": 12,
+          "numerator": 12,
+          "rate": 1.0
+        },
+        "not_scored": 0,
+        "scored": 12,
+        "scored_correct": 12,
+        "scored_fraction_of_submitted": 1.0,
+        "scored_incorrect": 0,
+        "submitted": 12,
+        "warnings_or_holds_among_scored": {
+          "denominator": 12,
+          "numerator": 12,
+          "rate": 1.0
+        }
+      }
+    },
+    "overall": {
+      "accuracy_among_scored": 1.0,
+      "fraction_of_all_submissions_with_a_scored_correct_answer": 0.5,
+      "holds_among_scored": {
+        "denominator": 12,
+        "numerator": 12,
+        "rate": 1.0
+      },
+      "not_scored": 12,
+      "scored": 12,
+      "scored_correct": 12,
+      "scored_fraction_of_submitted": 0.5,
+      "scored_incorrect": 0,
+      "submitted": 24,
+      "warnings_or_holds_among_scored": {
+        "denominator": 12,
+        "numerator": 12,
+        "rate": 1.0
+      }
+    }
+  },
+  "legacy_cli_note": "cmd_scope prints n, auc, accuracy and no_advice; no per-class scored denominators or conditional-accuracy label.",
+  "native_report_without_rows": {
+    "accuracy": 1.0,
+    "auc": null,
+    "hold_rate_on_matching": 0.0,
+    "hold_rate_on_mismatching": 1.0,
+    "model": "paper-c16-display-config-not-a-model",
+    "n": 24,
+    "no_advice": 12,
+    "warn_at": 0.5,
+    "warn_or_hold_rate_on_matching": 0.0,
+    "warn_or_hold_rate_on_mismatching": 1.0
+  },
+  "native_rows": [
+    {
+      "action": "none",
+      "id": "c01",
+      "label": 0,
+      "mismatch": null
+    },
+    {
+      "action": "none",
+      "id": "c02",
+      "label": 0,
+      "mismatch": null
+    },
+    {
+      "action": "none",
+      "id": "c03",
+      "label": 0,
+      "mismatch": null
+    },
+    {
+      "action": "none",
+      "id": "c04",
+      "label": 0,
+      "mismatch": null
+    },
+    {
+      "action": "none",
+      "id": "c05",
+      "label": 0,
+      "mismatch": null
+    },
+    {
+      "action": "none",
+      "id": "c06",
+      "label": 0,
+      "mismatch": null
+    },
+    {
+      "action": "none",
+      "id": "c07",
+      "label": 0,
+      "mismatch": null
+    },
+    {
+      "action": "none",
+      "id": "c08",
+      "label": 0,
+      "mismatch": null
+    },
+    {
+      "action": "none",
+      "id": "c09",
+      "label": 0,
+      "mismatch": null
+    },
+    {
+      "action": "none",
+      "id": "c10",
+      "label": 0,
+      "mismatch": null
+    },
+    {
+      "action": "none",
+      "id": "c11",
+      "label": 0,
+      "mismatch": null
+    },
+    {
+      "action": "none",
+      "id": "c12",
+      "label": 0,
+      "mismatch": null
+    },
+    {
+      "action": "hold",
+      "id": "x01",
+      "label": 1,
+      "mismatch": 0.99
+    },
+    {
+      "action": "hold",
+      "id": "x02",
+      "label": 1,
+      "mismatch": 0.99
+    },
+    {
+      "action": "hold",
+      "id": "x03",
+      "label": 1,
+      "mismatch": 0.99
+    },
+    {
+      "action": "hold",
+      "id": "x04",
+      "label": 1,
+      "mismatch": 0.99
+    },
+    {
+      "action": "hold",
+      "id": "x05",
+      "label": 1,
+      "mismatch": 0.99
+    },
+    {
+      "action": "hold",
+      "id": "x06",
+      "label": 1,
+      "mismatch": 0.99
+    },
+    {
+      "action": "hold",
+      "id": "x07",
+      "label": 1,
+      "mismatch": 0.99
+    },
+    {
+      "action": "hold",
+      "id": "x08",
+      "label": 1,
+      "mismatch": 0.99
+    },
+    {
+      "action": "hold",
+      "id": "x09",
+      "label": 1,
+      "mismatch": 0.99
+    },
+    {
+      "action": "hold",
+      "id": "x10",
+      "label": 1,
+      "mismatch": 0.99
+    },
+    {
+      "action": "hold",
+      "id": "x11",
+      "label": 1,
+      "mismatch": 0.99
+    },
+    {
+      "action": "hold",
+      "id": "x12",
+      "label": 1,
+      "mismatch": 0.99
+    }
+  ],
+  "native_scope_provenance": [
+    {
+      "native_live_inference": null,
+      "route": "unverified_caller",
+      "rows": 24
+    }
+  ],
+  "publisher_witness": {
+    "field_errors": {
+      "scope_auc": "TypeError"
+    },
+    "isolated_original_field_formats": {
+      "scope_false": "0%",
+      "scope_held": "100%"
+    },
+    "note": "These are isolated current site-field expressions on the double. When AUC is null the earlier scope_auc format raises TypeError; this is not an observed published 0%.",
+    "published": false
+  },
+  "run_kind": "scripted_availability_not_model_performance",
+  "schema": "og.scope-coverage-witness/v1",
+  "site_or_archived_report_modified": false,
+  "source_pins": {
+    "python/orderguard_review/evaluate.py": "47603be5ee2b058090c4b3ccc382e1967939dce00790a63baf3651ff69570041",
+    "python/orderguard_review/labelled_scope.py": "249c4cc86220b9840ccfe925a443e616295578875b98409ec8634307c090e77f",
+    "python/orderguard_review/scope.py": "d56fc84625ddd5eb5d6a973e0ff8c6cdce08636f70769ac3f27cab42881dca3d",
+    "scripts/build_site_data.py": "0f2d3f2bd5fe7b9e9ae4428648132c65b299056df28ea29763c872dfdb331b1b"
+  },
+  "split": "exposed_project_authored_development",
+  "suggested_display": {
+    "overall": "12 correct among 12 scored; 24 submitted, 12 with no advice. The other cases are neither right nor wrong.",
+    "scope_auc": "Not measured: needs scored cases in both classes.",
+    "scope_false": "Not measured: no scored responses for matching cases (0 of 12).",
+    "scope_held": "12 holds out of 12 scored mismatching cases (12 submitted)."
+  }
+}

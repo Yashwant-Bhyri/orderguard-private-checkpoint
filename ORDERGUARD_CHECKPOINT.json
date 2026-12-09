@@ -1,0 +1,22 @@
+{
+  "captured_utc": "2026-12-09T17:18:08+00:00",
+  "source_base_commit": "28714a04d755740e80d2ffd954a5454ef9a927d9",
+  "scope": "Current Git-visible tracked and nonignored worktree files; clean snapshot without original Git history.",
+  "included_files": 24463,
+  "included_bytes": 330027528,
+  "omitted_by_reason": {
+    "credential URL": 1,
+    "credential-bearing filename": 3,
+    "legacy offensive tooling or reproduction assets": 31,
+    "machine-local scratch or generated runtime state": 19,
+    "raw conversation or machine runtime profile": 15,
+    "sealed evaluation custody": 9
+  },
+  "limits": [
+    "Original live worktree unchanged; later edits are not in this capture.",
+    "The source and original research histories were not pushed.",
+    "No hidden evaluation answer keys, potentially sensitive runtime material or credential matches are intended in this development checkpoint. Keep custody materials separately on your computer.",
+    "Scan uses filename, content and bounded archive checks; it cannot establish the absence of every kind of secret or prove an evaluation is uncontaminated.",
+    "Validation is local paper/offline only; no venue execution, trading authority, or seven-case model score."
+  ]
+}

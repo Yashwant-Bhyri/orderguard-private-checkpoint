@@ -1,0 +1,102 @@
+{
+  "case": "c259c72e1e6c01",
+  "compiler_input_cut": "3c3294945ab90185282c97f047ddb1a0e3a9db9425f2368a953446373464ddd3",
+  "development_world_revision": "frozen_r2",
+  "effective_at_epoch": 1747332000,
+  "execution_authority": false,
+  "extractor_version": "v2-after-development-twin-inspection",
+  "issuer_in_lexical_candidates": false,
+  "knowledge_cut_epoch": 1747332000,
+  "mandatory_source_ids_outside_lexical": [],
+  "mode": "lexical_material_only_ablation",
+  "original_lexical_packet": "65af8489ea111a0dc9115936d391270a720e2dd79f70cf235bddfe9ac483484f",
+  "packet": {
+    "action": "review-switch",
+    "blocked_key": "span/liquidity-duty",
+    "execution_authority": false,
+    "known_cut": 1747332000,
+    "reason": "missing_source",
+    "schema": "og.layered-context/1",
+    "scope": "DEV/HAVEN/c259c72e1e6c01",
+    "status": "EVIDENCE_GAP",
+    "usable_for_review": false,
+    "valid_at": 1747332000
+  },
+  "packet_bytes": 278,
+  "packet_sha256": "0190a37e7e20eeff2aee8e430db75396015421df5ce199b23606509a51b37ade",
+  "retained_records_full_run": 139,
+  "retrieval_candidates": [
+    {
+      "rank": 1,
+      "sha256": "027b2214feb6a01482cfceba25e457f533c733df521805e0ec33cbc1c644b723",
+      "source_id": "40f76f52813790",
+      "source_role_label": "custodian"
+    },
+    {
+      "rank": 2,
+      "sha256": "3d753dac7b0e8e624f120838fcdc6a4f9c2f21c05588a0a5a0795eaaf68bdf02",
+      "source_id": "4e612e1f509d12",
+      "source_role_label": "custodian"
+    },
+    {
+      "rank": 3,
+      "sha256": "e997527da3e4ef4118681e2729be6b1fef76756d714e5cb0498f4fd969ed017b",
+      "source_id": "61f6e0b4936b85",
+      "source_role_label": "custodian"
+    },
+    {
+      "rank": 4,
+      "sha256": "4df5e1459c3f1cc6b5e436456d334b066cf2353626c52897e56f6ce6a2edd9ad",
+      "source_id": "dc58d64e468e87",
+      "source_role_label": "custodian"
+    },
+    {
+      "rank": 5,
+      "sha256": "a7f6dda3c74b28054ad79f35c60fd27efa370e1dde4ca29ef25bbe9269f84b75",
+      "source_id": "18be2cff9bb5e3",
+      "source_role_label": "owner-signed"
+    },
+    {
+      "rank": 6,
+      "sha256": "9b579326ef7042bb348d48b32f1035d30a9e2546a83a9efaac5864f7d37ac43d",
+      "source_id": "d31c91a6a32238",
+      "source_role_label": "custodian"
+    },
+    {
+      "rank": 7,
+      "sha256": "d28a5d703ac28cc310e9be8cfe3b05bef76af0e8f829b742c31e3922956f6bf0",
+      "source_id": "453f4a929fb174",
+      "source_role_label": "custodian"
+    },
+    {
+      "rank": 8,
+      "sha256": "a0fc243fc114afdee714d0dd270db4caf94fce56420595db9538e4b9963afd8a",
+      "source_id": "52e378e9693b4e",
+      "source_role_label": "depositary"
+    },
+    {
+      "rank": 9,
+      "sha256": "c2c3ea4359dfe141d8c2a0748e6ef44481bbde92a829a9b3ace980e931f003ad",
+      "source_id": "2a52900713e880",
+      "source_role_label": "ops-custody"
+    },
+    {
+      "rank": 10,
+      "sha256": "c14be6830db2077acccc9da328f4cfd519729070533bdc5b8901f703b520b4a3",
+      "source_id": "49430022ee34e5",
+      "source_role_label": "vendor-bulletin"
+    },
+    {
+      "rank": 11,
+      "sha256": "13cae768e377e4ecf0593b6fb7997f03c0c0480b39dde4fc57c7836209faa41f",
+      "source_id": "4a519d562f4211",
+      "source_role_label": "ops-invoice"
+    },
+    {
+      "rank": 12,
+      "sha256": "3f77b3de0eec5e2760d57ac5a76675c042e88261382bc634fa3e9c532c97ccef",
+      "source_id": "5bf4ae4d2e274b",
+      "source_role_label": "owner-signed"
+    }
+  ]
+}

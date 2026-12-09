@@ -1,0 +1,12 @@
+{
+  "key": "ops-finding",
+  "known_cut": 20,
+  "new_source_id": "OGT-01/ops/r2",
+  "new_source_sha256": "6e8fdad290e7bfc2ed05334980dc9028f5f05e82321a588cb6c0b41636c1d1c9",
+  "previous_known_cut": 10,
+  "previous_source_sha256": "5f5b096985656e1c3784641a049729e5c47393ad7488234e3d86a339c3ced60a",
+  "scope": "T/A",
+  "ticket": "OGT-01",
+  "v": "og.fixture.scoped-notice/1",
+  "valid_at": 50
+}

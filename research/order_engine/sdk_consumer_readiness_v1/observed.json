@@ -1,0 +1,121 @@
+{
+  "schema": "og.sdk-consumer-readiness/1",
+  "scope": "fictional injected R5 snapshot read; no live endpoint",
+  "actual_shipped_sdk_and_mcp_client_copy_agree": true,
+  "reads_per_client": 6,
+  "unknownWithoutId": {
+    "orderId": null,
+    "read": "unverified",
+    "reason": "original_order_id_unavailable",
+    "observedStatus": null,
+    "observedFilledQuantity": null,
+    "verifiedVenueOutcome": false,
+    "mayResubmit": false
+  },
+  "cases": {
+    "observed": {
+      "published": {
+        "orderId": "paper-read-only-c7",
+        "status": "filled",
+        "symbol": "SYN",
+        "side": "buy",
+        "quantity": 2,
+        "filledQuantity": 2,
+        "updatedAt": "2040-01-01T09:00:00Z"
+      },
+      "failure": null,
+      "migrated": {
+        "orderId": "paper-read-only-c7",
+        "read": "reported_paper_state",
+        "observedStatus": "filled",
+        "observedFilledQuantity": 2,
+        "verifiedVenueOutcome": false,
+        "mayResubmit": false
+      }
+    },
+    "omitted_list": {
+      "published": {
+        "orderId": "paper-read-only-c7",
+        "status": "not_found"
+      },
+      "failure": null,
+      "migrated": {
+        "orderId": "paper-read-only-c7",
+        "read": "unverified",
+        "reason": "no_match_in_returned_view_or_orders_list_unrepresented",
+        "observedStatus": null,
+        "observedFilledQuantity": null,
+        "verifiedVenueOutcome": false,
+        "mayResubmit": false
+      }
+    },
+    "empty_list": {
+      "published": {
+        "orderId": "paper-read-only-c7",
+        "status": "not_found"
+      },
+      "failure": null,
+      "migrated": {
+        "orderId": "paper-read-only-c7",
+        "read": "unverified",
+        "reason": "no_match_in_returned_view_or_orders_list_unrepresented",
+        "observedStatus": null,
+        "observedFilledQuantity": null,
+        "verifiedVenueOutcome": false,
+        "mayResubmit": false
+      }
+    },
+    "omitted_row_status": {
+      "published": {
+        "orderId": "paper-read-only-c7",
+        "symbol": "SYN",
+        "side": "buy",
+        "quantity": 2
+      },
+      "failure": null,
+      "migrated": {
+        "orderId": "paper-read-only-c7",
+        "read": "unverified",
+        "reason": "order_status_not_represented",
+        "observedStatus": null,
+        "observedFilledQuantity": null,
+        "verifiedVenueOutcome": false,
+        "mayResubmit": false
+      }
+    },
+    "missing_fill_amount": {
+      "published": {
+        "orderId": "paper-read-only-c7",
+        "status": "accepted",
+        "symbol": "SYN",
+        "side": "buy",
+        "quantity": 2
+      },
+      "failure": null,
+      "migrated": {
+        "orderId": "paper-read-only-c7",
+        "read": "reported_paper_state",
+        "observedStatus": "accepted",
+        "observedFilledQuantity": null,
+        "verifiedVenueOutcome": false,
+        "mayResubmit": false
+      }
+    },
+    "read_unavailable": {
+      "published": null,
+      "failure": {
+        "type": "OrderGuardUnavailable",
+        "outcomeUnknown": false
+      },
+      "migrated": {
+        "orderId": "paper-read-only-c7",
+        "read": "unverified",
+        "reason": "status_read_unavailable",
+        "observedStatus": null,
+        "observedFilledQuantity": null,
+        "verifiedVenueOutcome": false,
+        "mayResubmit": false
+      }
+    }
+  }
+}

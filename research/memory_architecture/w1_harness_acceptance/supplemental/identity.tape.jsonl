@@ -1,0 +1,16 @@
+{"v":"og-sim-v0","seq":1,"op":"begin","tenant":"TA","book":"RED","cap_cents":3800,"position_cents":3000}
+{"v":"og-sim-v0","seq":2,"op":"begin","tenant":"TB","book":"RED","cap_cents":101,"position_cents":1}
+{"v":"og-sim-v0","seq":3,"op":"event","tenant":"TA","book":"RED","kind":"authority","id":"M","active":true}
+{"v":"og-sim-v0","seq":4,"op":"event","tenant":"TA","book":"RED","kind":"quote","id":"Q","price_cents":400,"asof_ms":300,"max_age_ms":10}
+{"v":"og-sim-v0","seq":5,"op":"event","tenant":"TB","book":"RED","kind":"authority","id":"M","active":false}
+{"v":"og-sim-v0","seq":6,"op":"event","tenant":"TB","book":"RED","kind":"quote","id":"Q","price_cents":25,"asof_ms":300,"max_age_ms":10}
+{"v":"og-sim-v0","seq":7,"op":"decision","tenant":"TB","book":"RED","request_id":"DENIED","units":1,"now_ms":305}
+{"v":"og-sim-v0","seq":8,"op":"decision","tenant":"TA","book":"RED","request_id":"P","units":2,"now_ms":310}
+{"v":"og-sim-v0","seq":9,"op":"event","tenant":"TB","book":"RED","kind":"authority","id":"M2","active":true}
+{"v":"og-sim-v0","seq":10,"op":"decision","tenant":"TB","book":"RED","request_id":"P","units":4,"now_ms":310}
+{"v":"og-sim-v0","seq":11,"op":"event","tenant":"TB","book":"RED","kind":"receipt","id":"TERM","request_id":"P","state":"canceled","cumulative_units":1}
+{"v":"og-sim-v0","seq":12,"op":"decision","tenant":"TA","book":"RED","request_id":"L","units":1,"now_ms":310}
+{"v":"og-sim-v0","seq":13,"op":"decision","tenant":"TB","book":"RED","request_id":"L","units":3,"now_ms":310}
+{"v":"og-sim-v0","seq":14,"op":"decision","tenant":"TA","book":"RED","request_id":"STALE","units":1,"now_ms":311}
+{"v":"og-sim-v0","seq":15,"op":"end","tenant":"TB","book":"RED"}
+{"v":"og-sim-v0","seq":16,"op":"end","tenant":"TA","book":"RED"}

@@ -1,0 +1,46 @@
+{
+  "label": "ORACLE_SENSITIVITY_ONLY",
+  "bad_cases_detected": 6,
+  "cases": [
+    {
+      "case": "control",
+      "failed_fields": []
+    },
+    {
+      "case": "source_is_not_delivery",
+      "failed_fields": [
+        "original_delivery"
+      ]
+    },
+    {
+      "case": "attempt_is_not_receipt",
+      "failed_fields": [
+        "original_delivery"
+      ]
+    },
+    {
+      "case": "latest_only",
+      "failed_fields": [
+        "as_of"
+      ]
+    },
+    {
+      "case": "effective_cut_mix",
+      "failed_fields": [
+        "as_of"
+      ]
+    },
+    {
+      "case": "historical_read_as_grant",
+      "failed_fields": [
+        "admit_current"
+      ]
+    },
+    {
+      "case": "hold_with_hidden_reserve",
+      "failed_fields": [
+        "admit_current"
+      ]
+    }
+  ]
+}

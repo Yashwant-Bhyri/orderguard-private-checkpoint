@@ -1,0 +1,5 @@
+Scope: museum-kitchen/lunch/2026-03-02..06
+Issuer: paper head cook
+Known at: 2026-03-01T13:00:00Z
+Prepared usable onion portion for one served lunch; same preparation basis as stock and offer.
+recipe_rate: 120 g/serving

@@ -1,0 +1,61 @@
+{
+  "evidence_kind": "current-source call graph + existing closed fixture SQLite/receipt read only; NOT a send or crash test",
+  "python_mcp_submit_routes_via_receiver_paper_broker": true,
+  "mcp_raw_accountability_io": {
+    "load": "ACC.Ledger.loads(raw JSON)",
+    "save": "write temp, Path.replace"
+  },
+  "test_only_mock_caller_db": {
+    "sha256": "e03645204539f31562ff5c52289942f23d92959a8ca62e625d1975e8fe998bf1",
+    "jobs": [
+      {
+        "fixture_intent": "explicit-A",
+        "status": "acknowledged",
+        "material_fields": [
+          "book",
+          "generation",
+          "intent",
+          "key",
+          "price_cents",
+          "quantity",
+          "reservation",
+          "sku",
+          "tenant"
+        ]
+      },
+      {
+        "fixture_intent": "explicit-B",
+        "status": "enrolled",
+        "material_fields": [
+          "book",
+          "generation",
+          "intent",
+          "key",
+          "price_cents",
+          "quantity",
+          "reservation",
+          "sku",
+          "tenant"
+        ]
+      }
+    ],
+    "attempts": {
+      "explicit-A": 2
+    },
+    "bound_to_python_mcp_route": false
+  },
+  "separate_practice_gateway_source_order": [
+    "ledger.transition(SUBMITTED)",
+    "PracticeBroker.place"
+  ],
+  "existing_receiver_witness_sha256": "49a53407026fdf2e3cb5dbcb695a222ef383212ee633867091a38ae0fe6e1931",
+  "prior_sdk_ownership_result": "NOT_ESTABLISHED",
+  "fresh_production_send_count": 0,
+  "source_sha256": {
+    "python/orderguard_mcp/core.py": "bb64a7f6792c8f6f471e785c10718bbcbcadc2d7d155ea4add611dca1b28b54d",
+    "python/orderguard_guard/broker.py": "7ef9ffd49adb261e4d2dd3b70e63887228465b5b9b7740a3d1579287404836b0",
+    "python/orderguard_guard/accountability.py": "006ed869fd651f1580f28db7f006739e322a2dfa7beec6ac30ded43c75106b0b",
+    "python/orderguard_guard/ledger_store.py": "4ea71ab38fcd6a33c343dc97b0cd7c3ed3d26c425f6388c4a4b4508a5a96aa2a",
+    "python/orderguard_trade/gateway.py": "aa003768d19d8322e63dd45a331983acbef8a9498d1e36d1411c5ead075d037b"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "independent_negative_control_sha256": "0b28aa18f384b91a3bde0ac45af645e5051e78ff6961937f5113806b4061f033",
+  "probe": "published test_missing_source_with_intact_packet (uses temporary copy only)",
+  "source_verifier": {
+    "action": "none",
+    "manifest_pin": "9ba049af67bb384e2f1a95593e1022babddadb558f98b45ceaa41566613f9dc8",
+    "reason": "declared_file_missing",
+    "schema": "og.selected-public-evidence.admission/v1",
+    "status": "unsupported"
+  },
+  "view": {
+    "advisory": {
+      "advice": null,
+      "status": "not_run"
+    },
+    "charge_or_trade_authority": false,
+    "checked": {
+      "claim_limit": "Only selected source availability; not economic finality, current applicability, full historical coverage or release authority.",
+      "effective_at": "2025-11-28T18:00:00Z",
+      "evidence_receipts": [],
+      "known_at": "2025-11-28T18:00:00Z",
+      "reason": "declared_file_missing",
+      "scope": "LANTERN",
+      "source_kind": "selected_source_availability",
+      "status": "unavailable",
+      "subject": "4a5ccfaf5b3531",
+      "unit": "selected source set",
+      "values": {}
+    },
+    "outcome": "no action",
+    "schema": "og.checked-advisory-view/1",
+    "semantic_readiness": {
+      "discharge": "not_determined",
+      "obligation_adjudication": "not_implemented",
+      "release_authority": "not_determined"
+    },
+    "trusted_reference_scope_receipt": "01fe21afe3962b0f3539116171bcfcf7289b642272d0c67e79105ba2026c1afc"
+  }
+}

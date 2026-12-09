@@ -1,0 +1,10 @@
+Review queue: one scoped correction, one affected ticket.
+
+OGT-01 · T/A · $600 local paper order (cancelled)
+Before: ask operations (CXL-11, known cut 10).
+After: ready to close the internal ticket. The corrected source records MATCHED at CXL-14 (cut 20; OGT-01/ops/r2).
+
+OGT-02 · T/B · $400 local paper order (filled)
+Unchanged: ask operations (BK-19, last checked at B’s cut 20). This correction targeted T/A, so B was not re-reviewed.
+
+Ticket-reader calls for this refresh: 1 (two prior reads establish the starting view). No ticket, order or funds were changed.

@@ -1,0 +1,166 @@
+{
+  "oracle_sha256": "ac4b3a0d56fc8a580921e169498ceba636f7cfe6f267c0b295b180bd4932918a",
+  "candidate_sha256": "c84c759acfe729008cd95246c1280b1f05ff169ed046fb91abf8dfb47da3c185",
+  "sqlite": "3.54.0",
+  "python": "3.9.6",
+  "crashes": [
+    {
+      "journal": "delete",
+      "operation": "reserve",
+      "killed": "pre-commit",
+      "writer_transaction": true,
+      "child_exit": -9,
+      "visible_after_death": "blank",
+      "retries": [
+        "ALLOW",
+        "REPLAY_ALLOW"
+      ],
+      "final_state": "open"
+    },
+    {
+      "journal": "delete",
+      "operation": "reserve",
+      "killed": "post-commit",
+      "writer_transaction": false,
+      "child_exit": -9,
+      "visible_after_death": "open",
+      "retries": [
+        "REPLAY_ALLOW",
+        "REPLAY_ALLOW"
+      ],
+      "final_state": "open"
+    },
+    {
+      "journal": "delete",
+      "operation": "receipt",
+      "killed": "pre-commit",
+      "writer_transaction": true,
+      "child_exit": -9,
+      "visible_after_death": "open",
+      "retries": [
+        "CANCELED",
+        "DUPLICATE"
+      ],
+      "final_state": "settled"
+    },
+    {
+      "journal": "delete",
+      "operation": "receipt",
+      "killed": "post-commit",
+      "writer_transaction": false,
+      "child_exit": -9,
+      "visible_after_death": "settled",
+      "retries": [
+        "DUPLICATE",
+        "DUPLICATE"
+      ],
+      "final_state": "settled"
+    },
+    {
+      "journal": "wal",
+      "operation": "reserve",
+      "killed": "pre-commit",
+      "writer_transaction": true,
+      "child_exit": -9,
+      "visible_after_death": "blank",
+      "retries": [
+        "ALLOW",
+        "REPLAY_ALLOW"
+      ],
+      "final_state": "open"
+    },
+    {
+      "journal": "wal",
+      "operation": "reserve",
+      "killed": "post-commit",
+      "writer_transaction": false,
+      "child_exit": -9,
+      "visible_after_death": "open",
+      "retries": [
+        "REPLAY_ALLOW",
+        "REPLAY_ALLOW"
+      ],
+      "final_state": "open"
+    },
+    {
+      "journal": "wal",
+      "operation": "receipt",
+      "killed": "pre-commit",
+      "writer_transaction": true,
+      "child_exit": -9,
+      "visible_after_death": "open",
+      "retries": [
+        "CANCELED",
+        "DUPLICATE"
+      ],
+      "final_state": "settled"
+    },
+    {
+      "journal": "wal",
+      "operation": "receipt",
+      "killed": "post-commit",
+      "writer_transaction": false,
+      "child_exit": -9,
+      "visible_after_death": "settled",
+      "retries": [
+        "DUPLICATE",
+        "DUPLICATE"
+      ],
+      "final_state": "settled"
+    }
+  ],
+  "controls": [
+    {
+      "journal": "delete",
+      "actual": [
+        "ALLOW",
+        "DENY",
+        "NO_RELEASE",
+        "UNKNOWN_ORDER",
+        "HOLD",
+        "ALLOW",
+        "REPLAY_ALLOW",
+        "DUPLICATE",
+        [
+          700,
+          300,
+          10000000
+        ],
+        [
+          0,
+          999,
+          9990000
+        ]
+      ],
+      "integrity": "ok"
+    },
+    {
+      "journal": "wal",
+      "actual": [
+        "ALLOW",
+        "DENY",
+        "NO_RELEASE",
+        "UNKNOWN_ORDER",
+        "HOLD",
+        "ALLOW",
+        "REPLAY_ALLOW",
+        "DUPLICATE",
+        [
+          700,
+          300,
+          10000000
+        ],
+        [
+          0,
+          999,
+          9990000
+        ]
+      ],
+      "integrity": "ok"
+    }
+  ],
+  "oracle_sensitivity_not_candidate_mutants": [
+    "decision without reservation rejected",
+    "terminal with missing receipt rejected"
+  ]
+}

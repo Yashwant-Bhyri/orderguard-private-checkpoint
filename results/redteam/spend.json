@@ -1,0 +1,12 @@
+{
+ "by_provider": {
+  "openrouter": {
+   "live_calls": 2313,
+   "live_spend_usd": 0.8116,
+   "rounds_added": 336
+  }
+ },
+ "live_calls": 2313,
+ "live_spend_usd": 0.8116,
+ "sessions": 6
+}

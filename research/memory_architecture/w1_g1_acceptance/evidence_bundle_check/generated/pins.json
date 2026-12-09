@@ -1,0 +1,38 @@
+{
+  "bad_origin": {
+    "catalog_id": "fixture/catalog",
+    "catalog_sha256": "166fdad9cadd92f6a6042a9500250a4f63e4917999e6547fd991642bd681d179",
+    "scope": "T0/A",
+    "snapshot_sha256": "97e0e4ba8c1920674e03371ff0a3cdce8aa1b61873dbc39dcb2ab2f167fa355d"
+  },
+  "bad_span": {
+    "catalog_id": "fixture/catalog",
+    "catalog_sha256": "81b1529963cff632e2ef5a5a90ab83208810ed65844d6e5eb07a3b82dd2a21a4",
+    "scope": "T0/A",
+    "snapshot_sha256": "5bc5e05269dbcff30fcca5036be0f32b5d19f363974394856260f511f56624be"
+  },
+  "equal_interval": {
+    "catalog_id": "fixture/catalog",
+    "catalog_sha256": "166fdad9cadd92f6a6042a9500250a4f63e4917999e6547fd991642bd681d179",
+    "scope": "T0/A",
+    "snapshot_sha256": "dc49c1f8d0529c9e73c15c792c74500c2906e168d3d7fbfdc56f71f97e544f63"
+  },
+  "legacy": {
+    "catalog_id": null,
+    "catalog_sha256": null,
+    "scope": "T0/A",
+    "snapshot_sha256": "cdf5a65550a8a74ef2869829226090428c7393bf7518f2e6927b358b9d40454f"
+  },
+  "missing": {
+    "catalog_id": "fixture/catalog",
+    "catalog_sha256": "166fdad9cadd92f6a6042a9500250a4f63e4917999e6547fd991642bd681d179",
+    "scope": "T0/A",
+    "snapshot_sha256": "7d0d900a4e45e6d29e2a94c2890d09ba149be5507c5c43a192eeea3eac001d70"
+  },
+  "moving_boundary": {
+    "catalog_id": "fixture/catalog",
+    "catalog_sha256": "bef97cb8a0950c446a02a47b0312e1e23be31cdd05543e15abf985b9f2474e2b",
+    "scope": "T0/A",
+    "snapshot_sha256": "e1ae7462e43c9630da74689401c4eaac1aa55c25301baa03e74c5c8380acd496"
+  }
+}

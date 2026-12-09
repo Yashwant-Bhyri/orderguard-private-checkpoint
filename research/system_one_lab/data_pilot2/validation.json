@@ -1,0 +1,14 @@
+{
+  "file_digests": {
+    "development_key.jsonl": "dc2a1062489f71bb86ae1b13246fe8f0fff3d28fc015c2eba9475d180d5be911",
+    "inputs.jsonl": "520e9e84e72a8097deada30c254e13ea6513c9afa54bd5b5d9402de24bf9fa71",
+    "worlds.jsonl": "c4ee915dc2371c2b627d77fbe9513b44f7dffd93c533d86d6a5762d646ed7f52"
+  },
+  "human_adjudications": 0,
+  "mechanism_style_verdict_groups": 48,
+  "model_visible_presentations": 96,
+  "provider_requests": 0,
+  "rows_each_group": 2,
+  "underlying_roots": 8,
+  "unique_decisions": 48
+}

@@ -1,0 +1,24 @@
+test_claims_tests_or_allows_as_commits (test_manifest.ManifestControls) ... ok
+test_corrupt_bytes (test_manifest.ManifestControls) ... ok
+test_declared_unused_artifact_not_silently_ignored (test_manifest.ManifestControls) ... ok
+test_duplicate_economic_commit (test_manifest.ManifestControls) ... ok
+test_fabricated_summary (test_manifest.ManifestControls) ... ok
+test_false_zero_when_missing (test_manifest.ManifestControls) ... ok
+test_fictional_baseline (test_manifest.ManifestControls) ... ok
+test_forbidden_absolute (test_manifest.ManifestControls) ... ok
+test_forbidden_hardlink (test_manifest.ManifestControls) ... ok
+test_forbidden_traversal (test_manifest.ManifestControls) ... ok
+test_forged_cli_and_manifest (test_manifest.ManifestControls) ... ok
+test_missing_explicit_phase (test_manifest.ManifestControls) ... ok
+test_recomputed_artifact_digest_not_witness (test_manifest.ManifestControls) ... ok
+test_symlink_directory (test_manifest.ManifestControls) ... ok
+test_symlink_file (test_manifest.ManifestControls) ... ok
+test_tests_are_not_planned_work (test_manifest.ManifestControls) ... ok
+test_unbacked_zero_measured (test_manifest.ManifestControls) ... ok
+test_unilateral_promotion_to_integrated (test_manifest.ManifestControls) ... ok
+test_zero_is_possible_when_stamps_exist (test_manifest.ManifestControls) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.041s
+
+OK

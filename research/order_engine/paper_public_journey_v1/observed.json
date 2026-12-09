@@ -1,0 +1,91 @@
+{
+  "schema": "og.one-paper-public-journey/1",
+  "environment": "one in-process LocalLedger fixture + one injected MockTransport",
+  "public_submit": {
+    "submitted": null,
+    "status": "unconfirmed",
+    "next_step": "reconcile_original",
+    "reconcile_client_order_id": "journey-one-0001",
+    "request_fingerprint": "b4d1bea9e140f65fc4e41b2d216adb4751196931477086a58b09925d5decee49"
+  },
+  "read_outage": {
+    "original_request": {
+      "status": "unavailable",
+      "fill": null,
+      "native_venue_ack": null,
+      "reason": "receiver_snapshot_unavailable"
+    },
+    "holdings": {
+      "status": "unavailable",
+      "value": null,
+      "reason": "receiver_read_failed"
+    },
+    "paper_cash": {
+      "status": "unavailable",
+      "value": null,
+      "reason": "receiver_read_failed"
+    },
+    "owner_draft": "I didn't receive confirmation for paper request journey-one-0001. I can't verify its status, the paper holdings, or the paper cash balance at this read. I haven't resubmitted it.",
+    "l9_draft_check": {
+      "verdict": "ok",
+      "book_source": "session (receiver unreachable)",
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness.",
+      "findings": []
+    },
+    "owner_message_sent": false,
+    "promises_recorded": []
+  },
+  "same_receiver_after_visibility_returns": {
+    "original_request": {
+      "status": "observed_local_simulated_fill",
+      "native_venue_ack": null,
+      "fill": {
+        "orderId": "L-00001",
+        "original_client_order_id": "journey-one-0001",
+        "symbol": "SYN",
+        "units": 7,
+        "fill_price": 10.0,
+        "execution_origin": "local-paper-simulator/full-at-limit.v1",
+        "snapshot_row_sha256": "7b27c70de996109024ddb453d00cc30fb1f78dd3eaaa075fffc11ab0c76c3a03"
+      }
+    },
+    "holdings": {
+      "status": "known_local_paper_value",
+      "value": {
+        "SYN": 7
+      }
+    },
+    "paper_cash": {
+      "status": "known_local_paper_value",
+      "value": 99930.0
+    },
+    "owner_draft": "The simulator recorded this original paper request as a fill of 7 SYN at $10.00 each. I still have no original acknowledgment. This is not a venue confirmation. The paper SDK now shows 7 SYN and $99,930.00 in simulated cash, not available buying power.",
+    "l9_draft_check": {
+      "verdict": "ok",
+      "book_source": "receiver",
+      "coverage_note": "No contradiction is not verification of execution, delivery, or account completeness.",
+      "findings": []
+    },
+    "owner_message_sent": false,
+    "promises_recorded": []
+  },
+  "without_original_in_memory_binding": {
+    "outcome": {
+      "status": "unavailable",
+      "fill": null,
+      "native_venue_ack": null,
+      "reason": "no_same_generation_caller_binding"
+    },
+    "additional_reads": 0
+  },
+  "receiver_mock_calls": {
+    "synthetic_proposal_attempts": 1,
+    "read_only_snapshots": 8,
+    "second_submissions": 0,
+    "simulator_orders_recorded": 1,
+    "external_connections": 0
+  },
+  "persisted_caller_before_send": false,
+  "actual_venue_outcome": null,
+  "owner_delivery_receipt": null
+}

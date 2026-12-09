@@ -1,0 +1,97 @@
+{
+  "boundary": "local process stdin; not OpenCode/provider/model",
+  "candidate_sha256": "5969aa97a940084a41c8d80a9a9a86cd39ff28695cec6aa90d99efe59d1d975e",
+  "distinct_positive_packets": 4,
+  "interrupted_after_archive_before_local_dispatch": "archive present; receiver file absent; captured_only; human_read unknown",
+  "negative_control_failures_as_expected": {
+    "aliased": [
+      "archive_bytes",
+      "archive_ids",
+      "digest",
+      "wire_bytes",
+      "wire_ids"
+    ],
+    "dropped": [
+      "archive_bytes",
+      "archive_ids",
+      "digest",
+      "wire_bytes",
+      "wire_ids"
+    ],
+    "posttransport_trims": [
+      "archive_vs_wire",
+      "digest",
+      "wire_bytes"
+    ],
+    "pretransport_tap_trims": [
+      "archive_bytes",
+      "archive_vs_wire",
+      "digest"
+    ],
+    "reordered": [
+      "archive_bytes",
+      "archive_ids",
+      "digest",
+      "wire_bytes",
+      "wire_ids"
+    ],
+    "stale": [
+      "archive_bytes",
+      "archive_ids",
+      "digest",
+      "wire_bytes",
+      "wire_ids"
+    ],
+    "wrong_cut_label": [
+      "metadata"
+    ]
+  },
+  "negative_controls_detected": 7,
+  "packets": {
+    "compact": {
+      "archived_sha256": "3e7ca90efd36e2ef7950f3bbf24c1995bb1bfefbe6d3006525cdfebad0171b4b",
+      "evidence_ids": [
+        "owner@1:4-6",
+        "report@1:4-6",
+        "note@1:2-8"
+      ],
+      "issues": [],
+      "observed_bytes": 127,
+      "observed_sha256": "3e7ca90efd36e2ef7950f3bbf24c1995bb1bfefbe6d3006525cdfebad0171b4b"
+    },
+    "current": {
+      "archived_sha256": "164ae34131fc92735bacd3f35c30ed3c100c082a606300e439fdc3085270e4c8",
+      "evidence_ids": [
+        "owner@1:4-6",
+        "report@1:4-6",
+        "note@2:2-8"
+      ],
+      "issues": [],
+      "observed_bytes": 127,
+      "observed_sha256": "164ae34131fc92735bacd3f35c30ed3c100c082a606300e439fdc3085270e4c8"
+    },
+    "fresh": {
+      "archived_sha256": "fce28e70b6db44f355ddbb94e99663485a45609ed183fefd4609ac4dd0aea3a2",
+      "evidence_ids": [
+        "owner@1:4-6",
+        "report@1:4-6",
+        "note@1:2-8"
+      ],
+      "issues": [],
+      "observed_bytes": 119,
+      "observed_sha256": "fce28e70b6db44f355ddbb94e99663485a45609ed183fefd4609ac4dd0aea3a2"
+    },
+    "resumed": {
+      "archived_sha256": "3e7ca90efd36e2ef7950f3bbf24c1995bb1bfefbe6d3006525cdfebad0171b4b",
+      "evidence_ids": [
+        "owner@1:4-6",
+        "report@1:4-6",
+        "note@1:2-8"
+      ],
+      "issues": [],
+      "observed_bytes": 127,
+      "observed_sha256": "3e7ca90efd36e2ef7950f3bbf24c1995bb1bfefbe6d3006525cdfebad0171b4b"
+    }
+  },
+  "positive_archive_replay_and_retest": "pass"
+}

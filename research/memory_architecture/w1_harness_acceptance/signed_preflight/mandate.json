@@ -1,0 +1,1 @@
+{"authority":"SYNTHETIC_SINGLE_ISSUER_FOR_TESTS_ONLY","book":"RED","cap_cents":10000,"currency":"SIM_CENT","fixture_tape_sha256":"c62848b6d1fc5a2bab61800cea5fd19d9ac58cd7bd18230eb37d240cec05cfc4","format":"og-accept-fixture-cap/1","intent":"offline-paper-acceptance","position_cents":7000,"side_effects":false,"tenant":"TA"}

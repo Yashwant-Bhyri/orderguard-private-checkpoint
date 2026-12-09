@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fieldnotes · OrderGuard</title><link rel="stylesheet" href="/styles.css"><script defer src="/app.js"></script></head>
+<body>
+<header><div class="wrap topline"><div class="brand"><span class="mark" aria-hidden="true">O/G</span><strong>OrderGuard</strong><span class="edition">Engineering</span></div><span class="localbadge">Local · read only</span></div></header>
+<main class="wrap"><div class="mast"><div><p class="eyebrow">Founder’s desk / Project oversight</p><h1>Fieldnotes<span>.</span></h1><p class="dek">What changed, who worked on it, and what comes next.</p></div><div class="meta"><span class="micro">Last status report</span><strong id="updated">Checking…</strong><span id="fresh" class="tag">Unverified</span></div></div>
+<div id="warnings" aria-live="polite"></div>
+<nav class="tabs" aria-label="Board sections"><button class="tab active" data-tab="overview" aria-pressed="true">Overview</button><button class="tab" data-tab="journal" aria-pressed="false">Team journal</button><button class="tab" data-tab="library" aria-pressed="false">Reading room</button></nav>
+<section id="overview" class="panel"><div class="lead"><span class="eyebrow">Latest founder brief</span><h2 id="headline">Loading the project brief…</h2></div><div class="calls"><div><h3>Your input</h3><p id="ask"></p></div><div><h3>Next checkpoint</h3><p id="check"></p></div></div><details id="correction-review" class="fixture-review" open>
+<summary><span class="micro">Paper example</span><span class="review-heading">The order was cancelled. Could we close its ticket?</span></summary>
+<div class="review-body">
+<div class="review-choices" role="group" aria-label="Compare what Operations confirmed"><button type="button" id="review-missing-choice" aria-pressed="true" aria-controls="review-missing-text">Without confirmation</button><button type="button" id="review-clean-choice" aria-pressed="false" aria-controls="review-clean-text">With confirmation</button></div>
+<section id="review-missing-text" class="review-story" aria-labelledby="review-missing-choice"><h3>Keep the ticket open</h3><p>OrderGuard knew the $600 paper order was cancelled. It didn’t know whether Operations had matched that cancellation to this ticket. It recommended keeping the ticket open and asking Operations to confirm.</p><p class="review-consequence">The other ticket was unrelated and left alone. No ticket was closed, no order changed, and no funds moved.</p><details class="review-proof" id="review-missing-proof"><summary>Read the verified transcript</summary><pre id="transcript-missing">Review queue: one scoped correction, one affected ticket.
+
+OGT-01 · T/A · $600 local paper order (cancelled)
+Before: ask operations (CXL-11, known cut 10).
+After: keep the ticket open; request the missing corrected source. The change notice invalidated the old recommendation but supplied no literal evidence to replace it.
+
+OGT-02 · T/B · $400 local paper order (filled)
+Unchanged: ask operations (BK-19, last checked at B’s cut 20). This correction targeted T/A, so B was not re-reviewed.
+
+Ticket-reader calls for this refresh: 0 (two prior reads establish the starting view). No ticket, order or funds were changed.
+</pre></details></section>
+<section id="review-clean-text" class="review-story" aria-labelledby="review-clean-choice" hidden><h3>The ticket is ready to close</h3><p>The $600 paper order was still cancelled. What changed was the note from Operations: it confirmed that the team had matched the cancellation to this ticket. OrderGuard could now recommend closing the ticket.</p><p class="review-consequence">The other ticket was unrelated and left alone. No ticket was closed, no order changed, and no funds moved.</p><details class="review-proof" id="review-clean-proof"><summary>Read the verified transcript</summary><pre id="transcript-clean">Review queue: one scoped correction, one affected ticket.
+
+OGT-01 · T/A · $600 local paper order (cancelled)
+Before: ask operations (CXL-11, known cut 10).
+After: ready to close the internal ticket. The corrected source records MATCHED at CXL-14 (cut 20; OGT-01/ops/r2).
+
+OGT-02 · T/B · $400 local paper order (filled)
+Unchanged: ask operations (BK-19, last checked at B’s cut 20). This correction targeted T/A, so B was not re-reviewed.
+
+Ticket-reader calls for this refresh: 1 (two prior reads establish the starting view). No ticket, order or funds were changed.
+</pre></details></section>
+</div></details>
+<div class="sectionhead"><h2>Work in focus</h2><span id="lane-count" class="micro"></span></div><p class="hint">Roster states come from the last report. They are not live process signals.</p><div id="lanes"></div></section>
+<section id="journal" class="panel" hidden><div class="sectionhead"><div><p class="eyebrow">Chronological record</p><h2>Team journal</h2></div><span id="report-count" class="micro"></span></div><p class="hint">Reported findings, decisions and test results, newest first. Search by person, test or phrase.</p><div class="filters"><label>Search briefs<input id="search" type="search" placeholder="e.g. correction, fixture, memory"></label><label>Focus<select id="kind"><option value="">All updates</option><option value="evidence">Findings &amp; tests</option><option value="decisions">Decisions &amp; debates</option><option value="problems">Issues &amp; blockers</option><option value="plans">Plans &amp; next steps</option></select></label><label>Lane<select id="lane"><option value="">All lanes</option></select></label></div><div id="feed"></div></section>
+<section id="library" class="panel" hidden><div class="sectionhead"><div><p class="eyebrow">Source documents</p><h2>Reading room</h2></div></div><p class="hint">Read the project briefs behind the updates. Only selected project documents appear here.</p><div class="reader"><div id="documents"></div><article id="document-view"><p class="micro">Document preview</p><h3 id="doc-title">Select a document</h3><pre id="doc-text">Choose a title to read the source.</pre></article></div></section>
+<footer><span>OrderGuard / Fieldnotes</span><span id="poll-state">Connecting to the local board…</span><button id="refresh" class="quiet">Refresh now</button></footer></main>
+</body></html>

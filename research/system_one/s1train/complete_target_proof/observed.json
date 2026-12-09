@@ -1,0 +1,206 @@
+{
+  "calls": {
+    "bad_json": {
+      "by_reason": {
+        "invalid_assistant_json_object": 2,
+        "invalid_dataset_json": 1
+      },
+      "data_sha256": "ad2022081ad98e050b7b617953ad0c6907d88c340fff41159024f2f97c7ddb5e",
+      "dataset_error": null,
+      "decisions": [
+        {
+          "decision": "drop",
+          "line": 1,
+          "reason": "invalid_dataset_json"
+        },
+        {
+          "decision": "drop",
+          "line": 2,
+          "reason": "invalid_assistant_json_object"
+        },
+        {
+          "decision": "drop",
+          "line": 3,
+          "reason": "invalid_assistant_json_object"
+        }
+      ],
+      "dropped": 3,
+      "kept": 0,
+      "max_len": 665,
+      "profile": "Qwen2.5-32B-Instruct@5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd",
+      "rows": 3,
+      "schema": "s1train.complete-json-admission/v1"
+    },
+    "complete_preflight": {
+      "by_reason": {
+        "complete_exact_answer_and_eos": 2
+      },
+      "data_sha256": "001c04b945fb4afe0938531e71d03114698cbdae3938b388096514645e852dc6",
+      "dataset_error": null,
+      "decisions": [
+        {
+          "complete_tokens": 533,
+          "decision": "keep",
+          "line": 1,
+          "reason": "complete_exact_answer_and_eos",
+          "target_tokens_present": 15,
+          "target_tokens_required": 15
+        },
+        {
+          "complete_tokens": 665,
+          "decision": "keep",
+          "line": 2,
+          "reason": "complete_exact_answer_and_eos",
+          "target_tokens_present": 19,
+          "target_tokens_required": 19
+        }
+      ],
+      "dropped": 0,
+      "kept": 2,
+      "max_len": 665,
+      "profile": "Qwen2.5-32B-Instruct@5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd",
+      "rows": 2,
+      "schema": "s1train.complete-json-admission/v1"
+    },
+    "exact_first_boundary": {
+      "by_reason": {
+        "complete_exact_answer_and_eos": 1,
+        "over_limit_no_target": 1
+      },
+      "data_sha256": "001c04b945fb4afe0938531e71d03114698cbdae3938b388096514645e852dc6",
+      "dataset_error": null,
+      "decisions": [
+        {
+          "complete_tokens": 533,
+          "decision": "keep",
+          "line": 1,
+          "reason": "complete_exact_answer_and_eos",
+          "target_tokens_present": 15,
+          "target_tokens_required": 15
+        },
+        {
+          "complete_tokens": 665,
+          "decision": "drop",
+          "line": 2,
+          "reason": "over_limit_no_target",
+          "target_tokens_present": 0,
+          "target_tokens_required": 19
+        }
+      ],
+      "dropped": 1,
+      "kept": 1,
+      "max_len": 533,
+      "profile": "Qwen2.5-32B-Instruct@5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd",
+      "rows": 2,
+      "schema": "s1train.complete-json-admission/v1"
+    },
+    "partial_preflight": {
+      "by_reason": {
+        "over_limit_no_target": 1,
+        "over_limit_partial_target": 1
+      },
+      "data_sha256": "001c04b945fb4afe0938531e71d03114698cbdae3938b388096514645e852dc6",
+      "dataset_error": null,
+      "decisions": [
+        {
+          "complete_tokens": 533,
+          "decision": "drop",
+          "line": 1,
+          "reason": "over_limit_partial_target",
+          "target_tokens_present": 7,
+          "target_tokens_required": 15
+        },
+        {
+          "complete_tokens": 665,
+          "decision": "drop",
+          "line": 2,
+          "reason": "over_limit_no_target",
+          "target_tokens_present": 0,
+          "target_tokens_required": 19
+        }
+      ],
+      "dropped": 2,
+      "kept": 0,
+      "max_len": 525,
+      "profile": "Qwen2.5-32B-Instruct@5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd",
+      "rows": 2,
+      "schema": "s1train.complete-json-admission/v1"
+    },
+    "strict_training_empty": {
+      "by_reason": {},
+      "data_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "dataset_error": "empty_dataset",
+      "decisions": [],
+      "dropped": 0,
+      "kept": 0,
+      "max_len": 665,
+      "profile": "Qwen2.5-32B-Instruct@5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd",
+      "rows": 0,
+      "schema": "s1train.complete-json-admission/v1"
+    },
+    "strict_training_zero_accepted": {
+      "by_reason": {
+        "over_limit_no_target": 1,
+        "over_limit_partial_target": 1
+      },
+      "data_sha256": "001c04b945fb4afe0938531e71d03114698cbdae3938b388096514645e852dc6",
+      "dataset_error": null,
+      "decisions": [
+        {
+          "complete_tokens": 533,
+          "decision": "drop",
+          "line": 1,
+          "reason": "over_limit_partial_target",
+          "target_tokens_present": 7,
+          "target_tokens_required": 15
+        },
+        {
+          "complete_tokens": 665,
+          "decision": "drop",
+          "line": 2,
+          "reason": "over_limit_no_target",
+          "target_tokens_present": 0,
+          "target_tokens_required": 19
+        }
+      ],
+      "dropped": 2,
+      "kept": 0,
+      "max_len": 525,
+      "profile": "Qwen2.5-32B-Instruct@5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd",
+      "rows": 2,
+      "schema": "s1train.complete-json-admission/v1"
+    },
+    "unknown_tokenizer": {
+      "by_reason": {
+        "unknown_tokenizer_contract": 2
+      },
+      "data_sha256": "001c04b945fb4afe0938531e71d03114698cbdae3938b388096514645e852dc6",
+      "dataset_error": "unknown_tokenizer_contract",
+      "decisions": [],
+      "dropped": 2,
+      "kept": 0,
+      "max_len": 665,
+      "profile": "Qwen2.5-32B-Instruct@5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd",
+      "rows": 2,
+      "schema": "s1train.complete-json-admission/v1"
+    },
+    "wrong_source_digest": {
+      "by_reason": {},
+      "data_sha256": "001c04b945fb4afe0938531e71d03114698cbdae3938b388096514645e852dc6",
+      "dataset_error": "dataset_digest_mismatch",
+      "decisions": [],
+      "dropped": 0,
+      "kept": 0,
+      "max_len": 665,
+      "profile": "Qwen2.5-32B-Instruct@5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd",
+      "rows": 0,
+      "schema": "s1train.complete-json-admission/v1"
+    }
+  },
+  "fixture_sha256": "001c04b945fb4afe0938531e71d03114698cbdae3938b388096514645e852dc6",
+  "helper_sha256": "2efe1bd5b14d9d7c2df97893137acce3c691c155788601d5ac650317060d691d",
+  "model_imports_attempted": false,
+  "output_directory_created": false,
+  "real_trainer_sha256": "b6969f59a171674f4cf6c80ef258a4d57a01d7e05b3181213a6190c1f21b362c",
+  "training_or_weights_loaded": false
+}

@@ -1,0 +1,30 @@
+{
+  "corrupted_digest": {
+    "cli_exit": 1,
+    "result": {
+      "error": "artifact_digest_mismatch",
+      "integrity_pass": false
+    }
+  },
+  "false_promotion": {
+    "cli_exit": 1,
+    "result": {
+      "error": "boundary_promotion_or_mismatch",
+      "integrity_pass": false
+    }
+  },
+  "missing_as_zero": {
+    "cli_exit": 1,
+    "result": {
+      "error": "timing_summary_false_precision",
+      "integrity_pass": false
+    }
+  },
+  "summary_inflation": {
+    "cli_exit": 1,
+    "result": {
+      "error": "claims_do_not_match_distinct_counts",
+      "integrity_pass": false
+    }
+  }
+}

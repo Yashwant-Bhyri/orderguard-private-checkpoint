@@ -1,0 +1,145 @@
+{
+  "candidate_sha256": "5969aa97a940084a41c8d80a9a9a86cd39ff28695cec6aa90d99efe59d1d975e",
+  "checks": {
+    "candidate_unchanged": true,
+    "control_detects_changed_digest": true,
+    "no_lost_or_phantom_commits": true,
+    "no_semantic_or_cardinality_mismatches": true,
+    "same_replies_after_repeats": true
+  },
+  "generated_at": "2026-12-09T14:54:10.533254+00:00",
+  "mutant_bad_ids": [
+    "timed/004"
+  ],
+  "plan_sha256_canonical_payload": "a6e3940b0c4b4f5046b11d8c88f483c3f7909b1548d413faf4f8e1e9ce40ac19",
+  "probe_sha256": "00c1d0e2d562352ebf0e448ab0a6fb96adebddeb4248a531d2245d8b9a983bef",
+  "python": "3.9.6",
+  "rate_hz": 40,
+  "scope": "actual experimental W1 proof CLI only; no RMS, model, exchange, Stage 2, or production claim",
+  "seed": "w1-load-cli-dev-r1",
+  "sqlite": "3.54.0",
+  "trials": [
+    {
+      "clock_contiguous_and_in_declared_order": true,
+      "final_database_mutations": 36,
+      "max_outstanding_including_process_and_transit": 1,
+      "mismatched_ids": [],
+      "offer_lateness_ms": {
+        "max": 5.045,
+        "p50": 5.001,
+        "p95": 5.017,
+        "p99": 5.026
+      },
+      "offered": 100,
+      "preloaded_mutations_not_in_timed_counts": 16,
+      "reopen_read_checks": 16,
+      "reopen_result_sha256": "c9e6540d6fe8a0e06e6f3546f5620ac7c7b21b1879d39b0429f0986a3ecf6a18",
+      "response_counts_by_operation": {
+        "origin": 10,
+        "put": 10,
+        "raw": 30,
+        "read": 40,
+        "source": 10
+      },
+      "responses_observed_by_window_end": 100,
+      "result_sha256": "091547e876c67f3e344d8fab573a797becd98b6c6b56b8bb039a4f80cd055831",
+      "scheduled_to_response_ms_by_operation": {
+        "origin": {
+          "max": 5.493,
+          "p50": 5.299,
+          "p95": 5.493,
+          "p99": 5.493
+        },
+        "put": {
+          "max": 7.819,
+          "p50": 5.611,
+          "p95": 7.819,
+          "p99": 7.819
+        },
+        "raw": {
+          "max": 5.325,
+          "p50": 5.203,
+          "p95": 5.315,
+          "p99": 5.325
+        },
+        "read": {
+          "max": 5.968,
+          "p50": 5.174,
+          "p95": 5.404,
+          "p99": 5.968
+        },
+        "source": {
+          "max": 5.915,
+          "p50": 4.442,
+          "p95": 5.915,
+          "p99": 5.915
+        }
+      },
+      "timed_ok": 70,
+      "timed_rejected": 30,
+      "timed_replies": 100,
+      "timed_write_commits": 20
+    },
+    {
+      "clock_contiguous_and_in_declared_order": true,
+      "final_database_mutations": 36,
+      "max_outstanding_including_process_and_transit": 1,
+      "mismatched_ids": [],
+      "offer_lateness_ms": {
+        "max": 5.082,
+        "p50": 4.529,
+        "p95": 5.015,
+        "p99": 5.025
+      },
+      "offered": 100,
+      "preloaded_mutations_not_in_timed_counts": 16,
+      "reopen_read_checks": 16,
+      "reopen_result_sha256": "c9e6540d6fe8a0e06e6f3546f5620ac7c7b21b1879d39b0429f0986a3ecf6a18",
+      "response_counts_by_operation": {
+        "origin": 10,
+        "put": 10,
+        "raw": 30,
+        "read": 40,
+        "source": 10
+      },
+      "responses_observed_by_window_end": 100,
+      "result_sha256": "091547e876c67f3e344d8fab573a797becd98b6c6b56b8bb039a4f80cd055831",
+      "scheduled_to_response_ms_by_operation": {
+        "origin": {
+          "max": 5.419,
+          "p50": 4.835,
+          "p95": 5.419,
+          "p99": 5.419
+        },
+        "put": {
+          "max": 5.686,
+          "p50": 4.321,
+          "p95": 5.686,
+          "p99": 5.686
+        },
+        "raw": {
+          "max": 6.133,
+          "p50": 5.12,
+          "p95": 5.749,
+          "p99": 6.133
+        },
+        "read": {
+          "max": 5.572,
+          "p50": 4.827,
+          "p95": 5.414,
+          "p99": 5.572
+        },
+        "source": {
+          "max": 7.504,
+          "p50": 5.6,
+          "p95": 7.504,
+          "p99": 7.504
+        }
+      },
+      "timed_ok": 70,
+      "timed_rejected": 30,
+      "timed_replies": 100,
+      "timed_write_commits": 20
+    }
+  ]
+}

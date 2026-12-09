@@ -1,0 +1,74 @@
+{
+  "exposure": "previously published diagnostics; never holdout",
+  "label_convention": "two distinct enrolled matching primary methods: corroborated_in_registry; otherwise not_established, not false; no authority/truth label",
+  "registry_file": "research/system_one_lab/c08_source_corrob_read/nursery.json",
+  "registry_sha256": "fe19ea1516ece946c8650afdaccf81e20ff03166daed9266743cf4222a318061",
+  "root": "c08.paper.nursery.room-r2.opening-survey",
+  "rows": [
+    {
+      "answer_sha256": "5ab2636ef5555b2db494f3d2d82d44697560b03fafc0e2f97918d3df96ef4001",
+      "as_known_at": "2025-02-06T09:20:00Z",
+      "case_id": "nursery-dev-1",
+      "packet": {
+        "evidence_content_sha256": "d774b8cc018b6ae83f8428076e92211c42612b44b39d94b296163021eb384714",
+        "native_packet_sha256": "a1a55173df94779f7335a388f98d200a75134783cd1a99b0cec67b22ffd8cbab",
+        "resolved_full_packet_sha256": "191e5101af3bfc0e7efa2689473b43cc8223e0150ff13e8cb43b1ea8e7ca27d1"
+      },
+      "root_id": "c08.paper.nursery.room-r2.opening-survey",
+      "source_refs": [
+        {
+          "known_at": "2025-02-06T09:10:00Z",
+          "path": "research/system_one_lab/c08_source_corrob_read/source/brief.txt",
+          "sha256": "3f2d469f1b3da7324f7b07aadb0b3010638a708995f09b1dbaebfa592fe48c09"
+        },
+        {
+          "known_at": "2025-02-06T09:14:00Z",
+          "path": "research/system_one_lab/c08_source_corrob_read/source/display.txt",
+          "sha256": "22d64f2b15bd0c214ad62c1e54e09a6b2e2eafd98f05aa8879dc8421c6403599"
+        },
+        {
+          "known_at": "2025-02-06T09:05:00Z",
+          "path": "research/system_one_lab/c08_source_corrob_read/source/manual.txt",
+          "sha256": "b04e56e64969eb872656fb55c1285dfe551df014977c9fabede6d7468d470cc7"
+        }
+      ],
+      "split": "dev_only"
+    },
+    {
+      "answer_sha256": "2d2e90c9b5aad75d560f268d899e478822b1fed6e2945a074829f13f1f1fd213",
+      "as_known_at": "2025-02-06T09:30:00Z",
+      "case_id": "nursery-dev-2",
+      "packet": {
+        "evidence_content_sha256": "78afc1e0fc2b8735627315a20341d199fd22e26448aaa16a7993686a1b57e307",
+        "native_packet_sha256": "1dbf5b7d3d215089619773f6a8befae9ff21105b1617d7a2b86e205cf4652ed3",
+        "resolved_full_packet_sha256": "63528251992ff9bbaafe18f03ee5e33b40fb1d4513c7ee3bda338afe539fbdb4"
+      },
+      "root_id": "c08.paper.nursery.room-r2.opening-survey",
+      "source_refs": [
+        {
+          "known_at": "2025-02-06T09:10:00Z",
+          "path": "research/system_one_lab/c08_source_corrob_read/source/brief.txt",
+          "sha256": "3f2d469f1b3da7324f7b07aadb0b3010638a708995f09b1dbaebfa592fe48c09"
+        },
+        {
+          "known_at": "2025-02-06T09:14:00Z",
+          "path": "research/system_one_lab/c08_source_corrob_read/source/display.txt",
+          "sha256": "22d64f2b15bd0c214ad62c1e54e09a6b2e2eafd98f05aa8879dc8421c6403599"
+        },
+        {
+          "known_at": "2025-02-06T09:05:00Z",
+          "path": "research/system_one_lab/c08_source_corrob_read/source/manual.txt",
+          "sha256": "b04e56e64969eb872656fb55c1285dfe551df014977c9fabede6d7468d470cc7"
+        },
+        {
+          "known_at": "2025-02-06T09:24:00Z",
+          "path": "research/system_one_lab/c08_source_corrob_read/source/camera.txt",
+          "sha256": "2156fe67672aaed935c9cb61e69ad5a9bdae3acfe74e48d228c1e105471e125e"
+        }
+      ],
+      "split": "dev_only"
+    }
+  ],
+  "schema": "og.dev-only-sft-pair/v1",
+  "split": "dev_only"
+}

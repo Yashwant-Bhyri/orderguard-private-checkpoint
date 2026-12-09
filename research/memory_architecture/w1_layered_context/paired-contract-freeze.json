@@ -1,0 +1,7 @@
+{
+  "extractor_block_sha256": "5ab4cb05bbb1607649dff1ffa5079946d04dda9efb8b47e543dad60026425122",
+  "initial_script_sha256": "9976e26b1a403175a6130766137bbd8fd9e561793b961e8ebe8b43d5dca5633e",
+  "initial_case": "c259c72e1e6c01",
+  "second_public_id": "96d9a16a997400",
+  "freeze_conditions": "same extraction body; enroll only new public case ID + public full resolver output SHA; no source IDs or expected outcome labels; compare required literal values and source digests excluding case IDs and headings, not just packet hash; report unsupported on lookup gaps"
+}

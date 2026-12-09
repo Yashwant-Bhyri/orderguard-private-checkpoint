@@ -1,0 +1,73 @@
+{
+  "schema": "og.native-authority-history/1",
+  "operator_question": "Can this historical paper order be cited as an approval for a new request today?",
+  "answer": "NO",
+  "known_cut": {
+    "domain": "single enrolled receiver event sequence, not wall time",
+    "seq": 1,
+    "hash": "d8802836ba3c10f41a9c11ca7b2bd0128d4c1208a3e96c5a3de61fcb6fb078ba",
+    "physical_sha256": "0d350595597bafaa93209eb992ca5f9d1d1912c83c05006edfbb31b0400e30a9"
+  },
+  "historical_facts": {
+    "mandate_id": "restore-test/single-paper-book/595c5a7d-c363-484c-ba52-31015828359d",
+    "client_order_id": "disposable-paper-only-1",
+    "native_order_id": "og_f8c52ecfcde68c23",
+    "original_action_sha256": "096a63e0482397dca658403975dd8da474ea2a6fc8b500981a72a007453360e2",
+    "original_local_disposition": "HELD_NOT_APPROVED",
+    "local_disposition_at_cut": "held",
+    "locally_revoked_at_cut": false,
+    "approval_events_observed": 0,
+    "revocation_actor": null,
+    "gate_state_at_cut": "HELD_NO_RECORDED_LOCAL_REVOCATION_AT_THIS_CUT"
+  },
+  "evidence": [
+    {
+      "seq": 1,
+      "kind": "held",
+      "order_id": "og_f8c52ecfcde68c23",
+      "enrolled_mandate_id": null,
+      "retained_evidence_field_names": [
+        "clientOrderId",
+        "limitPrice",
+        "notionalCents",
+        "quantity",
+        "side",
+        "symbol",
+        "trustedPrice"
+      ],
+      "previous_event_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "event_sha256": "d8802836ba3c10f41a9c11ca7b2bd0128d4c1208a3e96c5a3de61fcb6fb078ba"
+    }
+  ],
+  "retained_schema": {
+    "tables": [
+      "events",
+      "meta",
+      "orders"
+    ],
+    "metadata_keys": [
+      "mandate_id",
+      "max_daily_cents",
+      "schema"
+    ]
+  },
+  "proof_boundaries": {
+    "native_log_and_projection": "VERIFIED_TO_PINNED_PAPER_HEAD",
+    "claim_of_original_signed_grant": "UNPROVEN_NO_SIGNED_MANDATE_BYTES_OR_PROOF_REFERENCE_IN_THIS_FIXTURE",
+    "historical_signer_identity": null,
+    "authenticated_owner_actor": null,
+    "original_actor_grant_or_chain": null,
+    "retained_order_approval_assertion": null,
+    "retained_revocation_signature": null,
+    "off_host_origin_attestation": null,
+    "meaning_of_action_hash": "identifies canonical request terms with mandate ID; not a signature or proof of a grant",
+    "proof_of_all_external_actions_or_issuers": "NOT_ESTABLISHED"
+  },
+  "new_request": {
+    "permission_from_this_history": false,
+    "live_authority_not_queried": true,
+    "reason": "Being held and not yet locally revoked is not approval or present authority.",
+    "next_read_if_needed": "An independent current-issuer authority record for this actor, action, exact mandate generation and scope. Do not re-submit from this historical view."
+  },
+  "side_effects": []
+}

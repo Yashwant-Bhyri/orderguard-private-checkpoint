@@ -1,0 +1,49 @@
+{
+  "result": "PAPER_PENDING_VIEW",
+  "scope": "demo/desk-B",
+  "cut": {
+    "fixture_clock": "t-close-07",
+    "enrolled_stream": "paper-stream/independent/inc-001",
+    "seq": 2,
+    "hash": "2e4a1d25273ea9bc99d9d3c864945a46f58406cfbfbd6b361c80ff7dedfe37b3"
+  },
+  "coverage": "closed enrolled fixture only; no production or source completeness",
+  "delivery_count": 2,
+  "deduplicated_observations": 0,
+  "unique_native_events": 2,
+  "retained_working_originals": [
+    {
+      "id": [
+        "paper-stream/independent/inc-001",
+        "O1"
+      ],
+      "reservation_id": "firm/B/cedar#1:O1",
+      "original_idempotency_key": "original/O1",
+      "agent": "cedar",
+      "node": "firm/B/cedar",
+      "native_state": "submitted",
+      "native_remaining_units": 25.0,
+      "native_reserved_major_USD": 25,
+      "unknown_ack": false
+    }
+  ],
+  "per_agent_reserved_major_USD": {
+    "cedar": 25
+  },
+  "pending_reserved_major_USD": 25,
+  "native_pending_position_bounds_by_symbol_in_shares": {
+    "SYN": [
+      0.0,
+      25.0
+    ]
+  },
+  "comparison_cap_major_USD": 100,
+  "scenario_only": {
+    "extra_by_agent_major_USD": {},
+    "each_agent_if_considered_alone": {},
+    "shared_committed_plus_one": {},
+    "shared_committed_plus_all": 25,
+    "over_comparison_cap_by": 0
+  },
+  "admission_or_release": "NONE; comparison only; no reservation created"
+}

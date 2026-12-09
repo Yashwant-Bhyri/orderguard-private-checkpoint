@@ -1,0 +1,1 @@
+{"bundle_root_files": ["app", "observed", "stage"], "cases": 7, "controller_code_files": ["freeze.json", "infer_one.py", "protocol.py", "run_capsules.py", "schema.json", "stage.py", "task.md"], "model_predictions": 0, "raw_capture_matches": true, "single_inference_mount_whitelist": ["infer_one.py", "protocol.py", "task.md", "one_case/input.json", "approved_checkpoint_cache"]}

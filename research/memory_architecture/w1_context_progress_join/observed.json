@@ -1,0 +1,423 @@
+{
+  "schema": "og.review-progress-join/1",
+  "views": [
+    {
+      "scenario": "citable",
+      "scope": "A/S17",
+      "last_verified_as_of_6": {
+        "cut": {
+          "knowledge_ingress_seq": 6,
+          "economic_effective_time": "NOT_REPRESENTED"
+        },
+        "coverage": {
+          "status": "PINNED_FIXTURE_PREFIX",
+          "expected": 4,
+          "observed": 4,
+          "actual_set_sha256": "c6388517d8114cfefe61dc3bf5f7b4bc715d78b5a849996f8d9e1e791098854a",
+          "expected_set_sha256": "c6388517d8114cfefe61dc3bf5f7b4bc715d78b5a849996f8d9e1e791098854a",
+          "global_completeness": "NOT_ESTABLISHED"
+        },
+        "recommendation": "MAY_CITE_DECLARATION",
+        "evidence": {
+          "source_id": "C1",
+          "source_span": [
+            "C1",
+            "883c55b92114bc8fe648cac262fe4420b399f90c1b6c29500ded7e15f40dc2c4",
+            99,
+            152,
+            "774f5d73de341e5bebd80d135fcaed065d34b66bda378077338c19bd44ea8d04"
+          ],
+          "role_label": "custodian-fixture",
+          "quote": "Our desk declares settlement for the paper reference.",
+          "known_ingress_seq": 4
+        },
+        "supersedes": null,
+        "basis_occurrence": "O1"
+      },
+      "current": {
+        "coverage": {
+          "source": "shadow-memory-evolution/occurrences-v1",
+          "clock_id": "journal-global-ingress-seq",
+          "envelope_scope": "global-envelope-index-for-book-A",
+          "cutoff_seq": 6,
+          "cutoff_label": "journal ingress 6",
+          "frontier_manifest_sha256": "06a1fb822e49861e1e8e8c8682d52ae412781a98aade0d305608a6170397b4ee",
+          "coverage": "COMPLETE_FOR_PINNED_CUT",
+          "missing_sequences": [],
+          "highest_contiguous_seq": 6,
+          "highest_present_seq": 6,
+          "observed_evidence": [
+            {
+              "seq": 1,
+              "sha256": "5a19195ae619817f41d4932c6b0a8a42504eec0abbe1465a576316fefac32b6e",
+              "byte_count": 176
+            },
+            {
+              "seq": 2,
+              "sha256": "6cce1138385c2afbb87108a896c05e42b0abebd9acba73c940bfe621212853db",
+              "byte_count": 132
+            },
+            {
+              "seq": 3,
+              "sha256": "c6f428274087cb5f093259c4af7bc169b2fa33f2d0e9d155e4be7b603a20cf30",
+              "byte_count": 176
+            },
+            {
+              "seq": 4,
+              "sha256": "facc5aedbca6b523099bf736474dca7057f074ba0861abcfee47f3bb5fe0d8bf",
+              "byte_count": 191
+            },
+            {
+              "seq": 5,
+              "sha256": "a5217075277adfbc90a989a126db83e7cdf8ad8e78f8c488dffc8df79f9195d2",
+              "byte_count": 132
+            },
+            {
+              "seq": 6,
+              "sha256": "8826f2eef92769089256da1a4e79fb45f8de5b0aed4532ebd60d3290836cac10",
+              "byte_count": 178
+            }
+          ]
+        },
+        "semantic_reader_invoked": true,
+        "semantic_scope": "A/S17",
+        "read": {
+          "cut": {
+            "knowledge_ingress_seq": 6,
+            "economic_effective_time": "NOT_REPRESENTED"
+          },
+          "coverage": {
+            "status": "PINNED_FIXTURE_PREFIX",
+            "expected": 4,
+            "observed": 4,
+            "actual_set_sha256": "c6388517d8114cfefe61dc3bf5f7b4bc715d78b5a849996f8d9e1e791098854a",
+            "expected_set_sha256": "c6388517d8114cfefe61dc3bf5f7b4bc715d78b5a849996f8d9e1e791098854a",
+            "global_completeness": "NOT_ESTABLISHED"
+          },
+          "recommendation": "MAY_CITE_DECLARATION",
+          "evidence": {
+            "source_id": "C1",
+            "source_span": [
+              "C1",
+              "883c55b92114bc8fe648cac262fe4420b399f90c1b6c29500ded7e15f40dc2c4",
+              99,
+              152,
+              "774f5d73de341e5bebd80d135fcaed065d34b66bda378077338c19bd44ea8d04"
+            ],
+            "role_label": "custodian-fixture",
+            "quote": "Our desk declares settlement for the paper reference.",
+            "known_ingress_seq": 4
+          },
+          "supersedes": null,
+          "basis_occurrence": "O1"
+        },
+        "recommendation": "MAY_CITE_DECLARATION"
+      },
+      "summary": "The capture through 6 is complete. C1 remains citable as a custodian declaration. The intervening copied chat notice is not a withdrawal or proof of settlement.",
+      "economic_effective_time": "NOT_REPRESENTED",
+      "authorizes_action": false
+    },
+    {
+      "scenario": "withdrawn",
+      "scope": "A/S17",
+      "last_verified_as_of_6": {
+        "cut": {
+          "knowledge_ingress_seq": 6,
+          "economic_effective_time": "NOT_REPRESENTED"
+        },
+        "coverage": {
+          "status": "PINNED_FIXTURE_PREFIX",
+          "expected": 4,
+          "observed": 4,
+          "actual_set_sha256": "c6388517d8114cfefe61dc3bf5f7b4bc715d78b5a849996f8d9e1e791098854a",
+          "expected_set_sha256": "c6388517d8114cfefe61dc3bf5f7b4bc715d78b5a849996f8d9e1e791098854a",
+          "global_completeness": "NOT_ESTABLISHED"
+        },
+        "recommendation": "MAY_CITE_DECLARATION",
+        "evidence": {
+          "source_id": "C1",
+          "source_span": [
+            "C1",
+            "883c55b92114bc8fe648cac262fe4420b399f90c1b6c29500ded7e15f40dc2c4",
+            99,
+            152,
+            "774f5d73de341e5bebd80d135fcaed065d34b66bda378077338c19bd44ea8d04"
+          ],
+          "role_label": "custodian-fixture",
+          "quote": "Our desk declares settlement for the paper reference.",
+          "known_ingress_seq": 4
+        },
+        "supersedes": null,
+        "basis_occurrence": "O1"
+      },
+      "current": {
+        "coverage": {
+          "source": "shadow-memory-evolution/occurrences-v1",
+          "clock_id": "journal-global-ingress-seq",
+          "envelope_scope": "global-envelope-index-for-book-A",
+          "cutoff_seq": 7,
+          "cutoff_label": "journal ingress 7",
+          "frontier_manifest_sha256": "de423411ebca0330d4ddb7525950e2d8049d3f99142788bee64d0ce226268f55",
+          "coverage": "COMPLETE_FOR_PINNED_CUT",
+          "missing_sequences": [],
+          "highest_contiguous_seq": 7,
+          "highest_present_seq": 7,
+          "observed_evidence": [
+            {
+              "seq": 1,
+              "sha256": "5a19195ae619817f41d4932c6b0a8a42504eec0abbe1465a576316fefac32b6e",
+              "byte_count": 176
+            },
+            {
+              "seq": 2,
+              "sha256": "6cce1138385c2afbb87108a896c05e42b0abebd9acba73c940bfe621212853db",
+              "byte_count": 132
+            },
+            {
+              "seq": 3,
+              "sha256": "c6f428274087cb5f093259c4af7bc169b2fa33f2d0e9d155e4be7b603a20cf30",
+              "byte_count": 176
+            },
+            {
+              "seq": 4,
+              "sha256": "facc5aedbca6b523099bf736474dca7057f074ba0861abcfee47f3bb5fe0d8bf",
+              "byte_count": 191
+            },
+            {
+              "seq": 5,
+              "sha256": "a5217075277adfbc90a989a126db83e7cdf8ad8e78f8c488dffc8df79f9195d2",
+              "byte_count": 132
+            },
+            {
+              "seq": 6,
+              "sha256": "8826f2eef92769089256da1a4e79fb45f8de5b0aed4532ebd60d3290836cac10",
+              "byte_count": 178
+            },
+            {
+              "seq": 7,
+              "sha256": "1e6d6196d172b6ca58a1b16b00cae0d2cfa08a42b9b41cbd6ac27a5174e7e6b1",
+              "byte_count": 191
+            }
+          ]
+        },
+        "semantic_reader_invoked": true,
+        "semantic_scope": "A/S17",
+        "read": {
+          "cut": {
+            "knowledge_ingress_seq": 7,
+            "economic_effective_time": "NOT_REPRESENTED"
+          },
+          "coverage": {
+            "status": "PINNED_FIXTURE_PREFIX",
+            "expected": 5,
+            "observed": 5,
+            "actual_set_sha256": "82858e38588ea44bd13858055afced00c5c36406a286cdb59c202e830e9d11ec",
+            "expected_set_sha256": "82858e38588ea44bd13858055afced00c5c36406a286cdb59c202e830e9d11ec",
+            "global_completeness": "NOT_ESTABLISHED"
+          },
+          "recommendation": "REOPEN_SOURCE_CONFIRMATION",
+          "evidence": {
+            "source_id": "C2",
+            "source_span": [
+              "C2",
+              "abb1307e395822dc24c4ad91f140718be1aff3000ee3c7b49c448283ca04a80b",
+              98,
+              155,
+              "8fbb08175ad74c5d130c7741dbe8192c43389941f41f49f014bef1d181f39e65"
+            ],
+            "role_label": "custodian-fixture",
+            "quote": "We withdraw our earlier declaration pending confirmation.",
+            "known_ingress_seq": 7
+          },
+          "supersedes": "C1",
+          "basis_occurrence": "O1"
+        },
+        "recommendation": "REOPEN_SOURCE_CONFIRMATION"
+      },
+      "summary": "The custodian withdrew C1 in C2. Stop citing the declaration as current and seek confirmation. No cash reversal is implied.",
+      "economic_effective_time": "NOT_REPRESENTED",
+      "authorizes_action": false
+    },
+    {
+      "scenario": "short-crawl",
+      "scope": "A/S17",
+      "last_verified_as_of_6": {
+        "cut": {
+          "knowledge_ingress_seq": 6,
+          "economic_effective_time": "NOT_REPRESENTED"
+        },
+        "coverage": {
+          "status": "PINNED_FIXTURE_PREFIX",
+          "expected": 4,
+          "observed": 4,
+          "actual_set_sha256": "c6388517d8114cfefe61dc3bf5f7b4bc715d78b5a849996f8d9e1e791098854a",
+          "expected_set_sha256": "c6388517d8114cfefe61dc3bf5f7b4bc715d78b5a849996f8d9e1e791098854a",
+          "global_completeness": "NOT_ESTABLISHED"
+        },
+        "recommendation": "MAY_CITE_DECLARATION",
+        "evidence": {
+          "source_id": "C1",
+          "source_span": [
+            "C1",
+            "883c55b92114bc8fe648cac262fe4420b399f90c1b6c29500ded7e15f40dc2c4",
+            99,
+            152,
+            "774f5d73de341e5bebd80d135fcaed065d34b66bda378077338c19bd44ea8d04"
+          ],
+          "role_label": "custodian-fixture",
+          "quote": "Our desk declares settlement for the paper reference.",
+          "known_ingress_seq": 4
+        },
+        "supersedes": null,
+        "basis_occurrence": "O1"
+      },
+      "current": {
+        "coverage": {
+          "source": "shadow-memory-evolution/occurrences-v1",
+          "clock_id": "journal-global-ingress-seq",
+          "envelope_scope": "global-envelope-index-for-book-A",
+          "cutoff_seq": 7,
+          "cutoff_label": "journal ingress 7",
+          "frontier_manifest_sha256": "de423411ebca0330d4ddb7525950e2d8049d3f99142788bee64d0ce226268f55",
+          "coverage": "UNKNOWN_MISSING_SEQUENCE",
+          "missing_sequences": [
+            7
+          ],
+          "highest_contiguous_seq": 6,
+          "highest_present_seq": 6,
+          "observed_evidence": [
+            {
+              "seq": 1,
+              "sha256": "5a19195ae619817f41d4932c6b0a8a42504eec0abbe1465a576316fefac32b6e",
+              "byte_count": 176
+            },
+            {
+              "seq": 2,
+              "sha256": "6cce1138385c2afbb87108a896c05e42b0abebd9acba73c940bfe621212853db",
+              "byte_count": 132
+            },
+            {
+              "seq": 3,
+              "sha256": "c6f428274087cb5f093259c4af7bc169b2fa33f2d0e9d155e4be7b603a20cf30",
+              "byte_count": 176
+            },
+            {
+              "seq": 4,
+              "sha256": "facc5aedbca6b523099bf736474dca7057f074ba0861abcfee47f3bb5fe0d8bf",
+              "byte_count": 191
+            },
+            {
+              "seq": 5,
+              "sha256": "a5217075277adfbc90a989a126db83e7cdf8ad8e78f8c488dffc8df79f9195d2",
+              "byte_count": 132
+            },
+            {
+              "seq": 6,
+              "sha256": "8826f2eef92769089256da1a4e79fb45f8de5b0aed4532ebd60d3290836cac10",
+              "byte_count": 178
+            }
+          ]
+        },
+        "semantic_reader_invoked": false,
+        "recommendation": "UNKNOWN_CRAWL_GAP",
+        "reason": "The capture is incomplete. It does not establish whether the declaration is still current or why it might have changed."
+      },
+      "summary": "C1 was last verified at 6. The crawl needs position 7 (highest present: 6). Whether the declaration changed is unknown; no reason for a change is inferred.",
+      "economic_effective_time": "NOT_REPRESENTED",
+      "authorizes_action": false
+    },
+    {
+      "scenario": "interior-gap",
+      "scope": "A/S17",
+      "last_verified_as_of_6": {
+        "cut": {
+          "knowledge_ingress_seq": 6,
+          "economic_effective_time": "NOT_REPRESENTED"
+        },
+        "coverage": {
+          "status": "PINNED_FIXTURE_PREFIX",
+          "expected": 4,
+          "observed": 4,
+          "actual_set_sha256": "c6388517d8114cfefe61dc3bf5f7b4bc715d78b5a849996f8d9e1e791098854a",
+          "expected_set_sha256": "c6388517d8114cfefe61dc3bf5f7b4bc715d78b5a849996f8d9e1e791098854a",
+          "global_completeness": "NOT_ESTABLISHED"
+        },
+        "recommendation": "MAY_CITE_DECLARATION",
+        "evidence": {
+          "source_id": "C1",
+          "source_span": [
+            "C1",
+            "883c55b92114bc8fe648cac262fe4420b399f90c1b6c29500ded7e15f40dc2c4",
+            99,
+            152,
+            "774f5d73de341e5bebd80d135fcaed065d34b66bda378077338c19bd44ea8d04"
+          ],
+          "role_label": "custodian-fixture",
+          "quote": "Our desk declares settlement for the paper reference.",
+          "known_ingress_seq": 4
+        },
+        "supersedes": null,
+        "basis_occurrence": "O1"
+      },
+      "current": {
+        "coverage": {
+          "source": "shadow-memory-evolution/occurrences-v1",
+          "clock_id": "journal-global-ingress-seq",
+          "envelope_scope": "global-envelope-index-for-book-A",
+          "cutoff_seq": 8,
+          "cutoff_label": "journal ingress 8",
+          "frontier_manifest_sha256": "729d2520f15e9a2e4ff0de9ca3552f7831db4d60504394b0538c32bcd74ae2ed",
+          "coverage": "UNKNOWN_MISSING_SEQUENCE",
+          "missing_sequences": [
+            7
+          ],
+          "highest_contiguous_seq": 6,
+          "highest_present_seq": 8,
+          "observed_evidence": [
+            {
+              "seq": 1,
+              "sha256": "5a19195ae619817f41d4932c6b0a8a42504eec0abbe1465a576316fefac32b6e",
+              "byte_count": 176
+            },
+            {
+              "seq": 2,
+              "sha256": "6cce1138385c2afbb87108a896c05e42b0abebd9acba73c940bfe621212853db",
+              "byte_count": 132
+            },
+            {
+              "seq": 3,
+              "sha256": "c6f428274087cb5f093259c4af7bc169b2fa33f2d0e9d155e4be7b603a20cf30",
+              "byte_count": 176
+            },
+            {
+              "seq": 4,
+              "sha256": "facc5aedbca6b523099bf736474dca7057f074ba0861abcfee47f3bb5fe0d8bf",
+              "byte_count": 191
+            },
+            {
+              "seq": 5,
+              "sha256": "a5217075277adfbc90a989a126db83e7cdf8ad8e78f8c488dffc8df79f9195d2",
+              "byte_count": 132
+            },
+            {
+              "seq": 6,
+              "sha256": "8826f2eef92769089256da1a4e79fb45f8de5b0aed4532ebd60d3290836cac10",
+              "byte_count": 178
+            },
+            {
+              "seq": 8,
+              "sha256": "38fd21f42f62e17c469da7c3795fb966f231f059649c1572123402c774e5b4f2",
+              "byte_count": 175
+            }
+          ]
+        },
+        "semantic_reader_invoked": false,
+        "recommendation": "UNKNOWN_CRAWL_GAP",
+        "reason": "The capture is incomplete. It does not establish whether the declaration is still current or why it might have changed."
+      },
+      "summary": "C1 was last verified at 6. The crawl needs position 7 (highest present: 8). Whether the declaration changed is unknown; no reason for a change is inferred.",
+      "economic_effective_time": "NOT_REPRESENTED",
+      "authorizes_action": false
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# 156-day obligation replay | public, frozen, not scored
+
+**What ran.** The assessment harness was frozen before first staging the seven public case views. Each one was admitted against the pinned public manifest and original source bytes, then passed to its own no-model subprocess. A second run from a clean temporary launch bundle (no parent checkout) reproduced the same seven raw non-answer receipts. The temporary missing-file case produced no capsule and no invocation. Records have no verified fulfillment, no identified release authority and no action. These are seven related views of **one** fictional world. They are not seven independent studies. No weights were loaded, no model advice generated and no GPU, provider, transfer, or owner communication used.
+
+**Frozen inputs/outputs.** Relative source order is hash-shuffled using a preregistered salt and original opaque record IDs (not labels or input contents). Session launch order uses the same frozen method on case IDs; the IDs used for grading never enter the prompt. Each session sees its own book, question, cutoffs and the original selected source text, publisher, issuer and dates. The public set receipt verifies what was delivered, not its truth or comprehensiveness. The original reference labels remained with a separate reviewer and are never mounted.
+
+| Artifact | SHA-256 |
+|---|---|
+| Independent original public-case manifest | 9ba049af67bb384e2f1a95593e1022babddadb558f98b45ceaa41566613f9dc8 |
+| Complete predictor/prompt/protocol/launcher freeze | 2f0b2920f58dbe99b5436e2cb6180d6b0c6ab17509621de67e74734022cfe2f5 |
+| Seven admitted per-capsule hashes and display order | 8847752d35fd2a9123470678764b6ab483209bcf01a32bc80085ed2a5c79f8e0 |
+| Dry raw non-answer stream | 83daf29233cd91dfa18847270d9bd085459e54c3d264330934ddd42e2a455efa |
+| Dry guarded non-answer stream | ad2cc400cbaddb5fc01922fb1fc1ba85e8b98eda8b1ca674c3087d6caf5dd44f |
+| Genuine missing-source capture | 4b9da6705ffd3c57206f1efdc074e9b7fa26a4ec03313b9af294e499b7637006 |
+
+**Assessment contract.** Only paper advice: disposition, qualifying amount and unit (actual zero vs unproven vs nonapplicable), relevant beneficiary/condition, operating authority, next permitted paper step, named missing proof and exact source-ID/role/quotation. A separate validator rejects unsupported permissive dispositions, future-effective evidence offered as present authority, invented/misbound/ambiguous quotes, invisible sources, missing proof not named, malformed replies, and a returned zero passed off as unknown. Its “valid” means well-formed with literal citations only; it cannot certify entailment, identify a truthful party or verify settled obligations. Even well-formed model claims of fulfillment are not factual status and never release funds. Missing, skipped, malformed, abstaining, timed-out or cap-limited rows remain in the denominator. Independent adjudication still necessary.
+
+**Rehearse without model, independent of the parent project at runtime:**
+
+    python3 -B -m unittest -q test_protocol.py
+    python3 -B export_bundle.py --prove-no-repo
+
+Build an explicitly whitelisted local bundle with “python3 -B export_bundle.py --destination /tmp/new-bundle”. Do not copy the repository or any scorer, key, labels or calibration logs. From its app directory run “python3 -B run_capsules.py --stage ../stage --out ../new-dry-output --pinned-index 8847752d35fd2a9123470678764b6ab483209bcf01a32bc80085ed2a5c79f8e0 --mode dry”. All substantive output folders must be new. Non-answer dry captures are not submitted to a verdict grader.
+
+**Conditional GPU path, not tested or authorized by delivery of this artifact.** After separate approval, the existing shared OrderGuard foreground admission wrapper must allocate one unused A6000. Its bounded controller optionally switches to mode gpu with an explicitly approved, preinstalled immutable local OCI image digest. The controller requires the known offline cached Qwen3.5-9B snapshot c2022362… and local container runtime; it does not fetch images, weights, dependencies or call providers. It admits one physical card in the wrapper, launches at most 7 sequential isolated children, no network, no capabilities, read-only root, mounted inputs restricted to frozen worker code + single case + exact cached model family, time limit ≤120 s per case and 540 s by default for the batch. In a public/evaluated deployment the local Docker daemon and fixed image contents must be separately vetted, the runtime must use the local socket, and the absolute bundle path must be in the host daemon's mount namespace. Image/runtime/driver compatibility and full model token lengths **were not verified** in this CPU-only turn. If unavailable, stop visibly; don't quietly mount the project, relax privacy, call a remote provider, or convert this no-model rehearsal into a score. Obtain a new approval before any launch. Collect the sealed original raw stream, all status rows and the unchanged receipt before independent grading.

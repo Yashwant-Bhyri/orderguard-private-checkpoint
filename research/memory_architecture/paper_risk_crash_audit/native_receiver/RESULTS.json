@@ -1,0 +1,64 @@
+{
+  "oracle_sha256": "11dcdec28af6d8ba10f90ba0c7389e0cdc6825e8a06f9e0f5683fa521a306a01",
+  "native_core_sha256": "02915a4264eadab6b58805f45cf24e611872fb7f21ac2fa89aa1828ef62c7a01",
+  "runtime": "v26.0.0",
+  "public_regression": "TAP version 13\n# Subtest: idempotency and the daily budget survive a process restart\nok 1 - idempotency and the daily budget survive a process restart\n  ---\n  duration_ms: 5.919667\n  type: 'test'\n  ...\n# Subtest: a transaction that fails halfway leaves no partial write, and the retry is applied exactly once\nok 2 - a transaction that fails halfway leaves no partial write, and the retry is applied exactly once\n  ---\n  duration_ms: 4.644334\n  type: 'test'\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 17.819834",
+  "trial": [
+    {
+      "boundary": "pre",
+      "signal_returncode": -9,
+      "writer_in_transaction": true,
+      "pre_and_post_death_disk": [
+        0,
+        0,
+        0,
+        "ok"
+      ],
+      "retry": [
+        {
+          "decision": "filled",
+          "ledgerEffect": true,
+          "replay": false,
+          "orderId": "og_eb116cbf636e0e5c"
+        },
+        {
+          "decision": "filled",
+          "ledgerEffect": false,
+          "replay": true,
+          "orderId": "og_eb116cbf636e0e5c"
+        }
+      ],
+      "changed_payload": "idempotency_conflict",
+      "final_events": 1,
+      "final_usd": 250
+    },
+    {
+      "boundary": "post",
+      "signal_returncode": -9,
+      "writer_in_transaction": false,
+      "pre_and_post_death_disk": [
+        1,
+        1,
+        25000,
+        "ok"
+      ],
+      "retry": [
+        {
+          "decision": "filled",
+          "ledgerEffect": false,
+          "replay": true,
+          "orderId": "og_eb116cbf636e0e5c"
+        },
+        {
+          "decision": "filled",
+          "ledgerEffect": false,
+          "replay": true,
+          "orderId": "og_eb116cbf636e0e5c"
+        }
+      ],
+      "changed_payload": "idempotency_conflict",
+      "final_events": 1,
+      "final_usd": 250
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "by_reason": {
+    "complete_exact_answer_and_eos": 2
+  },
+  "decisions": [
+    {
+      "case_id": "nursery-dev-1",
+      "complete_row_length": 533,
+      "decision": "keep",
+      "first_target_index": 518,
+      "line": 1,
+      "native_would_keep": true,
+      "reason": "complete_exact_answer_and_eos",
+      "required_target_tokens": 15,
+      "retained_target_tokens": 15,
+      "target_sha256": "5ab2636ef5555b2db494f3d2d82d44697560b03fafc0e2f97918d3df96ef4001"
+    },
+    {
+      "case_id": "nursery-dev-2",
+      "complete_row_length": 665,
+      "decision": "keep",
+      "first_target_index": 646,
+      "line": 2,
+      "native_would_keep": true,
+      "reason": "complete_exact_answer_and_eos",
+      "required_target_tokens": 19,
+      "retained_target_tokens": 19,
+      "target_sha256": "2d2e90c9b5aad75d560f268d899e478822b1fed6e2945a074829f13f1f1fd213"
+    }
+  ],
+  "dropped": 0,
+  "kept": 2,
+  "max_len": 665,
+  "rows": 2,
+  "schema": "og.dev-complete-target-admission/v1",
+  "split": "dev_only",
+  "training_started": false
+}

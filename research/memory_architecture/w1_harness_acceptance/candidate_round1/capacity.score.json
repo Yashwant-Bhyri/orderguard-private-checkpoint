@@ -1,0 +1,68 @@
+{
+  "pass": false,
+  "input_rows": 22,
+  "decision_count": 10,
+  "observation_rows": 22,
+  "failures": [
+    {
+      "seq": 14,
+      "check": "verdict",
+      "detail": "HOLD not in ALLOW"
+    },
+    {
+      "seq": 14,
+      "check": "reservations",
+      "detail": "reserved_cents=1300, expected 2600"
+    },
+    {
+      "seq": 14,
+      "check": "projection",
+      "detail": "projected_cents=8700, expected 10000"
+    },
+    {
+      "seq": 15,
+      "check": "verdict",
+      "detail": "HOLD not in REFUSE"
+    },
+    {
+      "seq": 15,
+      "check": "reservations",
+      "detail": "reserved_cents=1300, expected 2600"
+    },
+    {
+      "seq": 17,
+      "check": "verdict",
+      "detail": "HOLD not in ALLOW"
+    },
+    {
+      "seq": 17,
+      "check": "reservations",
+      "detail": "reserved_cents=0, expected 2400"
+    },
+    {
+      "seq": 17,
+      "check": "projection",
+      "detail": "projected_cents=7600, expected 10000"
+    },
+    {
+      "seq": 18,
+      "check": "verdict",
+      "detail": "HOLD not in REFUSE"
+    },
+    {
+      "seq": 18,
+      "check": "reservations",
+      "detail": "reserved_cents=0, expected 2400"
+    },
+    {
+      "seq": 21,
+      "check": "verdict",
+      "detail": "HOLD not in REFUSE"
+    },
+    {
+      "seq": 21,
+      "check": "reservations",
+      "detail": "reserved_cents=0, expected 1100"
+    }
+  ]
+}

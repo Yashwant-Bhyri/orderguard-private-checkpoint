@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "tasks": [
+    {
+      "id": "harness.01.author",
+      "depends_on": []
+    },
+    {
+      "id": "harness.01.assessor",
+      "depends_on": [
+        "harness.01.author"
+      ]
+    },
+    {
+      "id": "harness.02.author",
+      "depends_on": []
+    },
+    {
+      "id": "harness.02.assessor",
+      "depends_on": [
+        "harness.02.author"
+      ]
+    },
+    {
+      "id": "harness.03.author",
+      "depends_on": []
+    },
+    {
+      "id": "harness.03.assessor",
+      "depends_on": [
+        "harness.03.author"
+      ]
+    },
+    {
+      "id": "harness.04.author",
+      "depends_on": []
+    },
+    {
+      "id": "harness.04.assessor",
+      "depends_on": [
+        "harness.04.author"
+      ]
+    },
+    {
+      "id": "harness.05.author",
+      "depends_on": []
+    },
+    {
+      "id": "harness.05.assessor",
+      "depends_on": [
+        "harness.05.author"
+      ]
+    },
+    {
+      "id": "playbook.01.author",
+      "depends_on": []
+    },
+    {
+      "id": "playbook.01.assessor",
+      "depends_on": [
+        "playbook.01.author"
+      ]
+    },
+    {
+      "id": "playbook.02.author",
+      "depends_on": []
+    },
+    {
+      "id": "playbook.02.assessor",
+      "depends_on": [
+        "playbook.02.author"
+      ]
+    },
+    {
+      "id": "playbook.03.author",
+      "depends_on": []
+    },
+    {
+      "id": "playbook.03.assessor",
+      "depends_on": [
+        "playbook.03.author"
+      ]
+    },
+    {
+      "id": "playbook.04.author",
+      "depends_on": []
+    },
+    {
+      "id": "playbook.04.assessor",
+      "depends_on": [
+        "playbook.04.author"
+      ]
+    },
+    {
+      "id": "playbook.05.author",
+      "depends_on": []
+    },
+    {
+      "id": "playbook.05.assessor",
+      "depends_on": [
+        "playbook.05.author"
+      ]
+    },
+    {
+      "id": "synthetic-data.01.author",
+      "depends_on": []
+    },
+    {
+      "id": "synthetic-data.01.assessor",
+      "depends_on": [
+        "synthetic-data.01.author"
+      ]
+    },
+    {
+      "id": "synthetic-data.02.author",
+      "depends_on": []
+    },
+    {
+      "id": "synthetic-data.02.assessor",
+      "depends_on": [
+        "synthetic-data.02.author"
+      ]
+    },
+    {
+      "id": "synthetic-data.03.author",
+      "depends_on": []
+    },
+    {
+      "id": "synthetic-data.03.assessor",
+      "depends_on": [
+        "synthetic-data.03.author"
+      ]
+    },
+    {
+      "id": "synthetic-data.04.author",
+      "depends_on": []
+    },
+    {
+      "id": "synthetic-data.04.assessor",
+      "depends_on": [
+        "synthetic-data.04.author"
+      ]
+    },
+    {
+      "id": "synthetic-data.05.author",
+      "depends_on": []
+    },
+    {
+      "id": "synthetic-data.05.assessor",
+      "depends_on": [
+        "synthetic-data.05.author"
+      ]
+    }
+  ]
+}
