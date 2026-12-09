@@ -38,6 +38,8 @@ def main():
     ap.add_argument("--require-complete-targets", action="store_true", help="opt in to strict finite JSON and complete assistant+EOS checks for the enrolled local tokenizer; reject the dataset on any drop")
     ap.add_argument("--preflight-only", action="store_true", help="run strict data/tokenizer admission, print JSON and exit before model libraries, output writes or weights")
     ap.add_argument("--expected-data-sha256", help="strict mode only: reject dataset bytes that do not match this independently supplied digest")
+    ap.add_argument("--source-enrollment", help="opt in to T17-shaped lineage checks and complete targets; path to a separately approved local source manifest or its directory")
+    ap.add_argument("--expected-source-enrollment-sha256", help="required independent SHA-256 of the approved source manifest when --source-enrollment is used")
     ap.add_argument("--epochs", type=float, default=2)
     ap.add_argument("--lr", type=float, default=2e-4)
     ap.add_argument("--rank", type=int, default=32)
@@ -45,19 +47,37 @@ def main():
     ap.add_argument("--tokens-per-step", type=int, default=32768)
     ap.add_argument("--seed", type=int, default=0)
     a = ap.parse_args()
-    strict = a.require_complete_targets or a.preflight_only
+    if a.expected_source_enrollment_sha256 is not None and a.source_enrollment is None:
+        ap.error("--expected-source-enrollment-sha256 needs --source-enrollment")
+    strict = a.require_complete_targets or a.preflight_only or a.source_enrollment is not None
     if not a.preflight_only and not a.out:
         ap.error("--out is required for training")
     if a.expected_data_sha256 is not None and not strict:
         ap.error("--expected-data-sha256 requires strict mode")
     admitted = None
+    source = None
+    data_pin = a.expected_data_sha256
+    if a.source_enrollment is not None:
+        if __package__:
+            from .source_admission import check
+        else:
+            from source_admission import check
+        source = check(a.data, a.source_enrollment, a.expected_source_enrollment_sha256, data_pin)
+        if source["status"] != "eligible_under_pinned_enrollment":
+            print(json.dumps({"schema":"s1train.source-and-target/v1", "source_admission":source,
+                              "target_admission":{"status":"not_checked"}, "batch_admitted":False}, sort_keys=True), flush=True)
+            raise SystemExit(2)
+        # preflight re-reads the export and verifies this exact digest before parsing it.
+        data_pin = source["data_sha256"]
     if strict:
         if __package__:
             from .complete_targets import preflight
         else:
             from complete_targets import preflight
-        report, admitted = preflight(a.data, a.base, a.max_len, encode, a.expected_data_sha256)
-        print(json.dumps(report, sort_keys=True), flush=True)
+        report, admitted = preflight(a.data, a.base, a.max_len, encode, data_pin)
+        output = report if source is None else {"schema":"s1train.source-and-target/v1", "source_admission":source,
+                 "target_admission":report, "batch_admitted":bool(admitted) and not report["dataset_error"] and not report["dropped"]}
+        print(json.dumps(output, sort_keys=True), flush=True)
         if report["dataset_error"] or report["dropped"] or not admitted:
             raise SystemExit(2)
         if a.preflight_only:

@@ -1,0 +1,70 @@
+{
+  "caller_intent": {
+    "book": "A",
+    "caller": "paper-client-alpha",
+    "capture_only": true,
+    "client_order_id": "paper-40",
+    "intent_instance": "451a4c04afa7481ba3dd360acfca05ec",
+    "proposed": {
+      "limit_price": 10.0,
+      "quantity": 40,
+      "side": "buy",
+      "symbol": "SYN"
+    },
+    "receiver_epoch": "fixture/closed-paper-A/v1",
+    "sdk_material_sha256": "7179dd1e15643ff3259dea6466327f557a8d133d2793e2dbfa393c2f3d4cdcce",
+    "store_incarnation": "e8d0dd481209499195d2a7577e4bc1c5",
+    "tenant": "DEMO"
+  },
+  "captures_or_submissions_made": 0,
+  "cash_available": null,
+  "checked_vs_advisory": {
+    "advisory": {
+      "advice": null,
+      "status": "not_run"
+    },
+    "charge_or_trade_authority": false,
+    "checked": {
+      "claim_limit": "Caller intent and pinned paper snapshot are distinct evidence. The rehearsal had no transport. Neither proves an ACK, venue state or a causal link.",
+      "effective_at": "the recorded paper cut; no venue clock asserted",
+      "evidence_receipts": [
+        "8f8da07bbeca57a167aac107c17df913ed0d178914bceeefde4663cb73e22d45",
+        "4aaa848a4df1ef62e1c4b3fa022f44ead9a44cad17eafe699168128513c2fc23",
+        "6f8a7ecd2da55d44e108cd9a0a4724cb81f900f7f6bb098c51198b96fb078f34"
+      ],
+      "known_at": "this enrolled recovery observation",
+      "scope": "paper-client-alpha/DEMO/A/fixture/closed-paper-A/v1",
+      "source_kind": "og.paper-caller-restart-read/1",
+      "status": "observed",
+      "subject": "paper-40",
+      "unit": "durable caller intent / local paper observation",
+      "values": {
+        "eligible_original_from_this_read": true,
+        "native_paper_status": "held",
+        "reader_lookups_reported": 1
+      }
+    },
+    "outcome": "no action",
+    "schema": "og.checked-advisory-view/1"
+  },
+  "local_paper_record": {
+    "caused_by_this_capture": "not_established",
+    "cut": {
+      "hash": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+      "seq": 1
+    },
+    "source_sha256": "6f8a7ecd2da55d44e108cd9a0a4724cb81f900f7f6bb098c51198b96fb078f34",
+    "status_at_cut": "held"
+  },
+  "may_resend": false,
+  "next": "The original is identified and the local paper snapshot has already been checked. If delivery evidence is needed, inspect only that original through a separately verified read-only path. Do not retry or report a venue outcome.",
+  "operator_reads_made_against_store_or_venue": 0,
+  "original_ack": null,
+  "permission": false,
+  "reader_lookups_reported": 1,
+  "remaining_working_units": null,
+  "schema": "og.operator.durable-paper-intent/v1",
+  "source_receipt_sha256": "8f8da07bbeca57a167aac107c17df913ed0d178914bceeefde4663cb73e22d45",
+  "status": "bound_original_with_separate_paper_observation",
+  "venue_outcome": null
+}

@@ -1,0 +1,19 @@
+{
+  "caller": {
+    "anchor": null,
+    "anchor_sha256": null,
+    "original_delivery": null,
+    "reason": "no_anchored_attempt_at_this_read",
+    "retry_authorized": false,
+    "status": "unresolved",
+    "venue_outcome": null
+  },
+  "local_record": null,
+  "may_resend": false,
+  "native_read_count": 0,
+  "original_ack": null,
+  "remaining_working_units": null,
+  "schema": "og.paper-caller-restart-read/1",
+  "source_read": "not_attempted",
+  "venue_outcome": null
+}

@@ -1,0 +1,1 @@
+Synthetic receipt witness v1: author transcribed the invented card into the user prompt and the supported flag into the JSON answer. No production converter or model.

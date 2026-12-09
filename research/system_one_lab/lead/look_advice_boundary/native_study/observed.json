@@ -1,0 +1,123 @@
+{
+  "after_actual_study_writer": [
+    {
+      "basis": "exact_no_objection",
+      "case": "A",
+      "claimed_source_exposure": [],
+      "outcome": "no_added_objection",
+      "permission": "not_assessed",
+      "reason": null
+    },
+    {
+      "basis": "explicit_objection",
+      "case": "B",
+      "claimed_source_exposure": [
+        [
+          "paper-shelf-original",
+          "source_content_shown"
+        ]
+      ],
+      "outcome": "hold_suggested",
+      "permission": "not_assessed",
+      "reason": "Tuesday inventory closes this shelf."
+    },
+    {
+      "basis": "explicit_objection",
+      "case": "C",
+      "claimed_source_exposure": [],
+      "outcome": "hold_suggested",
+      "permission": "not_assessed",
+      "reason": "Tuesday inventory closes this shelf."
+    },
+    {
+      "basis": "no_unambiguous_disposition",
+      "case": "D",
+      "claimed_source_exposure": [],
+      "outcome": "unclear",
+      "permission": "not_assessed",
+      "reason": null
+    },
+    {
+      "basis": "empty_memory",
+      "case": "E",
+      "claimed_source_exposure": null,
+      "outcome": "unavailable",
+      "permission": "not_assessed",
+      "reason": null
+    },
+    {
+      "basis": "explicit_objection",
+      "case": "F",
+      "claimed_source_exposure": [
+        [
+          "unopened-paper-source",
+          "not_observed_in_tracked_tool_evidence"
+        ]
+      ],
+      "outcome": "hold_suggested",
+      "permission": "not_assessed",
+      "reason": "staff needs to review this shelf."
+    },
+    {
+      "basis": "read_failed",
+      "case": "G",
+      "claimed_source_exposure": null,
+      "outcome": "unavailable",
+      "permission": "not_assessed",
+      "reason": null
+    }
+  ],
+  "before_native_look": [
+    {
+      "case": "A",
+      "returned": null
+    },
+    {
+      "case": "B",
+      "returned": "Tuesday inventory closes this shelf."
+    },
+    {
+      "case": "C",
+      "returned": "Tuesday inventory closes this shelf."
+    },
+    {
+      "case": "D",
+      "returned": "CHECK_UNAVAILABLE_OR_UNCLEAR"
+    },
+    {
+      "case": "E",
+      "returned": null
+    },
+    {
+      "case": "F",
+      "returned": "staff needs to review this shelf."
+    },
+    {
+      "case": "G",
+      "returned": "CHECK_UNAVAILABLE_OR_UNCLEAR"
+    }
+  ],
+  "scope": "Seven fresh script paths; not a model or an accuracy benchmark.",
+  "scripted_turns_per_new_read": [
+    2,
+    2,
+    2,
+    2,
+    0,
+    2,
+    1
+  ],
+  "strict_score_cli": {
+    "expected_population": "not_enrolled_by_this_count",
+    "objections_with_all_claimed_sources_shown": 1,
+    "other_objections_including_no_citations": 2,
+    "outcomes": {
+      "hold_suggested": 3,
+      "no_added_objection": 1,
+      "unavailable": 2,
+      "unclear": 1
+    },
+    "recorded_unique": 7,
+    "semantic_support_and_accuracy": "not_assessed"
+  }
+}

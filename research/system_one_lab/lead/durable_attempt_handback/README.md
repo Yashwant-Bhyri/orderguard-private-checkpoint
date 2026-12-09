@@ -1,0 +1,16 @@
+# What a restarted operator can say about the original paper attempt
+
+For the existing submission handback operator, run from the repository root:
+
+    .venv/bin/python -I -B research/system_one_lab/lead/uncertain_submission_handback/operator_read.py recovery anchored --expected-book A --expected-original paper-40
+    .venv/bin/python -I -B research/system_one_lab/lead/uncertain_submission_handback/operator_read.py recovery unknown
+
+The original one-call mapper evidence remains accessible through the same operator as `mapper`. It is not joined to the durable example. The pinned sources for this extension are actual native `og.paper-caller-restart-read/1` outputs from the core team, not a second store or fabricated runner. The display neither invokes that core reader again nor imports the router, transport, database or provider. The independent observer tested the native restart; these tests target the downstream reader only.
+
+**Anchor:** the enrolled caller's slot records the material for 40 SYN units, “paper-40”. This identifies which intent to inspect. The upstream native reader reported *one read* of a pinned local snapshot which already contained a HELD record. The two observations live in separate evidence fields. The disabled test transport did not obtain a venue ACK, make a second submission or cause that prior local record. No live venue status, working quantity, released funds, or permission can be inferred. If later necessary, inspect this specific original through an independently verified read-only channel. Do not send again. This presenter made zero such store/venue reads.
+
+**Missing anchor:** the genuine negative receipt identifies no eligible original and reports no native snapshot lookup. Its public body does not authenticate a caller, book or generation. It cannot be assigned to another ticket merely because the example files sit together. A requested identity on this receipt, the wrong book on the positive, modified bytes, or an unregistered artifact yields unavailable with no ID disclosed. A negative read never means nothing was sent.
+
+Three tests used fresh operator subprocesses and the two frozen outputs, verified no extra reads and preserved prior mapper output field-for-field. The published example pins authorize only these fixture receipts; they are not an enrollment authority or a general production inbox.
+
+**Known original, unavailable local receiver:** run the operator with `recovery anchored-local-unavailable`. Core retained a genuine second native read from exactly the original enrolled store. Its full caller block is identical to the first result, not a re-created fingerprint or unrelated run. It preserves the 40-unit proposed intent, original ID, generation and identity; the receiver's status and number of upstream lookup attempts are both unknown, not HELD or zero. Neither response established venue state or permitted retry. The independent observer's separate incarnation is not an input to this operator. The third source digest is 8919726180c28814b7ee88ac260ed4075d5cd3b016a147ffc9c58fce8757114d. Four downstream tests now pass, including fresh process reads of both same-anchor arms and non-disclosure when the expected book does not match; the original two displayed outputs stayed byte identical.

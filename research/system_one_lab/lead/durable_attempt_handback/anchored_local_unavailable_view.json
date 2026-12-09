@@ -1,0 +1,61 @@
+{
+  "caller_intent": {
+    "book": "A",
+    "caller": "paper-client-alpha",
+    "capture_only": true,
+    "client_order_id": "paper-40",
+    "intent_instance": "451a4c04afa7481ba3dd360acfca05ec",
+    "proposed": {
+      "limit_price": 10.0,
+      "quantity": 40,
+      "side": "buy",
+      "symbol": "SYN"
+    },
+    "receiver_epoch": "fixture/closed-paper-A/v1",
+    "sdk_material_sha256": "7179dd1e15643ff3259dea6466327f557a8d133d2793e2dbfa393c2f3d4cdcce",
+    "store_incarnation": "e8d0dd481209499195d2a7577e4bc1c5",
+    "tenant": "DEMO"
+  },
+  "captures_or_submissions_made": 0,
+  "cash_available": null,
+  "checked_vs_advisory": {
+    "advisory": {
+      "advice": null,
+      "status": "not_run"
+    },
+    "charge_or_trade_authority": false,
+    "checked": {
+      "claim_limit": "Only the durable caller intent was established. The separate native source read was unavailable and its number of attempts is not known.",
+      "effective_at": "caller slot at recovery read; receiver cut not observed",
+      "evidence_receipts": [
+        "8919726180c28814b7ee88ac260ed4075d5cd3b016a147ffc9c58fce8757114d",
+        "4aaa848a4df1ef62e1c4b3fa022f44ead9a44cad17eafe699168128513c2fc23"
+      ],
+      "known_at": "this enrolled recovery observation",
+      "scope": "paper-client-alpha/DEMO/A/fixture/closed-paper-A/v1",
+      "source_kind": "og.paper-caller-restart-read/1",
+      "status": "observed",
+      "subject": "paper-40",
+      "unit": "durable caller intent / local paper observation",
+      "values": {
+        "eligible_original_from_this_read": true,
+        "native_paper_status": null,
+        "reader_lookups_reported": null
+      }
+    },
+    "outcome": "no action",
+    "schema": "og.checked-advisory-view/1"
+  },
+  "local_paper_record": null,
+  "may_resend": false,
+  "next": "The original intent survives. The separate receiver record is unavailable; its disposition is unknown. Require a separately verified read of that original, not a resend.",
+  "operator_reads_made_against_store_or_venue": 0,
+  "original_ack": null,
+  "permission": false,
+  "reader_lookups_reported": null,
+  "remaining_working_units": null,
+  "schema": "og.operator.durable-paper-intent/v1",
+  "source_receipt_sha256": "8919726180c28814b7ee88ac260ed4075d5cd3b016a147ffc9c58fce8757114d",
+  "status": "bound_original_receiver_evidence_unavailable",
+  "venue_outcome": null
+}

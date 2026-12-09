@@ -74,3 +74,34 @@ $("search").addEventListener("input",renderFeed);$("kind").addEventListener("cha
  }
  window.addEventListener("hashchange",deepLink);deepLink();
 })();
+
+// The reviewed snapshot is embedded as inert JSON. Dynamic values enter the DOM as text, never HTML.
+(() => {
+ const panel=$("readiness");if(!panel)return;
+ const fmt=x=>Number(x).toLocaleString(undefined,{maximumFractionDigits:2});
+ const mkProof=(pairs)=>{const dl=node("dl","component-proof");for(const [k,v] of pairs){dl.append(node("dt","",k),node("dd","",v));}return dl;};
+ const jump=()=>{if(location.hash==="#readiness"){document.querySelector('[data-tab="overview"]').click();requestAnimationFrame(()=>panel.scrollIntoView({block:"start"}));}};
+ window.addEventListener("hashchange",jump);document.querySelector('a[href="#readiness"]')?.addEventListener("click",()=>requestAnimationFrame(jump));jump();
+ try{
+  const r=JSON.parse($("readiness-snapshot").textContent),c=r.components,h=r.hardening;
+  if(!Array.isArray(c)||c.length!==15||!Array.isArray(h)||!Array.isArray(r.rubric)||!r.next_checkpoint)throw Error();
+  if(!(r.mvp_max===100&&r.production_target===150&&r.hardening_max===50&&Number.isFinite(r.mvp_score)&&r.mvp_score>=0&&r.mvp_score<=100&&Number.isFinite(r.hardening_earned)&&r.hardening_earned>=0&&r.hardening_earned<=50))throw Error();
+  if(Math.abs(c.reduce((a,x)=>a+x.earned,0)-r.mvp_score)>.11)throw Error();
+  const tm=$("readiness-date");tm.dateTime=r.as_of;tm.textContent="Assessed "+labelTime(r.as_of);
+  $("mvp-value").textContent="≈ "+Math.round(r.mvp_score);$("mvp-bar").value=r.mvp_score;
+  $("mvp-bar").setAttribute("aria-valuetext",fmt(r.mvp_score)+" of 100 points for a working MVP. Production target: 150.");
+  $("readiness-message").textContent="Engineering evidence, not percent of work finished or permission to trade.";
+  $("hardening-value").textContent=fmt(r.hardening_earned)+" / 50 hardening credits";
+  $("next-proof-title").textContent=r.next_checkpoint.title;$("next-proof-summary").textContent=r.next_checkpoint.why;
+  const ul=node("ul");for(const x of [].concat(r.next_checkpoint.proof))ul.append(node("li","",x));$("next-proof-criteria").replaceChildren(ul);
+  const parts=$("readiness-components"),rub=new Map(r.rubric.map(x=>[String(x.tier),x.label]));
+  $("readiness-method").textContent="Earned points are weighted by component. Together they total "+fmt(r.mvp_score)+" / 100. Open a component for its evidence and next proof.";
+  for(const x of c){const row=node("details","ready-component"),sum=node("summary");
+   sum.append(node("strong","",x.id+" · "+x.name),node("small","",fmt(x.earned)+" of "+fmt(x.weight)+" points"));
+   row.append(sum,mkProof([["Evidence tier",rub.get(String(x.tier))||String(x.tier)],["What works",x.works],["Evidence",x.evidence],["Next proof",x.next]]));parts.append(row);
+  }
+  const guide=node("details","ready-component");guide.append(node("summary","","How the evidence tiers work"),node("p","hint",r.scope_note),mkProof(r.rubric.map(x=>[x.label,x.definition])));parts.append(guide);
+  const hard=node("details","ready-component");hard.append(node("summary","","How hardening credits were earned"),mkProof(h.map(x=>[x.name+" ("+fmt(x.earned)+" / "+fmt(x.weight)+")",x.next])));parts.append(hard);
+  $("readiness-error").hidden=true;$("readiness-body").hidden=false;
+ }catch{$("readiness-body").hidden=true;$("readiness-error").hidden=false;}
+})();

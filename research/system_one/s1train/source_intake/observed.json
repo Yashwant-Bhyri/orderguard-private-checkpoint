@@ -1,0 +1,100 @@
+{
+  "complete": {
+    "batch_admitted": true,
+    "schema": "s1train.source-and-target/v1",
+    "source_admission": {
+      "data_sha256": "1ef085087db79fd4edb685ebb50796302762eb49ee0f73ed79160c9bc17672d0",
+      "issuer": "Self-authored toy fixture; not issued by FinQA",
+      "reason": null,
+      "rows_admitted": 1,
+      "schema": "s1train.source-admission/v1",
+      "source_class": "train",
+      "source_id": "finqa",
+      "source_manifest_sha256": "92d14907f10a5344c4be583268cbc60017a439d1fb3ccdbce309e23787bea265",
+      "split": "train",
+      "status": "eligible_under_pinned_enrollment",
+      "transform_sha256": "598fbf6d7e467879013e82a2af5a5931bb7a7e7d7842a81fe6b8c7d0dcf32fce"
+    },
+    "target_admission": {
+      "by_reason": {
+        "complete_exact_answer_and_eos": 1
+      },
+      "data_sha256": "1ef085087db79fd4edb685ebb50796302762eb49ee0f73ed79160c9bc17672d0",
+      "dataset_error": null,
+      "decisions": [
+        {
+          "complete_tokens": 55,
+          "decision": "keep",
+          "line": 1,
+          "reason": "complete_exact_answer_and_eos",
+          "target_tokens_present": 6,
+          "target_tokens_required": 6
+        }
+      ],
+      "dropped": 0,
+      "kept": 1,
+      "max_len": 512,
+      "profile": "Qwen2.5-32B-Instruct@5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd",
+      "rows": 1,
+      "schema": "s1train.complete-json-admission/v1"
+    }
+  },
+  "eval_split": {
+    "batch_admitted": false,
+    "schema": "s1train.source-and-target/v1",
+    "source_admission": {
+      "reason": "nontraining_or_unknown_split",
+      "rows_admitted": 0,
+      "schema": "s1train.source-admission/v1",
+      "source_manifest_sha256": "3f70c73ed46bc4e8f6793b60efa9c8a0641fcff58b052e2aefa27694cdf6aaeb",
+      "status": "rejected"
+    },
+    "target_admission": {
+      "status": "not_checked"
+    }
+  },
+  "native_target_checker_sha256": "2efe1bd5b14d9d7c2df97893137acce3c691c155788601d5ac650317060d691d",
+  "scope": "self-authored toy, no actual source rows or model run",
+  "source_checker_sha256": "711e5a0517747b31cf821ff30c60206d998407b78bfd05192906293564efa116",
+  "target_did_not_fit": {
+    "batch_admitted": false,
+    "schema": "s1train.source-and-target/v1",
+    "source_admission": {
+      "data_sha256": "1ef085087db79fd4edb685ebb50796302762eb49ee0f73ed79160c9bc17672d0",
+      "issuer": "Self-authored toy fixture; not issued by FinQA",
+      "reason": null,
+      "rows_admitted": 1,
+      "schema": "s1train.source-admission/v1",
+      "source_class": "train",
+      "source_id": "finqa",
+      "source_manifest_sha256": "92d14907f10a5344c4be583268cbc60017a439d1fb3ccdbce309e23787bea265",
+      "split": "train",
+      "status": "eligible_under_pinned_enrollment",
+      "transform_sha256": "598fbf6d7e467879013e82a2af5a5931bb7a7e7d7842a81fe6b8c7d0dcf32fce"
+    },
+    "target_admission": {
+      "by_reason": {
+        "over_limit_no_target": 1
+      },
+      "data_sha256": "1ef085087db79fd4edb685ebb50796302762eb49ee0f73ed79160c9bc17672d0",
+      "dataset_error": null,
+      "decisions": [
+        {
+          "complete_tokens": 55,
+          "decision": "drop",
+          "line": 1,
+          "reason": "over_limit_no_target",
+          "target_tokens_present": 0,
+          "target_tokens_required": 6
+        }
+      ],
+      "dropped": 1,
+      "kept": 0,
+      "max_len": 1,
+      "profile": "Qwen2.5-32B-Instruct@5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd",
+      "rows": 1,
+      "schema": "s1train.complete-json-admission/v1"
+    }
+  },
+  "trainer_sha256": "aaa5f797b7d19bae9feadbd75bc742a49717292b81c30fce502c70077bd7c756"
+}

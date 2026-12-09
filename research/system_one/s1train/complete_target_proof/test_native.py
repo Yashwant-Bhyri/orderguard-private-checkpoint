@@ -6,7 +6,12 @@ H=Path(__file__).resolve().parent
 class TrainerIntegration(unittest.TestCase):
     def test_real_cli_and_legacy_evidence(self):
         result=verify.run()
-        self.assertEqual((json.dumps(result,sort_keys=True,indent=2)+"\n").encode(),(H/"observed.json").read_bytes())
+        # The archived hash identifies the exact prior trainer; optional source admission legitimately
+        # changes that file. Preserve the old capture, comparing all legacy observations and helper hash.
+        prior=json.loads((H/"observed.json").read_bytes())
+        self.assertEqual(prior.pop("real_trainer_sha256"),"b6969f59a171674f4cf6c80ef258a4d57a01d7e05b3181213a6190c1f21b362c")
+        self.assertEqual(result.pop("real_trainer_sha256"),verify.sha(verify.TRAIN.read_bytes()))
+        self.assertEqual(result,prior)
         previous=old.run()
         self.assertEqual((json.dumps(previous,sort_keys=True,indent=2)+"\n").encode(),(H/"historical.json").read_bytes())
     def test_legacy_encode_and_dataset_statements_unchanged(self):

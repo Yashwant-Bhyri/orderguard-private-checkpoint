@@ -1,0 +1,238 @@
+[
+  {
+    "held_through_first_commit": false,
+    "reader_process_distinct": true,
+    "reader_sqlite_uri_mode": "ro",
+    "journal_mode": "delete",
+    "busy_timeout_ms": 120,
+    "reads_attempted": 3,
+    "reads_completed": 3,
+    "reads_blocked_or_rejected": 0,
+    "filings_attempted": 1,
+    "filings_committed": 1,
+    "private_uncommitted_carrier_cents": 145.0,
+    "commit_attempts": [
+      {
+        "status": "committed",
+        "ms": 0.329
+      }
+    ],
+    "verified_reads": [
+      {
+        "phase": "before",
+        "during_observed_writer": false,
+        "local_committed_row_versions": 2,
+        "value_cents": 125.0,
+        "supplier": "original",
+        "span": [
+          12,
+          27
+        ],
+        "ms": 0.517
+      },
+      {
+        "phase": "staged",
+        "during_observed_writer": true,
+        "local_committed_row_versions": 2,
+        "value_cents": 125.0,
+        "supplier": "original",
+        "span": [
+          12,
+          27
+        ],
+        "ms": 0.26
+      },
+      {
+        "phase": "after_commit",
+        "during_observed_writer": false,
+        "local_committed_row_versions": 3,
+        "value_cents": 145.0,
+        "supplier": "amendment",
+        "span": [
+          12,
+          27
+        ],
+        "ms": 0.334
+      }
+    ]
+  },
+  {
+    "held_through_first_commit": true,
+    "reader_process_distinct": true,
+    "reader_sqlite_uri_mode": "ro",
+    "journal_mode": "delete",
+    "busy_timeout_ms": 120,
+    "reads_attempted": 3,
+    "reads_completed": 3,
+    "reads_blocked_or_rejected": 0,
+    "filings_attempted": 1,
+    "filings_committed": 1,
+    "private_uncommitted_carrier_cents": 145.0,
+    "commit_attempts": [
+      {
+        "status": "SQLITE_BUSY",
+        "ms": 143.063
+      },
+      {
+        "status": "committed",
+        "ms": 0.752
+      }
+    ],
+    "verified_reads": [
+      {
+        "phase": "before",
+        "during_observed_writer": false,
+        "local_committed_row_versions": 2,
+        "value_cents": 125.0,
+        "supplier": "original",
+        "span": [
+          12,
+          27
+        ],
+        "ms": 0.55
+      },
+      {
+        "phase": "staged",
+        "during_observed_writer": true,
+        "local_committed_row_versions": 2,
+        "value_cents": 125.0,
+        "supplier": "original",
+        "span": [
+          12,
+          27
+        ],
+        "ms": 0.273
+      },
+      {
+        "phase": "after_commit",
+        "during_observed_writer": false,
+        "local_committed_row_versions": 3,
+        "value_cents": 145.0,
+        "supplier": "amendment",
+        "span": [
+          12,
+          27
+        ],
+        "ms": 0.986
+      }
+    ]
+  },
+  {
+    "held_through_first_commit": true,
+    "reader_process_distinct": true,
+    "reader_sqlite_uri_mode": "ro",
+    "journal_mode": "delete",
+    "busy_timeout_ms": 120,
+    "reads_attempted": 3,
+    "reads_completed": 3,
+    "reads_blocked_or_rejected": 0,
+    "filings_attempted": 1,
+    "filings_committed": 1,
+    "private_uncommitted_carrier_cents": 145.0,
+    "commit_attempts": [
+      {
+        "status": "SQLITE_BUSY",
+        "ms": 147.661
+      },
+      {
+        "status": "committed",
+        "ms": 0.702
+      }
+    ],
+    "verified_reads": [
+      {
+        "phase": "before",
+        "during_observed_writer": false,
+        "local_committed_row_versions": 2,
+        "value_cents": 125.0,
+        "supplier": "original",
+        "span": [
+          12,
+          27
+        ],
+        "ms": 0.524
+      },
+      {
+        "phase": "staged",
+        "during_observed_writer": true,
+        "local_committed_row_versions": 2,
+        "value_cents": 125.0,
+        "supplier": "original",
+        "span": [
+          12,
+          27
+        ],
+        "ms": 0.305
+      },
+      {
+        "phase": "after_commit",
+        "during_observed_writer": false,
+        "local_committed_row_versions": 3,
+        "value_cents": 145.0,
+        "supplier": "amendment",
+        "span": [
+          12,
+          27
+        ],
+        "ms": 0.88
+      }
+    ]
+  },
+  {
+    "held_through_first_commit": false,
+    "reader_process_distinct": true,
+    "reader_sqlite_uri_mode": "ro",
+    "journal_mode": "delete",
+    "busy_timeout_ms": 120,
+    "reads_attempted": 3,
+    "reads_completed": 3,
+    "reads_blocked_or_rejected": 0,
+    "filings_attempted": 1,
+    "filings_committed": 1,
+    "private_uncommitted_carrier_cents": 145.0,
+    "commit_attempts": [
+      {
+        "status": "committed",
+        "ms": 0.295
+      }
+    ],
+    "verified_reads": [
+      {
+        "phase": "before",
+        "during_observed_writer": false,
+        "local_committed_row_versions": 2,
+        "value_cents": 125.0,
+        "supplier": "original",
+        "span": [
+          12,
+          27
+        ],
+        "ms": 0.543
+      },
+      {
+        "phase": "staged",
+        "during_observed_writer": true,
+        "local_committed_row_versions": 2,
+        "value_cents": 125.0,
+        "supplier": "original",
+        "span": [
+          12,
+          27
+        ],
+        "ms": 0.256
+      },
+      {
+        "phase": "after_commit",
+        "during_observed_writer": false,
+        "local_committed_row_versions": 3,
+        "value_cents": 145.0,
+        "supplier": "amendment",
+        "span": [
+          12,
+          27
+        ],
+        "ms": 0.341
+      }
+    ]
+  }
+]

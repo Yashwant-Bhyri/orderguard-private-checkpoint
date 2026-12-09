@@ -1,0 +1,10 @@
+# Operator read after local reviewer restart — before provider contract
+
+This is a read-only extension of the existing uncertain paper submission handback, not a receipt of execution. It must consume a real output from the opt-in native attempt reader, with caller/scope/generation enrollment provided outside that output. No second store, new transport, live venue, hidden ledger or account access. Do not silently join a new receipt to the earlier mapper's independent paper fixture.
+
+1. If the trusted reader binds the original caller attempt to the exact request under review, show only the bound original identifier/fingerprint (as provided by the contract), and a **suggestion** to inspect that original through a separately verified read-only path. The durable trace might predate sending: do not state submission occurred or acknowledgment arrived.
+2. Missing, inaccessible, corrupted, or differently scoped/generation evidence is not non-submission. Do not offer a substitute identifier or retry. Preserve the difference between “no eligible original could be identified from this read” and “no attempt existed”.
+3. Never claim a venue outcome, funds, buy/sell permission, cancellation, or a performed lookup. Neither a receipt pin by itself nor a filename authenticates business authority.
+4. Test the local read-only operator entry point with the frozen accepted and refused public native receipts in independent processes. The integration must not recreate the upstream transport/cache/database, read a sibling account, infer history from names, or modify evidence. If no genuine response with independent provenance exists, stop at that boundary.
+
+Third-case criterion: when original caller binding remains verified but the separate native receiver lookup is unavailable, keep the identified original, display no local disposition, no guessed lookup count, no venue state, and no resend. Test this only against an actual published native recovery response, independently pinned and with matching enrollment to a genuinely successful recovery response. Do not simulate it by removing fields from a working result.

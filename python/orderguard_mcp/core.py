@@ -874,6 +874,10 @@ def ledger_record(
     overdue; ledger_close closes an item with what you did. Items are kept in ORDERGUARD_HOME/accountability.json when that is set, otherwise
     for the life of this server.
     """
+    try:
+        ACC.require_calendar_due(due)
+    except ValueError as exc:
+        raise ToolInputError(str(exc)) from None
     lg = _load_ledger()
     it = lg.add(kind, text, _stamp(), due=due)
     _save_ledger(lg)
@@ -937,6 +941,15 @@ def _accountability_read_view() -> tuple[ACC.Ledger, str]:
         raise ToolInputError("The accountability ledger could not be read in its expected format; no item status was established.") from None
 
 
+def _ledger_due_fields(item: dict) -> dict:
+    status, deadline = ACC.calendar_due(item.get("due"))
+    result = {"due": deadline.isoformat() if deadline is not None else None, "due_status": status}
+    if status == "invalid_recorded_date":
+        # The original is retained as data, never used as a comparable due date.
+        result["untrusted"] = {"recorded_due": item.get("due")}
+    return result
+
+
 @tool
 def ledger_view(
     item_id: Annotated[Optional[str], Field(pattern=r"^[PRBMD]\d{1,18}$",
@@ -958,10 +971,11 @@ def ledger_view(
         item = matches[0] if matches else None
         if item is not None and item.get("status") not in ("open","closed"):
             raise ToolInputError("The bookkeeping item has an unrecognized status; no item status was established.")
+        due_fields = _ledger_due_fields(item) if item is not None else {}
         detail = None if item is None else {
             "id":item_id, "kind":item["kind"], "bookkeeping_status":item["status"],
-            "opened_at":item.get("opened"), "due":item.get("due"),
-            "untrusted":{"recorded_item_text":item.get("text")},
+            "opened_at":item.get("opened"), **due_fields,
+            "untrusted":{**due_fields.get("untrusted",{}), "recorded_item_text":item.get("text")},
             "bookkeeping_closure":None if item["status"] != "closed" else {
                 "recorded_at":item.get("closed"), "untrusted":{"recorded_explanation":item.get("resolution")},
                 "basis":"current_accountability_item_fields"},
@@ -982,7 +996,8 @@ def ledger_view(
             "bookkeeping_closures":{"count_in_loaded_view":len(closed), "first_ids_in_ledger_order":closed[:12],
                                     "additional_ids_not_listed":max(0,len(closed)-12)},
             "coverage_note":notice,
-            "open": [{k: i[k] for k in ("id", "kind", "text", "due", "opened")} for i in lg.open_items()],
+            "open": [{**{k: i[k] for k in ("id", "kind", "text", "opened")}, **_ledger_due_fields(i)}
+                     for i in lg.open_items()],
             "open_orders": [{"id": o.id, "ticker": o.ticker, "side": o.side, "quantity": o.qty, "status": o.status} for o in book.orders if o.open]}
 
 

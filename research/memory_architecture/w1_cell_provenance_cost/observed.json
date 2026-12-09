@@ -1,0 +1,894 @@
+{
+  "python": "3.12.12",
+  "sqlite": "3.50.4",
+  "machine": "arm64",
+  "source_sha256": {
+    "store.py": "ffa737984be69326c11832cb849d9679de050abcbeb96fcbc74e4efffcc34c0d",
+    "cell_explanation.py": "30f998a83f0f20367ecd856aff2e21e1ed689d96c61db16ee224221ce24bca2c",
+    "locator.py": "82292a47351749966fccae4a244eb807e78dc2aaf360b741d191c773f97d3829"
+  },
+  "runs": [
+    {
+      "mode": "legacy",
+      "depth": 12,
+      "counts": {
+        "accepted_initial": 8,
+        "accepted_routine": 88,
+        "accepted_forward": 8,
+        "accepted_retro": 8,
+        "rejected_invalid_quote": 8
+      },
+      "read_fidelity": {
+        "correct_numeric_at_cut": 64,
+        "legacy_origin_refused": 80,
+        "incorrect_numeric_at_cut": 16
+      },
+      "cardinalities": {
+        "log": 112,
+        "rows": 112,
+        "quotes": 440,
+        "bindings": 0
+      },
+      "sqlite": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "page_size": 4096
+      },
+      "closed_db_bytes": 184320,
+      "timings": {
+        "add": {
+          "n": 112,
+          "p50_ms": 0.4055,
+          "total_ms": 70.04,
+          "p95_ms": 1.7183
+        },
+        "file_initial": {
+          "n": 8,
+          "p50_ms": 0.8039,
+          "total_ms": 11.823
+        },
+        "file_routine": {
+          "n": 88,
+          "p50_ms": 0.4303,
+          "total_ms": 49.845
+        },
+        "query_locate": {
+          "n": 80,
+          "p50_ms": 0.363,
+          "total_ms": 28.023
+        },
+        "explain_cell": {
+          "n": 80,
+          "p50_ms": 0.0191,
+          "total_ms": 1.818
+        },
+        "query_then_explain": {
+          "n": 80,
+          "p50_ms": 0.3852,
+          "total_ms": 29.984
+        },
+        "file_forward": {
+          "n": 8,
+          "p50_ms": 0.5078,
+          "total_ms": 5.768
+        },
+        "file_retro": {
+          "n": 8,
+          "p50_ms": 0.6093,
+          "total_ms": 5.342
+        }
+      },
+      "pair": 1,
+      "order_within_pair": 1
+    },
+    {
+      "mode": "tracked",
+      "depth": 12,
+      "counts": {
+        "accepted_initial": 8,
+        "accepted_routine": 88,
+        "accepted_forward": 8,
+        "accepted_retro": 8,
+        "rejected_invalid_quote": 8
+      },
+      "read_fidelity": {
+        "correct_numeric_at_cut": 80,
+        "exact_original_match": 80,
+        "matched_through_carrier": 64
+      },
+      "cardinalities": {
+        "log": 112,
+        "rows": 112,
+        "quotes": 440,
+        "bindings": 440
+      },
+      "sqlite": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "page_size": 4096
+      },
+      "closed_db_bytes": 290816,
+      "timings": {
+        "add": {
+          "n": 112,
+          "p50_ms": 0.3916,
+          "total_ms": 52.815,
+          "p95_ms": 0.9911
+        },
+        "file_initial": {
+          "n": 8,
+          "p50_ms": 0.5225,
+          "total_ms": 4.631
+        },
+        "file_routine": {
+          "n": 88,
+          "p50_ms": 0.5819,
+          "total_ms": 67.781
+        },
+        "query_locate": {
+          "n": 80,
+          "p50_ms": 0.3526,
+          "total_ms": 27.111
+        },
+        "explain_cell": {
+          "n": 80,
+          "p50_ms": 0.0587,
+          "total_ms": 5.379
+        },
+        "query_then_explain": {
+          "n": 80,
+          "p50_ms": 0.4148,
+          "total_ms": 32.588
+        },
+        "file_forward": {
+          "n": 8,
+          "p50_ms": 0.595,
+          "total_ms": 5.145
+        },
+        "file_retro": {
+          "n": 8,
+          "p50_ms": 1.0149,
+          "total_ms": 9.567
+        }
+      },
+      "pair": 1,
+      "order_within_pair": 2
+    },
+    {
+      "mode": "tracked",
+      "depth": 12,
+      "counts": {
+        "accepted_initial": 8,
+        "accepted_routine": 88,
+        "accepted_forward": 8,
+        "accepted_retro": 8,
+        "rejected_invalid_quote": 8
+      },
+      "read_fidelity": {
+        "correct_numeric_at_cut": 80,
+        "exact_original_match": 80,
+        "matched_through_carrier": 64
+      },
+      "cardinalities": {
+        "log": 112,
+        "rows": 112,
+        "quotes": 440,
+        "bindings": 440
+      },
+      "sqlite": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "page_size": 4096
+      },
+      "closed_db_bytes": 290816,
+      "timings": {
+        "add": {
+          "n": 112,
+          "p50_ms": 0.3765,
+          "total_ms": 59.429,
+          "p95_ms": 1.8952
+        },
+        "file_initial": {
+          "n": 8,
+          "p50_ms": 0.4434,
+          "total_ms": 4.211
+        },
+        "file_routine": {
+          "n": 88,
+          "p50_ms": 0.5389,
+          "total_ms": 55.149
+        },
+        "query_locate": {
+          "n": 80,
+          "p50_ms": 0.3608,
+          "total_ms": 27.35
+        },
+        "explain_cell": {
+          "n": 80,
+          "p50_ms": 0.0616,
+          "total_ms": 5.664
+        },
+        "query_then_explain": {
+          "n": 80,
+          "p50_ms": 0.4261,
+          "total_ms": 33.106
+        },
+        "file_forward": {
+          "n": 8,
+          "p50_ms": 0.6326,
+          "total_ms": 5.403
+        },
+        "file_retro": {
+          "n": 8,
+          "p50_ms": 1.1526,
+          "total_ms": 9.88
+        }
+      },
+      "pair": 2,
+      "order_within_pair": 1
+    },
+    {
+      "mode": "legacy",
+      "depth": 12,
+      "counts": {
+        "accepted_initial": 8,
+        "accepted_routine": 88,
+        "accepted_forward": 8,
+        "accepted_retro": 8,
+        "rejected_invalid_quote": 8
+      },
+      "read_fidelity": {
+        "correct_numeric_at_cut": 64,
+        "legacy_origin_refused": 80,
+        "incorrect_numeric_at_cut": 16
+      },
+      "cardinalities": {
+        "log": 112,
+        "rows": 112,
+        "quotes": 440,
+        "bindings": 0
+      },
+      "sqlite": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "page_size": 4096
+      },
+      "closed_db_bytes": 184320,
+      "timings": {
+        "add": {
+          "n": 112,
+          "p50_ms": 0.4023,
+          "total_ms": 57.218,
+          "p95_ms": 0.9929
+        },
+        "file_initial": {
+          "n": 8,
+          "p50_ms": 0.4249,
+          "total_ms": 5.518
+        },
+        "file_routine": {
+          "n": 88,
+          "p50_ms": 0.4442,
+          "total_ms": 44.21
+        },
+        "query_locate": {
+          "n": 80,
+          "p50_ms": 0.3574,
+          "total_ms": 29.338
+        },
+        "explain_cell": {
+          "n": 80,
+          "p50_ms": 0.0194,
+          "total_ms": 1.742
+        },
+        "query_then_explain": {
+          "n": 80,
+          "p50_ms": 0.375,
+          "total_ms": 31.181
+        },
+        "file_forward": {
+          "n": 8,
+          "p50_ms": 0.4862,
+          "total_ms": 4.198
+        },
+        "file_retro": {
+          "n": 8,
+          "p50_ms": 0.6085,
+          "total_ms": 6.093
+        }
+      },
+      "pair": 2,
+      "order_within_pair": 2
+    },
+    {
+      "mode": "legacy",
+      "depth": 12,
+      "counts": {
+        "accepted_initial": 8,
+        "accepted_routine": 88,
+        "accepted_forward": 8,
+        "accepted_retro": 8,
+        "rejected_invalid_quote": 8
+      },
+      "read_fidelity": {
+        "correct_numeric_at_cut": 64,
+        "legacy_origin_refused": 80,
+        "incorrect_numeric_at_cut": 16
+      },
+      "cardinalities": {
+        "log": 112,
+        "rows": 112,
+        "quotes": 440,
+        "bindings": 0
+      },
+      "sqlite": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "page_size": 4096
+      },
+      "closed_db_bytes": 184320,
+      "timings": {
+        "add": {
+          "n": 112,
+          "p50_ms": 0.4002,
+          "total_ms": 58.372,
+          "p95_ms": 1.0913
+        },
+        "file_initial": {
+          "n": 8,
+          "p50_ms": 0.4046,
+          "total_ms": 3.365
+        },
+        "file_routine": {
+          "n": 88,
+          "p50_ms": 0.4344,
+          "total_ms": 44.168
+        },
+        "query_locate": {
+          "n": 80,
+          "p50_ms": 0.3535,
+          "total_ms": 26.378
+        },
+        "explain_cell": {
+          "n": 80,
+          "p50_ms": 0.0179,
+          "total_ms": 1.657
+        },
+        "query_then_explain": {
+          "n": 80,
+          "p50_ms": 0.3752,
+          "total_ms": 28.115
+        },
+        "file_forward": {
+          "n": 8,
+          "p50_ms": 0.4891,
+          "total_ms": 4.723
+        },
+        "file_retro": {
+          "n": 8,
+          "p50_ms": 0.4763,
+          "total_ms": 4.123
+        }
+      },
+      "pair": 3,
+      "order_within_pair": 1
+    },
+    {
+      "mode": "tracked",
+      "depth": 12,
+      "counts": {
+        "accepted_initial": 8,
+        "accepted_routine": 88,
+        "accepted_forward": 8,
+        "accepted_retro": 8,
+        "rejected_invalid_quote": 8
+      },
+      "read_fidelity": {
+        "correct_numeric_at_cut": 80,
+        "exact_original_match": 80,
+        "matched_through_carrier": 64
+      },
+      "cardinalities": {
+        "log": 112,
+        "rows": 112,
+        "quotes": 440,
+        "bindings": 440
+      },
+      "sqlite": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "page_size": 4096
+      },
+      "closed_db_bytes": 290816,
+      "timings": {
+        "add": {
+          "n": 112,
+          "p50_ms": 0.3882,
+          "total_ms": 52.753,
+          "p95_ms": 0.8813
+        },
+        "file_initial": {
+          "n": 8,
+          "p50_ms": 0.4776,
+          "total_ms": 4.18
+        },
+        "file_routine": {
+          "n": 88,
+          "p50_ms": 0.5504,
+          "total_ms": 54.282
+        },
+        "query_locate": {
+          "n": 80,
+          "p50_ms": 0.3724,
+          "total_ms": 27.626
+        },
+        "explain_cell": {
+          "n": 80,
+          "p50_ms": 0.0611,
+          "total_ms": 5.875
+        },
+        "query_then_explain": {
+          "n": 80,
+          "p50_ms": 0.4339,
+          "total_ms": 33.614
+        },
+        "file_forward": {
+          "n": 8,
+          "p50_ms": 0.6202,
+          "total_ms": 5.673
+        },
+        "file_retro": {
+          "n": 8,
+          "p50_ms": 1.1884,
+          "total_ms": 10.988
+        }
+      },
+      "pair": 3,
+      "order_within_pair": 2
+    },
+    {
+      "mode": "tracked",
+      "depth": 48,
+      "counts": {
+        "accepted_initial": 8,
+        "accepted_routine": 376,
+        "accepted_forward": 8,
+        "accepted_retro": 8,
+        "rejected_invalid_quote": 8
+      },
+      "read_fidelity": {
+        "correct_numeric_at_cut": 80,
+        "exact_original_match": 80,
+        "matched_through_carrier": 64
+      },
+      "cardinalities": {
+        "log": 400,
+        "rows": 400,
+        "quotes": 1592,
+        "bindings": 1592
+      },
+      "sqlite": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "page_size": 4096
+      },
+      "closed_db_bytes": 815104,
+      "timings": {
+        "add": {
+          "n": 400,
+          "p50_ms": 0.4516,
+          "total_ms": 219.4,
+          "p95_ms": 0.9786
+        },
+        "file_initial": {
+          "n": 8,
+          "p50_ms": 0.5006,
+          "total_ms": 5.741
+        },
+        "file_routine": {
+          "n": 376,
+          "p50_ms": 0.6556,
+          "total_ms": 283.06,
+          "p95_ms": 1.7147
+        },
+        "query_locate": {
+          "n": 80,
+          "p50_ms": 0.7822,
+          "total_ms": 58.643
+        },
+        "explain_cell": {
+          "n": 80,
+          "p50_ms": 0.07,
+          "total_ms": 6.112
+        },
+        "query_then_explain": {
+          "n": 80,
+          "p50_ms": 0.8531,
+          "total_ms": 64.861
+        },
+        "file_forward": {
+          "n": 8,
+          "p50_ms": 0.7551,
+          "total_ms": 7.568
+        },
+        "file_retro": {
+          "n": 8,
+          "p50_ms": 3.5201,
+          "total_ms": 28.185
+        }
+      },
+      "pair": 1,
+      "order_within_pair": 1
+    },
+    {
+      "mode": "legacy",
+      "depth": 48,
+      "counts": {
+        "accepted_initial": 8,
+        "accepted_routine": 376,
+        "accepted_forward": 8,
+        "accepted_retro": 8,
+        "rejected_invalid_quote": 8
+      },
+      "read_fidelity": {
+        "correct_numeric_at_cut": 64,
+        "legacy_origin_refused": 80,
+        "incorrect_numeric_at_cut": 16
+      },
+      "cardinalities": {
+        "log": 400,
+        "rows": 400,
+        "quotes": 1592,
+        "bindings": 0
+      },
+      "sqlite": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "page_size": 4096
+      },
+      "closed_db_bytes": 438272,
+      "timings": {
+        "add": {
+          "n": 400,
+          "p50_ms": 0.4668,
+          "total_ms": 305.572,
+          "p95_ms": 2.054
+        },
+        "file_initial": {
+          "n": 8,
+          "p50_ms": 0.4524,
+          "total_ms": 3.721
+        },
+        "file_routine": {
+          "n": 376,
+          "p50_ms": 0.567,
+          "total_ms": 364.446,
+          "p95_ms": 2.0863
+        },
+        "query_locate": {
+          "n": 80,
+          "p50_ms": 0.7632,
+          "total_ms": 63.985
+        },
+        "explain_cell": {
+          "n": 80,
+          "p50_ms": 0.0224,
+          "total_ms": 2.155
+        },
+        "query_then_explain": {
+          "n": 80,
+          "p50_ms": 0.7875,
+          "total_ms": 66.268
+        },
+        "file_forward": {
+          "n": 8,
+          "p50_ms": 0.7558,
+          "total_ms": 11.098
+        },
+        "file_retro": {
+          "n": 8,
+          "p50_ms": 0.8575,
+          "total_ms": 7.289
+        }
+      },
+      "pair": 1,
+      "order_within_pair": 2
+    },
+    {
+      "mode": "legacy",
+      "depth": 48,
+      "counts": {
+        "accepted_initial": 8,
+        "accepted_routine": 376,
+        "accepted_forward": 8,
+        "accepted_retro": 8,
+        "rejected_invalid_quote": 8
+      },
+      "read_fidelity": {
+        "correct_numeric_at_cut": 64,
+        "legacy_origin_refused": 80,
+        "incorrect_numeric_at_cut": 16
+      },
+      "cardinalities": {
+        "log": 400,
+        "rows": 400,
+        "quotes": 1592,
+        "bindings": 0
+      },
+      "sqlite": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "page_size": 4096
+      },
+      "closed_db_bytes": 438272,
+      "timings": {
+        "add": {
+          "n": 400,
+          "p50_ms": 0.4284,
+          "total_ms": 196.373,
+          "p95_ms": 0.8311
+        },
+        "file_initial": {
+          "n": 8,
+          "p50_ms": 0.4129,
+          "total_ms": 4.182
+        },
+        "file_routine": {
+          "n": 376,
+          "p50_ms": 0.5072,
+          "total_ms": 214.72,
+          "p95_ms": 0.9742
+        },
+        "query_locate": {
+          "n": 80,
+          "p50_ms": 0.7489,
+          "total_ms": 56.801
+        },
+        "explain_cell": {
+          "n": 80,
+          "p50_ms": 0.0196,
+          "total_ms": 1.855
+        },
+        "query_then_explain": {
+          "n": 80,
+          "p50_ms": 0.8125,
+          "total_ms": 58.757
+        },
+        "file_forward": {
+          "n": 8,
+          "p50_ms": 0.535,
+          "total_ms": 4.528
+        },
+        "file_retro": {
+          "n": 8,
+          "p50_ms": 0.6885,
+          "total_ms": 5.42
+        }
+      },
+      "pair": 2,
+      "order_within_pair": 1
+    },
+    {
+      "mode": "tracked",
+      "depth": 48,
+      "counts": {
+        "accepted_initial": 8,
+        "accepted_routine": 376,
+        "accepted_forward": 8,
+        "accepted_retro": 8,
+        "rejected_invalid_quote": 8
+      },
+      "read_fidelity": {
+        "correct_numeric_at_cut": 80,
+        "exact_original_match": 80,
+        "matched_through_carrier": 64
+      },
+      "cardinalities": {
+        "log": 400,
+        "rows": 400,
+        "quotes": 1592,
+        "bindings": 1592
+      },
+      "sqlite": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "page_size": 4096
+      },
+      "closed_db_bytes": 815104,
+      "timings": {
+        "add": {
+          "n": 400,
+          "p50_ms": 0.4816,
+          "total_ms": 292.026,
+          "p95_ms": 1.6753
+        },
+        "file_initial": {
+          "n": 8,
+          "p50_ms": 0.5105,
+          "total_ms": 4.172
+        },
+        "file_routine": {
+          "n": 376,
+          "p50_ms": 0.7114,
+          "total_ms": 496.46,
+          "p95_ms": 2.5989
+        },
+        "query_locate": {
+          "n": 80,
+          "p50_ms": 0.7526,
+          "total_ms": 97.61
+        },
+        "explain_cell": {
+          "n": 80,
+          "p50_ms": 0.0986,
+          "total_ms": 12.303
+        },
+        "query_then_explain": {
+          "n": 80,
+          "p50_ms": 0.8546,
+          "total_ms": 110.186
+        },
+        "file_forward": {
+          "n": 8,
+          "p50_ms": 1.0046,
+          "total_ms": 11.5
+        },
+        "file_retro": {
+          "n": 8,
+          "p50_ms": 4.736,
+          "total_ms": 42.623
+        }
+      },
+      "pair": 2,
+      "order_within_pair": 2
+    },
+    {
+      "mode": "tracked",
+      "depth": 48,
+      "counts": {
+        "accepted_initial": 8,
+        "accepted_routine": 376,
+        "accepted_forward": 8,
+        "accepted_retro": 8,
+        "rejected_invalid_quote": 8
+      },
+      "read_fidelity": {
+        "correct_numeric_at_cut": 80,
+        "exact_original_match": 80,
+        "matched_through_carrier": 64
+      },
+      "cardinalities": {
+        "log": 400,
+        "rows": 400,
+        "quotes": 1592,
+        "bindings": 1592
+      },
+      "sqlite": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "page_size": 4096
+      },
+      "closed_db_bytes": 815104,
+      "timings": {
+        "add": {
+          "n": 400,
+          "p50_ms": 0.5381,
+          "total_ms": 459.1,
+          "p95_ms": 2.0051
+        },
+        "file_initial": {
+          "n": 8,
+          "p50_ms": 1.2398,
+          "total_ms": 10.634
+        },
+        "file_routine": {
+          "n": 376,
+          "p50_ms": 0.738,
+          "total_ms": 414.703,
+          "p95_ms": 2.2167
+        },
+        "query_locate": {
+          "n": 80,
+          "p50_ms": 1.3331,
+          "total_ms": 139.725
+        },
+        "explain_cell": {
+          "n": 80,
+          "p50_ms": 0.1909,
+          "total_ms": 75.971
+        },
+        "query_then_explain": {
+          "n": 80,
+          "p50_ms": 1.5509,
+          "total_ms": 260.558
+        },
+        "file_forward": {
+          "n": 8,
+          "p50_ms": 0.7635,
+          "total_ms": 6.464
+        },
+        "file_retro": {
+          "n": 8,
+          "p50_ms": 3.7536,
+          "total_ms": 263.296
+        }
+      },
+      "pair": 3,
+      "order_within_pair": 1
+    },
+    {
+      "mode": "legacy",
+      "depth": 48,
+      "counts": {
+        "accepted_initial": 8,
+        "accepted_routine": 376,
+        "accepted_forward": 8,
+        "accepted_retro": 8,
+        "rejected_invalid_quote": 8
+      },
+      "read_fidelity": {
+        "correct_numeric_at_cut": 64,
+        "legacy_origin_refused": 80,
+        "incorrect_numeric_at_cut": 16
+      },
+      "cardinalities": {
+        "log": 400,
+        "rows": 400,
+        "quotes": 1592,
+        "bindings": 0
+      },
+      "sqlite": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "page_size": 4096
+      },
+      "closed_db_bytes": 438272,
+      "timings": {
+        "add": {
+          "n": 400,
+          "p50_ms": 0.4402,
+          "total_ms": 219.167,
+          "p95_ms": 1.1126
+        },
+        "file_initial": {
+          "n": 8,
+          "p50_ms": 1.116,
+          "total_ms": 9.672
+        },
+        "file_routine": {
+          "n": 376,
+          "p50_ms": 0.5216,
+          "total_ms": 236.289,
+          "p95_ms": 1.3995
+        },
+        "query_locate": {
+          "n": 80,
+          "p50_ms": 0.6276,
+          "total_ms": 56.745
+        },
+        "explain_cell": {
+          "n": 80,
+          "p50_ms": 0.0191,
+          "total_ms": 1.967
+        },
+        "query_then_explain": {
+          "n": 80,
+          "p50_ms": 0.6622,
+          "total_ms": 58.827
+        },
+        "file_forward": {
+          "n": 8,
+          "p50_ms": 0.5303,
+          "total_ms": 4.439
+        },
+        "file_retro": {
+          "n": 8,
+          "p50_ms": 0.6707,
+          "total_ms": 5.584
+        }
+      },
+      "pair": 3,
+      "order_within_pair": 2
+    }
+  ]
+}

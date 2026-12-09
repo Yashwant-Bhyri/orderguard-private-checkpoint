@@ -1,0 +1,44 @@
+{
+  "caller_intent": null,
+  "captures_or_submissions_made": 0,
+  "cash_available": null,
+  "checked_vs_advisory": {
+    "advisory": {
+      "advice": null,
+      "status": "not_run"
+    },
+    "charge_or_trade_authority": false,
+    "checked": {
+      "claim_limit": "This read found no enrolled original. It does not prove that no attempt or submission ever existed.",
+      "effective_at": "no economic time asserted",
+      "evidence_receipts": [
+        "f0b8f735ee4ea11b1d35a0b38651057f3c4baf6596787e747b3cf1477016c9e7"
+      ],
+      "known_at": "this enrolled recovery observation",
+      "scope": "this captured read only; no caller identity in its body",
+      "source_kind": "og.paper-caller-restart-read/1",
+      "status": "observed",
+      "subject": "pinned negative restart read",
+      "unit": "local read",
+      "values": {
+        "eligible_original_from_this_read": false,
+        "reader_lookups_reported": 0
+      }
+    },
+    "outcome": "no action",
+    "schema": "og.checked-advisory-view/1"
+  },
+  "local_paper_record": null,
+  "may_resend": false,
+  "next": "No eligible original was identified by this read. Recover the separately retained caller enrollment; do not retry or choose another key.",
+  "operator_reads_made_against_store_or_venue": 0,
+  "original_ack": null,
+  "permission": false,
+  "reader_lookups_reported": 0,
+  "reason": "no_anchored_attempt_at_this_read",
+  "remaining_working_units": null,
+  "schema": "og.operator.durable-paper-intent/v1",
+  "source_receipt_sha256": "f0b8f735ee4ea11b1d35a0b38651057f3c4baf6596787e747b3cf1477016c9e7",
+  "status": "no_eligible_original_from_this_read",
+  "venue_outcome": null
+}

@@ -1,0 +1,10 @@
+# OrderGuard readiness model
+
+The founder's scale: **100 = fully functional MVP**, **150 = robust production grade**. The canonical scoring artifact for local Fieldnotes is [readiness.json](dashboard/readiness.json). Its 15 component rows correspond to the existing C02–C16 PRD digests. These are transparent planning weights, not a line-count, staff-usage score, delivery-date forecast, or release certification.
+
+- Earn a component's weight in four equal steps: runnable isolated result; working product boundary; connected same-scope paper flow with independent clean and failure evidence; full declared MVP behavior in the intended environment. Design alone gets zero. A successful independent concern can raise a gate only when the entire gate is supported, not whenever another test/file is added.
+- The extra 50 points are hardening qualification: recovery (10), capacity (10), external integration and release (12), safety/authority (8), independent eval quality (7), and operations (3). Report these credits separately before the declared MVP is complete. Working local safety prototypes do not by themselves earn production qualification.
+- When updating a row, keep the original blocker visible unless evidence genuinely resolves it. Record one concrete new capability, evidence and remaining scope. Reweight only if the product scope has changed and explain why. Unrelated demos and repeat runs are not additional readiness. The UI rounds the rough score; the source tracks the earned steps.
+- No live integration, funds movement, provider credentials, signed venue outcome or model performance is implied. Show physical GPU, accepted model output and independently scored result separately. Current zero-model and offline evidence can advance the relevant local steps only.
+
+The next joined test is supervised paper SDK intent capture → one simulated send → lost reply → fresh read-only recovery → evidence-aware operator report. Re-use the implemented components and test the actual entry, not just individual modules with unrelated snapshots.

@@ -1,0 +1,1 @@
+{"messages":[{"content":"The nursery desk count is four paper boxes. Is the count stated in the card? Return JSON.","role":"user"},{"content":"{\"supported\":true}","role":"assistant"}]}

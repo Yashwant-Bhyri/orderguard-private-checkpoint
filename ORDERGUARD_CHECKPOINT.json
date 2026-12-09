@@ -1,16 +1,18 @@
 {
-  "captured_utc": "2026-12-09T17:43:16+00:00",
+  "captured_utc": "2026-12-09T17:58:35+00:00",
   "source_base_commit": "28714a04d755740e80d2ffd954a5454ef9a927d9",
   "scope": "Current Git-visible tracked and nonignored worktree files; clean snapshot without original Git history.",
-  "included_files": 24575,
-  "included_bytes": 330974914,
+  "included_files": 24622,
+  "included_bytes": 331178533,
   "omitted_by_reason": {
     "credential URL": 1,
     "credential-bearing filename": 3,
     "legacy offensive tooling or reproduction assets": 31,
     "machine-local scratch or generated runtime state": 19,
     "raw conversation or machine runtime profile": 15,
-    "sealed evaluation custody": 9
+    "sealed evaluation custody": 9,
+    "unverified stitched work in progress": 24,
+    "raw lab wrapper log": 2
   },
   "limits": [
     "Original live worktree unchanged; later edits are not in this capture.",

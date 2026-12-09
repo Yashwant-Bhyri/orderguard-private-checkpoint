@@ -1,0 +1,60 @@
+{
+  "caller": {
+    "anchor": {
+      "action": {
+        "limit_price": 10.0,
+        "quantity": 40,
+        "side": "buy",
+        "symbol": "SYN"
+      },
+      "caller_clock": {
+        "domain": "one-slot-caller-claim",
+        "ordinal": 1
+      },
+      "enrollment": {
+        "book": "A",
+        "caller_id": "paper-client-alpha",
+        "client_order_id": "paper-40",
+        "intent_instance": "451a4c04afa7481ba3dd360acfca05ec",
+        "mandate_id": "demo-lifecycle-A",
+        "receiver_epoch": "fixture/closed-paper-A/v1",
+        "sdk_material_sha256": "7179dd1e15643ff3259dea6466327f557a8d133d2793e2dbfa393c2f3d4cdcce",
+        "store_incarnation": "e8d0dd481209499195d2a7577e4bc1c5",
+        "tenant": "DEMO",
+        "version": "og.paper-caller-slot/1"
+      },
+      "phase": "original_outcome_unconfirmed"
+    },
+    "anchor_sha256": "4aaa848a4df1ef62e1c4b3fa022f44ead9a44cad17eafe699168128513c2fc23",
+    "original_delivery": null,
+    "reason": null,
+    "retry_authorized": false,
+    "status": "original_anchor_observed",
+    "venue_outcome": null
+  },
+  "local_record": {
+    "caused_by_this_capture": "not_established",
+    "current_native_head": {
+      "hash": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+      "seq": 1
+    },
+    "native_status": "held",
+    "order_residual_reserved_cents": 40000,
+    "original_economic_event": {
+      "event_sha256": "c6ffc744c13a4594f8e513d95de3ed84ee6ba7287bae72d40fb231d136e67be0",
+      "notional_cents": 40000,
+      "order_id": "og_b5a44ed73b365a23",
+      "originally_reserved_cents": 40000,
+      "seq": 1,
+      "type": "held"
+    },
+    "physical_sha256": "6f8a7ecd2da55d44e108cd9a0a4724cb81f900f7f6bb098c51198b96fb078f34"
+  },
+  "may_resend": false,
+  "native_read_count": 1,
+  "original_ack": null,
+  "remaining_working_units": null,
+  "schema": "og.paper-caller-restart-read/1",
+  "source_read": "matching_paper_record_at_pinned_cut",
+  "venue_outcome": null
+}

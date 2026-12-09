@@ -1,0 +1,72 @@
+[
+  {
+    "arm": "tracked",
+    "pre_backdate_business_rows_sha256": "6672731162c8e5935a6407dbf7be75d5787598de4b9394949d6054818316ae76",
+    "pre_backdate_row_count": 104,
+    "pre_backdate_16_read_counts": {
+      "correct_numeric_at_cut": 16,
+      "exact_original_match": 16,
+      "matched_through_carrier": 16
+    },
+    "post_backdate_stale_carriers_all_jobs": 0,
+    "expected_corrected_carriers_all_jobs": 56,
+    "depth": 12,
+    "carrier_rows_rewritten_price": 7,
+    "matched_expected_carrier_set": true,
+    "target_binding_selects": 12,
+    "inherited_binding_replacements": 7,
+    "current_db_sql_statements_for_one_add_and_file": 75
+  },
+  {
+    "arm": "legacy",
+    "pre_backdate_business_rows_sha256": "6672731162c8e5935a6407dbf7be75d5787598de4b9394949d6054818316ae76",
+    "pre_backdate_row_count": 104,
+    "pre_backdate_16_read_counts": {
+      "correct_numeric_at_cut": 16,
+      "legacy_origin_refused": 16
+    },
+    "post_backdate_stale_carriers_all_jobs": 56,
+    "expected_corrected_carriers_all_jobs": 56,
+    "depth": 12,
+    "carrier_rows_rewritten_price": 0,
+    "matched_expected_carrier_set": true,
+    "target_binding_selects": 0,
+    "inherited_binding_replacements": 0,
+    "current_db_sql_statements_for_one_add_and_file": 30
+  },
+  {
+    "arm": "tracked",
+    "pre_backdate_business_rows_sha256": "490cf5f4f6bb47dd5854926890d6da7a8b71cbc0b445ee06190ca0cc60fcedde",
+    "pre_backdate_row_count": 392,
+    "pre_backdate_16_read_counts": {
+      "correct_numeric_at_cut": 16,
+      "exact_original_match": 16,
+      "matched_through_carrier": 16
+    },
+    "post_backdate_stale_carriers_all_jobs": 0,
+    "expected_corrected_carriers_all_jobs": 272,
+    "depth": 48,
+    "carrier_rows_rewritten_price": 34,
+    "matched_expected_carrier_set": true,
+    "target_binding_selects": 48,
+    "inherited_binding_replacements": 34,
+    "current_db_sql_statements_for_one_add_and_file": 219
+  },
+  {
+    "arm": "legacy",
+    "pre_backdate_business_rows_sha256": "490cf5f4f6bb47dd5854926890d6da7a8b71cbc0b445ee06190ca0cc60fcedde",
+    "pre_backdate_row_count": 392,
+    "pre_backdate_16_read_counts": {
+      "correct_numeric_at_cut": 16,
+      "legacy_origin_refused": 16
+    },
+    "post_backdate_stale_carriers_all_jobs": 272,
+    "expected_corrected_carriers_all_jobs": 272,
+    "depth": 48,
+    "carrier_rows_rewritten_price": 0,
+    "matched_expected_carrier_set": true,
+    "target_binding_selects": 0,
+    "inherited_binding_replacements": 0,
+    "current_db_sql_statements_for_one_add_and_file": 30
+  }
+]

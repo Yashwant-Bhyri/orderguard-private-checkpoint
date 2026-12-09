@@ -378,6 +378,23 @@ def _norm(k: str) -> str:
     return re.sub(r"[\s_\-]+", "", k.lower())
 
 
+def calendar_due(raw: object) -> tuple[str, date | None]:
+    """A date written on a ledger is a recorded deadline, not evidence anything was done."""
+    if raw is None:
+        return "not_recorded", None
+    if isinstance(raw, str) and re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", raw):
+        try:
+            return "recorded_date", date.fromisoformat(raw)
+        except ValueError:
+            pass
+    return "invalid_recorded_date", None
+
+
+def require_calendar_due(raw: object) -> None:
+    if calendar_due(raw)[0] == "invalid_recorded_date":
+        raise ValueError("due must be a real calendar date in YYYY-MM-DD format")
+
+
 @dataclass
 class Ledger:
     items: list[dict] = field(default_factory=list)
@@ -399,8 +416,7 @@ class Ledger:
     def add(self, kind: str, text: str, at: str, due: str | None = None, source: str | None = None, auto: bool = False) -> dict:
         if kind not in PREFIX:
             raise ValueError(f"kind must be one of {', '.join(PREFIX)}")
-        if due is not None and not re.match(r"^\d{4}-\d{2}-\d{2}$", due):
-            raise ValueError("due must be YYYY-MM-DD")
+        require_calendar_due(due)
         self.seq += 1
         it = {"id": f"{PREFIX[kind]}{self.seq}", "kind": kind, "text": text.strip()[:240], "due": due, "source": source,
               "auto": auto, "opened": at, "status": "open"}
@@ -522,11 +538,15 @@ class Ledger:
                     lines.append(f"open order {o.id} {o.side} {o.qty:,.0f} {o.ticker}: {o.status}"
                                  + (f", fills at the {o.fill_date} close" if o.fill_date and o.status == "pending" else "") + "; not done yet")
         td = date.fromisoformat(today) if today else None
-        items = sorted(self.open_items(), key=lambda i: (i["due"] or "9999", i["opened"]))
-        for i in items[:limit]:
+        items = [(i, *calendar_due(i.get("due"))) for i in self.open_items()]
+        items.sort(key=lambda row: ({"recorded_date":0, "invalid_recorded_date":1, "not_recorded":2}[row[1]],
+                                    row[2] or date.max, row[0]["opened"]))
+        for i, status, deadline in items[:limit]:
             due = ""
-            if i["due"] and td:
-                d = (date.fromisoformat(i["due"]) - td).days
+            if status == "invalid_recorded_date":
+                due = ", recorded due date invalid; deadline unknown"
+            elif deadline is not None and td:
+                d = (deadline - td).days
                 due = f", OVERDUE by {-d} day(s)" if d < 0 else f", due in {d} day(s)"
             lines.append(f"{i['id']} {i['kind'].replace('_', ' ')} (open since {i['opened'][:10]}{due}): {i['text'][:160]}")
         if len(items) > limit:

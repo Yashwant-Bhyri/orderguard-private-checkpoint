@@ -16,11 +16,13 @@ L9 adds four MCP tools (code: `python/orderguard_guard/accountability.py` and `p
 | `check_owner_message` | `text` (the message or record, up to 20,000 chars), optional `final` | `verdict` (`revise` / `ok`), `findings[]` (`kind`: `pending_as_done` / `exit_with_residual` / `fill_not_found` / `fill_date_mismatch`, `trusted`, the quoted claim under `untrusted`), `book_source` (`receiver` / `session`), `promises_recorded[]` when `final` is set and nothing material was found |
 | `ledger_record` | `kind` (`promise` / `request` / `obligation`), `text`, optional `due` | the recorded item (`id`, e.g. `P3`) and the count of open items |
 | `ledger_close` | `item_id`, `resolution` | the closed item; closing an item that is not open is an `invalid_input` error |
-| `ledger_view` | none | `digest` (held or pending orders, open items with days to due or OVERDUE), `open[]`, `open_orders[]` |
+| `ledger_view` | optional exact `item_id` | default: `digest`, `open[]`, `open_orders[]`; exact lookup: saved bookkeeping details and whether the item is marked open or closed |
+
+**Due dates.** New ledger items accept a real calendar date in `YYYY-MM-DD` form or no date. An impossible date is an input error and records nothing. A historical duty with an invalid recorded date still appears as open if its bookkeeping says open: `due: null`, `due_status: invalid_recorded_date`, original string under `untrusted.recorded_due`. A genuinely undated item instead says `not_recorded`. The digest can calculate due/overdue intervals for the other valid dates; it never picks a replacement deadline, closes the duty, or repairs the file. Confirm the intended date from the original source before taking any deadline-dependent action. A valid recorded date is not evidence of completion.
 
 **Trusted book.** `check_owner_message` compares claims with the receiver's ledger when `ORDERGUARD_RECEIVER_URL` is set. Otherwise it uses the orders this server routed in the session. A held order is not done. The agent's own account of what happened is never used.
 
-**Ledger storage.** The ledger lives in `ORDERGUARD_HOME/accountability.json`, or in memory when that is not set. It survives context compaction, which is where long-running agents lose their promises. These tools never touch the receiver.
+**Ledger storage.** The ledger lives in `ORDERGUARD_HOME/accountability.json`, or in memory when that is not set. It survives context compaction, which is where long-running agents lose their promises. Recording or closing a duty does not call the receiver; the default agenda may also consult its order snapshot. Exact-item lookups stay local.
 
 ## How well the check works
 Measured on seven new runs the patterns were not tuned on: 143 messages and records ([MESSAGE_CHECK.md](../research/system_one/experiments/MESSAGE_CHECK.md)).

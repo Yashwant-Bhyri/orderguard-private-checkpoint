@@ -1,0 +1,22 @@
+# An exact quote is not a checked number
+
+The fictional excerpt **“PAPR reported 8% gross margin for the quarter.”** really contains that whole quote. The old path nevertheless admitted an extracted **80%** against it: the native decoder’s literal-occurrence check passed, T24’s flat fact list contained 80, and the native T03 claim features reported zero support failure and zero relative error for a claim of 80. This was reproduced on a newly written example, not on an evaluation corpus.
+
+The default downstream T24 projection now admits **8%** for that metric, entity and period, but withholds **80%** and marks the value field as mismatched. It preserves the document-text fingerprint, exact quote/number offsets, admitted numerical rows, and a separate receipt for every candidate. A copied quote with multiple quantities, no identifiable reporting period, an unsupported sentence structure, or repeated identical occurrences is not treated as a checked tuple. A missing candidate set is also distinguished from an explicitly supplied, empty one.
+
+## Read it locally
+From the checkout, pipe this single object into `.venv/bin/python -B research/system_one/work/T24/read_bound_facts.py`:
+
+```json
+{"text":"PAPR reported 8% gross margin for the quarter.","facts":[{"name":"gross_margin","value":80,"unit":"%","period":"quarterly","entity":"PAPR","quote":"PAPR reported 8% gross margin for the quarter."}]}
+```
+
+Only the literal source and candidate rows are required. Output `facts` is the actual downstream schema projection, empty here. The finding reports `fields_disagree`, one literal occurrence and a value mismatch. Change 80 to 8 to get one projected row and `bound_assertion`. The reader starts no model, reads no cache, and does not write. `no_literal_quote`, `quote_only` and `fields_disagree` are distinct: unknown is not disagreement, and disagreement with this excerpt is not proof that a fact is false everywhere.
+
+## Scope and compatibility
+- The grammar covers two native T24 patterns with explicit periods and the controlled form “ENTITY reported annual/quarterly METRIC of AMOUNT.” Unknown prose stays unknown; this does not claim coverage of financial reporting. It binds five fields at the source sentence level: metric, numerical value, dimensional unit, coarse reporting period and literal entity name/identifier. It cannot establish which calendar quarter, source authenticity, corroboration, the truth of the assertion, or permission to act. Decimal magnitudes are not inferred from merely compatible denominations.
+- A legacy decoder may turn `$M` into `$B` without scaling or silently turn a missing input value into zero. The strict boundary checks the submitted, pre-normalization fields **and** the normalized tuple. A stored record which has already lost the original spelling cannot attest that old raw input. The six-field historical serialization and quote-occurrence helper retain their original behavior.
+- `work/T24/common.py::apply_facts` attaches a `fact_admission` receipt to each dict-form document for the strict consumer; `og_s1.extract.bound_schema_facts` exposes the same rows and findings directly. The historical T24 comparison requests `admission="historical"` explicitly; that route preserves the original flat projection and adds no receipt. Its old results were **not** recomputed, rewritten or upgraded to strict evidence.
+- The T03 feature vector remains a diagnostic. After 80 is withheld, there is no numerical comparator for that candidate: native support-failure becomes 1, while its relative-error feature defaults to 0. This zero is not a positive verification. If an independently bound 8 is supplied and the claimant says 80, the same native feature reports relative error 0.9. The flat T03 schema does not itself establish that every downstream claim used the intended named assertion in a multi-fact document. Use the richer receipt for source-bound assertions, not a zero-valued risk feature as proof.
+
+Verify the actual decoder → T24 projection → native T03 `featurize` path and the paper controls with `.venv/bin/python -B research/system_one/work/T24/test_source_binding.py`. Tests include different fields, duplicate occurrences, coarse/missing period, clipped/ambiguous quotes, multi-byte offsets, non-finite values, currency normalization, and missing vs explicit zero. No real finance, GPU, provider, previous eval data or historical caches are used.
