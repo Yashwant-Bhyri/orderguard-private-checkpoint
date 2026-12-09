@@ -24,3 +24,7 @@ C12 alone moved from 1.25/5 to 3.75/5. In an [independent paper race](../../rese
 ## Original paper receipt verified; score remains 59.50
 
 The [separate fresh-process witness](../../research/order_engine/paper_original_effect_observation_v1/witness.json) verified an original receipt for a 40-unit local paper fill, no original while a separate order was held, and a new 60-unit original after approval. An aborted insertion left no order or receipt event. Existing SDK/MCP read logic was exercised with actual local native snapshot outputs and a local read-only transport double; the default snapshot does not expose or prove the signature, and this was not a booted default bridge. C05 remains tier 2: linked correction and its effect on positions, capacity and owner statements are separate evidence gates.
+
+## Owner-report verification made explicit; score remains 59.50
+
+The actual public MCP result distinguishes a supported-in-scope draft from a contradiction or a draft that is not fully supported. The legacy lint field remains compatible, and no result authorizes sending. A [seven-case before/after witness](../../research/order_engine/paper_report_whole_claim_acceptance_v1/witness.json) covers a genuinely supported fill, mixed or unchecked corrections, foreign scope and unreadable source. No outbound behavior or correction economics changed.

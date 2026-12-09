@@ -1,9 +1,9 @@
 {
-  "captured_utc": "2026-12-09T18:25:09+00:00",
+  "captured_utc": "2026-12-09T18:27:45+00:00",
   "source_base_commit": "28714a04d755740e80d2ffd954a5454ef9a927d9",
-  "scope": "Prior screened private checkpoint plus read-only verification of proposed paper execution corrections. Booking changes and report presentation work excluded.",
-  "included_files": 24935,
-  "included_bytes": 332987087,
+  "scope": "Prior screened private checkpoint plus whole-report evidence disposition and verified paper correction compatibility study. No booking or outbound action.",
+  "included_files": 24944,
+  "included_bytes": 333041433,
   "omitted_by_reason": {
     "legacy offensive tooling or reproduction assets": 31,
     "credential URL": 1,

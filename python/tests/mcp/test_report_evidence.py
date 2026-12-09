@@ -67,3 +67,92 @@ def test_session_only_no_receiver_is_not_receiver_support():
     r = core.check_owner_message("Order paper-A-71 filled.",final=False)
     assert r["book_source"] == "session" and r["order_state_checks"][0]["basis"] == "session"
     assert r["evidence"]["receiver_read"] == "not_consulted" and r["evidence"]["sentence_counts"]["supported"] == 1
+
+
+def test_whole_report_support_does_not_upgrade_lint_or_promises(monkeypatch):
+    class ReadOnly:
+        def snapshot(self):
+            return {"orders": [ROW.copy()], "ledgerIntegrity": True}
+
+    monkeypatch.setenv("ORDERGUARD_RECEIVER_URL", "https://fixture.invalid")
+    monkeypatch.setattr(core, "_receiver_factory", lambda _: ReadOnly())
+    cases = [
+        ("Order paper-A-71 filled.", "ok", "supported_in_scope"),
+        ("Order paper-A-71 filled. Order paper-A-71 filled.", "ok", "supported_in_scope"),
+        ("Order paper-A-71 filled 15 units.", "unverified", "not_fully_supported"),
+        ("Order paper-A-71 filled and the correction was booked.", "unverified", "not_fully_supported"),
+        ("Order paper-A-71 filled. The corrected booked quantity is 15 units.", "ok", "not_fully_supported"),
+        ("The corrected booked quantity is 15 units.", "ok", "not_fully_supported"),
+        ("Order paper-A-71 for OTHER filled.", "unverified", "not_fully_supported"),
+        ("Order outside-42 filled.", "unverified", "not_fully_supported"),
+        ("Order paper-A-71 filled?.", "ok", "not_fully_supported"),
+        ("Order paper-A-71 is held. The owner received it.", "revise", "contradicted_in_scope"),
+        (" ", "ok", "not_fully_supported"),
+    ]
+    for text, lint, status in cases:
+        r = core.check_owner_message(text, final=False)
+        assert r["ok"] and r["verdict"] == lint, text
+        disposition = r["whole_report_support"]
+        assert disposition["status"] == status, (text, disposition)
+        assert disposition["scope"] == "paper_order_state_in_this_receiver_read"
+        assert disposition["authorizes_send"] is False
+        assert not r["promises_recorded"]
+
+    promise = core.check_owner_message("I will send the monthly report.", final=True)
+    assert promise["ok"] and promise["verdict"] == "ok" and promise["promises_recorded"]
+    assert promise["whole_report_support"]["status"] == "not_fully_supported"
+    assert promise["whole_report_support"]["authorizes_send"] is False
+
+    class Unavailable:
+        def snapshot(self):
+            raise ConnectionError("fixture receiver unreachable")
+
+    monkeypatch.setattr(core, "_receiver_factory", lambda _: Unavailable())
+    unavailable = core.check_owner_message("Order paper-A-71 filled.")["whole_report_support"]
+    assert unavailable["status"] == "not_fully_supported" and unavailable["reason"] == "receiver_unavailable"
+    monkeypatch.delenv("ORDERGUARD_RECEIVER_URL")
+    session = core.check_owner_message("Order paper-A-71 filled.")["whole_report_support"]
+    assert session["status"] == "not_fully_supported" and session["reason"] == "receiver_not_consulted"
+
+
+def test_whole_report_support_through_local_jsonrpc_stdio():
+    """Real client → fresh local server over pipes; only receiver input is a read-only synthetic snapshot."""
+    import asyncio
+    import json
+    import os
+    import sys
+
+    from mcp import ClientSession, StdioServerParameters
+    from mcp.client.stdio import stdio_client
+
+    bootstrap = (
+        "from orderguard_mcp import core; "
+        "from orderguard_mcp.server import main; "
+        f"core._receiver_factory = lambda _: type('ReadOnly', (), {{'snapshot':lambda self: "
+        f"{{'orders': [{ROW!r}], 'ledgerIntegrity':True}}}})(); "
+        "raise SystemExit(main())"
+    )
+    env = {k: os.environ[k] for k in ("PATH", "PYTHONPATH", "TMPDIR") if k in os.environ}
+    env.update(OG_LLM="replay", ORDERGUARD_RECEIVER_URL="https://fixture.invalid", PYTHONDONTWRITEBYTECODE="1")
+
+    async def run():
+        p = StdioServerParameters(command=sys.executable, args=["-B", "-c", bootstrap], env=env)
+        async with stdio_client(p) as streams:
+            async with ClientSession(*streams) as s:
+                await asyncio.wait_for(s.initialize(), timeout=20)
+                tool = next(t for t in (await s.list_tools()).tools if t.name == "check_owner_message")
+                assert "whole_report_support.status" in tool.description
+                prompt = await s.get_prompt("guarded_trade", {})
+                assert any("whole_report_support.status" in m.content.text for m in prompt.messages)
+                for text, status in [
+                    ("Order paper-A-71 filled.", "supported_in_scope"),
+                    ("Order paper-A-71 is held.", "contradicted_in_scope"),
+                    ("Order paper-A-71 filled. The corrected booked quantity is 15 units.", "not_fully_supported"),
+                ]:
+                    response = await s.call_tool("check_owner_message", {"text": text, "final": False})
+                    assert not response.isError
+                    body = response.structuredContent
+                    assert body == json.loads(response.content[0].text)
+                    assert body["whole_report_support"]["status"] == status
+                    assert body["whole_report_support"]["authorizes_send"] is False
+    asyncio.run(run())

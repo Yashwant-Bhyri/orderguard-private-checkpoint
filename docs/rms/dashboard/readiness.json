@@ -1,6 +1,6 @@
 {
   "schema": "orderguard.readiness.v1",
-  "as_of": "2026-12-09T18:25:09+00:00",
+  "as_of": "2026-12-09T18:27:45+00:00",
   "mvp_score": 59.5,
   "mvp_max": 100,
   "production_target": 150,
@@ -93,9 +93,9 @@
       "weight": 5,
       "tier": 3,
       "earned": 3.75,
-      "works": "The paper reporting path distinguishes supported facts from unchecked statements, including missing fills and delivery.",
+      "works": "The public report checker distinguishes a supported paper fact from a mixed or unchecked draft. No checker result authorizes sending.",
       "next": "Close the full approved notification loop with separate delivery evidence and immutable past reports.",
-      "evidence": "Real MCP report evidence checks and same-simulator outage/recovery draft"
+      "evidence": "Seven independently rerun public MCP cases: support, contradiction, partial support, foreign order, and unavailable source."
     },
     {
       "id": "C11",
@@ -224,9 +224,9 @@
     }
   ],
   "next_checkpoint": {
-    "title": "Tell the owner exactly which claims were checked",
-    "why": "A report can include a true statement about an order and an unsupported claim about its correction. No contradiction does not mean both were verified.",
-    "proof": "Make the report checker distinguish fully supported, partly supported, unsupported and contradicted drafts. Check this on the actual local interface without sending any messages."
+    "title": "Preserve scoped Memory through actual runtime compaction",
+    "why": "The next agent request can lose an exact standing instruction even after the runtime saves a summary.",
+    "proof": "Observe the installed runtime's compaction and then its first ordinary request after restart. Check whether the bound instruction reappears without disclosing it to the wrong book."
   },
   "scope_note": "Rough engineering estimate from verified local C02–C16 PRD artifacts, not percent complete, effort spent, a release certificate, or permission to trade. Points move only when the stated evidence improves. A full MVP means all declared capabilities work together at a named supported scope. Beyond 100, only confirmed production-grade hardening earns the additional 50. Local partial hardening may be useful without yet earning release credit."
 }

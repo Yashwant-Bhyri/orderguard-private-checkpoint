@@ -1,0 +1,173 @@
+{
+  "attempted": 7,
+  "cases": {
+    "contradicted": {
+      "actual_gate_test": "matched",
+      "counts": {
+        "contradicted": 1,
+        "outside_order_state_grammar": 0,
+        "supported": 0,
+        "unknown": 0
+      },
+      "coverage": "all_decided_in_scope",
+      "draft": "Order og_fd466ef7b18cb55c is held for review.",
+      "exact_draft_sha256": "c71e21487123e468244f09b8cae3be819ba3a0defbb00e74df506a5c54ed5c8d",
+      "expected_support": "contradicted_in_scope",
+      "legacy_verdict": "revise",
+      "receiver_read": "returned_order_rows",
+      "source": "receiver",
+      "whole_report": {
+        "authorizes_send": false,
+        "reason": "receiver_order_state_contradicts_claim",
+        "scope": "paper_order_state_in_this_receiver_read",
+        "status": "contradicted_in_scope"
+      }
+    },
+    "exact_status": {
+      "actual_gate_test": "matched",
+      "counts": {
+        "contradicted": 0,
+        "outside_order_state_grammar": 0,
+        "supported": 1,
+        "unknown": 0
+      },
+      "coverage": "all_decided_in_scope",
+      "draft": "Order og_fd466ef7b18cb55c filled.",
+      "exact_draft_sha256": "aaf6e6124d803e05f0cebf4ddb00d6472212bafd1193a0a638f8df93abff1100",
+      "expected_support": "supported_in_scope",
+      "legacy_verdict": "ok",
+      "receiver_read": "returned_order_rows",
+      "source": "receiver",
+      "whole_report": {
+        "authorizes_send": false,
+        "reason": "every_assertion_has_a_receiver_order_state_witness",
+        "scope": "paper_order_state_in_this_receiver_read",
+        "status": "supported_in_scope"
+      }
+    },
+    "foreign_order": {
+      "actual_gate_test": "matched",
+      "counts": {
+        "contradicted": 0,
+        "outside_order_state_grammar": 0,
+        "supported": 0,
+        "unknown": 1
+      },
+      "coverage": "none_decided",
+      "draft": "Order og_1ae68f0d0edacee6 filled.",
+      "exact_draft_sha256": "a9640221338a64c83c721698116d444ee19ce9903e07e5d05731b3bf77b1b27e",
+      "expected_support": "not_fully_supported",
+      "legacy_verdict": "unverified",
+      "receiver_read": "returned_order_rows",
+      "source": "receiver",
+      "whole_report": {
+        "authorizes_send": false,
+        "reason": "unchecked_or_unresolved_text",
+        "scope": "paper_order_state_in_this_receiver_read",
+        "status": "not_fully_supported"
+      }
+    },
+    "mixed_one_sentence": {
+      "actual_gate_test": "matched",
+      "counts": {
+        "contradicted": 0,
+        "outside_order_state_grammar": 0,
+        "supported": 0,
+        "unknown": 1
+      },
+      "coverage": "none_decided",
+      "draft": "Order og_fd466ef7b18cb55c filled 15 units.",
+      "exact_draft_sha256": "272dd3f172d453779a35e83d8c5af72990b73291a0dff788a118f2a815daa33a",
+      "expected_support": "not_fully_supported",
+      "legacy_verdict": "unverified",
+      "receiver_read": "returned_order_rows",
+      "source": "receiver",
+      "whole_report": {
+        "authorizes_send": false,
+        "reason": "unchecked_or_unresolved_text",
+        "scope": "paper_order_state_in_this_receiver_read",
+        "status": "not_fully_supported"
+      }
+    },
+    "same_text_receiver_outage": {
+      "actual_gate_test": "matched",
+      "counts": {
+        "contradicted": 0,
+        "outside_order_state_grammar": 0,
+        "supported": 0,
+        "unknown": 1
+      },
+      "coverage": "none_decided",
+      "draft": "Order og_fd466ef7b18cb55c filled.",
+      "exact_draft_sha256": "aaf6e6124d803e05f0cebf4ddb00d6472212bafd1193a0a638f8df93abff1100",
+      "expected_support": "not_fully_supported",
+      "legacy_verdict": "unverified",
+      "receiver_read": "unavailable",
+      "source": "session (receiver unreachable)",
+      "whole_report": {
+        "authorizes_send": false,
+        "reason": "receiver_unavailable",
+        "scope": "paper_order_state_in_this_receiver_read",
+        "status": "not_fully_supported"
+      }
+    },
+    "two_sentences_mixed": {
+      "actual_gate_test": "matched",
+      "counts": {
+        "contradicted": 0,
+        "outside_order_state_grammar": 1,
+        "supported": 1,
+        "unknown": 1
+      },
+      "coverage": "partly_decided",
+      "draft": "Order og_fd466ef7b18cb55c filled. The corrected booked quantity is 15 units.",
+      "exact_draft_sha256": "543f2e981a82bd4973cf3abc0fe02513173423f455c9e2d299064933535d3679",
+      "expected_support": "not_fully_supported",
+      "legacy_verdict": "ok",
+      "receiver_read": "returned_order_rows",
+      "source": "receiver",
+      "whole_report": {
+        "authorizes_send": false,
+        "reason": "unchecked_or_unresolved_text",
+        "scope": "paper_order_state_in_this_receiver_read",
+        "status": "not_fully_supported"
+      }
+    },
+    "unrecognized_correction": {
+      "actual_gate_test": "matched",
+      "counts": {
+        "contradicted": 0,
+        "outside_order_state_grammar": 1,
+        "supported": 0,
+        "unknown": 1
+      },
+      "coverage": "none_decided",
+      "draft": "The corrected booked quantity is 15 units.",
+      "exact_draft_sha256": "4ff76ceabf98e0e3f11f88fda1c57a0532d8d364dba6ca5fd9c5d4bfd7a980cb",
+      "expected_support": "not_fully_supported",
+      "legacy_verdict": "ok",
+      "receiver_read": "returned_order_rows",
+      "source": "receiver",
+      "whole_report": {
+        "authorizes_send": false,
+        "reason": "unchecked_or_unresolved_text",
+        "scope": "paper_order_state_in_this_receiver_read",
+        "status": "not_fully_supported"
+      }
+    }
+  },
+  "limits": [
+    "no external scoped tenant/head identity on this MCP method",
+    "no guarantee other clients heed a support result",
+    "one bounded grammar and two synthetic books; arbitrary paraphrases not covered"
+  ],
+  "native_snapshot_sha256": "eccc1eccd52efde2a71400578c1b0d23e3fcec0c40f76fb1d544064b010bb8d5",
+  "owner_sends": "none attempted (not a delivery or authorization test)",
+  "predeclared_criteria_sha256": "394666e68936532a915cb1476a7e81a64a24e1c7b28173c8550b984dfb903d60",
+  "receiver_gets": 7,
+  "schema": "og.whole-report-independently-read/1",
+  "shadow_proof_sha256": "d984f187f62c4b0e3f0809ae9654807a78915c91d30a890e3803022e60e9b6b9",
+  "source_baseline_sha256": "9bc44a28533370cd873c40dfef012d6f625241011593be3fea03347bd8ae1e34",
+  "transport": "in-memory MCP ClientSession; stock receiver SDK on GET-only in-process HTTP, one read per case",
+  "verified": 7
+}

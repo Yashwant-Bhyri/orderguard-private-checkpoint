@@ -1,0 +1,71 @@
+{
+  "actual_booked_correction": null,
+  "compatibility_probes_not_producer_outputs": {
+    "one_extra_per_row_corrected_field": {
+      "mcp_projected_positions": {
+        "SYN": 19.0
+      },
+      "named_mcp_status_claim_checked": [
+        "supported"
+      ],
+      "sdk_cash_on_declared_100000_opening": {
+        "unavailable": "unsupported_execution_schema"
+      },
+      "sdk_positions": {
+        "unavailable": "unsupported_execution_schema"
+      },
+      "snapshots_read": 4
+    },
+    "unknown_top_level_projection_marker": {
+      "mcp_projected_positions": {
+        "SYN": 19.0
+      },
+      "named_mcp_status_claim_checked": [
+        "supported"
+      ],
+      "sdk_cash_on_declared_100000_opening": 99810.0,
+      "sdk_positions": {
+        "SYN": 19
+      },
+      "snapshots_read": 4
+    }
+  },
+  "native_real_closed_cut": {
+    "day": "2031-03-04",
+    "dayOrderCount": 2,
+    "head": {
+      "hash": "250a2ad3e0e988961610e5f074f9eed8dbb3c473d024f7d708b9d2452f5251c6",
+      "seq": 2
+    },
+    "positionComponents": {
+      "SYN": {
+        "hb": 0,
+        "hs": 0,
+        "net": 19
+      }
+    },
+    "scope": {
+      "ledgerId": "50c5567f1fd6f15d0827a10c1347cde8",
+      "mandateId": "b41a910bc65f2f93"
+    },
+    "symbolGrossCents": {
+      "SYN": 19000
+    },
+    "targetId": "og_fd466ef7b18cb55c",
+    "usedDailyCents": 19000
+  },
+  "orders_or_transmissions": 0,
+  "unchanged_native_snapshot_and_actual_readers": {
+    "mcp_projected_positions": {
+      "SYN": 19.0
+    },
+    "named_mcp_status_claim_checked": [
+      "supported"
+    ],
+    "sdk_cash_on_declared_100000_opening": 99810.0,
+    "sdk_positions": {
+      "SYN": 19
+    },
+    "snapshots_read": 4
+  }
+}
