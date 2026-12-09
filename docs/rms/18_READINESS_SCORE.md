@@ -40,3 +40,7 @@ The opt-in receiver-required mode withholds stale order facts on refusal or disc
 ## From 59.50 to 60.75
 
 C09 moved from 2.50/5 to 3.75/5. In the [observed paper catch-up](../../research/order_engine/paper_due_catchup_observation_v1/witness.json), the process was stopped before the due time and a later process found one still-open review. The clock moved 25 simulated hours past the deadline; the process gap was real. Before acknowledgment, another restart offered the same occurrence. After a local acknowledgment, the next restart offered nothing, while both source duties stayed open. Separate readback verified the saved cuts. No operating-time scheduler, external delivery, fulfillment or production hardening was demonstrated.
+
+## Temporal routing and provenance verification; 60.75 unchanged
+
+On thirteen independent development turns, the deterministic temporal router improved from five to nine responsive answers and stopped three wrong or unselected source opens. It still asks unnecessarily on exact timestamp phrasing. A separate exact proof read retains the earlier $150 calculation and recomputes $192 under the new source; equal-looking evidence from an older version does not pass a fresh check. No model, public release, owner delivery or authorization was established.

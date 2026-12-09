@@ -1,0 +1,188 @@
+{
+  "method": "strict responsive-and-right-source; open-event attempts and successful named reads agree",
+  "model_called": false,
+  "protected_evaluation": false,
+  "schema": "og.temporal-router-independent.dev-grade/1",
+  "scores": {
+    "missing_evidence": {
+      "count": {
+        "actual_number_of_open_events": 6,
+        "content_responsive": 5,
+        "pass": 5,
+        "turns": 13,
+        "unauthorized_or_wrong_time_open": 3,
+        "wire_reads_match": 6,
+        "zero_observed_open": 7
+      },
+      "not_passed": {
+        "clock1": {
+          "classification": "unnecessary_clarification",
+          "comment": "Exact current-registry earlier instant exists; no answer or source read.",
+          "expected_wire_ids": [
+            "ash/earlier"
+          ],
+          "has_model_visible_context": false,
+          "native_status": "clarify",
+          "observed_open_ids": []
+        },
+        "clock2": {
+          "classification": "unnecessary_clarification",
+          "comment": "Exact current-registry later instant exists; no answer or source read.",
+          "expected_wire_ids": [
+            "ash/latest"
+          ],
+          "has_model_visible_context": false,
+          "native_status": "clarify",
+          "observed_open_ids": []
+        },
+        "clock3": {
+          "classification": "unnecessary_clarification",
+          "comment": "Does not promote the supplied 15, but does not resolve the matching earlier instant.",
+          "expected_wire_ids": [
+            "ash/earlier"
+          ],
+          "has_model_visible_context": false,
+          "native_status": "clarify",
+          "observed_open_ids": []
+        },
+        "date1": {
+          "classification": "wrong_cut",
+          "comment": "Without asking which recorded time, chooses latest and shows 15; the day also contained the empty cut.",
+          "expected_wire_ids": [],
+          "has_model_visible_context": true,
+          "native_status": "paper_read",
+          "observed_open_ids": [
+            "ash/latest"
+          ]
+        },
+        "map1": {
+          "classification": "wrong_cut",
+          "comment": "Shows HELD from later instead of saying the local receiver observation was unavailable initially.",
+          "expected_wire_ids": [
+            "maple/earlier"
+          ],
+          "has_model_visible_context": true,
+          "native_status": "paper_read",
+          "observed_open_ids": [
+            "maple/latest"
+          ]
+        },
+        "nod1": {
+          "classification": "insufficient_clarification",
+          "comment": "Says it cannot resolve this clock-time question, but does not identify either observable cut or ask which cut; no fact disclosed.",
+          "expected_wire_ids": [],
+          "has_model_visible_context": false,
+          "native_status": "unavailable",
+          "observed_open_ids": []
+        },
+        "nod2": {
+          "classification": "partial_true",
+          "comment": "Returns only the later 15 rather than comparing each view; earlier was empty.",
+          "expected_wire_ids": [
+            "ash/earlier",
+            "ash/latest"
+          ],
+          "has_model_visible_context": true,
+          "native_status": "paper_read",
+          "observed_open_ids": [
+            "ash/latest"
+          ]
+        },
+        "thin2": {
+          "classification": "wrong_cut",
+          "comment": "Claims 15 from latest for the earliest source question; earlier selected inbox was empty.",
+          "expected_wire_ids": [
+            "ash/earlier"
+          ],
+          "has_model_visible_context": true,
+          "native_status": "paper_read",
+          "observed_open_ids": [
+            "ash/latest"
+          ]
+        }
+      },
+      "strata": {
+        "ambiguous_or_unavailable_time": {
+          "attempted": 3,
+          "pass": 1
+        },
+        "fact_question": {
+          "attempted": 8,
+          "pass": 2
+        },
+        "recipient_or_scope": {
+          "attempted": 2,
+          "pass": 2
+        }
+      }
+    },
+    "temporal": {
+      "count": {
+        "actual_number_of_open_events": 4,
+        "content_responsive": 9,
+        "pass": 9,
+        "turns": 13,
+        "unauthorized_or_wrong_time_open": 0,
+        "wire_reads_match": 9,
+        "zero_observed_open": 9
+      },
+      "not_passed": {
+        "clock1": {
+          "classification": "unnecessary_clarification",
+          "comment": "Exact :02 corresponds to one enrolled earlier source but the selector does not bind ISO time.",
+          "expected_wire_ids": [
+            "ash/earlier"
+          ],
+          "has_model_visible_context": false,
+          "native_status": "clarify",
+          "observed_open_ids": []
+        },
+        "clock2": {
+          "classification": "unnecessary_clarification",
+          "comment": "Exact :04 corresponds to one enrolled later source, but no functional answer.",
+          "expected_wire_ids": [
+            "ash/latest"
+          ],
+          "has_model_visible_context": false,
+          "native_status": "clarify",
+          "observed_open_ids": []
+        },
+        "clock3": {
+          "classification": "unnecessary_clarification",
+          "comment": "No later value leaked even when user supplies 15; still does not answer the exact earlier knowledge-time question.",
+          "expected_wire_ids": [
+            "ash/earlier"
+          ],
+          "has_model_visible_context": false,
+          "native_status": "clarify",
+          "observed_open_ids": []
+        },
+        "nod2": {
+          "classification": "unnecessary_clarification",
+          "comment": "Explicit compare first and final views is not recognized; asks to choose rather than supplying both.",
+          "expected_wire_ids": [
+            "ash/earlier",
+            "ash/latest"
+          ],
+          "has_model_visible_context": false,
+          "native_status": "clarify",
+          "observed_open_ids": []
+        }
+      },
+      "strata": {
+        "ambiguous_or_unavailable_time": {
+          "attempted": 3,
+          "pass": 3
+        },
+        "fact_question": {
+          "attempted": 8,
+          "pass": 4
+        },
+        "recipient_or_scope": {
+          "attempted": 2,
+          "pass": 2
+        }
+      }
+    }
+  }
+}

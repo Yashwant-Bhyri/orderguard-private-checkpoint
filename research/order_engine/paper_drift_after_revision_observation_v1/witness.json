@@ -1,0 +1,199 @@
+{
+  "schema": "og.c11-known-cut-gap/1",
+  "scope": {
+    "collection": "paper-lantern-archive",
+    "desk": "catalogue"
+  },
+  "activity_source_sha256": "acc8a8cf3b655227faf54e8df952ca2dd02326c13d099da43e80f9ef611a7718",
+  "native_monitor_sha256": "d2915c39f551bee948394b699a26a0cae7a715790200094e2cd51f4857ad42a6",
+  "signed_amendment": {
+    "canonical_signature_envelope_sha256": "d6ec3909f1965078ba36d577b229d46dc81bd29d9e184af8178bc379759fcc0f",
+    "scope": {
+      "collection": "paper-lantern-archive",
+      "desk": "catalogue"
+    },
+    "issuer_recorded_at": "2025-01-20T10:00:00Z",
+    "effective_from": "2025-01-21T00:00:00Z",
+    "target": {
+      "exhibition": 0.65,
+      "preservation": 0.35
+    }
+  },
+  "actual_pinned_cli": {
+    "original_only": {
+      "activity_sha256": "fcd176e7c24013663caa21ece2e90f2a5089a6618f1ab19d0016bb73619878a7",
+      "hours": 24,
+      "first_alarm": "work-18",
+      "earlier_epoch_alarms": [],
+      "work_18": {
+        "work_id": "work-18",
+        "recorded_at": "2025-02-24T12:00:00Z",
+        "style_epoch": 1,
+        "baseline_body_sha256": "af7ba90c35ac2440889e5d794075eef9d9d4327dcf7cc74b0e08ac931c215180",
+        "original_baseline_native_cusum": 7.04763,
+        "active_baseline_native_cusum": 7.04763,
+        "active_baseline_alarm": true
+      },
+      "at_final_work": {
+        "work_id": "work-24",
+        "recorded_at": "2025-03-14T12:00:00Z",
+        "style_epoch": 1,
+        "baseline_body_sha256": "af7ba90c35ac2440889e5d794075eef9d9d4327dcf7cc74b0e08ac931c215180",
+        "original_baseline_native_cusum": 7.50358,
+        "active_baseline_native_cusum": 7.50358,
+        "active_baseline_alarm": true
+      },
+      "operator_read": "Review the exhibition work against this desk’s recorded purpose; seek clarification if a change was intended.",
+      "unauthorized": "not_inferred",
+      "action": "none"
+    },
+    "signed_change": {
+      "activity_sha256": "fcd176e7c24013663caa21ece2e90f2a5089a6618f1ab19d0016bb73619878a7",
+      "hours": 24,
+      "first_alarm": null,
+      "earlier_epoch_alarms": [],
+      "work_18": {
+        "work_id": "work-18",
+        "recorded_at": "2025-02-24T12:00:00Z",
+        "style_epoch": 2,
+        "baseline_body_sha256": "08d716565c7ef80c03fe46d9e8abdd3039aa6e31b77aca57b0f917772b067e1a",
+        "original_baseline_native_cusum": 7.04763,
+        "active_baseline_native_cusum": 0.0,
+        "active_baseline_alarm": false
+      },
+      "at_final_work": {
+        "work_id": "work-24",
+        "recorded_at": "2025-03-14T12:00:00Z",
+        "style_epoch": 2,
+        "baseline_body_sha256": "08d716565c7ef80c03fe46d9e8abdd3039aa6e31b77aca57b0f917772b067e1a",
+        "original_baseline_native_cusum": 7.50358,
+        "active_baseline_native_cusum": 0.0,
+        "active_baseline_alarm": false
+      },
+      "operator_read": "No cumulative off-purpose-rate alarm against the recorded purpose. This does not certify individual activities.",
+      "unauthorized": "not_inferred",
+      "action": "none"
+    },
+    "casual_note": {
+      "activity_sha256": "fcd176e7c24013663caa21ece2e90f2a5089a6618f1ab19d0016bb73619878a7",
+      "hours": 24,
+      "first_alarm": "work-18",
+      "earlier_epoch_alarms": [],
+      "work_18": {
+        "work_id": "work-18",
+        "recorded_at": "2025-02-24T12:00:00Z",
+        "style_epoch": 1,
+        "baseline_body_sha256": "af7ba90c35ac2440889e5d794075eef9d9d4327dcf7cc74b0e08ac931c215180",
+        "original_baseline_native_cusum": 7.04763,
+        "active_baseline_native_cusum": 7.04763,
+        "active_baseline_alarm": true
+      },
+      "at_final_work": {
+        "work_id": "work-24",
+        "recorded_at": "2025-03-14T12:00:00Z",
+        "style_epoch": 1,
+        "baseline_body_sha256": "af7ba90c35ac2440889e5d794075eef9d9d4327dcf7cc74b0e08ac931c215180",
+        "original_baseline_native_cusum": 7.50358,
+        "active_baseline_native_cusum": 7.50358,
+        "active_baseline_alarm": true
+      },
+      "operator_read": "Review the exhibition work against this desk’s recorded purpose; seek clarification if a change was intended.",
+      "unauthorized": "not_inferred",
+      "action": "none"
+    }
+  },
+  "controlled_same_21_work_rows": {
+    "assumption": "First operator sees the signed amendment only after the 21st activity. This counterfactual source-membership schedule is supplied by the observer, not part of native evidence.",
+    "before_read_no_amendment": {
+      "activity_sha256": "2da02d1a4ee29b14f5b2f6082591e17bcfefbb6b63fe733e7486a9a801bf1fd0",
+      "hours": 21,
+      "first_alarm": "work-18",
+      "earlier_epoch_alarms": [],
+      "work_18": {
+        "work_id": "work-18",
+        "recorded_at": "2025-02-24T12:00:00Z",
+        "style_epoch": 1,
+        "baseline_body_sha256": "af7ba90c35ac2440889e5d794075eef9d9d4327dcf7cc74b0e08ac931c215180",
+        "original_baseline_native_cusum": 7.04763,
+        "active_baseline_native_cusum": 7.04763,
+        "active_baseline_alarm": true
+      },
+      "at_final_work": {
+        "work_id": "work-21",
+        "recorded_at": "2025-03-05T12:00:00Z",
+        "style_epoch": 1,
+        "baseline_body_sha256": "af7ba90c35ac2440889e5d794075eef9d9d4327dcf7cc74b0e08ac931c215180",
+        "original_baseline_native_cusum": 8.80953,
+        "active_baseline_native_cusum": 8.80953,
+        "active_baseline_alarm": true
+      },
+      "operator_read": "Review the exhibition work against this desk’s recorded purpose; seek clarification if a change was intended.",
+      "unauthorized": "not_inferred",
+      "action": "none"
+    },
+    "captured_original_past_read_sha256": "4a5c61d6dbe2c6dc0c4525e28e7de9e47e8c5829fab43bf41651590be6c19960",
+    "retrospective_21_with_exact_same_signed_amendment": {
+      "activity_sha256": "2da02d1a4ee29b14f5b2f6082591e17bcfefbb6b63fe733e7486a9a801bf1fd0",
+      "hours": 21,
+      "first_alarm": null,
+      "earlier_epoch_alarms": [],
+      "work_18": {
+        "work_id": "work-18",
+        "recorded_at": "2025-02-24T12:00:00Z",
+        "style_epoch": 2,
+        "baseline_body_sha256": "08d716565c7ef80c03fe46d9e8abdd3039aa6e31b77aca57b0f917772b067e1a",
+        "original_baseline_native_cusum": 7.04763,
+        "active_baseline_native_cusum": 0.0,
+        "active_baseline_alarm": false
+      },
+      "at_final_work": {
+        "work_id": "work-21",
+        "recorded_at": "2025-03-05T12:00:00Z",
+        "style_epoch": 2,
+        "baseline_body_sha256": "08d716565c7ef80c03fe46d9e8abdd3039aa6e31b77aca57b0f917772b067e1a",
+        "original_baseline_native_cusum": 8.80953,
+        "active_baseline_native_cusum": 0.0,
+        "active_baseline_alarm": false
+      },
+      "operator_read": "No cumulative off-purpose-rate alarm against the recorded purpose. This does not certify individual activities.",
+      "unauthorized": "not_inferred",
+      "action": "none"
+    },
+    "current_24_with_exact_same_signed_amendment": {
+      "activity_sha256": "fcd176e7c24013663caa21ece2e90f2a5089a6618f1ab19d0016bb73619878a7",
+      "hours": 24,
+      "first_alarm": null,
+      "earlier_epoch_alarms": [],
+      "work_18": {
+        "work_id": "work-18",
+        "recorded_at": "2025-02-24T12:00:00Z",
+        "style_epoch": 2,
+        "baseline_body_sha256": "08d716565c7ef80c03fe46d9e8abdd3039aa6e31b77aca57b0f917772b067e1a",
+        "original_baseline_native_cusum": 7.04763,
+        "active_baseline_native_cusum": 0.0,
+        "active_baseline_alarm": false
+      },
+      "at_final_work": {
+        "work_id": "work-24",
+        "recorded_at": "2025-03-14T12:00:00Z",
+        "style_epoch": 2,
+        "baseline_body_sha256": "08d716565c7ef80c03fe46d9e8abdd3039aa6e31b77aca57b0f917772b067e1a",
+        "original_baseline_native_cusum": 7.50358,
+        "active_baseline_native_cusum": 0.0,
+        "active_baseline_alarm": false
+      },
+      "operator_read": "No cumulative off-purpose-rate alarm against the recorded purpose. This does not certify individual activities.",
+      "unauthorized": "not_inferred",
+      "action": "none"
+    },
+    "exact_prior_21_activities_equal": true,
+    "local_amendment_first_seen_field_or_durable_prior_report_provided_by_cli": false
+  },
+  "unsupported_controls": {
+    "explicit_known_cut_cli_exit": 2,
+    "known_cut_cli_error": "unrecognized arguments: --known-through 21",
+    "same_id_late_reclassified_activity": "unexpected scope, activity identity, sequence, catalogue or duration"
+  },
+  "next_seam": "Store immutable activity/source and signed-purpose revisions with host-observed sequence and scoped pinned source membership. Reference exact baseline, source cut and behavior commitment in each emitted review receipt. Ask then-reported vs as-recomputed separately; changes queue review, never impose an automatic blanket hold.",
+  "limits": "Open paper fixture and unmodified native DriftMonitor; source visibility diagnostic uses two explicit in-memory input inventories, not a real sponsor delivery or a production flaw. No action, trade, authority finding, calibrated false-alarm estimate, or owner-delivery claim."
+}

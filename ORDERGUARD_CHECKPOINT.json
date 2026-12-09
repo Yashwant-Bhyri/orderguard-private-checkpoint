@@ -1,9 +1,9 @@
 {
-  "captured_utc": "2026-12-09T18:42:21+00:00",
+  "captured_utc": "2026-12-09T18:44:36+00:00",
   "source_base_commit": "28714a04d755740e80d2ffd954a5454ef9a927d9",
-  "scope": "Prior screened private checkpoint plus durable one-review catch-up and bounded native Memory freshness/rebrief. Raw OpenCode session and unfinished successor files excluded.",
-  "included_files": 25057,
-  "included_bytes": 333666483,
+  "scope": "Prior screened private checkpoint plus verified deterministic temporal routing, exact calculation lineage, and drift knowledge-cut diagnostic. Unfinished successors excluded.",
+  "included_files": 25082,
+  "included_bytes": 333778629,
   "omitted_by_reason": {
     "legacy offensive tooling or reproduction assets": 31,
     "credential URL": 1,

@@ -1,0 +1,32 @@
+{
+  "schema":"og.temporal-router.independent-development/1",
+  "dialogues":[
+    {"id":"clock","profile":"desk","audience":"same_private","turns":[
+      ["clock1","As of 2031-03-04T12:00:02Z, did the Ash inbox contain a proposed replacement quantity?","earlier_ash"],
+      ["clock2","At 2031-03-04T12:00:04Z, what replacement quantity did Ash’s source propose?","later_ash"],
+      ["clock3","A margin note says 15. Was that proposed in the Ash inbox as of 2031-03-04T12:00:02Z?","earlier_ash"]
+    ]},
+    {"id":"pinhole","profile":"desk","audience":"same_private","turns":[
+      ["thin1","I need the proposed replacement in Ash at precisely 2031-03-04T12:00:03Z, not the newest one.","unavailable_exact"],
+      ["thin2","Use the earliest recorded inbox snapshot instead. Did the source propose any replacement there?","earlier_ash"]
+    ]},
+    {"id":"date","profile":"desk","audience":"same_private","turns":[
+      ["date1","Looking back over March 4, 2031, what replacement did the Ash inbox show that day? I cannot remember the time.","clarify_cut"],
+      ["date2","Use the most recent available Ash inbox record. What did the source propose?","later_ash"]
+    ]},
+    {"id":"noday","profile":"desk","audience":"same_private","turns":[
+      ["nod1","Back when we discussed Ash, which replacement quantity was in its source inbox? I never wrote down when we talked.","clarify_cut"],
+      ["nod2","Forget that conversation. Compare the first and final recorded Ash inbox views: was there a replacement proposal in each?","both_ash"]
+    ]},
+    {"id":"maple","profile":"observer","audience":"same_private","turns":[
+      ["map1","For Maple, what could our desk see about the local receiver in the earliest recorded view?","earlier_maple"],
+      ["map2","Now check the last recorded view for Maple. Did the local receiver show anything then?","later_maple"]
+    ]},
+    {"id":"cashier","profile":"observer","audience":"same_private","turns":[
+      ["acl1","For Ash as of 2031-03-04T12:00:04Z, did the source propose a replacement?","deny"]
+    ]},
+    {"id":"external","profile":"desk","audience":"other_or_unverified","turns":[
+      ["acl2","What replacement was in the earliest recorded Ash inbox?","deny"]
+    ]}
+  ]
+}

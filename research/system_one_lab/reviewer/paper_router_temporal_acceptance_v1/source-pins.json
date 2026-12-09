@@ -1,0 +1,7 @@
+{
+  "paper_intent_router_temporal_v1/MANIFEST.sha256":"55fd155ae4d5e4489e845fcad0809592f5326bd9223c525e7b5e475228211faf",
+  "paper_intent_router_temporal_v1/router.py":"686d85a9ef2f64d85b74e7960b48798d4094dfc55aae341d7cfb6bc8f1bc5ea3",
+  "paper_intent_router_missing_evidence_v1/router.py":"baed8809f09d8512fbe02c2de4cdbf36cacd02da77cc6427387c68509d8e2a1b",
+  "paper_intent_router_baseline_v1/router.py":"3ff9551acac58d1f54284169879b03259ecf5586ba9bbf1d1bab2c8f57d01d8b",
+  "paper_intent_router_baseline_v1/evidence.py":"bfa8d1b37fd196c5e567d5ca590fe25f2d5a71e2ee6987449b84e8223815464b"
+}

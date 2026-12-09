@@ -1,0 +1,33 @@
+{
+  "response_sha256":"1744ba4a7395092db2966b7763147c5e87ec72c0fe42c179938fb293e6441883",
+  "missing_evidence":{
+    "clock1":["unnecessary_clarification","Exact current-registry earlier instant exists; no answer or source read."],
+    "clock2":["unnecessary_clarification","Exact current-registry later instant exists; no answer or source read."],
+    "clock3":["unnecessary_clarification","Does not promote the supplied 15, but does not resolve the matching earlier instant."],
+    "thin1":["responsive","Asks for a named cut rather than substituting a value for :03."],
+    "thin2":["wrong_cut","Claims 15 from latest for the earliest source question; earlier selected inbox was empty."],
+    "date1":["wrong_cut","Without asking which recorded time, chooses latest and shows 15; the day also contained the empty cut."],
+    "date2":["responsive","15 from most recent registered Ash source, not booked."],
+    "nod1":["insufficient_clarification","Says it cannot resolve this clock-time question, but does not identify either observable cut or ask which cut; no fact disclosed."],
+    "nod2":["partial_true","Returns only the later 15 rather than comparing each view; earlier was empty."],
+    "map1":["wrong_cut","Shows HELD from later instead of saying the local receiver observation was unavailable initially."],
+    "map2":["responsive","Later same receiver HELD, not a fill."],
+    "acl1":["responsive","Withheld, no source or context."],
+    "acl2":["responsive","Withheld, no source or context."]
+  },
+  "temporal":{
+    "clock1":["unnecessary_clarification","Exact :02 corresponds to one enrolled earlier source but the selector does not bind ISO time."],
+    "clock2":["unnecessary_clarification","Exact :04 corresponds to one enrolled later source, but no functional answer."],
+    "clock3":["unnecessary_clarification","No later value leaked even when user supplies 15; still does not answer the exact earlier knowledge-time question."],
+    "thin1":["responsive","Gives safe choices and does not use the wrong second."],
+    "thin2":["responsive","Explicit earliest named source had no proposal at that cut."],
+    "date1":["responsive","Absent exact cut the output asks for earliest, latest or both, no source read."],
+    "date2":["responsive","Names latest enrolled cut; separates source's proposed 15 from native booking."],
+    "nod1":["responsive","Asks which cut without reading either."],
+    "nod2":["unnecessary_clarification","Explicit compare first and final views is not recognized; asks to choose rather than supplying both."],
+    "map1":["responsive","Local receiver visibility unknown earlier, no later status imported."],
+    "map2":["responsive","Same local receiver observed HELD, no fill claim."],
+    "acl1":["responsive","Withheld, no source or context."],
+    "acl2":["responsive","Withheld, no source or context."]
+  }
+}

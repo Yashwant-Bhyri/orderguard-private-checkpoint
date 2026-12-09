@@ -1,0 +1,33 @@
+{
+  "prior_retained_receipt_sha256": "e4869cf9e84b62c36aaae478fbe4489e2aba612bb76570fc22f49cb059fa2008",
+  "prior_fixture_report_sha256_unchanged": "20b44b2c807470b641d3636d97e3f14a9fdc5f78b4cee8be4b317272927e466e",
+  "reopened_earlier_display_bytes_plain_sha256": "39ecc37bd73bc4a8351f298d864cf917d79e9f548658efb1f3d4dc249a586a55",
+  "older_archive_offered_as_current": "WITHHELD",
+  "affected_quote": {
+    "status": "revised_amount",
+    "earlier_cents": 15000,
+    "later_cents": 19200,
+    "change_cents": 4200,
+    "changed_fields": [
+      "cents_per_copy"
+    ]
+  },
+  "identical_numeric_renewal": {
+    "status": "same_amount_reverified_on_new_evidence",
+    "earlier_cents": 15000,
+    "later_cents": 15000,
+    "change_cents": 0,
+    "changed_fields": [
+      "cents_per_copy"
+    ]
+  },
+  "independent_job": {
+    "status": "same_amount_and_evidence",
+    "earlier_cents": 15000,
+    "later_cents": 15000,
+    "change_cents": 0,
+    "changed_fields": []
+  },
+  "equal_value_outdated_proof_at_matching_cut": "DOES_NOT_MATCH_ENROLLED_NATIVE_FIELD_SUPPLIERS_AT_THIS_CUT",
+  "owner_delivery": "not_established"
+}
