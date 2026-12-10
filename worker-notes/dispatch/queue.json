@@ -275,7 +275,7 @@
     {
       "id": "canonical-intake-oracle-review",
       "role": "challenger",
-      "state": "active",
+      "state": "done",
       "needs": [
         "canonical-memory-intake-oracle"
       ],
@@ -284,7 +284,48 @@
       "gate": "Verify frozen independent expectations, deliberately failing clock/scope/coverage controls and no runtime/load claim.",
       "pin": "a9dce8baceb0adfa30281ce4e79d96ae6f6bd6a2",
       "attempt": "workspace/path-1-memory:canonical-intake-oracle-review:challenger:a9dce8baceb0adfa30281ce4e79d96ae6f6bd6a2",
-      "start_evidence": "Pinned canonical frozen input candidate was reserved in Git; independent reviewer now observed active."
+      "start_evidence": "Pinned canonical frozen input candidate was reserved in Git; independent reviewer now observed active.",
+      "evidence": "Exact a9dce8ba non-author reviewed; 8 cases/6 negatives and 16 exact scoped references; no candidate runtime evaluated."
+    },
+    {
+      "id": "historical-conflict-inspection",
+      "role": "builder",
+      "state": "reserved",
+      "needs": [
+        "canonical-intake-oracle-review"
+      ],
+      "writes": [
+        "python/orderguard_memory/evidence_bundle.py",
+        "python/orderguard_memory/historical_conflict.py",
+        "python/orderguard_mcp/server.py",
+        "python/tests/memory/test_mcp_historical_conflict.py",
+        "python/orderguard_memory/HISTORICAL_CONFLICT.md"
+      ],
+      "gate": "Opt-in exact historical conflict inspection shows contenders without choosing a winner, or withholds all on missing/pin/scope/limit issues. Existing authority and proof reads unchanged.",
+      "pin": "f1775008f189a867a6c4dd9a35db945ab9b69286",
+      "attempt": "workspace/path-1-memory:historical-conflict-inspection:builder:f1775008f189a867a6c4dd9a35db945ab9b69286"
+    },
+    {
+      "id": "historical-conflict-inspection-review",
+      "role": "architect",
+      "state": "ready",
+      "needs": [
+        "historical-conflict-inspection"
+      ],
+      "review_of": "historical-conflict-inspection",
+      "writes": [],
+      "gate": "Independent real MCP case proves exact scoped eligible contender spans without operative result; missing/foreign/over-limit withhold all."
+    },
+    {
+      "id": "native-persisted-review-integration",
+      "role": "scout",
+      "state": "blocked",
+      "needs": [
+        "canonical-intake-oracle-review"
+      ],
+      "writes": [],
+      "gate": "Observe Path 3 owner-produced persisted scoped review and context across restart with unchanged economics.",
+      "reason": "Path 3 verified native review lifecycle, persisted scoped identity and isolated paper runner are not available on the observed branch."
     }
   ]
 }

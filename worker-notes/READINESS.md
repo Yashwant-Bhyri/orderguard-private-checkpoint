@@ -12,4 +12,4 @@ Do not aggregate a readiness score. Each result applies only at its recorded inp
 | 90k and 900k mixed load | Both unrun; no service SLO result. | Run separate preloads and mixed sustained/burst tiers after integrated utility; record p95/p99, backlog, row completeness/abstention and resource cost. |
 | Integrated MVP and production | Not established. Draft only. | Satisfy the charter's real integrated and independent checks and separate production acceptance; do not release from bounded evidence. |
 
-The active independent Stage 0 intake oracle freezes the next acceptance inputs, not a runtime pass. Sources: [certification protocol](../docs/rms/01_MEMORY_CERTIFICATION.md), [decision lineage](../docs/rms/15_DECISION_LINEAGE.md), [resume and artifact links](RESUME.md).
+The independently verified [Stage 0 intake oracle](../research/memory_architecture/w1_canonical_memory_intake/README.md) freezes eight next acceptance inputs and six negative controls, not a runtime pass. Sources: [certification protocol](../docs/rms/01_MEMORY_CERTIFICATION.md), [decision lineage](../docs/rms/15_DECISION_LINEAGE.md), [resume and artifact links](RESUME.md).
