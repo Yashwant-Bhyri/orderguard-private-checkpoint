@@ -11,13 +11,14 @@ import sys
 import tempfile
 import time
 
-SCHEMA = "og.path1.native-held-acceptance-input/v1"
+SCHEMA = "og.path1.native-held-acceptance-input/v2"
 PROVISIONAL = "PROVISIONAL_SYNTHETIC_ONLY"
 TOOL = "read_current_memory_evidence"
 ENV = "ORDERGUARD_MEMORY_EVIDENCE_"
 PHASES = (
     ("prior", "target", "EVIDENCE_RESOLVED"), ("sibling_prior", "sibling", "EVIDENCE_RESOLVED"),
     ("lag", "target", "PUBLICATION_LAG"), ("foreign_same_id", "foreign", "EVIDENCE_RESOLVED"),
+    ("same_scope_other_review", "other_review", "EVIDENCE_RESOLVED"),
     ("sibling_during_lag", "sibling", "EVIDENCE_RESOLVED"),
     ("corrected", "target", "EVIDENCE_RESOLVED"), ("sibling_after", "sibling", "EVIDENCE_RESOLVED"),
 )
@@ -278,16 +279,24 @@ def preflight(repo, root, enrollment):
     need(enrollment["schema"]==SCHEMA and enrollment["adapter"]==PROVISIONAL,"UNRECOGNIZED_OR_UNENROLLED_ADAPTER")
     natives = enrollment["native"]
     cut_views = {}
-    for role in ("target","foreign","sibling"):
+    for role in ("target","foreign","other_review","sibling"):
         pin = natives[role]
         first = native_shape(decode(load_ref(root,pin["before"])),pin)
         last = native_shape(decode(load_ref(root,pin["after"])),pin)
         need(first==last,"NATIVE_REVIEW_HOLD_OR_EXPOSURE_CHANGED")
         cut_views[role] = first
-    a,b,c = (cut_views[k]["identity"] for k in ("target","foreign","sibling"))
+    a,b,other,c = (cut_views[k]["identity"] for k in ("target","foreign","other_review","sibling"))
     need(a["book"]!=b["book"] and {k:v for k,v in a.items() if k!="book"}=={k:v for k,v in b.items() if k!="book"},
          "FOREIGN_CONTROL_MUST_DIFFER_ONLY_BY_BOOK")
+    need(other["review_id"]!=a["review_id"]
+         and {k:v for k,v in other.items() if k!="review_id"}=={k:v for k,v in a.items() if k!="review_id"}
+         and all(cut_views["other_review"][k]==cut_views["target"][k]
+                 for k in ("native_head","order","hold","exposure")),
+         "OTHER_REVIEW_CONTROL_MUST_DIFFER_ONLY_BY_REVIEW")
     need(c["book"] not in (a["book"],b["book"]) and c["review_id"]!=a["review_id"],"SIBLING_CONTROL_NOT_INDEPENDENT")
+    phases = enrollment["phases"]
+    need({k:v for k,v in phases["same_scope_other_review"].items() if k!="identity"}
+         == {k:v for k,v in phases["prior"].items() if k!="identity"}, "OTHER_REVIEW_CHANGED_MEMORY_INPUTS")
     observed, proofs = {}, {}
     with tempfile.TemporaryDirectory(prefix="og-held-preflight-home-") as scratch:
         for i,(name, role, expect) in enumerate(PHASES):
@@ -310,7 +319,6 @@ def preflight(repo, root, enrollment):
     for pin in natives.values():
         load_ref(root,pin["before"])
         load_ref(root,pin["after"])
-    phases = enrollment["phases"]
     for phase in phases.values():
         for key in ("writer","publication","export"):
             load_ref(root,phase[key])
@@ -321,6 +329,9 @@ def preflight(repo, root, enrollment):
     need(proofs["foreign_same_id"] == proofs["prior"] is not None
          and observed["foreign_same_id"]["consumer_status"] == "WITHHELD_WRONG_SCOPE"
          and observed["foreign_same_id"]["attached_proof"] is None, "FOREIGN_SCOPE_ONLY_CONTROL_NOT_DISCRIMINATED")
+    need(proofs["same_scope_other_review"] == proofs["prior"] is not None
+         and observed["same_scope_other_review"]["consumer_status"] == "WITHHELD_WRONG_REVIEW"
+         and observed["same_scope_other_review"]["attached_proof"] is None, "REVIEW_ONLY_CONTROL_NOT_DISCRIMINATED")
     need(proofs["prior"]!=proofs["corrected"] and proofs["prior"]["quote"]!=proofs["corrected"]["quote"]
          and observed["prior"]["known_frontier"]["sequence"] < observed["lag"]["known_frontier"]["sequence"]
          and observed["lag"]["known_frontier"]==observed["corrected"]["known_frontier"]

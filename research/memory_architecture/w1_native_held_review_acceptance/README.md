@@ -2,7 +2,7 @@
 
 **Official native gate: `BLOCKED_REAL_HARNESS`.** Path 3 has not supplied an enrolled stock producer/reader for a persisted review ID, an independently pinned native held/action frontier, or the isolated stock paper invocation for cold-restart/economics observations. This directory does not add a product or Path 3 adapter. The [Cycle 2 proposal](https://github.com/Yashwant-Bhyri/orderguard-private-checkpoint/issues/4#issuecomment-7583051612) is a proposed interface, not producer agreement.
 
-The separate, explicitly provisional preflight exercises seven fresh local **actual Python MCP** subprocesses, one read-only evidence query per child. The fixture builder writes disposable data only. The observer enrolls the SQLite writer, publication and export at independently supplied file digests, captures the exact received JSON-RPC result and transport digest (excluding the final LF), and validates the returned proof against a separate raw source-byte file and exact offsets. The frozen Stage 0 intake manifest pins the two North parameter sources (25 and 15) and the byte-identical South old source. These are mapped to synthetic held-review bindings only for discrimination, not retrospective evidence for a native order.
+The separate, explicitly provisional preflight exercises eight fresh local **actual Python MCP** subprocesses, one read-only evidence query per child. The fixture builder writes disposable data only. The observer enrolls the SQLite writer, publication and export at independently supplied file digests, captures the exact received JSON-RPC result and transport digest (excluding the final LF), and validates the returned proof against a separate raw source-byte file and exact offsets. The frozen Stage 0 intake manifest pins the two North parameter sources (25 and 15) and the byte-identical South old source. These are mapped to synthetic held-review bindings only for discrimination, not retrospective evidence for a native order.
 
 | Phase | Actual Path 1 result expected |
 | --- | --- |
@@ -10,6 +10,7 @@ The separate, explicitly provisional preflight exercises seven fresh local **act
 | Lag | New committed writer cut, same old pinned publication; `PUBLICATION_LAG` and no proof. |
 | Corrected | Fresh child, unchanged committed cut versus lag, newer publication delivers exact corrected source bytes. |
 | Same-ID foreign | Separate, locally enrolled foreign scope legitimately returns the **same** proof (query, identity apart from book, source ID, bytes, revision, offsets and hashes). The target consumer gate compares full identities and attaches no foreign proof. This is an authorized synthetic observer inspecting two independent fixtures, not a production cross-book lookup or tenant ACL test. |
+| Same-book other review | The MCP request, source, writer, publication, and evidence remain identical to Prior. The separate provisional witness changes only the opaque review ID, not the native head or held action. A fresh MCP process returns valid evidence; the consumer attaches none because it belongs to the nonmatching review. This tests scope insufficiency, not whether the real producer permits multiple reviews. |
 | Sibling | Separate review/book returns real resolved evidence at all three stages, including during target lag; exact proof stays unchanged. |
 
 ## Run offline
@@ -28,7 +29,7 @@ python -B "$d/accept.py" --preflight --repo "$repo" --enrollment "$work/fixture/
 python -B "$d/accept.py" --repo "$repo"
 ```
 
-`PREFLIGHT_MATCH` (0) means only the synthetic consumer contract and observed local Memory transport matched. Broken pins, supplied invalid snapshots/proof or disagreeing data fail (1). Missing independent inputs or unavailable actual MCP runner are blocked (3). Official native mode never trusts an arbitrary caller-supplied runner, purported stock status, or proof flag. It remains blocked pending a reviewed producer adapter; no provisional envelope can promote itself to a native result. Tests reject two empty native captures, head/hold/exposure substitutions, an earlier equal-quote span, and a resolved response where lag should withhold all evidence.
+`PREFLIGHT_MATCH` (0) means only the synthetic consumer contract and observed local Memory transport matched. Broken pins, supplied invalid snapshots/proof or disagreeing data fail (1). Missing independent inputs or unavailable actual MCP runner are blocked (3). Official native mode never trusts an arbitrary caller-supplied runner, purported stock status, or proof flag. It remains blocked pending a reviewed producer adapter; no provisional envelope can promote itself to a native result. Tests reject two empty native captures, head/hold/exposure substitutions, an earlier equal-quote span, a non-discriminating other-review control, and a resolved response where lag should withhold all evidence. The disposable envelope is v2 for this additional phase; regenerate the fixture rather than reusing a v1 envelope.
 
 ## Producer handoff: input obligations, not reproduced outcomes
 

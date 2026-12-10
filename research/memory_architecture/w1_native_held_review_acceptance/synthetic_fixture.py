@@ -25,7 +25,7 @@ def ref(root,path):
     return {"file":path.relative_to(root).as_posix(),"sha256":gate.sha(path.read_bytes())}
 
 
-def native(root, role, book, suffix):
+def native(root, role, book, suffix, *, review_id=None):
     order = "paper-held-"+suffix
     action = gate.sha(b"fictional signed paper order fields/" + suffix.encode())
     scope = {"tenant":"T00","book":book,"ledger_generation":"g1"}
@@ -37,7 +37,7 @@ def native(root, role, book, suffix):
         head = gate.sha("|".join((prior,str(seq),typ,order,body)).encode())
         events.append({"seq":seq,"type":typ,"order_id":order,"payload":body,"prev_hash":prior,"hash":head})
         prior = head
-    ident = {**scope,"review_id":"persisted-review-"+suffix,"order_id":order,"client_order_id":"fixture-client-"+suffix,
+    ident = {**scope,"review_id":review_id or "persisted-review-"+suffix,"order_id":order,"client_order_id":"fixture-client-"+suffix,
              "action_sha256":action,"held_seq":1,"held_hash":events[0]["hash"]}
     hold, exposure = {"state":"held","reserved_cents":9000},{"cash_cents":100000,"filled_cents":27000,"reserved_cents":9000}
     head = {"seq":2,"hash":events[-1]["hash"]}
@@ -106,7 +106,10 @@ def build(root, canonical):
     src = {o["id"]:o for o in map(gate.decode,tl.splitlines()) if o["kind"]=="source"}
     natives = {role:native(root,role,book,suffix)
                for role,book,suffix in (("target","A","same"),("foreign","B","same"),("sibling","C","unrelated"))}
-    a,b,c=[natives[role]["identity"] for role in ("target","foreign","sibling")]
+    # This provisional control changes the persisted review row only. It
+    # does not assert that an actual producer permits multiple reviews.
+    natives["other_review"] = native(root,"other-review","A","same",review_id="persisted-review-other")
+    a,b,other,c=[natives[role]["identity"] for role in ("target","foreign","other_review","sibling")]
     def take(origin,group,name,ident,rev,prev=None):
         row=src[origin]
         return prepare_source(root,group,name,ident,MAIN_KEY,row["text"],row["span"],rev,prev)
@@ -137,6 +140,7 @@ def build(root, canonical):
     control=phase(sibling,wc,hc,pc,ec)
     phases={"prior":phase(first,w1,h1,p1,e1),"lag":phase(first,w2,h2,p1,e1,gap=True),
             "corrected":phase(later,w2,h2,p2,e2),"foreign_same_id":phase(foreign,wb,hb,pb,eb),
+            "same_scope_other_review":phase({**first,"identity":other},w1,h1,p1,e1),
             "sibling_prior":control,"sibling_during_lag":control,"sibling_after":control}
     path=root/"enrollment.json"
     write(path,{"schema":gate.SCHEMA,"adapter":gate.PROVISIONAL,"native":natives,"phases":phases,
