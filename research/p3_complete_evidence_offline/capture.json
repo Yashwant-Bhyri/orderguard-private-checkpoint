@@ -1,0 +1,407 @@
+{
+  "audited_current_inventory_ro_sqlite_counts": {
+    "complete": [
+      1,
+      1,
+      2
+    ],
+    "foreign_notice": [
+      1,
+      1,
+      2
+    ],
+    "required_leaf_unavailable": [
+      1,
+      1,
+      2
+    ],
+    "stale_publication": [
+      1,
+      1,
+      2
+    ],
+    "wrong_scope": [
+      0,
+      0,
+      0
+    ]
+  },
+  "direct_cli_matched": true,
+  "fixture_bytes_inode_mode_mtime_unchanged_within_each_display_baseline": true,
+  "independent_read_only_inventory_after": {
+    "complete": {
+      "authorizes_action": false,
+      "authorizes_reuse": false,
+      "events": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "944b7e45f5daaf40b34c3443f02d1b330f0d9e89da760b2926211688ad1e5663",
+          "invalidated_frontier": {
+            "committed_seq": 4,
+            "head_sha256": "e97cae598c9f71c315de27361f548c738f1bb5114da081473073e239b25fea83"
+          },
+          "observed_effective_tick": 81,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "916c24fedc5f47176897ff547ba03da282e09a47319e86f16b1c56e235b84103",
+          "invalidated_frontier": {
+            "committed_seq": 6,
+            "head_sha256": "15cb714e5aba4f8d6531268fb93e45bc154c815b17d0af1c7ded91787794911d"
+          },
+          "observed_effective_tick": 81,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "schema": "og.memory-required-context.result/v1",
+      "status": "INBOX"
+    },
+    "foreign": {
+      "authorizes_action": false,
+      "authorizes_reuse": false,
+      "events": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "c83a095ad66175bf6db88039fa823ffcfdd55e07fc5f193bd94f8eeab69b53ec",
+          "invalidated_frontier": {
+            "committed_seq": 4,
+            "head_sha256": "07eb316c3d0ae809be4b292d8de56d18e999bab42eccaae8f6e7dd0b0e910ff8"
+          },
+          "observed_effective_tick": 81,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "4345fc65997f480511d2032ad336d44f2941e5ac42915f4376d94b15ee259ee5",
+          "invalidated_frontier": {
+            "committed_seq": 6,
+            "head_sha256": "8af5429b0bced5e11b58f8d1dabbe7f4c3b22d12f6aad75ec2824fb4aeaf17a4"
+          },
+          "observed_effective_tick": 81,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "schema": "og.memory-required-context.result/v1",
+      "status": "INBOX"
+    },
+    "leaf-unavailable": {
+      "authorizes_action": false,
+      "authorizes_reuse": false,
+      "events": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "85ae7eacd8e578a0d3ef1523ed2f104afb37a64f5dfe5aa2a71ce67321330855",
+          "invalidated_frontier": {
+            "committed_seq": 4,
+            "head_sha256": "e97cae598c9f71c315de27361f548c738f1bb5114da081473073e239b25fea83"
+          },
+          "observed_effective_tick": 81,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "20626add6be72dae45f84e93fe7aedb95e2d857b1d8fefcacae4614a0524999d",
+          "invalidated_frontier": {
+            "committed_seq": 6,
+            "head_sha256": "d608457e11f1fdc819711c8f083aaa4881179e0b0d56c32c4b5e4f89d9afafb2"
+          },
+          "observed_effective_tick": 81,
+          "reason": "WITHDRAWN_REQUIRED_CLAIM",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "schema": "og.memory-required-context.result/v1",
+      "status": "INBOX"
+    }
+  },
+  "independent_read_only_inventory_before": {
+    "complete": {
+      "authorizes_action": false,
+      "authorizes_reuse": false,
+      "events": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "944b7e45f5daaf40b34c3443f02d1b330f0d9e89da760b2926211688ad1e5663",
+          "invalidated_frontier": {
+            "committed_seq": 4,
+            "head_sha256": "e97cae598c9f71c315de27361f548c738f1bb5114da081473073e239b25fea83"
+          },
+          "observed_effective_tick": 81,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "916c24fedc5f47176897ff547ba03da282e09a47319e86f16b1c56e235b84103",
+          "invalidated_frontier": {
+            "committed_seq": 6,
+            "head_sha256": "15cb714e5aba4f8d6531268fb93e45bc154c815b17d0af1c7ded91787794911d"
+          },
+          "observed_effective_tick": 81,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "schema": "og.memory-required-context.result/v1",
+      "status": "INBOX"
+    },
+    "foreign": {
+      "authorizes_action": false,
+      "authorizes_reuse": false,
+      "events": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "c83a095ad66175bf6db88039fa823ffcfdd55e07fc5f193bd94f8eeab69b53ec",
+          "invalidated_frontier": {
+            "committed_seq": 4,
+            "head_sha256": "07eb316c3d0ae809be4b292d8de56d18e999bab42eccaae8f6e7dd0b0e910ff8"
+          },
+          "observed_effective_tick": 81,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "4345fc65997f480511d2032ad336d44f2941e5ac42915f4376d94b15ee259ee5",
+          "invalidated_frontier": {
+            "committed_seq": 6,
+            "head_sha256": "8af5429b0bced5e11b58f8d1dabbe7f4c3b22d12f6aad75ec2824fb4aeaf17a4"
+          },
+          "observed_effective_tick": 81,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "schema": "og.memory-required-context.result/v1",
+      "status": "INBOX"
+    },
+    "leaf-unavailable": {
+      "authorizes_action": false,
+      "authorizes_reuse": false,
+      "events": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "85ae7eacd8e578a0d3ef1523ed2f104afb37a64f5dfe5aa2a71ce67321330855",
+          "invalidated_frontier": {
+            "committed_seq": 4,
+            "head_sha256": "e97cae598c9f71c315de27361f548c738f1bb5114da081473073e239b25fea83"
+          },
+          "observed_effective_tick": 81,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "20626add6be72dae45f84e93fe7aedb95e2d857b1d8fefcacae4614a0524999d",
+          "invalidated_frontier": {
+            "committed_seq": 6,
+            "head_sha256": "d608457e11f1fdc819711c8f083aaa4881179e0b0d56c32c4b5e4f89d9afafb2"
+          },
+          "observed_effective_tick": 81,
+          "reason": "WITHDRAWN_REQUIRED_CLAIM",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "schema": "og.memory-required-context.result/v1",
+      "status": "INBOX"
+    }
+  },
+  "operator_stdout": {
+    "complete": {
+      "atomic_observation": false,
+      "authorizes_action": false,
+      "current": {
+        "cut": {
+          "committed_seq": 6,
+          "effective_tick": 81,
+          "head_sha256": "15cb714e5aba4f8d6531268fb93e45bc154c815b17d0af1c7ded91787794911d",
+          "scope": {
+            "book": "ceramics",
+            "generation": "edition-7",
+            "tenant": "fictional-archive"
+          }
+        },
+        "receipt_sha256": "bd399535ac543937807065ebd059a363a0dabec7af557a0e6d608e8f9c06a3ad",
+        "spans": [
+          {
+            "arrival_id": "station-two",
+            "claim_key": "wind-station-limit",
+            "end": 57,
+            "producer": "fictional-observatory-records",
+            "quote": "Wind limit: 12 knots.",
+            "role": "required dependency",
+            "seq": 5,
+            "source_sha256": "c405a86bbbbe114e3e188ae452aabe78c737399471a8bda86675d66162f69ad2",
+            "span_sha256": "bad7dd9526fa0ac856dc2fb3c0646529b9f202bc059d92eeb9670c6fb15c2ac9",
+            "start": 36
+          },
+          {
+            "arrival_id": "review-two",
+            "claim_key": "dome-opening-review",
+            "end": 67,
+            "producer": "fictional-observatory-records",
+            "quote": "Dome review: keep a 10-minute window.",
+            "role": "root",
+            "seq": 6,
+            "source_sha256": "4b19f356d9a877e97d9b519e4fa178789b3a3da1aba62d14df0c6d1ee2ba5414",
+            "span_sha256": "3f6e41958b37f7cdbd949f98d926efe11b31d1e4c773a139138d18e741767e90",
+            "start": 30
+          }
+        ],
+        "status": "verified for this read"
+      },
+      "notice": {
+        "authorizes_action": false,
+        "cut": {
+          "committed_seq": 4,
+          "effective_tick": 81,
+          "head_sha256": "e97cae598c9f71c315de27361f548c738f1bb5114da081473073e239b25fea83"
+        },
+        "historical_relative_to": {
+          "committed_seq": 6,
+          "head_sha256": "15cb714e5aba4f8d6531268fb93e45bc154c815b17d0af1c7ded91787794911d"
+        },
+        "id": "944b7e45f5daaf40b34c3443f02d1b330f0d9e89da760b2926211688ad1e5663",
+        "label": "historical and pending"
+      },
+      "schema": "og.memory-complete-evidence.offline-view/v1",
+      "synthetic_offline": true
+    },
+    "foreign_notice": {
+      "atomic_observation": false,
+      "authorizes_action": false,
+      "current": {
+        "cut": {
+          "committed_seq": 6,
+          "effective_tick": 81,
+          "head_sha256": "15cb714e5aba4f8d6531268fb93e45bc154c815b17d0af1c7ded91787794911d",
+          "scope": {
+            "book": "ceramics",
+            "generation": "edition-7",
+            "tenant": "fictional-archive"
+          }
+        },
+        "receipt_sha256": "bd399535ac543937807065ebd059a363a0dabec7af557a0e6d608e8f9c06a3ad",
+        "spans": [
+          {
+            "arrival_id": "station-two",
+            "claim_key": "wind-station-limit",
+            "end": 57,
+            "producer": "fictional-observatory-records",
+            "quote": "Wind limit: 12 knots.",
+            "role": "required dependency",
+            "seq": 5,
+            "source_sha256": "c405a86bbbbe114e3e188ae452aabe78c737399471a8bda86675d66162f69ad2",
+            "span_sha256": "bad7dd9526fa0ac856dc2fb3c0646529b9f202bc059d92eeb9670c6fb15c2ac9",
+            "start": 36
+          },
+          {
+            "arrival_id": "review-two",
+            "claim_key": "dome-opening-review",
+            "end": 67,
+            "producer": "fictional-observatory-records",
+            "quote": "Dome review: keep a 10-minute window.",
+            "role": "root",
+            "seq": 6,
+            "source_sha256": "4b19f356d9a877e97d9b519e4fa178789b3a3da1aba62d14df0c6d1ee2ba5414",
+            "span_sha256": "3f6e41958b37f7cdbd949f98d926efe11b31d1e4c773a139138d18e741767e90",
+            "start": 30
+          }
+        ],
+        "status": "verified for this read"
+      },
+      "notice": null,
+      "schema": "og.memory-complete-evidence.offline-view/v1",
+      "synthetic_offline": true
+    },
+    "required_leaf_unavailable": {
+      "atomic_observation": false,
+      "authorizes_action": false,
+      "current": {
+        "status": "current evidence unavailable"
+      },
+      "notice": {
+        "authorizes_action": false,
+        "cut": {
+          "committed_seq": 4,
+          "effective_tick": 81,
+          "head_sha256": "e97cae598c9f71c315de27361f548c738f1bb5114da081473073e239b25fea83"
+        },
+        "historical_relative_to": {
+          "committed_seq": 6,
+          "head_sha256": "d608457e11f1fdc819711c8f083aaa4881179e0b0d56c32c4b5e4f89d9afafb2"
+        },
+        "id": "85ae7eacd8e578a0d3ef1523ed2f104afb37a64f5dfe5aa2a71ce67321330855",
+        "label": "historical and pending"
+      },
+      "schema": "og.memory-complete-evidence.offline-view/v1",
+      "synthetic_offline": true
+    },
+    "stale_publication": {
+      "atomic_observation": false,
+      "authorizes_action": false,
+      "current": {
+        "status": "current evidence unavailable"
+      },
+      "notice": {
+        "authorizes_action": false,
+        "cut": {
+          "committed_seq": 4,
+          "effective_tick": 81,
+          "head_sha256": "e97cae598c9f71c315de27361f548c738f1bb5114da081473073e239b25fea83"
+        },
+        "historical_relative_to": {
+          "committed_seq": 6,
+          "head_sha256": "15cb714e5aba4f8d6531268fb93e45bc154c815b17d0af1c7ded91787794911d"
+        },
+        "id": "944b7e45f5daaf40b34c3443f02d1b330f0d9e89da760b2926211688ad1e5663",
+        "label": "historical and pending"
+      },
+      "schema": "og.memory-complete-evidence.offline-view/v1",
+      "synthetic_offline": true
+    },
+    "wrong_scope": {
+      "atomic_observation": false,
+      "authorizes_action": false,
+      "current": {
+        "status": "current evidence unavailable"
+      },
+      "notice": null,
+      "schema": "og.memory-complete-evidence.offline-view/v1",
+      "synthetic_offline": true
+    }
+  },
+  "setup_proof_capabilities": {
+    "complete": "RESOLVED",
+    "leaf_control_root_readable": true,
+    "leaf_control_root_witness": {
+      "active_leaf_head": "station-withdrawn",
+      "active_leaf_kind": "withdrawal",
+      "arrival_id": "review-one",
+      "lookalike_present": true,
+      "publication_aligned": true,
+      "required_arrival_id": "station-one",
+      "root_exact_span_readable": true,
+      "seq": 4
+    },
+    "leaf_control_unrelated_lookalike_present": true,
+    "leaf_unavailable": "WITHDRAWN_REQUIRED_CLAIM",
+    "stale_root": {
+      "publication_frontier": {
+        "committed_seq": 6,
+        "head_sha256": "15cb714e5aba4f8d6531268fb93e45bc154c815b17d0af1c7ded91787794911d"
+      },
+      "status": "PUBLICATION_LAG",
+      "writer_frontier": {
+        "committed_seq": 7,
+        "head_sha256": "cdb9e4ccd627c81a926ffd701781d663c216df108bbda1e6112d791991faae88"
+      }
+    }
+  }
+}
