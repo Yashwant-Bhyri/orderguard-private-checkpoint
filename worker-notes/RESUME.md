@@ -167,3 +167,20 @@ Resumed from verified `63f28f0eede14b895262589324ff21216b4f8929`. [Lead and non-
 Resumed from draft PR #3 head `4c3cfed3ae74bf006169130896c0e68384ac43ee`. [Options, rationale and exact controls](SOURCE_OCCURRENCE_OPTIONS.md). Preferred a host-enrolled revision/source/range with complete original bytes over a moving anchor or signed/inclusion infrastructure. Neither signature nor search is a substitute for declaring the intended occurrence. A separate test-only synthetic prototype preserves the intended second occurrence byte-for-byte; the same literal at the earlier location is denied even with a new matching transport digest, and an unavailable original yields no evidence. No #11, product/default, native Memory, or pilot changes. Existing narrow-to-broad result stays closed.
 
 **Next exact action and owner:** keep the test as the Path 2 acceptance reference. For any new authorized integration proposal, the Memory maintainer must identify the independently controlled source of immutable expected coordinates and show a revision change requires fresh enrollment; then Path 2 lead and a non-author verify the matched joined run, specific occurrence denial and isolation/no-change controls. Independent custody and eligible readers remain separate. Evidence-only remains default.
+
+## Increment 18: source revision requires fresh enrollment
+
+Resumed from `c942baea0dd5bd0c8ad654bf41fef32fd471c5bc`. **Owner:** Path 2 lead and non-author verifier. [Five standalone revision tests](../research/system_one/path2_slice/occurrence_probe/test_source_revision.py) against the unchanged occurrence probe. Fixed fictional review and effective tick 46; old cut 5 enrolls r1 at UTF-8 bytes [17,26). At cut 6, r2 still has the exact same literal at [17,26), but its intended occurrence is enrolled at [44,53). In each row the transport hash matches the supplied bytes, including the denied cases.
+
+| Case | Result | Evidence bytes |
+| --- | --- | ---: |
+| Correct r2 offer, cut 6, under old r1 enrollment | rejected | 0 |
+| r2 packet offered at stale [17,26) under new enrollment | rejected | 0 |
+| r1 occurrence offered as current at cut 6 | rejected | 0 |
+| Correct r2 at [44,53) under fresh host enrollment | verified | 407 |
+| Correct fresh r2 enrollment but r2 original absent, r1 still available | unavailable | 0 |
+| Old r1 archive at cut 5 before and after the r2 verification | verified, identical | 407 |
+
+The exact **same** r2 packet is denied using old enrollment and passes using fresh enrollment: SHA-256 `d4e324392b388ad8954a26a099f910a5152978c2ea658329093f14346ef5e553`. The unchanged archive SHA-256 is `6113ec8dd3da6bbf3ecdcfac7de6bf54212c4fb36ff748c0acc6cb506b5f3815`. Run `python -B -m unittest discover -s research/system_one/path2_slice/occurrence_probe -v`. Lead and non-author verified five new cases and eight unchanged regressions. No native service, issuer authentication, integration, #11 changes or product/default changes.
+
+**Next exact action:** the Memory maintainer identifies who independently controls and approves a new immutable source/revision/range record, and specifies that native enrollment boundary. Only after an explicitly authorized proposal should Path 2 lead and a non-author repeat the matched, stale-coordinate and missing-new-source/no-fallback checks in a joined read-only fixture and check no state changes. Evidence-only remains the default. Separate custody and eligible readers still gate the pilots.

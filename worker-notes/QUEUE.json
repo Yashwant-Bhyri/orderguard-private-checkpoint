@@ -516,6 +516,19 @@
       ]
     },
     {
+      "id": "path2-source-revision-reenrollment",
+      "owner": "path-2-lead-and-independent-reviewer",
+      "state": "done",
+      "depends_on": [
+        "path2-source-occurrence-discriminator"
+      ],
+      "summary": "Separate fictional r1/r2 test keeps the literal at the old offset while moving the intended occurrence. No silent enrollment update.",
+      "evidence": [
+        "research/system_one/path2_slice/occurrence_probe/test_source_revision.py",
+        "worker-notes/RESUME.md#increment-18-source-revision-requires-fresh-enrollment"
+      ]
+    },
+    {
       "id": "path2-joined-review-contract",
       "owner": "path-2-lead-and-authorized-maintainer",
       "state": "waiting",
