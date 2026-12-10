@@ -1,0 +1,50 @@
+{
+  "actual_mcp_calls": 6,
+  "actual_mcp_processes": 3,
+  "archive_is_not_current": {
+    "archive_as_live_prepare_exit": 2,
+    "archive_native_current": "SCOPED_WRITER_UNAVAILABLE",
+    "archive_publish": "SCOPED_WRITER_UNAVAILABLE",
+    "archive_resume": "UNSUPPORTED_PRODUCER",
+    "candidate_bytes_unchanged": true,
+    "live_east_excerpts": [
+      "Café dispatch: ceiling 15 loads.",
+      "Revised load review."
+    ]
+  },
+  "authorizes_action": false,
+  "authorizes_publish": false,
+  "authorizes_resume": false,
+  "export": "EXPORTED",
+  "refusals": {
+    "export_ack_applied_to_wrong_book": "SOURCE_SCOPE_MISMATCH",
+    "read_with_missing_image_bytes": "ARCHIVE_VERIFICATION_FAILED",
+    "read_with_wrong_book_ack": "ARCHIVE_VERIFICATION_FAILED",
+    "read_with_wrong_manifest_pin": "ARCHIVE_VERIFICATION_FAILED",
+    "stale_export_after_live_rebind": "SOURCE_FRONTIER_CHANGED"
+  },
+  "restore": "ARCHIVE_OPENED",
+  "restored_history": {
+    "exact_packet_sha256": "6eb267101a4d549e538e136bd7d2b5755dc5265686da7b8449abf6c8dc6df39e",
+    "excerpts": [
+      "Café dispatch: ceiling 25 loads.",
+      "Initial load review."
+    ],
+    "live_source_and_outbound_export_reads_kernel_denied": true,
+    "receipt_sha256": "1109a8316e4126941b82c1c1888167a5072aa7e3025fcada2087a08c304f9f2d",
+    "scope": {
+      "book": "east",
+      "generation": "g1",
+      "tenant": "fictional-publication"
+    }
+  },
+  "schema": "og.memory-archive-restore-journey/v1",
+  "synthetic_only": true,
+  "unrelated_live_book": {
+    "database_publication_and_wire_bytes_unchanged": true,
+    "excerpts": [
+      "Café dispatch: ceiling 90 loads.",
+      "Initial load review."
+    ]
+  }
+}

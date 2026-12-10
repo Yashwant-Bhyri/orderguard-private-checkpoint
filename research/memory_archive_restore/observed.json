@@ -1,0 +1,14 @@
+{
+  "current_reader_refused_archive": true,
+  "image_copy_exact": true,
+  "live_attach_refused": true,
+  "live_layout_and_sibling_unchanged": true,
+  "no_live_producer_enrollment": true,
+  "no_overwrite": true,
+  "old_source_export_refused_after_later_commit": true,
+  "receipt_reopened_exact": true,
+  "schema": "og.memory-archive.dev-observation/v1",
+  "source_export_same_pinned_cut": 2,
+  "whole_image_not_scrubbed": true,
+  "wrong_scope_missing_image_wrong_pin_refused": true
+}
