@@ -1,0 +1,46 @@
+{
+  "archive_and_producer_checks_passed": true,
+  "authorizes_action": false,
+  "authorizes_reuse": false,
+  "c1_frontier": {
+    "committed_seq": 6,
+    "head_sha256": "c3b0abacae3336525de993af96f32605ba33d62b17700292fd0c3cdf78039c6d"
+  },
+  "c2_frontier": {
+    "committed_seq": 7,
+    "head_sha256": "2c96714ba8bf9ba267eace24aca7470e58cef31fe89514c6cacb2a97215b9652"
+  },
+  "explicit_acks": 0,
+  "killed_observer_stdout_and_stderr_empty": true,
+  "lag_main_inbox_bytes_unchanged": true,
+  "lag_main_prefix_scans": 0,
+  "same_c1_frontier_not_retried": true,
+  "same_c2_retry_preserved_exact_pending_rows": true,
+  "schema": "og.memory-required-cohort-advanced-cut.portable-observation/v1",
+  "source_boundary": [
+    "C1 superseded",
+    "C2 publication lag",
+    "C2 superseded"
+  ],
+  "stale_clock_preserved_exact_inbox_bytes": true,
+  "synthetic_only": true,
+  "unacknowledged_c1_notice_survived_real_kill": true,
+  "verified_pending_notice_counts_by_consumer_and_cut": [
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ]
+}

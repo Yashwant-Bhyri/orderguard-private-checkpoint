@@ -1,0 +1,89 @@
+{
+  "ack_calls": 0,
+  "actual_sigkill_reaped_without_success": true,
+  "after_newest_pending_events_per_role": [
+    2,
+    1,
+    0,
+    0
+  ],
+  "authorizes_action": false,
+  "authorizes_reuse": false,
+  "clock_rewind_no_persistent_writes": true,
+  "exact_distinct_event_ids": 3,
+  "fixture_plan_sha256": "4bb73326c478fad733de2b108f456b737ae898d8dcb589c1b09ff691c47ace83",
+  "fresh_stock_inbox_reads": 28,
+  "lag_healthy_peer_statement_counts": {
+    "begin": 1,
+    "commit": 1,
+    "record_calls": 1,
+    "update": 1
+  },
+  "lag_no_persistent_changes": true,
+  "lag_record_calls_on_unavailable_scope": 0,
+  "latest_retry_exact": true,
+  "observations": {
+    "ahead_lag": {
+      "effective_tick": 74,
+      "prefix_scans": 1,
+      "statuses": [
+        "OBSERVATION_UNAVAILABLE",
+        "OBSERVATION_UNAVAILABLE",
+        "OBSERVATION_UNAVAILABLE",
+        "REQUIRED_UNCHANGED"
+      ]
+    },
+    "clock_rewind": {
+      "effective_tick": 73,
+      "prefix_scans": 2,
+      "statuses": [
+        "OBSERVATION_UNAVAILABLE",
+        "OBSERVATION_UNAVAILABLE",
+        "OBSERVATION_UNAVAILABLE",
+        "OBSERVATION_UNAVAILABLE"
+      ]
+    },
+    "initial": {
+      "effective_tick": 74,
+      "prefix_scans": 2,
+      "statuses": [
+        "REQUIRED_UNCHANGED",
+        "REQUIRED_UNCHANGED",
+        "REQUIRED_UNCHANGED",
+        "REQUIRED_UNCHANGED"
+      ]
+    },
+    "newest_repeat": {
+      "effective_tick": 74,
+      "prefix_scans": 2,
+      "statuses": [
+        "INVALIDATION_PENDING",
+        "INVALIDATION_PENDING",
+        "REQUIRED_UNCHANGED",
+        "REQUIRED_UNCHANGED"
+      ]
+    },
+    "newest_restart": {
+      "effective_tick": 74,
+      "prefix_scans": 2,
+      "statuses": [
+        "INVALIDATION_QUEUED",
+        "INVALIDATION_QUEUED",
+        "REQUIRED_UNCHANGED",
+        "REQUIRED_UNCHANGED"
+      ]
+    }
+  },
+  "prior_inbox_exact_after_kill": true,
+  "schema": "og.memory-required-cohort-advanced-cut.journey/v1",
+  "scoped_roles": [
+    "direct",
+    "transitive",
+    "optional_only",
+    "foreign_book"
+  ],
+  "source_files_unchanged_during_observation": true,
+  "stock_cohort_invocations": 6,
+  "synthetic_only": true,
+  "unwritten_prior_notice_not_synthesized": true
+}
