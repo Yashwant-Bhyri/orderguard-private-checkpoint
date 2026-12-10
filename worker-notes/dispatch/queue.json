@@ -290,7 +290,7 @@
     {
       "id": "historical-conflict-inspection",
       "role": "builder",
-      "state": "active",
+      "state": "done",
       "needs": [
         "canonical-intake-oracle-review"
       ],
@@ -304,18 +304,22 @@
       "gate": "Opt-in exact historical conflict inspection shows contenders without choosing a winner, or withholds all on missing/pin/scope/limit issues. Existing authority and proof reads unchanged.",
       "pin": "f1775008f189a867a6c4dd9a35db945ab9b69286",
       "attempt": "workspace/path-1-memory:historical-conflict-inspection:builder:f1775008f189a867a6c4dd9a35db945ab9b69286",
-      "start_evidence": "Exact historical conflict component reservation committed, builder invoked and observed active."
+      "start_evidence": "Exact historical conflict component reservation committed, builder invoked and observed active.",
+      "candidate": "97355a1f799a9976af36de93e694035d8c17dd59",
+      "evidence": "Clean five-file author candidate and targeted actual MCP tests handed off; broader regression and non-author review pending."
     },
     {
       "id": "historical-conflict-inspection-review",
       "role": "architect",
-      "state": "ready",
+      "state": "reserved",
       "needs": [
         "historical-conflict-inspection"
       ],
       "review_of": "historical-conflict-inspection",
       "writes": [],
-      "gate": "Independent real MCP case proves exact scoped eligible contender spans without operative result; missing/foreign/over-limit withhold all."
+      "gate": "Independent real MCP case proves exact scoped eligible contender spans without operative result; missing/foreign/over-limit withhold all.",
+      "pin": "97355a1f799a9976af36de93e694035d8c17dd59",
+      "attempt": "workspace/path-1-memory:historical-conflict-inspection-review:architect:97355a1f799a9976af36de93e694035d8c17dd59"
     },
     {
       "id": "native-persisted-review-integration",
