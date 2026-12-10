@@ -104,15 +104,20 @@ def load_enrollment(path: Path, expected_sha256: str) -> Enrollment:
                       data["query"], data["byte_budget"], data["optional_limit"], frozenset(frontiers))
 
 
-def load_publication(path: Path, enrollment: Enrollment) -> Frontier:
-    data, _ = _json_file(path, MAX_PUBLICATION_BYTES)
+def load_publication_record(path: Path, enrollment: Enrollment) -> tuple[Frontier, str]:
+    """Read one pointer and return its enrolled frontier and exact file digest."""
+    data, file_sha256 = _json_file(path, MAX_PUBLICATION_BYTES)
     _fields(data, "schema enrollment_sha256 committed_seq head_sha256")
     if data["schema"] != PUBLICATION_SCHEMA or data["enrollment_sha256"] != enrollment.sha256:
         raise ValueError("publication does not belong to this enrollment")
     frontier = Frontier(data["committed_seq"], data["head_sha256"])
     if frontier not in enrollment.publications:
         raise ValueError("publication head not authorized by enrollment")
-    return frontier
+    return frontier, file_sha256
+
+
+def load_publication(path: Path, enrollment: Enrollment) -> Frontier:
+    return load_publication_record(path, enrollment)[0]
 
 
 class ReadOnlyStore(routes.Store):

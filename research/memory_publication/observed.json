@@ -1,0 +1,17 @@
+{
+  "competing_publisher": "PUBLISHER_BUSY",
+  "competing_sqlite_writer": "SQLITE_BUSY",
+  "duplicate": "ALREADY_PUBLISHED",
+  "during_wait": "PUBLICATION_LAG",
+  "final_quote": "15 g.",
+  "initial_cut": 2,
+  "initial_quote": "25 g.",
+  "older_attempt": "PUBLICATION_REGRESSION",
+  "pre_replace_process_lost": true,
+  "previous_inode_exact": true,
+  "publication_reopen_unchanged": true,
+  "published_cut": 4,
+  "schema": "og.memory-publication.dev-observation/v1",
+  "writer_db_exact_during_publication": true,
+  "wrong_cas": "PREVIOUS_PUBLICATION_MISMATCH"
+}
