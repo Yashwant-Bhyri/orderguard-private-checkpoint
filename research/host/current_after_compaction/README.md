@@ -1,0 +1,16 @@
+# A resumed tool result is history, not a fresh read
+
+One actual OpenCode session, one local writer, and a committed correction. The first test [held the source static](../compacted_mcp_v1/README.md); this one changes the native Memory writer **while the host session is closed**. No model or hosted provider is involved. A bound deterministic adapter exercises the real OpenCode compactor, local MCP client/server, tool-role callbacks, and reopened session.
+
+| Observation in order | What the callback can see | Evidence returned by a new call |
+| --- | --- | --- |
+| Actual compaction, writer at sequence 2 | First follow-up asks for the stock tool; its next callback sees the original count of 8 | Revision r1, exact source bytes |
+| Writer commits correction to 7, projector still on sequence 2; same session reopened without a read | Old successful result alone, unchanged, including its original sequence-2 sample | None requested |
+| Same history, explicitly request the stock current-evidence tool | Old success still in view, **plus** an identified new response | Publication lag at writer sequence 3; **no proof** |
+| Publish the corrected generation, reopen and request again | Before the call: old success and prior lag. After: both old results **and** the new success | Revision r2, exact corrected bytes, at the newly sampled sequence-3 head |
+
+The existing transcript is neither deleted nor refreshed by a source update. Looking for *any* successful result misclassifies the lag case. Matching only the head also cannot distinguish the earlier lag from the later successful read at that same head. The harness must distinguish the response to the designated current call, its scope, status and sampled frontier, from older tool results still offered to the model.
+
+**Reproduce:** use macOS, the already installed hash-pinned OpenCode binary and a project Python environment with MCP and project dependencies. Run `python -B research/host/current_after_compaction/run.py` from the tree. The single run creates disposable synthetic state, uses the stock `python -m orderguard_mcp` endpoint, and launches the host five times beneath OS-enforced network denial. The positive and lag paths both use `read_current_memory_evidence`; the no-read control does not. All work happens in one fictional book. The writer is sampled independently from a new read-only SQLite connection before/after each invocation, and reads must leave its logical head and publication manifest unchanged. Per-turn DTOs must have the actual native call ID, tool role, expected scope, exact UTF-8 source digest/offsets or explicit absence. The recorded native session must contain one compaction and three completed tool calls. [Scrubbed observation](observed.json); no native DB, user messages, or raw model inputs committed.
+
+**Limits:** this is a research observer, not an enforced host freshness gate. The fixed responder can see the old bytes; we did not show that an LLM would ignore them, that arbitrary host use is safe, or that the result remains current after the sampled head. No shared-tenancy, concurrent read/write linearizability, receiver, owner notification, economic action, or scale claim. The isolated host has disposable HOME/config and the one allowed tool; the macOS policy denies native child network access and limits its writes, not all OS reads.

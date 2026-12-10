@@ -1,0 +1,31 @@
+{
+  "after_publication": {
+    "first_callback_before_reread": [
+      "original evidence",
+      "previous lag"
+    ],
+    "fresh_read": "EVIDENCE_RESOLVED",
+    "historical_DTO_and_prior_lag_still_in_callback": true,
+    "observed_quote_sha256": "12846dbbd0e7d1a6f9ba5cfc935769bf78faf082499b3aa384d514ab59456cfa",
+    "source_revision": "r2",
+    "writer_sequence": 3
+  },
+  "authority": false,
+  "before": {
+    "observed_quote_sha256": "93a39f4f6850cc803f235d69da9ca5271ebe0d2da6e7eb95782db6a676521a00",
+    "source_revision": "r1",
+    "writer_sequence": 2
+  },
+  "compactions_observed": 1,
+  "correction_committed_before_publication": {
+    "fresh_proof_bytes": 0,
+    "fresh_read": "PUBLICATION_LAG",
+    "old_DTO_still_in_callback": true,
+    "resume_without_read": "unchanged old DTO at sequence 2",
+    "writer_sequence": 3
+  },
+  "host": "pinned OpenCode, network denied, deterministic provider",
+  "native_current_mcp_calls": 3,
+  "native_processes": 5,
+  "schema": "orderguard.host.writer-correction.v1"
+}
