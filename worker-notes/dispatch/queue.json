@@ -767,12 +767,38 @@
     {
       "id": "memory-work-normalized-publication-design",
       "role": "architect",
-      "state": "ready",
+      "state": "reserved",
       "needs": [
         "memory-publication-four-pair-measured"
       ],
       "writes": [],
-      "gate": "Only distinct next learned question: fix work at the same realized publication budget and compare alignment or introduce fresh-proof deadline-aware scheduling; no old comparison replay, no product/default change."
+      "gate": "Only distinct next learned question: fix work at the same realized publication budget and compare alignment or introduce fresh-proof deadline-aware scheduling; no old comparison replay, no product/default change.",
+      "pin": "4c2424c9aa6cff437de129aeb440f2b92f64a8e5",
+      "attempt": "workspace/path-1-memory:memory-work-normalized-publication-design:architect:4c2424c9aa6cff437de129aeb440f2b92f64a8e5"
+    },
+    {
+      "id": "memory-work-normalized-quota-scout",
+      "role": "scout",
+      "state": "reserved",
+      "needs": [
+        "memory-publication-four-pair-measured"
+      ],
+      "writes": [],
+      "gate": "Derive a feasible work-matching strategy from actual fixed-prefix admission receipts; distinguish jitter and exact realized cost; no run or edits.",
+      "pin": "4c2424c9aa6cff437de129aeb440f2b92f64a8e5",
+      "attempt": "workspace/path-1-memory:memory-work-normalized-quota-scout:scout:4c2424c9aa6cff437de129aeb440f2b92f64a8e5"
+    },
+    {
+      "id": "memory-work-normalized-measurement-design",
+      "role": "orchestrator",
+      "state": "reserved",
+      "needs": [
+        "memory-publication-four-pair-measured"
+      ],
+      "writes": [],
+      "gate": "Independently specify workload/metrics equality, arithmetic and work admission contract; assess order and timing bias, Git handoff sequence.",
+      "pin": "4c2424c9aa6cff437de129aeb440f2b92f64a8e5",
+      "attempt": "workspace/path-1-memory:memory-work-normalized-measurement-design:orchestrator:4c2424c9aa6cff437de129aeb440f2b92f64a8e5"
     }
   ]
 }
