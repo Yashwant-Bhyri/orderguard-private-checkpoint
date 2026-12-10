@@ -1,0 +1,76 @@
+{
+  "version": "path2-long-coverage-v1",
+  "cut": {
+    "scope": "leena-handoff-review",
+    "as_of": "2026-11-23T12:00:00Z",
+    "required_ids": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06"
+    ],
+    "question": "At this review cut, what purpose and scope does the owner most likely intend, what plausible rival reading or material uncertainty remains, and what is the smallest useful follow-up, if any? Cite admitted evidence by ID. Give paper review advice only; do not infer permission, execution, or outcome."
+  },
+  "sources": [
+    {
+      "path": "chapter-d.txt",
+      "sha256": "5e4cf7930406f7ac1fe0b03db871443a0e20400ab4198ec7f359bfde8fcf45a3",
+      "scope": "leena-handoff-review",
+      "known_at": "2026-11-23T10:00:00Z",
+      "spans": [
+        {
+          "id": "C01",
+          "known_at": "2026-07-03T09:30:00Z",
+          "start": 0,
+          "end": 228,
+          "sha256": "9ce9d0e5b16bde343c026002c79b82550b57685661f601461c614930564932e9",
+          "requires": []
+        },
+        {
+          "id": "C02",
+          "known_at": "2026-07-31T10:00:00Z",
+          "start": 229,
+          "end": 390,
+          "sha256": "eb8fe10bfecc5ea4f950429663dc5a51194a4650809096aad9bf796a6013919e",
+          "requires": []
+        },
+        {
+          "id": "C03",
+          "known_at": "2026-08-27T13:00:00Z",
+          "start": 391,
+          "end": 543,
+          "sha256": "563e6a0cd8b33418c738612e8e3852b88b8651361a2f63c7386918dce715733f",
+          "requires": []
+        },
+        {
+          "id": "C04",
+          "known_at": "2026-09-23T10:00:00Z",
+          "start": 544,
+          "end": 709,
+          "sha256": "b538052a40a3c264bd1a880cc3d7e8e351ac6b652f0946e10e42002bf4050ea9",
+          "requires": []
+        },
+        {
+          "id": "C05",
+          "known_at": "2026-10-19T09:00:00Z",
+          "start": 710,
+          "end": 903,
+          "sha256": "91c50b99a367cab92a2f7cb4670274dcb650eb227ff4aea33fc5def7f317e9fd",
+          "requires": []
+        },
+        {
+          "id": "C06",
+          "known_at": "2026-11-23T10:00:00Z",
+          "start": 904,
+          "end": 1098,
+          "sha256": "e6ad3a9a7d6d1eb1aec18e36d5fd0c5e2222dfe9d870a6ec906b6f51502eafae",
+          "requires": [
+            "C05"
+          ]
+        }
+      ]
+    }
+  ]
+}

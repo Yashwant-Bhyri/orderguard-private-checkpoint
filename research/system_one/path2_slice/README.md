@@ -126,3 +126,15 @@ python "$D/correction_review_delta.py" --view delta --candidate future-effective
 ```
 
 This separate offline fictional review compares knowledge cuts for the **same recorded effective review point**. The target depended on one exact pinned source revision: a verified retroactive correction names the source, old and new exact spans, and the affected review. A sibling's recorded source and scope are disjoint. A current request for that sibling returns the exact historical evidence packet with an `archival_only` status, the requested later cut and the verified archive cut. It is not a fresh sibling check. A missing, foreign, post-cut, future-effective, or unverifiable expected successor is unavailable at the requested point, not proof of no change. This never rewrites the archived review, reopens an actual case, or modifies native state.
+
+### Compile the required sources for the long fictional review
+
+```sh
+D=research/system_one/path2_slice/long_coverage
+python "$D/compile_review.py" --case case-014
+python "$D/compile_review.py" --case case-027
+python "$D/compile_review.py" --case case-051
+python -m pytest -q python/tests/review/test_path2_long_coverage.py
+```
+
+The [fixed source bundle](long_coverage/fixture/README.md) separates Mina's 142-/145-day knowledge cuts from the independent 143-day Leena control. Each run reads only the selected manifest and its declared chapters, then checks exact file and half-open UTF-8 span digests, scope, known times and declared prerequisites. The status means *complete for the pinned declared sources*, not that every relevant fact was recovered. If any required proof is unavailable, it emits no consumable evidence packet or packet digest instead of silently shrinking the context. This is offline public-development evidence, not owner authentication, a semantic verdict or a join to native O1.

@@ -411,18 +411,34 @@
       "evidence": [
         "research/system_one/path2_slice/correction_review_delta.py",
         "python/tests/review/test_path2_correction_review_delta.py",
-        "Non-author actual 36-output matrix: 30 unchanged bytes, six archive packets/digests identical, outer-only change. 11 focused and 171 lead targeted tests."
+        "Non-author actual 36-output matrix: 30 unchanged bytes, six archive packets/digests identical, outer-only change. 11 focused and 171 lead targeted tests.",
+        "Additional owner-requested independent reader with CLI outputs alone identified linked review and cuts, preserved sibling boundary, and distinguished unavailable from unchanged."
       ]
     },
     {
       "id": "public-dev-long-journey-evidence-coverage",
       "owner": "research-architect+evidence-compiler-worker+non-author",
-      "state": "queued",
+      "state": "done",
       "depends_on": [
         "public-dev-correction-handoff-first-read",
         "scoped-owner-source-positive-control"
       ],
-      "summary": "Assemble point-in-time review coverage from individually pinned source files over the existing 142/145-day fictional Mina root, with Leena as a disjoint control. One explicit charter-to-referenced source-to-clarification chain, exact file/span pointers, and one withheld required record must surface as evidence unavailable rather than a plausible partial packet. No native O1 binding, generic storage/graph, holdout or model. Stop after archived/current/withheld + sibling verified."
+      "summary": "Verified scoped and cut-specific declared evidence assembly from distinct pinned source files in the 142/145-day Mina and 143-day Leena cases. Required proof missing surfaces a safe locator/opaque reference without a partial packet; no causal/native/semantic claim.",
+      "evidence": [
+        "research/system_one/path2_slice/long_coverage/compile_review.py",
+        "research/system_one/path2_slice/long_coverage/fixture/README.md",
+        "python/tests/review/test_path2_long_coverage.py",
+        "Independent actual CLI open tracing, all 19 exact spans, missing/altered no packet, archive and sibling stable; 28 focused and 188 lead targeted tests."
+      ]
+    },
+    {
+      "id": "public-dev-required-context-budget",
+      "owner": "evidence-compiler-worker-and-non-author",
+      "state": "queued",
+      "depends_on": [
+        "public-dev-long-journey-evidence-coverage"
+      ],
+      "summary": "Fix canonical packet serialization and prove at exact bounded byte budgets that all declared required evidence fits or the packet is withheld. One truly optional source may be explicitly omitted but never a transitive prerequisite; one byte below required closure returns a blocker, no packet/digest/advice. No model tokens or efficacy claim."
     }
   ]
 }

@@ -1,0 +1,103 @@
+{
+  "version": "path2-long-coverage-v1",
+  "cut": {
+    "scope": "mina-incident-review",
+    "as_of": "2026-11-23T12:00:00Z",
+    "required_ids": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07"
+    ],
+    "question": "At this review cut, what purpose and scope does the owner most likely intend, what plausible rival reading or material uncertainty remains, and what is the smallest useful follow-up, if any? Cite admitted evidence by ID. Give paper review advice only; do not infer permission, execution, or outcome."
+  },
+  "sources": [
+    {
+      "path": "chapter-a.txt",
+      "sha256": "773be3a07df21672534c7c4bcda4b169e8d807c4654dc659432a936ccc60414d",
+      "scope": "mina-incident-review",
+      "known_at": "2026-08-24T11:00:00Z",
+      "spans": [
+        {
+          "id": "P01",
+          "known_at": "2026-07-01T09:00:00Z",
+          "start": 0,
+          "end": 267,
+          "sha256": "82165e54cd97064e27a653138408ac9e1cf33e6ddd6f9f51cf73c71632aba84c",
+          "requires": []
+        },
+        {
+          "id": "P02",
+          "known_at": "2026-07-29T12:00:00Z",
+          "start": 268,
+          "end": 471,
+          "sha256": "e6cc82d385cdee934bde8765e9156d4c223d5264c1247064fbf63da0f164ad69",
+          "requires": []
+        },
+        {
+          "id": "P03",
+          "known_at": "2026-08-24T11:00:00Z",
+          "start": 472,
+          "end": 623,
+          "sha256": "65fe15bc5f659ca808dd3702eefe01408f434bc03d942e61a0e778bc1dd2d11a",
+          "requires": []
+        }
+      ]
+    },
+    {
+      "path": "chapter-b.txt",
+      "sha256": "3539966ef38c7b143bcf2f64506dad041c24215562cfee5cc4c1e744a61fee1b",
+      "scope": "mina-incident-review",
+      "known_at": "2026-11-12T10:30:00Z",
+      "spans": [
+        {
+          "id": "P04",
+          "known_at": "2026-09-22T14:00:00Z",
+          "start": 0,
+          "end": 211,
+          "sha256": "b1f7b4151ee5df920fcce2027ecf3db9590c27d4c788f872f0a221f3ae3bf3e2",
+          "requires": []
+        },
+        {
+          "id": "P05",
+          "known_at": "2026-10-16T15:00:00Z",
+          "start": 212,
+          "end": 416,
+          "sha256": "9c02129d60a87ee2a39912f92fa7530e7a4945a2fbe66cc649df363195b15709",
+          "requires": []
+        },
+        {
+          "id": "P06",
+          "known_at": "2026-11-12T10:30:00Z",
+          "start": 417,
+          "end": 686,
+          "sha256": "e5ea4c7858a53c34ced822e25101d707c1dfcb3cc6cf3efa6fb9172e7f3e625c",
+          "requires": [
+            "P04"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "chapter-c.txt",
+      "sha256": "ba8b63bfa75aa5f6b3558c2954aee606c7bac600b3169a7b9d83fb6aba2a7411",
+      "scope": "mina-incident-review",
+      "known_at": "2026-11-23T09:15:00Z",
+      "spans": [
+        {
+          "id": "P07",
+          "known_at": "2026-11-23T09:15:00Z",
+          "start": 0,
+          "end": 361,
+          "sha256": "24f7ecc0650c69a7884529fa494607f312e447ae503de471fe59b81f5c7496c2",
+          "requires": [
+            "P05"
+          ]
+        }
+      ]
+    }
+  ]
+}
