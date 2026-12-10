@@ -328,7 +328,8 @@
       "role": "scout",
       "state": "blocked",
       "needs": [
-        "canonical-intake-oracle-review"
+        "canonical-intake-oracle-review",
+        "native-held-review-consumer-preflight-review"
       ],
       "writes": [],
       "gate": "Observe Path 3 owner-produced persisted scoped review and context across restart with unchanged economics.",
@@ -355,7 +356,7 @@
     {
       "id": "native-held-review-consumer-preflight-review",
       "role": "challenger",
-      "state": "active",
+      "state": "done",
       "needs": [
         "native-held-review-consumer-preflight"
       ],
@@ -364,7 +365,8 @@
       "gate": "Independently verify synthetic checker discrimination, fresh MCP observation and fail-closed official native mode; cannot certify native integration.",
       "pin": "2f02701b3dfb902b58809b492ef109f084c1a5e9",
       "attempt": "workspace/path-1-memory:native-held-review-consumer-preflight-review:challenger:2f02701b3dfb902b58809b492ef109f084c1a5e9",
-      "start_evidence": "Exact reservation verified on PR head, Challenger invoked and then observed running."
+      "start_evidence": "Exact reservation verified on PR head, Challenger invoked and then observed running.",
+      "evidence": "Independent exact pin: 7 of 7 tests and seven actual fresh MCP children with synthetic inputs. Exact UTF-8 proofs, no lag or wrong-scope attachment, sibling unchanged. Native mode exits 3 for absent, empty and pinned synthetic input."
     }
   ]
 }
