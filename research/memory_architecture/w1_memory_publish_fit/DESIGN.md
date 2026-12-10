@@ -1,0 +1,7 @@
+# Full-duration, unscored functional fit
+
+Separately preregister the single feasibility pair after the shortened smoke was independently stopped. Exact unchanged arm code `639ca6c2b1edce3d01d821595afffbf764a89ed1`, frozen publication design `252622e1aa2906d5f6035d264c8fe7afc9bce043`, same full seed 18019, fixed then aware, separate disposable roots; no adaptive repeat. Preserve source, proof and scope pins, schedules, rates, phase, hold, rolling caps, threshold and implementations. This is neither a repeat of the short smoke nor a measured comparison.
+
+Use the existing probe's exact per-arm entry: `--seed 18019 --mode fixed|aware --report <fresh arm file> --raw-arm <fresh raw file>` **without** `--smoke`. Validate exit, 1,140 offered/reconciled operations each, actual matched plan, verified WAL and normal proof gates; no proof during held real publication, ≥3 scheduled corrected reads after release, independently useful B with separately reported own lag, exact final correction and archived/control/foreign checks. Record build/window limits and separate publication gap/queue levels. Cap 90 s/arm, 185 s total. Compact screened counts and report digests only, not native/raw transcripts.
+
+Both arms must pass to advance to a separately preregistered four-pair measured order; this pair is not counted. If either fails, keep fixed, record exact stage and stop without adaptive tuning. Default remains blocked.
