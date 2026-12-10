@@ -546,7 +546,7 @@
     {
       "id": "scoped-mcp-session-reuse-probe",
       "role": "builder",
-      "state": "active",
+      "state": "done",
       "needs": [
         "scoped-mcp-session-reuse-design",
         "scoped-mcp-session-stock-seam"
@@ -559,7 +559,35 @@
       "gate": "Execute exact frozen DESIGN with actual stock stdio in synthetic isolated fresh/retained sessions. Show 12 paired session costs, byte/status/frontier parity, lag and no foreign evidence, restart controls. No product changes.",
       "pin": "9d4952fb3ef4c14412fc1a3aaaa204dad0d612b6",
       "attempt": "workspace/path-1-memory:scoped-mcp-session-reuse-probe:builder:9d4952fb3ef4c14412fc1a3aaaa204dad0d612b6",
-      "start_evidence": "Verified Git reservation 791544b90e99a655697c320c45664c0594a8ebb6; lead invoked Builder and observed running."
+      "start_evidence": "Verified Git reservation 791544b90e99a655697c320c45664c0594a8ebb6; lead invoked Builder and observed running.",
+      "candidate": "9b0a82df288c680b1f7220c40fa2ce6f32503472",
+      "evidence": "Author completed 12 frozen pairs plus 2 warm-up; exact local witnessed artifact f280d04f3a3705561e2fffd7e93c7459452a44bfe7f71fd676dd44ffc3a5f363; no independent acceptance yet."
+    },
+    {
+      "id": "scoped-mcp-session-reuse-independent",
+      "role": "challenger",
+      "state": "reserved",
+      "needs": [
+        "scoped-mcp-session-reuse-probe"
+      ],
+      "review_of": "scoped-mcp-session-reuse-probe",
+      "writes": [],
+      "gate": "Independent exact real-MCP execution and fidelity review of pinned report, freshness, scopes, history, restart and timing design.",
+      "pin": "9b0a82df288c680b1f7220c40fa2ce6f32503472",
+      "attempt": "workspace/path-1-memory:scoped-mcp-session-reuse-independent:challenger:9b0a82df288c680b1f7220c40fa2ce6f32503472"
+    },
+    {
+      "id": "scoped-mcp-session-reuse-evidence-audit",
+      "role": "orchestrator",
+      "state": "reserved",
+      "needs": [
+        "scoped-mcp-session-reuse-probe"
+      ],
+      "review_of": "scoped-mcp-session-reuse-probe",
+      "writes": [],
+      "gate": "Independently audit saved timing arithmetic, phase/child counts and evidence scope; plan actionable decision without repeating runtime reviewer job.",
+      "pin": "9b0a82df288c680b1f7220c40fa2ce6f32503472",
+      "attempt": "workspace/path-1-memory:scoped-mcp-session-reuse-evidence-audit:orchestrator:9b0a82df288c680b1f7220c40fa2ce6f32503472"
     }
   ]
 }
