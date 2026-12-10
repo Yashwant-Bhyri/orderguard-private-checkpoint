@@ -1,0 +1,18 @@
+{
+  "ack_never_makes_receipt_usable": true,
+  "backward_clock_refused": true,
+  "clock_expiry": "MISSING_REQUIRED_CLAIM",
+  "duplicate_observation_retained_exact_one_event": true,
+  "fresh_process_retained_pending_and_ack": true,
+  "optional_lookalike_not_interrupted": true,
+  "publication_lag_queued_nothing": true,
+  "same_frontier_both": {
+    "committed_seq": 5,
+    "head_sha256": "8b9f7cb6d7fdee97aed13ff38c157a14832fbada59b1cd0bf3699442adeb98d1"
+  },
+  "schema": "og.memory-required-context.local-observation/v1",
+  "source_bytes_never_delivered": true,
+  "source_writer_and_publication_byte_identical": true,
+  "supersession": "SUPERSEDED_REQUIRED_DEPENDENCY",
+  "wrong_consumer_and_event_ack_refused": true
+}

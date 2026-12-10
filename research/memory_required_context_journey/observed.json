@@ -1,0 +1,35 @@
+{
+  "actual_mcp_calls": 7,
+  "actual_mcp_processes": 2,
+  "authorizes_action": false,
+  "optional_same_book_worker": {
+    "notices": 0,
+    "optional_excerpt_after": "Café dispatch: ceiling 15 loads.",
+    "optional_excerpt_before": "Café dispatch: ceiling 25 loads.",
+    "required_proof_unchanged": true
+  },
+  "other_book_worker": {
+    "excerpt": "Café dispatch: ceiling 90 loads.",
+    "notices": 0,
+    "required_response_and_disk_identical": true
+  },
+  "required_worker": {
+    "exact_original_archive_preserved": true,
+    "fresh_subscription_status": "REQUIRED_UNCHANGED",
+    "notice_frontier_seq": 15,
+    "notice_reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+    "notices_after_publish": 1,
+    "old_acked_notice_still_durable": true,
+    "prior_excerpt": "Café dispatch: ceiling 25 loads.",
+    "quiet_unpublished_status": "PUBLICATION_LAG",
+    "recipient_died_after_observed_delivery_before_ack": true,
+    "refreshed_excerpt": "Café dispatch: ceiling 15 loads.",
+    "reobservation_did_not_duplicate": true,
+    "replacement_recovered_exact_pending_notice": true,
+    "status_after_ack": "REQUIRED_UNAVAILABLE",
+    "verified_new_receipt_sha256": "98213dc071ad6c41f5a46d876ad690f28073693732bdf6d55351e1569e1aab05"
+  },
+  "schema": "og.memory-required-context-journey/v1",
+  "synthetic_only": true,
+  "trigger": "explicit_host_observation_of_authorized_published_frontier"
+}
