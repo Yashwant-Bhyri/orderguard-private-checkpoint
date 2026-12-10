@@ -112,6 +112,39 @@ def outcome(status, count=0):
     return {"status": status, "reopened": count, "new_jobs": 0, "authorizes_action": False}
 
 
+def verify_older_supersession(layout, binding, subscription, c1, c2, tick, review, dependency):
+    """Recompute the older reason against the exact C2-anchored writer history."""
+    enrollment = binding.enrollment
+    scope = enrollment.scope
+    with native.ReadOnlyStore(binding.db_path) as store, store._transaction():
+        need(registry.snapshot_validator(layout, binding)(store))
+        prior = store._reopen(scope, subscription.prior_receipt_sha256, lambda seq: store._row(scope, seq))
+        prior_spec = inbox.validate_prior(prior, enrollment, tick)
+        original, roots, original_tick = prior_spec
+        need(original.committed_seq < c1.committed_seq and roots == (review,))
+        old_leaf = packet_leaf(prior, scope, review, dependency, original, original_tick)
+        _, old_root = prior["required"]
+        # Validate C2's full prefix, not just a numeric C1 row; C1 must be
+        # part of the same exact completed history.
+        rows = store._prefix(routes.Cut(scope, c2.committed_seq, tick, c2.head_sha256))[:c1.committed_seq]
+        need(rows[-1]["head"] == c1.head_sha256)
+        heads = store._heads(rows, tick)
+        active_root = heads.get(review, [])
+        active_leaf = heads.get(dependency, [])
+        need(len(active_root) == len(active_leaf) == 1 and active_root[0]["seq"] == old_root["seq"]
+             and json.loads(active_root[0]["deps"]) == [old_leaf["seq"]]
+             and original.committed_seq < active_leaf[0]["seq"] <= c1.committed_seq)
+        replacement = store._evidence(active_leaf[0])
+        need(replacement["kind"] in ("source", "revision") and replacement["producer"] == enrollment.producer
+             and replacement["arrival_id"] != old_leaf["arrival_id"]
+             and replacement["source_sha256"] != old_leaf["source_sha256"])
+        observed = inbox.compare_required(
+            prior, prior_spec, c1, rows, tick,
+            lambda prefix, keys, when: inbox._required(store, prefix, keys, when, enrollment.producer),
+        )
+        need(observed == inbox.Observation(c1, tick, "SUPERSEDED_REQUIRED_DEPENDENCY"))
+
+
 def admit(args):
     pin, psha = native._json_file(args.pin, 8192)
     need(psha == args.pin_sha256 and pin["schema"] == PIN_SCHEMA)
@@ -145,7 +178,10 @@ def admit(args):
                           "scope_layout_sha256": sub.layout_sha256, "frontier": asdict(offered)})
     need(event is not None and event["schema"] == inbox.EVENT and args.notice_id == expected_id
          and event["invalidated_frontier"] == asdict(offered) and event["observed_effective_tick"] == tick
-         and event["delivery_state"] == "PENDING" and event["reason"] == "REQUIRED_EVIDENCE_CHANGED")
+         and event["delivery_state"] == "PENDING")
+    reason = event["reason"]
+    older_superseded = matched == "c1" and reason == "SUPERSEDED_REQUIRED_DEPENDENCY"
+    need(reason == "REQUIRED_EVIDENCE_CHANGED" or older_superseded)
 
     def checked_state(s):
         completion = s["completed"][args.job_id]["receipt"]
@@ -163,6 +199,8 @@ def admit(args):
         completion = saved_statement["completed"][args.job_id]["receipt"]
         need(completion["receipt_sha256"] == pin["completed_receipt_sha256"])
         packet_leaf(completion, scope, args.review, pin["dependency"], c2, tick)
+        if older_superseded:
+            verify_older_supersession(layout, binding, sub, c1, c2, tick, args.review, pin["dependency"])
         return outcome("HISTORICAL_PENDING" if matched == "c1" else "DUPLICATE_COMPLETED")
 
     old_leaf, pending = checked_state(saved_statement)

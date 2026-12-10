@@ -1,0 +1,1131 @@
+{
+  "changed": {
+    "all_memory_fixture_bytes_inode_mode_mtime_unchanged": true,
+    "c1_inventory_reason": "REQUIRED_EVIDENCE_CHANGED",
+    "independent_c3_stock_proof_sha256": "d7b956cd16f53b58db6ae4367d2b9e92bd6bfd5574ddd2660b276b719ffa30b6",
+    "initial_job_state": {
+      "completed": {
+        "bell-chime-review": {
+          "receipt": {
+            "authorizes_action": false,
+            "cut": {
+              "committed_seq": 6,
+              "effective_tick": 193,
+              "head_sha256": "3ea26486125faacf84f70c1c68c1cfb68ae0fabc9650321547ed70cca06d9c15",
+              "scope": {
+                "book": "bell-storage",
+                "generation": "winter-17",
+                "tenant": "fictional-instrument-library"
+              }
+            },
+            "optional": [],
+            "optional_truncated": false,
+            "receipt_sha256": "ffebafe6aa2017e9c5c010dceae44095660271c0fb9f619f624f731653aef4f0",
+            "required": [
+              {
+                "arrival_id": "meter-c2",
+                "claim_key": "bell-vibration-limit",
+                "end": 51,
+                "kind": "revision",
+                "producer": "fictional-herbarium-desk",
+                "quote": "Bell vibration limit: 64 micrometers.",
+                "seq": 5,
+                "source_sha256": "6b99cff8b578e5c60abbddf102f415af8aa123c0cbb4ab025c85ebd530569b06",
+                "span_sha256": "def61c191ddc44caf6a8bffd5e7be873851a88cdc6d096236a5db741d8b20613",
+                "start": 14
+              },
+              {
+                "arrival_id": "plan-c2",
+                "claim_key": "fern-cabinet-plan",
+                "end": 44,
+                "kind": "decision",
+                "producer": "fictional-herbarium-desk",
+                "quote": "Inspect chime within 12 hours.",
+                "seq": 6,
+                "source_sha256": "19625b9e4ddd01b0b0a23f3bf48b747bc62da66367876f084d3dcf649050d934",
+                "span_sha256": "fa842e284ba7452d1cd4b17d1109bc415c906957504611bea6c86b4d3905c788",
+                "start": 14
+              }
+            ],
+            "roots": [
+              "fern-cabinet-plan"
+            ],
+            "schema": "orderguard.decision-memory.route/v1",
+            "status": "RESOLVED"
+          },
+          "sha256": "5f9d68ffd1b1067aaaddefc13e5d7ee3028bf6299872d8b5aaf9364bcc031ded"
+        },
+        "unrelated-sheet-review": {
+          "receipt": {
+            "kind": "synthetic-sibling-completion",
+            "result": "sheet binder intact"
+          },
+          "sha256": "d26f1209898baae10b61bbf797786b482b0081ab82b72ec0fa25e2ef16c50112"
+        }
+      },
+      "pending": {},
+      "schema": "og.review-job.synthetic-state/v1"
+    },
+    "job_store_byte_identical_noop_count": 1,
+    "job_transitions": {
+      "changed": {
+        "audit": {
+          "disposable_rw": 0,
+          "inventory_reads": 1,
+          "memory_reads": 0,
+          "sqlite_ro": 2
+        },
+        "offered_cut": {
+          "committed_seq": 4,
+          "head_sha256": "041cfb2d11a1dbdf54d252d881f0d4f23f1b1a89fc5d507223a865fa6c7479cb"
+        },
+        "offered_notice_id": "a6df98d9d2452241bcc6c41cfeb0b38e1c880f262f8628f8d0be78e6f0c3a1f6",
+        "operator_stdout": {
+          "authorizes_action": false,
+          "new_jobs": 0,
+          "reopened": 0,
+          "status": "HISTORICAL_PENDING"
+        },
+        "read_jobs_stdout": {
+          "completed": {
+            "bell-chime-review": {
+              "receipt": {
+                "authorizes_action": false,
+                "cut": {
+                  "committed_seq": 6,
+                  "effective_tick": 193,
+                  "head_sha256": "3ea26486125faacf84f70c1c68c1cfb68ae0fabc9650321547ed70cca06d9c15",
+                  "scope": {
+                    "book": "bell-storage",
+                    "generation": "winter-17",
+                    "tenant": "fictional-instrument-library"
+                  }
+                },
+                "optional": [],
+                "optional_truncated": false,
+                "receipt_sha256": "ffebafe6aa2017e9c5c010dceae44095660271c0fb9f619f624f731653aef4f0",
+                "required": [
+                  {
+                    "arrival_id": "meter-c2",
+                    "claim_key": "bell-vibration-limit",
+                    "end": 51,
+                    "kind": "revision",
+                    "producer": "fictional-herbarium-desk",
+                    "quote": "Bell vibration limit: 64 micrometers.",
+                    "seq": 5,
+                    "source_sha256": "6b99cff8b578e5c60abbddf102f415af8aa123c0cbb4ab025c85ebd530569b06",
+                    "span_sha256": "def61c191ddc44caf6a8bffd5e7be873851a88cdc6d096236a5db741d8b20613",
+                    "start": 14
+                  },
+                  {
+                    "arrival_id": "plan-c2",
+                    "claim_key": "fern-cabinet-plan",
+                    "end": 44,
+                    "kind": "decision",
+                    "producer": "fictional-herbarium-desk",
+                    "quote": "Inspect chime within 12 hours.",
+                    "seq": 6,
+                    "source_sha256": "19625b9e4ddd01b0b0a23f3bf48b747bc62da66367876f084d3dcf649050d934",
+                    "span_sha256": "fa842e284ba7452d1cd4b17d1109bc415c906957504611bea6c86b4d3905c788",
+                    "start": 14
+                  }
+                ],
+                "roots": [
+                  "fern-cabinet-plan"
+                ],
+                "schema": "orderguard.decision-memory.route/v1",
+                "status": "RESOLVED"
+              },
+              "sha256": "5f9d68ffd1b1067aaaddefc13e5d7ee3028bf6299872d8b5aaf9364bcc031ded"
+            },
+            "unrelated-sheet-review": {
+              "receipt": {
+                "kind": "synthetic-sibling-completion",
+                "result": "sheet binder intact"
+              },
+              "sha256": "d26f1209898baae10b61bbf797786b482b0081ab82b72ec0fa25e2ef16c50112"
+            }
+          },
+          "pending": {},
+          "schema": "og.review-job.synthetic-state/v1"
+        }
+      }
+    },
+    "separate_stock_inventory_after": {
+      "authorizes_action": false,
+      "authorizes_reuse": false,
+      "events": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "a6df98d9d2452241bcc6c41cfeb0b38e1c880f262f8628f8d0be78e6f0c3a1f6",
+          "invalidated_frontier": {
+            "committed_seq": 4,
+            "head_sha256": "041cfb2d11a1dbdf54d252d881f0d4f23f1b1a89fc5d507223a865fa6c7479cb"
+          },
+          "observed_effective_tick": 193,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "PENDING",
+          "event_id": "a20a9eb245569da63e09b22cfd74381539b4871632c0185e0d2eeafe581a2bf2",
+          "invalidated_frontier": {
+            "committed_seq": 6,
+            "head_sha256": "3ea26486125faacf84f70c1c68c1cfb68ae0fabc9650321547ed70cca06d9c15"
+          },
+          "observed_effective_tick": 193,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "PENDING",
+          "event_id": "8fa5e72d06d3779e388f59999172f6684580e3fa12f88fca3cd10c1effeb1dd0",
+          "invalidated_frontier": {
+            "committed_seq": 8,
+            "head_sha256": "ae78b0b71f346d99b77c274ef68ea4110cee9aa2b5c5aa772810e6c92855f4ab"
+          },
+          "observed_effective_tick": 193,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "schema": "og.memory-required-context.result/v1",
+      "status": "INBOX"
+    },
+    "separate_stock_inventory_before": {
+      "authorizes_action": false,
+      "authorizes_reuse": false,
+      "events": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "a6df98d9d2452241bcc6c41cfeb0b38e1c880f262f8628f8d0be78e6f0c3a1f6",
+          "invalidated_frontier": {
+            "committed_seq": 4,
+            "head_sha256": "041cfb2d11a1dbdf54d252d881f0d4f23f1b1a89fc5d507223a865fa6c7479cb"
+          },
+          "observed_effective_tick": 193,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "PENDING",
+          "event_id": "a20a9eb245569da63e09b22cfd74381539b4871632c0185e0d2eeafe581a2bf2",
+          "invalidated_frontier": {
+            "committed_seq": 6,
+            "head_sha256": "3ea26486125faacf84f70c1c68c1cfb68ae0fabc9650321547ed70cca06d9c15"
+          },
+          "observed_effective_tick": 193,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "PENDING",
+          "event_id": "8fa5e72d06d3779e388f59999172f6684580e3fa12f88fca3cd10c1effeb1dd0",
+          "invalidated_frontier": {
+            "committed_seq": 8,
+            "head_sha256": "ae78b0b71f346d99b77c274ef68ea4110cee9aa2b5c5aa772810e6c92855f4ab"
+          },
+          "observed_effective_tick": 193,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "schema": "og.memory-required-context.result/v1",
+      "status": "INBOX"
+    }
+  },
+  "reason_only": {
+    "all_memory_fixture_bytes_inode_mode_mtime_unchanged": true,
+    "c1_inventory_reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+    "independent_c3_stock_proof_sha256": "d7b956cd16f53b58db6ae4367d2b9e92bd6bfd5574ddd2660b276b719ffa30b6",
+    "initial_job_state": {
+      "completed": {
+        "bell-chime-review": {
+          "receipt": {
+            "authorizes_action": false,
+            "cut": {
+              "committed_seq": 6,
+              "effective_tick": 193,
+              "head_sha256": "3ea26486125faacf84f70c1c68c1cfb68ae0fabc9650321547ed70cca06d9c15",
+              "scope": {
+                "book": "bell-storage",
+                "generation": "winter-17",
+                "tenant": "fictional-instrument-library"
+              }
+            },
+            "optional": [],
+            "optional_truncated": false,
+            "receipt_sha256": "ffebafe6aa2017e9c5c010dceae44095660271c0fb9f619f624f731653aef4f0",
+            "required": [
+              {
+                "arrival_id": "meter-c2",
+                "claim_key": "bell-vibration-limit",
+                "end": 51,
+                "kind": "revision",
+                "producer": "fictional-herbarium-desk",
+                "quote": "Bell vibration limit: 64 micrometers.",
+                "seq": 5,
+                "source_sha256": "6b99cff8b578e5c60abbddf102f415af8aa123c0cbb4ab025c85ebd530569b06",
+                "span_sha256": "def61c191ddc44caf6a8bffd5e7be873851a88cdc6d096236a5db741d8b20613",
+                "start": 14
+              },
+              {
+                "arrival_id": "plan-c2",
+                "claim_key": "fern-cabinet-plan",
+                "end": 44,
+                "kind": "decision",
+                "producer": "fictional-herbarium-desk",
+                "quote": "Inspect chime within 12 hours.",
+                "seq": 6,
+                "source_sha256": "19625b9e4ddd01b0b0a23f3bf48b747bc62da66367876f084d3dcf649050d934",
+                "span_sha256": "fa842e284ba7452d1cd4b17d1109bc415c906957504611bea6c86b4d3905c788",
+                "start": 14
+              }
+            ],
+            "roots": [
+              "fern-cabinet-plan"
+            ],
+            "schema": "orderguard.decision-memory.route/v1",
+            "status": "RESOLVED"
+          },
+          "sha256": "5f9d68ffd1b1067aaaddefc13e5d7ee3028bf6299872d8b5aaf9364bcc031ded"
+        },
+        "unrelated-sheet-review": {
+          "receipt": {
+            "kind": "synthetic-sibling-completion",
+            "result": "sheet binder intact"
+          },
+          "sha256": "d26f1209898baae10b61bbf797786b482b0081ab82b72ec0fa25e2ef16c50112"
+        }
+      },
+      "pending": {},
+      "schema": "og.review-job.synthetic-state/v1"
+    },
+    "job_store_byte_identical_noop_count": 1,
+    "job_transitions": {
+      "reason_only": {
+        "audit": {
+          "disposable_rw": 0,
+          "inventory_reads": 1,
+          "memory_reads": 0,
+          "sqlite_ro": 3
+        },
+        "offered_cut": {
+          "committed_seq": 4,
+          "head_sha256": "041cfb2d11a1dbdf54d252d881f0d4f23f1b1a89fc5d507223a865fa6c7479cb"
+        },
+        "offered_notice_id": "dc95564bf10a867b9f4dfbc230c600e97ac5907904d295fed36c65a081bcc6ac",
+        "operator_stdout": {
+          "authorizes_action": false,
+          "new_jobs": 0,
+          "reopened": 0,
+          "status": "WITHHELD_UNVERIFIED"
+        },
+        "read_jobs_stdout": {
+          "completed": {
+            "bell-chime-review": {
+              "receipt": {
+                "authorizes_action": false,
+                "cut": {
+                  "committed_seq": 6,
+                  "effective_tick": 193,
+                  "head_sha256": "3ea26486125faacf84f70c1c68c1cfb68ae0fabc9650321547ed70cca06d9c15",
+                  "scope": {
+                    "book": "bell-storage",
+                    "generation": "winter-17",
+                    "tenant": "fictional-instrument-library"
+                  }
+                },
+                "optional": [],
+                "optional_truncated": false,
+                "receipt_sha256": "ffebafe6aa2017e9c5c010dceae44095660271c0fb9f619f624f731653aef4f0",
+                "required": [
+                  {
+                    "arrival_id": "meter-c2",
+                    "claim_key": "bell-vibration-limit",
+                    "end": 51,
+                    "kind": "revision",
+                    "producer": "fictional-herbarium-desk",
+                    "quote": "Bell vibration limit: 64 micrometers.",
+                    "seq": 5,
+                    "source_sha256": "6b99cff8b578e5c60abbddf102f415af8aa123c0cbb4ab025c85ebd530569b06",
+                    "span_sha256": "def61c191ddc44caf6a8bffd5e7be873851a88cdc6d096236a5db741d8b20613",
+                    "start": 14
+                  },
+                  {
+                    "arrival_id": "plan-c2",
+                    "claim_key": "fern-cabinet-plan",
+                    "end": 44,
+                    "kind": "decision",
+                    "producer": "fictional-herbarium-desk",
+                    "quote": "Inspect chime within 12 hours.",
+                    "seq": 6,
+                    "source_sha256": "19625b9e4ddd01b0b0a23f3bf48b747bc62da66367876f084d3dcf649050d934",
+                    "span_sha256": "fa842e284ba7452d1cd4b17d1109bc415c906957504611bea6c86b4d3905c788",
+                    "start": 14
+                  }
+                ],
+                "roots": [
+                  "fern-cabinet-plan"
+                ],
+                "schema": "orderguard.decision-memory.route/v1",
+                "status": "RESOLVED"
+              },
+              "sha256": "5f9d68ffd1b1067aaaddefc13e5d7ee3028bf6299872d8b5aaf9364bcc031ded"
+            },
+            "unrelated-sheet-review": {
+              "receipt": {
+                "kind": "synthetic-sibling-completion",
+                "result": "sheet binder intact"
+              },
+              "sha256": "d26f1209898baae10b61bbf797786b482b0081ab82b72ec0fa25e2ef16c50112"
+            }
+          },
+          "pending": {},
+          "schema": "og.review-job.synthetic-state/v1"
+        }
+      }
+    },
+    "separate_stock_inventory_after": {
+      "authorizes_action": false,
+      "authorizes_reuse": false,
+      "events": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "dc95564bf10a867b9f4dfbc230c600e97ac5907904d295fed36c65a081bcc6ac",
+          "invalidated_frontier": {
+            "committed_seq": 4,
+            "head_sha256": "041cfb2d11a1dbdf54d252d881f0d4f23f1b1a89fc5d507223a865fa6c7479cb"
+          },
+          "observed_effective_tick": 193,
+          "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "PENDING",
+          "event_id": "d9cfc9a63a4b2ea203ed696b80cefd4968c7c931ec88cacaecac4cfe90ea523e",
+          "invalidated_frontier": {
+            "committed_seq": 6,
+            "head_sha256": "3ea26486125faacf84f70c1c68c1cfb68ae0fabc9650321547ed70cca06d9c15"
+          },
+          "observed_effective_tick": 193,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "PENDING",
+          "event_id": "149616c4e8dbb0190d14736313ac6eff191dffcafd11b29d800a513690600bcf",
+          "invalidated_frontier": {
+            "committed_seq": 8,
+            "head_sha256": "ae78b0b71f346d99b77c274ef68ea4110cee9aa2b5c5aa772810e6c92855f4ab"
+          },
+          "observed_effective_tick": 193,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "schema": "og.memory-required-context.result/v1",
+      "status": "INBOX"
+    },
+    "separate_stock_inventory_before": {
+      "authorizes_action": false,
+      "authorizes_reuse": false,
+      "events": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "dc95564bf10a867b9f4dfbc230c600e97ac5907904d295fed36c65a081bcc6ac",
+          "invalidated_frontier": {
+            "committed_seq": 4,
+            "head_sha256": "041cfb2d11a1dbdf54d252d881f0d4f23f1b1a89fc5d507223a865fa6c7479cb"
+          },
+          "observed_effective_tick": 193,
+          "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "PENDING",
+          "event_id": "d9cfc9a63a4b2ea203ed696b80cefd4968c7c931ec88cacaecac4cfe90ea523e",
+          "invalidated_frontier": {
+            "committed_seq": 6,
+            "head_sha256": "3ea26486125faacf84f70c1c68c1cfb68ae0fabc9650321547ed70cca06d9c15"
+          },
+          "observed_effective_tick": 193,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "PENDING",
+          "event_id": "149616c4e8dbb0190d14736313ac6eff191dffcafd11b29d800a513690600bcf",
+          "invalidated_frontier": {
+            "committed_seq": 8,
+            "head_sha256": "ae78b0b71f346d99b77c274ef68ea4110cee9aa2b5c5aa772810e6c92855f4ab"
+          },
+          "observed_effective_tick": 193,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "schema": "og.memory-required-context.result/v1",
+      "status": "INBOX"
+    }
+  },
+  "superseded": {
+    "all_memory_fixture_bytes_inode_mode_mtime_unchanged": true,
+    "c1_inventory_reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+    "independent_c3_stock_proof_sha256": "3a1f7dea00447e76b5037b8d4f861a0fda76be3b62b23730c31637db5ab9aec7",
+    "initial_job_state": {
+      "completed": {
+        "bell-chime-review": {
+          "receipt": {
+            "authorizes_action": false,
+            "cut": {
+              "committed_seq": 5,
+              "effective_tick": 193,
+              "head_sha256": "d1825ac48e97ac592a88b5ddf986862b394495ccaf0dcc1bf7eeaf0eb2ec0543",
+              "scope": {
+                "book": "bell-storage",
+                "generation": "winter-17",
+                "tenant": "fictional-instrument-library"
+              }
+            },
+            "optional": [],
+            "optional_truncated": false,
+            "receipt_sha256": "9c767e79be83c408f7f8b88904d3f9f28199f3eb5ef8b59b8b8122986043d085",
+            "required": [
+              {
+                "arrival_id": "meter-c2",
+                "claim_key": "bell-vibration-limit",
+                "end": 51,
+                "kind": "revision",
+                "producer": "fictional-herbarium-desk",
+                "quote": "Bell vibration limit: 64 micrometers.",
+                "seq": 4,
+                "source_sha256": "6b99cff8b578e5c60abbddf102f415af8aa123c0cbb4ab025c85ebd530569b06",
+                "span_sha256": "def61c191ddc44caf6a8bffd5e7be873851a88cdc6d096236a5db741d8b20613",
+                "start": 14
+              },
+              {
+                "arrival_id": "plan-c2",
+                "claim_key": "fern-cabinet-plan",
+                "end": 44,
+                "kind": "decision",
+                "producer": "fictional-herbarium-desk",
+                "quote": "Inspect chime within 12 hours.",
+                "seq": 5,
+                "source_sha256": "19625b9e4ddd01b0b0a23f3bf48b747bc62da66367876f084d3dcf649050d934",
+                "span_sha256": "fa842e284ba7452d1cd4b17d1109bc415c906957504611bea6c86b4d3905c788",
+                "start": 14
+              }
+            ],
+            "roots": [
+              "fern-cabinet-plan"
+            ],
+            "schema": "orderguard.decision-memory.route/v1",
+            "status": "RESOLVED"
+          },
+          "sha256": "e9b4b4ac7fccc9df069b9e12dfc2c9207db98493764b8773b9e7c81336580bf6"
+        },
+        "unrelated-sheet-review": {
+          "receipt": {
+            "kind": "synthetic-sibling-completion",
+            "result": "sheet binder intact"
+          },
+          "sha256": "d26f1209898baae10b61bbf797786b482b0081ab82b72ec0fa25e2ef16c50112"
+        }
+      },
+      "pending": {},
+      "schema": "og.review-job.synthetic-state/v1"
+    },
+    "job_store_byte_identical_noop_count": 5,
+    "job_transitions": {
+      "exact_completed": {
+        "audit": {
+          "disposable_rw": 0,
+          "inventory_reads": 1,
+          "memory_reads": 0,
+          "sqlite_ro": 2
+        },
+        "offered_cut": {
+          "committed_seq": 5,
+          "head_sha256": "d1825ac48e97ac592a88b5ddf986862b394495ccaf0dcc1bf7eeaf0eb2ec0543"
+        },
+        "offered_notice_id": "79a55cd15e74ecfbd369c88439af50de5c5e41af163f474eb7462a8200f30a25",
+        "operator_stdout": {
+          "authorizes_action": false,
+          "new_jobs": 0,
+          "reopened": 0,
+          "status": "DUPLICATE_COMPLETED"
+        },
+        "read_jobs_stdout": {
+          "completed": {
+            "bell-chime-review": {
+              "receipt": {
+                "authorizes_action": false,
+                "cut": {
+                  "committed_seq": 5,
+                  "effective_tick": 193,
+                  "head_sha256": "d1825ac48e97ac592a88b5ddf986862b394495ccaf0dcc1bf7eeaf0eb2ec0543",
+                  "scope": {
+                    "book": "bell-storage",
+                    "generation": "winter-17",
+                    "tenant": "fictional-instrument-library"
+                  }
+                },
+                "optional": [],
+                "optional_truncated": false,
+                "receipt_sha256": "9c767e79be83c408f7f8b88904d3f9f28199f3eb5ef8b59b8b8122986043d085",
+                "required": [
+                  {
+                    "arrival_id": "meter-c2",
+                    "claim_key": "bell-vibration-limit",
+                    "end": 51,
+                    "kind": "revision",
+                    "producer": "fictional-herbarium-desk",
+                    "quote": "Bell vibration limit: 64 micrometers.",
+                    "seq": 4,
+                    "source_sha256": "6b99cff8b578e5c60abbddf102f415af8aa123c0cbb4ab025c85ebd530569b06",
+                    "span_sha256": "def61c191ddc44caf6a8bffd5e7be873851a88cdc6d096236a5db741d8b20613",
+                    "start": 14
+                  },
+                  {
+                    "arrival_id": "plan-c2",
+                    "claim_key": "fern-cabinet-plan",
+                    "end": 44,
+                    "kind": "decision",
+                    "producer": "fictional-herbarium-desk",
+                    "quote": "Inspect chime within 12 hours.",
+                    "seq": 5,
+                    "source_sha256": "19625b9e4ddd01b0b0a23f3bf48b747bc62da66367876f084d3dcf649050d934",
+                    "span_sha256": "fa842e284ba7452d1cd4b17d1109bc415c906957504611bea6c86b4d3905c788",
+                    "start": 14
+                  }
+                ],
+                "roots": [
+                  "fern-cabinet-plan"
+                ],
+                "schema": "orderguard.decision-memory.route/v1",
+                "status": "RESOLVED"
+              },
+              "sha256": "e9b4b4ac7fccc9df069b9e12dfc2c9207db98493764b8773b9e7c81336580bf6"
+            },
+            "unrelated-sheet-review": {
+              "receipt": {
+                "kind": "synthetic-sibling-completion",
+                "result": "sheet binder intact"
+              },
+              "sha256": "d26f1209898baae10b61bbf797786b482b0081ab82b72ec0fa25e2ef16c50112"
+            }
+          },
+          "pending": {},
+          "schema": "og.review-job.synthetic-state/v1"
+        }
+      },
+      "exact_newer_repeat": {
+        "audit": {
+          "disposable_rw": 0,
+          "inventory_reads": 1,
+          "memory_reads": 1,
+          "sqlite_ro": 3
+        },
+        "offered_cut": {
+          "committed_seq": 7,
+          "head_sha256": "db0a4348ef629760501750d78cf4886150ff8b1ecbac52cbb4503a2778c34b3b"
+        },
+        "offered_notice_id": "979fd4fe4e6c79897d3cf0de7de2d307a1e27334c48825c8160f26514d6ecb56",
+        "operator_stdout": {
+          "authorizes_action": false,
+          "new_jobs": 0,
+          "reopened": 0,
+          "status": "DUPLICATE_PENDING"
+        },
+        "read_jobs_stdout": {
+          "completed": {
+            "bell-chime-review": {
+              "receipt": {
+                "authorizes_action": false,
+                "cut": {
+                  "committed_seq": 5,
+                  "effective_tick": 193,
+                  "head_sha256": "d1825ac48e97ac592a88b5ddf986862b394495ccaf0dcc1bf7eeaf0eb2ec0543",
+                  "scope": {
+                    "book": "bell-storage",
+                    "generation": "winter-17",
+                    "tenant": "fictional-instrument-library"
+                  }
+                },
+                "optional": [],
+                "optional_truncated": false,
+                "receipt_sha256": "9c767e79be83c408f7f8b88904d3f9f28199f3eb5ef8b59b8b8122986043d085",
+                "required": [
+                  {
+                    "arrival_id": "meter-c2",
+                    "claim_key": "bell-vibration-limit",
+                    "end": 51,
+                    "kind": "revision",
+                    "producer": "fictional-herbarium-desk",
+                    "quote": "Bell vibration limit: 64 micrometers.",
+                    "seq": 4,
+                    "source_sha256": "6b99cff8b578e5c60abbddf102f415af8aa123c0cbb4ab025c85ebd530569b06",
+                    "span_sha256": "def61c191ddc44caf6a8bffd5e7be873851a88cdc6d096236a5db741d8b20613",
+                    "start": 14
+                  },
+                  {
+                    "arrival_id": "plan-c2",
+                    "claim_key": "fern-cabinet-plan",
+                    "end": 44,
+                    "kind": "decision",
+                    "producer": "fictional-herbarium-desk",
+                    "quote": "Inspect chime within 12 hours.",
+                    "seq": 5,
+                    "source_sha256": "19625b9e4ddd01b0b0a23f3bf48b747bc62da66367876f084d3dcf649050d934",
+                    "span_sha256": "fa842e284ba7452d1cd4b17d1109bc415c906957504611bea6c86b4d3905c788",
+                    "start": 14
+                  }
+                ],
+                "roots": [
+                  "fern-cabinet-plan"
+                ],
+                "schema": "orderguard.decision-memory.route/v1",
+                "status": "RESOLVED"
+              },
+              "sha256": "e9b4b4ac7fccc9df069b9e12dfc2c9207db98493764b8773b9e7c81336580bf6"
+            },
+            "unrelated-sheet-review": {
+              "receipt": {
+                "kind": "synthetic-sibling-completion",
+                "result": "sheet binder intact"
+              },
+              "sha256": "d26f1209898baae10b61bbf797786b482b0081ab82b72ec0fa25e2ef16c50112"
+            }
+          },
+          "pending": {
+            "bell-chime-review": {
+              "evidence_receipt_sha256": "3a1f7dea00447e76b5037b8d4f861a0fda76be3b62b23730c31637db5ab9aec7",
+              "notice_id": "979fd4fe4e6c79897d3cf0de7de2d307a1e27334c48825c8160f26514d6ecb56",
+              "sequence": 7,
+              "writer_head": "db0a4348ef629760501750d78cf4886150ff8b1ecbac52cbb4503a2778c34b3b"
+            }
+          },
+          "schema": "og.review-job.synthetic-state/v1"
+        }
+      },
+      "genuine_newer": {
+        "audit": {
+          "disposable_rw": 1,
+          "inventory_reads": 1,
+          "memory_reads": 1,
+          "sqlite_ro": 3
+        },
+        "offered_cut": {
+          "committed_seq": 7,
+          "head_sha256": "db0a4348ef629760501750d78cf4886150ff8b1ecbac52cbb4503a2778c34b3b"
+        },
+        "offered_notice_id": "979fd4fe4e6c79897d3cf0de7de2d307a1e27334c48825c8160f26514d6ecb56",
+        "operator_stdout": {
+          "authorizes_action": false,
+          "new_jobs": 0,
+          "reopened": 1,
+          "status": "REOPENED_PENDING"
+        },
+        "read_jobs_stdout": {
+          "completed": {
+            "bell-chime-review": {
+              "receipt": {
+                "authorizes_action": false,
+                "cut": {
+                  "committed_seq": 5,
+                  "effective_tick": 193,
+                  "head_sha256": "d1825ac48e97ac592a88b5ddf986862b394495ccaf0dcc1bf7eeaf0eb2ec0543",
+                  "scope": {
+                    "book": "bell-storage",
+                    "generation": "winter-17",
+                    "tenant": "fictional-instrument-library"
+                  }
+                },
+                "optional": [],
+                "optional_truncated": false,
+                "receipt_sha256": "9c767e79be83c408f7f8b88904d3f9f28199f3eb5ef8b59b8b8122986043d085",
+                "required": [
+                  {
+                    "arrival_id": "meter-c2",
+                    "claim_key": "bell-vibration-limit",
+                    "end": 51,
+                    "kind": "revision",
+                    "producer": "fictional-herbarium-desk",
+                    "quote": "Bell vibration limit: 64 micrometers.",
+                    "seq": 4,
+                    "source_sha256": "6b99cff8b578e5c60abbddf102f415af8aa123c0cbb4ab025c85ebd530569b06",
+                    "span_sha256": "def61c191ddc44caf6a8bffd5e7be873851a88cdc6d096236a5db741d8b20613",
+                    "start": 14
+                  },
+                  {
+                    "arrival_id": "plan-c2",
+                    "claim_key": "fern-cabinet-plan",
+                    "end": 44,
+                    "kind": "decision",
+                    "producer": "fictional-herbarium-desk",
+                    "quote": "Inspect chime within 12 hours.",
+                    "seq": 5,
+                    "source_sha256": "19625b9e4ddd01b0b0a23f3bf48b747bc62da66367876f084d3dcf649050d934",
+                    "span_sha256": "fa842e284ba7452d1cd4b17d1109bc415c906957504611bea6c86b4d3905c788",
+                    "start": 14
+                  }
+                ],
+                "roots": [
+                  "fern-cabinet-plan"
+                ],
+                "schema": "orderguard.decision-memory.route/v1",
+                "status": "RESOLVED"
+              },
+              "sha256": "e9b4b4ac7fccc9df069b9e12dfc2c9207db98493764b8773b9e7c81336580bf6"
+            },
+            "unrelated-sheet-review": {
+              "receipt": {
+                "kind": "synthetic-sibling-completion",
+                "result": "sheet binder intact"
+              },
+              "sha256": "d26f1209898baae10b61bbf797786b482b0081ab82b72ec0fa25e2ef16c50112"
+            }
+          },
+          "pending": {
+            "bell-chime-review": {
+              "evidence_receipt_sha256": "3a1f7dea00447e76b5037b8d4f861a0fda76be3b62b23730c31637db5ab9aec7",
+              "notice_id": "979fd4fe4e6c79897d3cf0de7de2d307a1e27334c48825c8160f26514d6ecb56",
+              "sequence": 7,
+              "writer_head": "db0a4348ef629760501750d78cf4886150ff8b1ecbac52cbb4503a2778c34b3b"
+            }
+          },
+          "schema": "og.review-job.synthetic-state/v1"
+        }
+      },
+      "older_1": {
+        "audit": {
+          "disposable_rw": 0,
+          "inventory_reads": 1,
+          "memory_reads": 0,
+          "sqlite_ro": 3
+        },
+        "offered_cut": {
+          "committed_seq": 3,
+          "head_sha256": "6599a7ca7c0acf25c13b0a12165cc54fb6e1711dd9f6b8814f750ef63ff620f8"
+        },
+        "offered_notice_id": "f455dcd5f31e4ddaf1bbd94fe8340bbe9b1b6657fa8cd4b7b965faea5292af33",
+        "operator_stdout": {
+          "authorizes_action": false,
+          "new_jobs": 0,
+          "reopened": 0,
+          "status": "HISTORICAL_PENDING"
+        },
+        "read_jobs_stdout": {
+          "completed": {
+            "bell-chime-review": {
+              "receipt": {
+                "authorizes_action": false,
+                "cut": {
+                  "committed_seq": 5,
+                  "effective_tick": 193,
+                  "head_sha256": "d1825ac48e97ac592a88b5ddf986862b394495ccaf0dcc1bf7eeaf0eb2ec0543",
+                  "scope": {
+                    "book": "bell-storage",
+                    "generation": "winter-17",
+                    "tenant": "fictional-instrument-library"
+                  }
+                },
+                "optional": [],
+                "optional_truncated": false,
+                "receipt_sha256": "9c767e79be83c408f7f8b88904d3f9f28199f3eb5ef8b59b8b8122986043d085",
+                "required": [
+                  {
+                    "arrival_id": "meter-c2",
+                    "claim_key": "bell-vibration-limit",
+                    "end": 51,
+                    "kind": "revision",
+                    "producer": "fictional-herbarium-desk",
+                    "quote": "Bell vibration limit: 64 micrometers.",
+                    "seq": 4,
+                    "source_sha256": "6b99cff8b578e5c60abbddf102f415af8aa123c0cbb4ab025c85ebd530569b06",
+                    "span_sha256": "def61c191ddc44caf6a8bffd5e7be873851a88cdc6d096236a5db741d8b20613",
+                    "start": 14
+                  },
+                  {
+                    "arrival_id": "plan-c2",
+                    "claim_key": "fern-cabinet-plan",
+                    "end": 44,
+                    "kind": "decision",
+                    "producer": "fictional-herbarium-desk",
+                    "quote": "Inspect chime within 12 hours.",
+                    "seq": 5,
+                    "source_sha256": "19625b9e4ddd01b0b0a23f3bf48b747bc62da66367876f084d3dcf649050d934",
+                    "span_sha256": "fa842e284ba7452d1cd4b17d1109bc415c906957504611bea6c86b4d3905c788",
+                    "start": 14
+                  }
+                ],
+                "roots": [
+                  "fern-cabinet-plan"
+                ],
+                "schema": "orderguard.decision-memory.route/v1",
+                "status": "RESOLVED"
+              },
+              "sha256": "e9b4b4ac7fccc9df069b9e12dfc2c9207db98493764b8773b9e7c81336580bf6"
+            },
+            "unrelated-sheet-review": {
+              "receipt": {
+                "kind": "synthetic-sibling-completion",
+                "result": "sheet binder intact"
+              },
+              "sha256": "d26f1209898baae10b61bbf797786b482b0081ab82b72ec0fa25e2ef16c50112"
+            }
+          },
+          "pending": {},
+          "schema": "og.review-job.synthetic-state/v1"
+        }
+      },
+      "older_2": {
+        "audit": {
+          "disposable_rw": 0,
+          "inventory_reads": 1,
+          "memory_reads": 0,
+          "sqlite_ro": 3
+        },
+        "offered_cut": {
+          "committed_seq": 3,
+          "head_sha256": "6599a7ca7c0acf25c13b0a12165cc54fb6e1711dd9f6b8814f750ef63ff620f8"
+        },
+        "offered_notice_id": "f455dcd5f31e4ddaf1bbd94fe8340bbe9b1b6657fa8cd4b7b965faea5292af33",
+        "operator_stdout": {
+          "authorizes_action": false,
+          "new_jobs": 0,
+          "reopened": 0,
+          "status": "HISTORICAL_PENDING"
+        },
+        "read_jobs_stdout": {
+          "completed": {
+            "bell-chime-review": {
+              "receipt": {
+                "authorizes_action": false,
+                "cut": {
+                  "committed_seq": 5,
+                  "effective_tick": 193,
+                  "head_sha256": "d1825ac48e97ac592a88b5ddf986862b394495ccaf0dcc1bf7eeaf0eb2ec0543",
+                  "scope": {
+                    "book": "bell-storage",
+                    "generation": "winter-17",
+                    "tenant": "fictional-instrument-library"
+                  }
+                },
+                "optional": [],
+                "optional_truncated": false,
+                "receipt_sha256": "9c767e79be83c408f7f8b88904d3f9f28199f3eb5ef8b59b8b8122986043d085",
+                "required": [
+                  {
+                    "arrival_id": "meter-c2",
+                    "claim_key": "bell-vibration-limit",
+                    "end": 51,
+                    "kind": "revision",
+                    "producer": "fictional-herbarium-desk",
+                    "quote": "Bell vibration limit: 64 micrometers.",
+                    "seq": 4,
+                    "source_sha256": "6b99cff8b578e5c60abbddf102f415af8aa123c0cbb4ab025c85ebd530569b06",
+                    "span_sha256": "def61c191ddc44caf6a8bffd5e7be873851a88cdc6d096236a5db741d8b20613",
+                    "start": 14
+                  },
+                  {
+                    "arrival_id": "plan-c2",
+                    "claim_key": "fern-cabinet-plan",
+                    "end": 44,
+                    "kind": "decision",
+                    "producer": "fictional-herbarium-desk",
+                    "quote": "Inspect chime within 12 hours.",
+                    "seq": 5,
+                    "source_sha256": "19625b9e4ddd01b0b0a23f3bf48b747bc62da66367876f084d3dcf649050d934",
+                    "span_sha256": "fa842e284ba7452d1cd4b17d1109bc415c906957504611bea6c86b4d3905c788",
+                    "start": 14
+                  }
+                ],
+                "roots": [
+                  "fern-cabinet-plan"
+                ],
+                "schema": "orderguard.decision-memory.route/v1",
+                "status": "RESOLVED"
+              },
+              "sha256": "e9b4b4ac7fccc9df069b9e12dfc2c9207db98493764b8773b9e7c81336580bf6"
+            },
+            "unrelated-sheet-review": {
+              "receipt": {
+                "kind": "synthetic-sibling-completion",
+                "result": "sheet binder intact"
+              },
+              "sha256": "d26f1209898baae10b61bbf797786b482b0081ab82b72ec0fa25e2ef16c50112"
+            }
+          },
+          "pending": {},
+          "schema": "og.review-job.synthetic-state/v1"
+        }
+      },
+      "same_sequence_wrong_head": {
+        "audit": {
+          "disposable_rw": 0,
+          "inventory_reads": 0,
+          "memory_reads": 0,
+          "sqlite_ro": 0
+        },
+        "offered_cut": {
+          "committed_seq": 5,
+          "head_sha256": "32491c6adbdb4780e339515f25b6850caf1cee5f0179161794994958f96a06d5"
+        },
+        "offered_notice_id": "bcf8396beb5afdda7ea078dedf7903d7ed2d1152a845d9c3db4c5e320be2346c",
+        "operator_stdout": {
+          "authorizes_action": false,
+          "new_jobs": 0,
+          "reopened": 0,
+          "status": "WITHHELD_UNVERIFIED"
+        },
+        "read_jobs_stdout": {
+          "completed": {
+            "bell-chime-review": {
+              "receipt": {
+                "authorizes_action": false,
+                "cut": {
+                  "committed_seq": 5,
+                  "effective_tick": 193,
+                  "head_sha256": "d1825ac48e97ac592a88b5ddf986862b394495ccaf0dcc1bf7eeaf0eb2ec0543",
+                  "scope": {
+                    "book": "bell-storage",
+                    "generation": "winter-17",
+                    "tenant": "fictional-instrument-library"
+                  }
+                },
+                "optional": [],
+                "optional_truncated": false,
+                "receipt_sha256": "9c767e79be83c408f7f8b88904d3f9f28199f3eb5ef8b59b8b8122986043d085",
+                "required": [
+                  {
+                    "arrival_id": "meter-c2",
+                    "claim_key": "bell-vibration-limit",
+                    "end": 51,
+                    "kind": "revision",
+                    "producer": "fictional-herbarium-desk",
+                    "quote": "Bell vibration limit: 64 micrometers.",
+                    "seq": 4,
+                    "source_sha256": "6b99cff8b578e5c60abbddf102f415af8aa123c0cbb4ab025c85ebd530569b06",
+                    "span_sha256": "def61c191ddc44caf6a8bffd5e7be873851a88cdc6d096236a5db741d8b20613",
+                    "start": 14
+                  },
+                  {
+                    "arrival_id": "plan-c2",
+                    "claim_key": "fern-cabinet-plan",
+                    "end": 44,
+                    "kind": "decision",
+                    "producer": "fictional-herbarium-desk",
+                    "quote": "Inspect chime within 12 hours.",
+                    "seq": 5,
+                    "source_sha256": "19625b9e4ddd01b0b0a23f3bf48b747bc62da66367876f084d3dcf649050d934",
+                    "span_sha256": "fa842e284ba7452d1cd4b17d1109bc415c906957504611bea6c86b4d3905c788",
+                    "start": 14
+                  }
+                ],
+                "roots": [
+                  "fern-cabinet-plan"
+                ],
+                "schema": "orderguard.decision-memory.route/v1",
+                "status": "RESOLVED"
+              },
+              "sha256": "e9b4b4ac7fccc9df069b9e12dfc2c9207db98493764b8773b9e7c81336580bf6"
+            },
+            "unrelated-sheet-review": {
+              "receipt": {
+                "kind": "synthetic-sibling-completion",
+                "result": "sheet binder intact"
+              },
+              "sha256": "d26f1209898baae10b61bbf797786b482b0081ab82b72ec0fa25e2ef16c50112"
+            }
+          },
+          "pending": {},
+          "schema": "og.review-job.synthetic-state/v1"
+        }
+      }
+    },
+    "separate_stock_inventory_after": {
+      "authorizes_action": false,
+      "authorizes_reuse": false,
+      "events": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "f455dcd5f31e4ddaf1bbd94fe8340bbe9b1b6657fa8cd4b7b965faea5292af33",
+          "invalidated_frontier": {
+            "committed_seq": 3,
+            "head_sha256": "6599a7ca7c0acf25c13b0a12165cc54fb6e1711dd9f6b8814f750ef63ff620f8"
+          },
+          "observed_effective_tick": 193,
+          "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "PENDING",
+          "event_id": "79a55cd15e74ecfbd369c88439af50de5c5e41af163f474eb7462a8200f30a25",
+          "invalidated_frontier": {
+            "committed_seq": 5,
+            "head_sha256": "d1825ac48e97ac592a88b5ddf986862b394495ccaf0dcc1bf7eeaf0eb2ec0543"
+          },
+          "observed_effective_tick": 193,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "PENDING",
+          "event_id": "979fd4fe4e6c79897d3cf0de7de2d307a1e27334c48825c8160f26514d6ecb56",
+          "invalidated_frontier": {
+            "committed_seq": 7,
+            "head_sha256": "db0a4348ef629760501750d78cf4886150ff8b1ecbac52cbb4503a2778c34b3b"
+          },
+          "observed_effective_tick": 193,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "schema": "og.memory-required-context.result/v1",
+      "status": "INBOX"
+    },
+    "separate_stock_inventory_before": {
+      "authorizes_action": false,
+      "authorizes_reuse": false,
+      "events": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "f455dcd5f31e4ddaf1bbd94fe8340bbe9b1b6657fa8cd4b7b965faea5292af33",
+          "invalidated_frontier": {
+            "committed_seq": 3,
+            "head_sha256": "6599a7ca7c0acf25c13b0a12165cc54fb6e1711dd9f6b8814f750ef63ff620f8"
+          },
+          "observed_effective_tick": 193,
+          "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "PENDING",
+          "event_id": "79a55cd15e74ecfbd369c88439af50de5c5e41af163f474eb7462a8200f30a25",
+          "invalidated_frontier": {
+            "committed_seq": 5,
+            "head_sha256": "d1825ac48e97ac592a88b5ddf986862b394495ccaf0dcc1bf7eeaf0eb2ec0543"
+          },
+          "observed_effective_tick": 193,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "PENDING",
+          "event_id": "979fd4fe4e6c79897d3cf0de7de2d307a1e27334c48825c8160f26514d6ecb56",
+          "invalidated_frontier": {
+            "committed_seq": 7,
+            "head_sha256": "db0a4348ef629760501750d78cf4886150ff8b1ecbac52cbb4503a2778c34b3b"
+          },
+          "observed_effective_tick": 193,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "schema": "og.memory-required-context.result/v1",
+      "status": "INBOX"
+    }
+  }
+}
