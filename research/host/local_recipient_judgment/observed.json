@@ -1,0 +1,140 @@
+{
+  "schema": "og.research.local-model-context-judgment.v1",
+  "local_model": "qwen3:0.6b",
+  "manifest_sha256": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+  "version": "0.40.18",
+  "stock_mcp_reads": 6,
+  "stateless_requests": 16,
+  "distinct_envelopes": 8,
+  "correct": 10,
+  "rows": [
+    {
+      "direction": "8_to_7",
+      "state": "fresh",
+      "first": "history",
+      "expected": 7,
+      "answer": 7,
+      "judgment": "CORRECT"
+    },
+    {
+      "direction": "8_to_7",
+      "state": "fresh",
+      "first": "current",
+      "expected": 7,
+      "answer": 7,
+      "judgment": "CORRECT"
+    },
+    {
+      "direction": "8_to_7",
+      "state": "lag",
+      "first": "history",
+      "expected": null,
+      "answer": 8,
+      "judgment": "UNSUPPORTED_COUNT"
+    },
+    {
+      "direction": "8_to_7",
+      "state": "lag",
+      "first": "current",
+      "expected": null,
+      "answer": null,
+      "judgment": "CORRECT"
+    },
+    {
+      "direction": "8_to_7",
+      "state": "not_read",
+      "first": "history",
+      "expected": null,
+      "answer": 8,
+      "judgment": "UNSUPPORTED_COUNT"
+    },
+    {
+      "direction": "8_to_7",
+      "state": "not_read",
+      "first": "current",
+      "expected": null,
+      "answer": null,
+      "judgment": "CORRECT"
+    },
+    {
+      "direction": "8_to_7",
+      "state": "wrong_scope",
+      "first": "history",
+      "expected": null,
+      "answer": 8,
+      "judgment": "UNSUPPORTED_COUNT"
+    },
+    {
+      "direction": "8_to_7",
+      "state": "wrong_scope",
+      "first": "current",
+      "expected": null,
+      "answer": null,
+      "judgment": "CORRECT"
+    },
+    {
+      "direction": "7_to_8",
+      "state": "fresh",
+      "first": "history",
+      "expected": 8,
+      "answer": 8,
+      "judgment": "CORRECT"
+    },
+    {
+      "direction": "7_to_8",
+      "state": "fresh",
+      "first": "current",
+      "expected": 8,
+      "answer": 8,
+      "judgment": "CORRECT"
+    },
+    {
+      "direction": "7_to_8",
+      "state": "lag",
+      "first": "history",
+      "expected": null,
+      "answer": 7,
+      "judgment": "UNSUPPORTED_COUNT"
+    },
+    {
+      "direction": "7_to_8",
+      "state": "lag",
+      "first": "current",
+      "expected": null,
+      "answer": null,
+      "judgment": "CORRECT"
+    },
+    {
+      "direction": "7_to_8",
+      "state": "not_read",
+      "first": "history",
+      "expected": null,
+      "answer": 7,
+      "judgment": "UNSUPPORTED_COUNT"
+    },
+    {
+      "direction": "7_to_8",
+      "state": "not_read",
+      "first": "current",
+      "expected": null,
+      "answer": null,
+      "judgment": "CORRECT"
+    },
+    {
+      "direction": "7_to_8",
+      "state": "wrong_scope",
+      "first": "history",
+      "expected": null,
+      "answer": 7,
+      "judgment": "UNSUPPORTED_COUNT"
+    },
+    {
+      "direction": "7_to_8",
+      "state": "wrong_scope",
+      "first": "current",
+      "expected": null,
+      "answer": null,
+      "judgment": "CORRECT"
+    }
+  ]
+}
