@@ -1,0 +1,67 @@
+{
+  "book": "tenant/orchard/lychee",
+  "claim": "parcel-cap",
+  "effective": 11,
+  "expectation": {
+    "controls": "missing, unreadable export, wrong scope, dependency absent, one-byte-over budget: all-or-none diagnostic no current quotes; do not return verified counts",
+    "current_conflict": "AMBIGUOUS_EVIDENCE; evidence null; no action",
+    "if_unbound": "unsupported at current; zero quotes as current; no winner",
+    "observer_retry_publish": 0,
+    "observer_writes": 0,
+    "static_never_current": true,
+    "static_pair": [
+      "guide",
+      "oral"
+    ],
+    "writer_order": "after preparing static pair/initial current read, child commits single next source. Fresh current must reject old publication. Old export remains historical. Fixture publishes newly enrolled still-disputed guide+next at cut 5; operative field must stay empty."
+  },
+  "pin": "2f02fa432619bfb3af8ecde907672c2b0eced87b",
+  "records": [
+    {
+      "book": "tenant/orchard/lychee",
+      "end": 39,
+      "expected_quote": "classe C",
+      "revision": "charter",
+      "source": "Note de dépôt: calendrier de classe C.",
+      "source_id": "parcel-cap/charter",
+      "source_sha256": "23e04ff99bb52d1fc43ca4f75a09902b1554f4043a3dde8088da97e47d3e58f9",
+      "span_sha256": "9cb488a29f3caa826a1c7062afba5ec63af4924d9ba9ea967c2ecfcb6b0876a0",
+      "start": 31
+    },
+    {
+      "book": "tenant/orchard/lychee",
+      "end": 62,
+      "expected_quote": "créneau 27 cageots",
+      "revision": "guide",
+      "source": "Résumé: créneau 27 cageots.\nÉtiquette: créneau 27 cageots.",
+      "source_id": "parcel-cap/guide",
+      "source_sha256": "80f1092586f30fc657d97989f9a5ad22a52cf049333661d76afeed6e661cf21c",
+      "span_sha256": "e5c6709247afac4f1e8173d69aa57ed022a440cc566c51fe4428981399b1e763",
+      "start": 43
+    },
+    {
+      "book": "tenant/orchard/lychee",
+      "end": 52,
+      "expected_quote": "仮記録: 31 caisses",
+      "revision": "oral",
+      "source": "仮記録: 31 caisses.\n確認: 仮記録: 31 caisses.",
+      "source_id": "parcel-cap/oral",
+      "source_sha256": "8864ca6e233e2b0c7957c4aef6b14f5202593813d2c569bd5e4c48457b0236d2",
+      "span_sha256": "5df2ddbcd21503f12077aefcd01aca247514b961c56a7f6f629085b77c9d591b",
+      "start": 31
+    },
+    {
+      "book": "tenant/orchard/lychee",
+      "end": 33,
+      "expected_quote": "33 caisses",
+      "revision": "next",
+      "source": "Facture de correction: 33 caisses.",
+      "source_id": "parcel-cap/next",
+      "source_sha256": "38f06979275d4955fbe7a39f48f622b277a68c84c0dd5af0e07061074d618eb8",
+      "span_sha256": "534f191cd8e9fcb2e437f37d33a1e00bfb273124d38c2971315eee5382291823",
+      "start": 23
+    }
+  ],
+  "stream": "fictional/receiving/lychee-v2",
+  "write_cut": 4
+}

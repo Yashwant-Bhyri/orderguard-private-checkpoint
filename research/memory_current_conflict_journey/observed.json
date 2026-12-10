@@ -1,0 +1,56 @@
+{
+  "actual_stock_stdio_reads": 16,
+  "defaults_changed": false,
+  "operator_observer_processes": 9,
+  "production_authority": false,
+  "results": {
+    "aligned": {
+      "operative": "AMBIGUOUS_EVIDENCE",
+      "presentation": "PAIRED_DIAGNOSTIC_AT_SAMPLED_FRONTIER",
+      "stock_span_digest": "25ff16fbc2534aa9a00558e3b329f90013ccb498bcfb6d1b1343154200f7bef4"
+    },
+    "budget": {
+      "presentation": "INCOMPLETE",
+      "stock_current": "AMBIGUOUS_EVIDENCE",
+      "stock_history": "RESOURCE_LIMIT"
+    },
+    "fresh_publication": {
+      "operative": "AMBIGUOUS_EVIDENCE",
+      "presentation": "PAIRED_DIAGNOSTIC_AT_SAMPLED_FRONTIER",
+      "stock_span_digest": "7a0d15223b22a6dc04195d75d05f1c0be22275e877d93f696227db58218dd6fd"
+    },
+    "lag": "old archive byte-identical, stock current unavailable",
+    "missing-dependency": {
+      "presentation": "INCOMPLETE",
+      "stock_current": "AMBIGUOUS_EVIDENCE",
+      "stock_history": "MISSING_EVIDENCE"
+    },
+    "missing-source": {
+      "presentation": "INCOMPLETE",
+      "stock_current": "AMBIGUOUS_EVIDENCE",
+      "stock_history": "MISSING_EVIDENCE"
+    },
+    "prepared_then_writer_advanced": {
+      "final": "FINAL_BINDING_UNAVAILABLE",
+      "order": [
+        "digest_ready_no_stdout",
+        "separate_writer_committed_and_joined",
+        "independent_sql_readback",
+        "display_released",
+        "withheld_no_spans"
+      ]
+    },
+    "unreadable": {
+      "presentation": "INCOMPLETE",
+      "stock_current": "EXPORT_UNAVAILABLE",
+      "stock_history": "EXPORT_UNAVAILABLE"
+    },
+    "wrong-book": {
+      "presentation": "INCOMPLETE",
+      "stock_current": "AMBIGUOUS_EVIDENCE",
+      "stock_history": "SOURCE_BINDING_MISMATCH"
+    }
+  },
+  "schema": "orderguard.research.current_conflict_journey/v1",
+  "upstream": "2f02fa432619bfb3af8ecde907672c2b0eced87b"
+}
