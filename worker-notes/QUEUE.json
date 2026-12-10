@@ -464,11 +464,34 @@
     {
       "id": "public-dev-verified-evidence-intake",
       "owner": "evidence-intake-worker-and-non-author",
-      "state": "queued",
+      "state": "done",
       "depends_on": [
         "public-dev-capacity-recovery-handoff"
       ],
-      "summary": "Close the downstream evidence-only handoff without rebuilding/losing compiler proof fields. Independently re-resolve explicit expected question selector, same scope, knowledge cut and byte cap from pinned public files; compare actual canonical bytes rather than trusting a caller hash. Withhold blocked/missing packet, a narrow packet relabeled broad, or self-rehashed broad with required P07 dropped. No model/advice, authenticated provenance or native claim."
+      "summary": "Owner-requested local receiving-side acceptance: identical scope, cut and 4127-byte cap accept matching offers only. Authentic/relabelled narrow cannot pass as broad; self-rehashed incomplete broad rejected. Explicit evidence-only; not native receiver.",
+      "evidence": [
+        "research/system_one/path2_slice/long_coverage/receive_evidence.py",
+        "python/tests/review/test_path2_verified_evidence_intake.py",
+        "Genuine producer→consumer positive/negative CLI; wrong-route and pinned-closure failures exit 2 with no stdout. Independent 70 focused, lead 241 targeted."
+      ]
+    },
+    {
+      "id": "path2-maintainer-acceptance-handoff",
+      "owner": "path-2-lead-and-independent-reviewer",
+      "state": "queued",
+      "depends_on": [
+        "public-dev-verified-evidence-intake"
+      ],
+      "summary": "Prepare a single reproducible PR #3 handoff for a future explicitly approved read-only native contract: local controls, exact request selector/scope/clocks, required source coverage and cap, independent wrong-link/no-effect proof and named maintainer re-entry condition. No outreach, external PR assumptions, branch/default change or further synthetic reruns if already concrete."
+    },
+    {
+      "id": "path2-joined-review-contract",
+      "owner": "path-2-lead-and-authorized-maintainer",
+      "state": "waiting",
+      "depends_on": [
+        "path2-maintainer-acceptance-handoff"
+      ],
+      "summary": "Await a maintainer-confirmed read-only handoff contract and actual matching scope/cut/source evidence. Do not claim native/joined acceptance or enable a default; owner handoff next."
     }
   ]
 }

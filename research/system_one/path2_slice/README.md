@@ -161,3 +161,19 @@ python "$D/review_handoff.py" --route reported-scorecard-scope --budget-bytes 13
 ```
 
 A broad capacity blocker may suggest a different question, but never switches routes or promises it will fit. An explicit narrower choice verifies P04 and P06 for the same Mina scope and cut, with its own 1,361-byte canonical packet and question. Both are coordinator reports about the one-day proposal and later reported application. They don't decide owner intent, prove what happened, or grant permission. The narrow route does not evaluate the broad question, and one byte under its own requirement still returns no packet.
+
+#### Verify the received question and its exact evidence
+
+```sh
+D=research/system_one/path2_slice/long_coverage
+python "$D/review_handoff.py" --route broad --budget-bytes 4127 | \
+  python "$D/receive_evidence.py" --expect-route broad --expect-scope mina-incident-review \
+    --expect-known-cut 2026-11-23T12:00:00Z --budget-bytes 4127
+
+# Same scope, cut and sufficient broad cap; deliberately send the wrong question.
+python "$D/review_handoff.py" --route reported-scorecard-scope --budget-bytes 4127 | \
+  python "$D/receive_evidence.py" --expect-route broad --expect-scope mina-incident-review \
+    --expect-known-cut 2026-11-23T12:00:00Z --budget-bytes 4127
+```
+
+The explicit local receiver verifies the selected request against independently pinned public fixtures; it doesn't trust the packet's own labels or hash. The first pipeline returns the intact evidence and a local read-only verification receipt. The second exits 2 without an evidence packet. This checks the offline Path 2 handoff, not the native order receiver, installed MCP, source authentication or delivery. It neither invokes a model nor changes the evidence-only default.
