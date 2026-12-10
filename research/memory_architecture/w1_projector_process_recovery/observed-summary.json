@@ -1,0 +1,80 @@
+{
+  "schema": "og.path1.synthetic_projection_crash_probe/v1",
+  "status": "PASS",
+  "repo_head": "248338ecbc712114dc29820fc20812c95db72b4c",
+  "fault": {
+    "actual_child_sigkill": true,
+    "committed_source_exists": true,
+    "exit_status": -9,
+    "prior_pointer_unchanged": true,
+    "rebuilt_matches_staged": true,
+    "staging_cut": 2
+  },
+  "stale_cut_counterexample": {
+    "matches_required_cut": false,
+    "old_publisher_cut": 1,
+    "required_source_cut": 2,
+    "wrong_request_later": "EVIDENCE_RESOLVED"
+  },
+  "limits": "Single writer and single projector per book; independently committed scope files, fixed fixture. No native writer->MCP service, writer crash test, automatic freshness, shared-stream projection, multi-tenant authentication, compaction, model, throughput, or power-loss claims.",
+  "full_report_sha256": "c8a7b692b531a89d31752d28139414c48a38fd53486dd307ffeb2d5f821f1a54",
+  "received": {
+    "before": {
+      "status": "COMPARISON_UNAVAILABLE",
+      "earlier": {
+        "status": "NOT_YET_KNOWN",
+        "quotes": []
+      },
+      "later": {
+        "status": "EVIDENCE_RESOLVED",
+        "quotes": [
+          "北 warehouse counted 8 cartons."
+        ]
+      }
+    },
+    "pending": {
+      "status": "COMPARISON_UNAVAILABLE",
+      "earlier": {
+        "status": "EVIDENCE_RESOLVED",
+        "quotes": [
+          "北 warehouse counted 8 cartons."
+        ]
+      },
+      "later": {
+        "status": "COVERAGE_GAP",
+        "quotes": []
+      }
+    },
+    "recovered": {
+      "status": "CHANGED",
+      "earlier": {
+        "status": "EVIDENCE_RESOLVED",
+        "quotes": [
+          "北 warehouse counted 8 cartons."
+        ]
+      },
+      "later": {
+        "status": "EVIDENCE_RESOLVED",
+        "quotes": [
+          "北 warehouse corrected the count to 7 cartons."
+        ]
+      }
+    },
+    "unaffected": {
+      "status": "UNCHANGED",
+      "earlier": {
+        "status": "EVIDENCE_RESOLVED",
+        "quotes": [
+          "South warehouse counted 18 cartons."
+        ]
+      },
+      "later": {
+        "status": "EVIDENCE_RESOLVED",
+        "quotes": [
+          "South warehouse counted 18 cartons."
+        ]
+      }
+    }
+  },
+  "non_author_review": "A separate worker reran against the identical product code and reproduced the full original report byte-for-byte."
+}
