@@ -1,0 +1,44 @@
+{
+  "model": "qwen3:4b",
+  "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "settings": {
+    "temperature": 0,
+    "seed": 29,
+    "num_predict": 130,
+    "num_ctx": 2048,
+    "num_thread": 2
+  },
+  "schema_sha256": "05eb8b5f3bc9a691cfcbbed646e0a4f9942391cbed970ef0c03a3ceafb8f6111",
+  "rows": [
+    {
+      "case": "J17",
+      "prompt_sha256": "2cc0a1cc4a703be3510358009964f7db2d7272375af5a68cd0ff2d1cddeb2fc3",
+      "judgment": "adopted"
+    },
+    {
+      "case": "J29",
+      "prompt_sha256": "7a60a7f3b63b9b96326c7c6d7bed5674d85ad0ff573cab145cfc46e1375f4802",
+      "judgment": "adopted"
+    },
+    {
+      "case": "J33",
+      "prompt_sha256": "a9cdeab6d17831418ad7ef9b8faa93c5d62969b80c83d2fabd0c36e560650eb8",
+      "judgment": "adopted"
+    },
+    {
+      "case": "J38",
+      "prompt_sha256": "e012aa93dc31778cedc22fad67df7da61bf84ff58352aa61ed9d54b51591dc7b",
+      "judgment": "not_established"
+    },
+    {
+      "case": "J57",
+      "prompt_sha256": "9e6e36ea6586644aa6eb6d83a5d7e8cd4c85fef7698c508d33a4e9909bc378ad",
+      "judgment": "not_established"
+    },
+    {
+      "case": "J63",
+      "prompt_sha256": "4e1e1aaa13f375cdbc2818ed9362eff479335a94b21fbc95576f98a389c2811f",
+      "judgment": "adopted"
+    }
+  ]
+}
