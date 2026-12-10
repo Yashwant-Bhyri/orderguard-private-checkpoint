@@ -1,0 +1,405 @@
+{
+  "authorizes_action": false,
+  "authorizes_reuse": false,
+  "fixture_plan_sha256": "e1a9585514da33a3e05136d05c1eed3629246058317297b638d4c4300bb081b4",
+  "fixtures": [
+    {
+      "before_and_after_rows": {
+        "after_ack_repeat": {
+          "primary": [
+            {
+              "committed_seq": 5,
+              "delivery_state": "PENDING",
+              "event_alias": "older-primary",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            },
+            {
+              "committed_seq": 7,
+              "delivery_state": "ACKNOWLEDGED",
+              "event_alias": "newest-primary",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ],
+          "sibling": [
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-sibling",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ]
+        },
+        "after_current_cut_observe": {
+          "primary": [
+            {
+              "committed_seq": 5,
+              "delivery_state": "PENDING",
+              "event_alias": "older-primary",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            },
+            {
+              "committed_seq": 7,
+              "delivery_state": "ACKNOWLEDGED",
+              "event_alias": "newest-primary",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ],
+          "sibling": [
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-sibling",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ]
+        },
+        "after_primary_newest_ack": {
+          "primary": [
+            {
+              "committed_seq": 5,
+              "delivery_state": "PENDING",
+              "event_alias": "older-primary",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            },
+            {
+              "committed_seq": 7,
+              "delivery_state": "ACKNOWLEDGED",
+              "event_alias": "newest-primary",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ],
+          "sibling": [
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-sibling",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ]
+        },
+        "both_cuts_pending": {
+          "primary": [
+            {
+              "committed_seq": 5,
+              "delivery_state": "PENDING",
+              "event_alias": "older-primary",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            },
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-primary",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ],
+          "sibling": [
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-sibling",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ]
+        },
+        "first_cut": {
+          "primary": [
+            {
+              "committed_seq": 5,
+              "delivery_state": "PENDING",
+              "event_alias": "older-primary",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ],
+          "sibling": []
+        },
+        "initial": {
+          "primary": [],
+          "sibling": []
+        },
+        "real_sibling_id_refused": {
+          "primary": [
+            {
+              "committed_seq": 5,
+              "delivery_state": "PENDING",
+              "event_alias": "older-primary",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            },
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-primary",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ],
+          "sibling": [
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-sibling",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ]
+        },
+        "unknown_id_refused": {
+          "primary": [
+            {
+              "committed_seq": 5,
+              "delivery_state": "PENDING",
+              "event_alias": "older-primary",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            },
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-primary",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ],
+          "sibling": [
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-sibling",
+              "observed_effective_tick": 87,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ]
+        }
+      },
+      "current_cut_ack_not_a_backlog_summary": true,
+      "exact_id_checks": 3,
+      "fixture": "folio",
+      "repeat_left_files_unchanged": true,
+      "scope_isolated": true,
+      "stock_operation_counts": {
+        "ack": 4,
+        "cohort": 4,
+        "inbox": 16
+      },
+      "unknown_and_foreign_targets_left_files_unchanged": true,
+      "valid_ack_changed_only_newest_primary": true
+    },
+    {
+      "before_and_after_rows": {
+        "after_ack_repeat": {
+          "primary": [
+            {
+              "committed_seq": 5,
+              "delivery_state": "PENDING",
+              "event_alias": "older-primary",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            },
+            {
+              "committed_seq": 7,
+              "delivery_state": "ACKNOWLEDGED",
+              "event_alias": "newest-primary",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ],
+          "sibling": [
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-sibling",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ]
+        },
+        "after_current_cut_observe": {
+          "primary": [
+            {
+              "committed_seq": 5,
+              "delivery_state": "PENDING",
+              "event_alias": "older-primary",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            },
+            {
+              "committed_seq": 7,
+              "delivery_state": "ACKNOWLEDGED",
+              "event_alias": "newest-primary",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ],
+          "sibling": [
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-sibling",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ]
+        },
+        "after_primary_newest_ack": {
+          "primary": [
+            {
+              "committed_seq": 5,
+              "delivery_state": "PENDING",
+              "event_alias": "older-primary",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            },
+            {
+              "committed_seq": 7,
+              "delivery_state": "ACKNOWLEDGED",
+              "event_alias": "newest-primary",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ],
+          "sibling": [
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-sibling",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ]
+        },
+        "both_cuts_pending": {
+          "primary": [
+            {
+              "committed_seq": 5,
+              "delivery_state": "PENDING",
+              "event_alias": "older-primary",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            },
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-primary",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ],
+          "sibling": [
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-sibling",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ]
+        },
+        "first_cut": {
+          "primary": [
+            {
+              "committed_seq": 5,
+              "delivery_state": "PENDING",
+              "event_alias": "older-primary",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ],
+          "sibling": []
+        },
+        "initial": {
+          "primary": [],
+          "sibling": []
+        },
+        "real_sibling_id_refused": {
+          "primary": [
+            {
+              "committed_seq": 5,
+              "delivery_state": "PENDING",
+              "event_alias": "older-primary",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            },
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-primary",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ],
+          "sibling": [
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-sibling",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ]
+        },
+        "unknown_id_refused": {
+          "primary": [
+            {
+              "committed_seq": 5,
+              "delivery_state": "PENDING",
+              "event_alias": "older-primary",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            },
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-primary",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ],
+          "sibling": [
+            {
+              "committed_seq": 7,
+              "delivery_state": "PENDING",
+              "event_alias": "newest-sibling",
+              "observed_effective_tick": 92,
+              "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+            }
+          ]
+        }
+      },
+      "current_cut_ack_not_a_backlog_summary": true,
+      "exact_id_checks": 3,
+      "fixture": "twill",
+      "repeat_left_files_unchanged": true,
+      "scope_isolated": true,
+      "stock_operation_counts": {
+        "ack": 4,
+        "cohort": 4,
+        "inbox": 16
+      },
+      "unknown_and_foreign_targets_left_files_unchanged": true,
+      "valid_ack_changed_only_newest_primary": true
+    }
+  ],
+  "publisher_retries": 0,
+  "schema": "og.memory-required-exact-ack.journey/v1",
+  "sends": 0,
+  "separately_verified_exact_event_ids": 6,
+  "stock_operation_totals": {
+    "ack": 8,
+    "cohort": 8,
+    "inbox": 32
+  },
+  "synthetic_only": true
+}

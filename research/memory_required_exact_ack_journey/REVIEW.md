@@ -1,0 +1,5 @@
+# Independent confirmation against the author's result
+
+The reviewer fixed its separate two-fixture design and ran it before inspecting the author's result. The author artifact is `c4dccb031a36be9c4f35b70bb21d255c937eddc8:research/memory_required_exact_ack/observed.json`, exact SHA-256 `ff0d2d65f6b0b9a6120120975ccc882a4f6a18b97da5a49627b45fc9560d441d`. The reviewer artifact is [observed.json](observed.json), exact SHA-256 `e70ab8499465e694e50a6d2aedebb0b780d083bbf9f18e0675ced126392a56f0`.
+
+Both independent fixtures match the author's local ACK invariants: older primary pending, newest primary acknowledged, sibling pending, two refused wrong targets leaving persistent state byte-exact, and one same-ID idempotent repeat. Scope and cuts differ by design; no claim of literal event-ID/sequence equality between fixtures. Separate source readiness before and after ACK was reported by the author; the reviewer verified unchanged writer and publication files at the ACK stage, but did not rerun the author's native proof-availability check.

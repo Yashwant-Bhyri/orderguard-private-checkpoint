@@ -1,0 +1,20 @@
+{
+  "archived_receipt_source_and_enrollment_unchanged": true,
+  "authorizes_action": false,
+  "authorizes_reuse": false,
+  "current_proof_unavailable_before_and_after": true,
+  "distinct_consumer_and_cut_event_ids_verified": true,
+  "missing_and_sibling_id_refusals_byte_exact": 2,
+  "same_newest_id_repeat_byte_idempotent": true,
+  "schema": "og.memory-required-exact-ack.portable-observation/v1",
+  "sibling_notice": "PENDING",
+  "synthetic_only": true,
+  "target_cut_sequences_older_newest": [
+    3,
+    4
+  ],
+  "target_notices_older_newest": [
+    "PENDING",
+    "ACKNOWLEDGED"
+  ]
+}
