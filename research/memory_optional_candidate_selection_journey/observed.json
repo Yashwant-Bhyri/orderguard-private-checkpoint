@@ -1,0 +1,366 @@
+{
+  "authorizes_action": false,
+  "candidate_cap": 8,
+  "exact_preregistration_pins_match": true,
+  "original_recent_only_output_unchanged": true,
+  "positive_labels": 9,
+  "schema": "og.memory-optional-candidate-selection.journey/v1",
+  "sends": 0,
+  "synthetic_only": true,
+  "topical_reference_byte_cap": 250,
+  "topical_reference_item_cap": 4,
+  "totals": {
+    "linked": {
+      "candidate_misses": 2,
+      "in_pool_topical_misses": 2,
+      "irrelevant_topical_refs": 7,
+      "topical_reference_array_bytes": 974,
+      "useful_candidates": 7,
+      "useful_topical_refs": 5
+    },
+    "recent": {
+      "candidate_misses": 4,
+      "in_pool_topical_misses": 1,
+      "irrelevant_topical_refs": 8,
+      "topical_reference_array_bytes": 960,
+      "useful_candidates": 5,
+      "useful_topical_refs": 4
+    }
+  },
+  "touches_mandatory_lane": false,
+  "workers": {
+    "handover": {
+      "arms": {
+        "linked": {
+          "candidate_ids": [
+            "reconstruction-cursor",
+            "active-handoff-plan",
+            "fresh-digest-proof",
+            "near-retry-drill",
+            "epoch-word-repeat",
+            "fresh-owner-signal",
+            "index-workbench",
+            "prior-custody-review"
+          ],
+          "exact_relevant_item_outcomes": {
+            "archived-side-exception": {
+              "rank": null,
+              "score": null,
+              "state": "OUTSIDE_CANDIDATE_POOL"
+            },
+            "fresh-owner-signal": {
+              "rank": 1,
+              "score": 19,
+              "state": "FEED_REF"
+            },
+            "prior-custody-review": {
+              "rank": 2,
+              "score": 19,
+              "state": "FEED_REF"
+            }
+          },
+          "historical_candidates": [
+            "prior-custody-review"
+          ],
+          "hypothetical_next_checks_exposed": [
+            "ESCALATE_TO_CURRENT_CUSTODIAN",
+            "READ_PRECEDENT_BEFORE_HANDING_OFF"
+          ],
+          "irrelevant_topical_refs": 1,
+          "topical_reference_array_bytes": 247,
+          "topical_refs": [
+            "fresh-owner-signal",
+            "prior-custody-review",
+            "active-handoff-plan"
+          ],
+          "useful_candidates": 2,
+          "useful_topical_refs": 2
+        },
+        "recent": {
+          "candidate_ids": [
+            "reconstruction-cursor",
+            "active-handoff-plan",
+            "fresh-digest-proof",
+            "near-retry-drill",
+            "epoch-word-repeat",
+            "fresh-owner-signal",
+            "index-workbench",
+            "old-bridge-check"
+          ],
+          "exact_relevant_item_outcomes": {
+            "archived-side-exception": {
+              "rank": null,
+              "score": null,
+              "state": "OUTSIDE_CANDIDATE_POOL"
+            },
+            "fresh-owner-signal": {
+              "rank": 1,
+              "score": 25,
+              "state": "FEED_REF"
+            },
+            "prior-custody-review": {
+              "rank": null,
+              "score": null,
+              "state": "OUTSIDE_CANDIDATE_POOL"
+            }
+          },
+          "historical_candidates": [],
+          "hypothetical_next_checks_exposed": [
+            "ESCALATE_TO_CURRENT_CUSTODIAN"
+          ],
+          "irrelevant_topical_refs": 2,
+          "topical_reference_array_bytes": 241,
+          "topical_refs": [
+            "fresh-owner-signal",
+            "active-handoff-plan",
+            "epoch-word-repeat"
+          ],
+          "useful_candidates": 1,
+          "useful_topical_refs": 1
+        }
+      },
+      "recent_items_displaced": [
+        "old-bridge-check"
+      ],
+      "useful_recent_items_displaced": []
+    },
+    "rebuild": {
+      "arms": {
+        "linked": {
+          "candidate_ids": [
+            "reconstruction-cursor",
+            "active-handoff-plan",
+            "fresh-digest-proof",
+            "near-retry-drill",
+            "epoch-word-repeat",
+            "fresh-owner-signal",
+            "past-journal-witness",
+            "carbon-seal"
+          ],
+          "exact_relevant_item_outcomes": {
+            "carbon-seal": {
+              "rank": null,
+              "score": 0,
+              "state": "ZERO_TOPICAL_SCORE"
+            },
+            "fresh-digest-proof": {
+              "rank": 4,
+              "score": 11,
+              "state": "RANKED_BUT_NOT_PACKED"
+            },
+            "old-bridge-check": {
+              "rank": null,
+              "score": null,
+              "state": "OUTSIDE_CANDIDATE_POOL"
+            },
+            "past-journal-witness": {
+              "rank": 1,
+              "score": 24,
+              "state": "FEED_REF"
+            }
+          },
+          "historical_candidates": [
+            "past-journal-witness",
+            "carbon-seal"
+          ],
+          "hypothetical_next_checks_exposed": [
+            "CHECK_WITNESSED_JOURNAL_EPOCH"
+          ],
+          "irrelevant_topical_refs": 2,
+          "topical_reference_array_bytes": 239,
+          "topical_refs": [
+            "past-journal-witness",
+            "epoch-word-repeat",
+            "near-retry-drill"
+          ],
+          "useful_candidates": 3,
+          "useful_topical_refs": 1
+        },
+        "recent": {
+          "candidate_ids": [
+            "reconstruction-cursor",
+            "active-handoff-plan",
+            "fresh-digest-proof",
+            "near-retry-drill",
+            "epoch-word-repeat",
+            "fresh-owner-signal",
+            "index-workbench",
+            "old-bridge-check"
+          ],
+          "exact_relevant_item_outcomes": {
+            "carbon-seal": {
+              "rank": null,
+              "score": null,
+              "state": "OUTSIDE_CANDIDATE_POOL"
+            },
+            "fresh-digest-proof": {
+              "rank": 4,
+              "score": 11,
+              "state": "RANKED_BUT_NOT_PACKED"
+            },
+            "old-bridge-check": {
+              "rank": 3,
+              "score": 12,
+              "state": "FEED_REF"
+            },
+            "past-journal-witness": {
+              "rank": null,
+              "score": null,
+              "state": "OUTSIDE_CANDIDATE_POOL"
+            }
+          },
+          "historical_candidates": [],
+          "hypothetical_next_checks_exposed": [
+            "CHECK_NEW_READER_COMPATIBILITY"
+          ],
+          "irrelevant_topical_refs": 2,
+          "topical_reference_array_bytes": 231,
+          "topical_refs": [
+            "epoch-word-repeat",
+            "near-retry-drill",
+            "old-bridge-check"
+          ],
+          "useful_candidates": 2,
+          "useful_topical_refs": 1
+        }
+      },
+      "recent_items_displaced": [
+        "index-workbench",
+        "old-bridge-check"
+      ],
+      "useful_recent_items_displaced": [
+        "old-bridge-check"
+      ]
+    },
+    "unlinked": {
+      "arms": {
+        "linked": {
+          "candidate_ids": [
+            "reconstruction-cursor",
+            "active-handoff-plan",
+            "fresh-digest-proof",
+            "near-retry-drill",
+            "epoch-word-repeat",
+            "fresh-owner-signal",
+            "index-workbench",
+            "old-bridge-check"
+          ],
+          "exact_relevant_item_outcomes": {
+            "fresh-digest-proof": {
+              "rank": 2,
+              "score": 12,
+              "state": "FEED_REF"
+            }
+          },
+          "historical_candidates": [],
+          "hypothetical_next_checks_exposed": [
+            "CHECK_FRESH_APPEND_DIGEST"
+          ],
+          "irrelevant_topical_refs": 2,
+          "topical_reference_array_bytes": 239,
+          "topical_refs": [
+            "fresh-owner-signal",
+            "fresh-digest-proof",
+            "epoch-word-repeat"
+          ],
+          "useful_candidates": 1,
+          "useful_topical_refs": 1
+        },
+        "recent": {
+          "candidate_ids": [
+            "reconstruction-cursor",
+            "active-handoff-plan",
+            "fresh-digest-proof",
+            "near-retry-drill",
+            "epoch-word-repeat",
+            "fresh-owner-signal",
+            "index-workbench",
+            "old-bridge-check"
+          ],
+          "exact_relevant_item_outcomes": {
+            "fresh-digest-proof": {
+              "rank": 2,
+              "score": 12,
+              "state": "FEED_REF"
+            }
+          },
+          "historical_candidates": [],
+          "hypothetical_next_checks_exposed": [
+            "CHECK_FRESH_APPEND_DIGEST"
+          ],
+          "irrelevant_topical_refs": 2,
+          "topical_reference_array_bytes": 239,
+          "topical_refs": [
+            "fresh-owner-signal",
+            "fresh-digest-proof",
+            "epoch-word-repeat"
+          ],
+          "useful_candidates": 1,
+          "useful_topical_refs": 1
+        }
+      },
+      "recent_items_displaced": [],
+      "useful_recent_items_displaced": []
+    },
+    "west-audit": {
+      "arms": {
+        "linked": {
+          "candidate_ids": [
+            "west-current-thread",
+            "west-copy-of-witness",
+            "west-fixture-layout"
+          ],
+          "exact_relevant_item_outcomes": {
+            "west-current-thread": {
+              "rank": 1,
+              "score": 14,
+              "state": "FEED_REF"
+            }
+          },
+          "historical_candidates": [],
+          "hypothetical_next_checks_exposed": [
+            "CHECK_WEST_LOCAL_CHECKPOINT"
+          ],
+          "irrelevant_topical_refs": 2,
+          "topical_reference_array_bytes": 249,
+          "topical_refs": [
+            "west-current-thread",
+            "west-copy-of-witness",
+            "west-fixture-layout"
+          ],
+          "useful_candidates": 1,
+          "useful_topical_refs": 1
+        },
+        "recent": {
+          "candidate_ids": [
+            "west-current-thread",
+            "west-copy-of-witness",
+            "west-fixture-layout"
+          ],
+          "exact_relevant_item_outcomes": {
+            "west-current-thread": {
+              "rank": 1,
+              "score": 14,
+              "state": "FEED_REF"
+            }
+          },
+          "historical_candidates": [],
+          "hypothetical_next_checks_exposed": [
+            "CHECK_WEST_LOCAL_CHECKPOINT"
+          ],
+          "irrelevant_topical_refs": 2,
+          "topical_reference_array_bytes": 249,
+          "topical_refs": [
+            "west-current-thread",
+            "west-copy-of-witness",
+            "west-fixture-layout"
+          ],
+          "useful_candidates": 1,
+          "useful_topical_refs": 1
+        }
+      },
+      "recent_items_displaced": [],
+      "useful_recent_items_displaced": []
+    }
+  }
+}

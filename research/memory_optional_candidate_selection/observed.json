@@ -1,0 +1,23 @@
+{
+  "candidate_true_positives_recent_linked": [
+    1,
+    2
+  ],
+  "gold_never_altered_selection": true,
+  "legacy_recency_arm_exact": true,
+  "no_messages_sent": true,
+  "old_precedents_added": [
+    "deep-precedent"
+  ],
+  "per_arm_candidate_cap": 4,
+  "per_arm_reference_byte_cap": 160,
+  "per_arm_reference_cap": 2,
+  "required_expired_ambiguous_and_foreign_excluded": true,
+  "schema": "og.memory-optional-candidate-selection.local-observation/v1",
+  "topical_feed_true_positives_recent_linked": [
+    1,
+    2
+  ],
+  "unanchored_role_exactly_unchanged": true,
+  "untrusted_or_indirect_anchor_cannot_add_candidates": true
+}

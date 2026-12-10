@@ -248,36 +248,41 @@ def _pack(ordered, consumer):
     return {"items": refs, "bytes": size, "matched_count": len(ordered)}
 
 
+def route_pool(pool, consumer, scorer=baseline_score):
+    """Use the same scorer/packer on a trusted already-filtered bounded pool."""
+    # The scorer cannot receive grants, source paths, reserved notices,
+    # other books, later material, or any independently authored labels.
+    views = tuple(ScoringItem(item.id, item.topic, item.summary) for item in pool)
+    scores = scorer(consumer.need, views)
+    ids = {view.id for view in views}
+    if (type(scores) is not dict or not set(scores) <= ids
+            or any(type(v) is not int or not 0 <= v <= 1_000_000 for v in scores.values())):
+        raise Refused("scorer output outside filtered candidate contract")
+    wanted = {token for part in consumer.pull_terms for token in _terms(part)}
+    found = [item for item, view in zip(pool, views, strict=True)
+             if wanted and wanted <= set(_terms(view.topic) + _terms(view.summary))]
+    ranked = sorted((item for item in pool if scores.get(item.id, 0) > 0),
+                    key=lambda item: (-scores[item.id], -item.available_from, item.id))
+    return {"pull": _pack(found, consumer), "broadcast": _pack(pool, consumer),
+            "topical": _pack(ranked, consumer)}
+
+
 def route(corpus, consumers, scorer=baseline_score):
     """The replaceable scorer sees only bounded eligible descriptions and IDs."""
     outcomes, admitted = [], {}
     for consumer in consumers:
         seen = eligible(corpus, consumer)
         pool = seen[:consumer.candidate_limit]
-        # The scorer cannot receive grants, source paths, reserved notices,
-        # other books, later material, or any independently authored labels.
-        views = tuple(ScoringItem(item.id, item.topic, item.summary) for item in pool)
-        scores = scorer(consumer.need, views)
-        ids = {view.id for view in views}
-        if (type(scores) is not dict or not set(scores) <= ids
-                or any(type(v) is not int or not 0 <= v <= 1_000_000 for v in scores.values())):
-            raise Refused("scorer output outside filtered candidate contract")
-        wanted = {token for part in consumer.pull_terms for token in _terms(part)}
-        found = [item for item, view in zip(pool, views, strict=True)
-                 if wanted and wanted <= set(_terms(view.topic) + _terms(view.summary))]
-        ranked = sorted((item for item in pool if scores.get(item.id, 0) > 0),
-                        key=lambda item: (-scores[item.id], -item.available_from, item.id))
         outcomes.append({"consumer": consumer.consumer, "scope": asdict(consumer.scope),
                          "eligible_count": len(seen), "candidate_count": len(pool),
                          "candidate_truncated": len(seen) - len(pool),
                          "eligible_reference_bytes": len(raw_json([item.reference() for item in seen])),
-                         "routes": {"pull": _pack(found, consumer), "broadcast": _pack(pool, consumer),
-                                    "topical": _pack(ranked, consumer)}})
+                         "routes": route_pool(pool, consumer, scorer)})
         admitted[consumer.consumer] = frozenset(item.id for item in seen)
     return outcomes, admitted
 
 
-def annotate(outcomes, admitted, path, expected_sha, corpus_sha, enrollment_sha):
+def load_gold(admitted, path, expected_sha, corpus_sha, enrollment_sha):
     """Labels are only read after routing. Misses include out-of-cap relevant items."""
     parsed = _pinned(path, expected_sha, 512 * 1024)
     _fields(parsed, "schema corpus_sha256 enrollment_sha256 consumers")
@@ -294,14 +299,24 @@ def annotate(outcomes, admitted, path, expected_sha, corpus_sha, enrollment_sha)
         refs[key] = frozenset(r)
     if set(refs) != set(admitted):
         raise Refused("one independent label set per enrolled consumer required")
+    return refs
+
+
+def comparison_metrics(selected, truth):
+    selected = set(selected)
+    return {"true_positives": len(selected & truth), "missed_relevant": len(truth - selected),
+            "irrelevant": len(selected - truth), "relevant": len(truth)}
+
+
+def route_metrics(routes_, truth):
+    return {kind: comparison_metrics((x["id"] for x in routes_[kind]["items"]), truth)
+            for kind in METHODS}
+
+
+def annotate(outcomes, admitted, path, expected_sha, corpus_sha, enrollment_sha):
+    refs = load_gold(admitted, path, expected_sha, corpus_sha, enrollment_sha)
     for outcome in outcomes:
-        truth = refs[outcome["consumer"]]
-        metrics = {}
-        for kind in METHODS:
-            selected = {x["id"] for x in outcome["routes"][kind]["items"]}
-            metrics[kind] = {"true_positives": len(selected & truth), "missed_relevant": len(truth - selected),
-                             "irrelevant": len(selected - truth), "relevant": len(truth)}
-        outcome["metrics"] = metrics
+        outcome["metrics"] = route_metrics(outcome["routes"], refs[outcome["consumer"]])
     return outcomes
 
 
