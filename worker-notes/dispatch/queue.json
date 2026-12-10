@@ -630,7 +630,7 @@
     {
       "id": "scoped-mcp-phase-batching-independent",
       "role": "challenger",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "scoped-mcp-phase-batching-probe"
       ],
@@ -638,7 +638,8 @@
       "writes": [],
       "gate": "Confirm exact 16-pair kept-fresh decision, receipt parity, first-after-expiry veto vs warm phase baseline without retuning.",
       "pin": "c618558797664c25a4252707183be5c1f2c6b62e",
-      "attempt": "workspace/path-1-memory:scoped-mcp-phase-batching-independent:challenger:c618558797664c25a4252707183be5c1f2c6b62e"
+      "attempt": "workspace/path-1-memory:scoped-mcp-phase-batching-independent:challenger:c618558797664c25a4252707183be5c1f2c6b62e",
+      "start_evidence": "Verified exact reservation ba2b1485ecf22467cc686ddc0d6e42300139e528; lead invoked Challenger and observed running."
     }
   ]
 }
