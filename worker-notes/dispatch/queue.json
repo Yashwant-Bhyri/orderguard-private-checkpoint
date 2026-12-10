@@ -486,7 +486,7 @@
     {
       "id": "dense-history-real-mcp-calibration",
       "role": "builder",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "long-history-comparator"
       ],
@@ -495,7 +495,8 @@
       ],
       "gate": "At 181 days and a new 8,688-occurrence synthetic tier, exercise the actual pinned Memory MCP with unchanged independent proof expectations; separate writer verification, closure/publication, and MCP time. Non-author verifies before publication.",
       "pin": "b3c94bb763fbfa0b712cacf4e85b20b69730131f",
-      "attempt": "workspace/path-1-memory:dense-history-real-mcp-calibration:builder:b3c94bb763fbfa0b712cacf4e85b20b69730131f"
+      "attempt": "workspace/path-1-memory:dense-history-real-mcp-calibration:builder:b3c94bb763fbfa0b712cacf4e85b20b69730131f",
+      "start_evidence": "Exact Git reservation 25ebeab92ad3f2fd876caf66068bf5b3967e397c verified; lead invoked Builder and observed running."
     }
   ]
 }
