@@ -501,23 +501,27 @@ class Store:
         if not isinstance(scope, Scope) or type(receipt_sha256) is not str or not HASH.fullmatch(receipt_sha256):
             raise ValueError("invalid receipt reference")
         with self._transaction():
-            row = self.db.execute("SELECT receipt FROM decision_receipts WHERE scope=? AND sha256=?",
-                                  (scope.sql, receipt_sha256)).fetchone()
-            if row is None:
+            return self._reopen(scope, receipt_sha256, lambda seq: self._row(scope, seq))
+
+    def _reopen(self, scope, receipt_sha256, occurrence):
+        """Rehydrate in a caller-held snapshot; resolver stays within this scope."""
+        row = self.db.execute("SELECT receipt FROM decision_receipts WHERE scope=? AND sha256=?",
+                              (scope.sql, receipt_sha256)).fetchone()
+        if row is None:
+            return None
+        try:
+            index = json.loads(row["receipt"])
+            if index.pop("receipt_sha256") != receipt_sha256 or index["cut"]["scope"] != asdict(scope):
                 return None
-            try:
-                index = json.loads(row["receipt"])
-                if index.pop("receipt_sha256") != receipt_sha256 or index["cut"]["scope"] != asdict(scope):
+            for lane in ("required", "optional"):
+                items = [occurrence(seq) for seq in index[lane]]
+                if any(item is None for item in items):
                     return None
-                for lane in ("required", "optional"):
-                    items = [self._row(scope, seq) for seq in index[lane]]
-                    if any(item is None for item in items):
-                        return None
-                    index[lane] = [self._evidence(item) for item in items]
-                packet = _attach_digest(index)
-                return packet if packet["receipt_sha256"] == receipt_sha256 else None
-            except (KeyError, TypeError, ValueError, Gap):
-                return None
+                index[lane] = [self._evidence(item) for item in items]
+            packet = _attach_digest(index)
+            return packet if packet["receipt_sha256"] == receipt_sha256 else None
+        except (KeyError, TypeError, ValueError, Gap):
+            return None
 
 
 def run_demo(path):

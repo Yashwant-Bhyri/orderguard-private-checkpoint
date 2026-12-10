@@ -1,0 +1,100 @@
+{
+  "authorizes_action": false,
+  "authorizes_reuse": false,
+  "consumer_receipts": 256,
+  "distinct_prior_receipts": true,
+  "expected_distinct_notices": 96,
+  "roles": {
+    "corrected": 64,
+    "expiry": 32,
+    "optional": 32,
+    "west": 128
+  },
+  "schema": "og.memory-context-cohort.journey/v1",
+  "single_observer_exact_checks": 8,
+  "source_bytes_unchanged_during_clock_only_expiry": true,
+  "stages": {
+    "clock_only_expiry": {
+      "east_committed_seq": 133,
+      "effective_tick": 42,
+      "prefix_calls": 2,
+      "source_connection_opens": 2,
+      "source_snapshot_begins": 2,
+      "statuses": {
+        "INVALIDATION_ACKNOWLEDGED": 1,
+        "INVALIDATION_PENDING": 63,
+        "INVALIDATION_QUEUED": 32,
+        "REQUIRED_UNCHANGED": 160
+      },
+      "west_committed_seq": 132
+    },
+    "initial": {
+      "east_committed_seq": 132,
+      "effective_tick": 41,
+      "prefix_calls": 2,
+      "source_connection_opens": 2,
+      "source_snapshot_begins": 2,
+      "statuses": {
+        "REQUIRED_UNCHANGED": 256
+      },
+      "west_committed_seq": 132
+    },
+    "published_correction": {
+      "east_committed_seq": 133,
+      "effective_tick": 41,
+      "prefix_calls": 2,
+      "source_connection_opens": 2,
+      "source_snapshot_begins": 2,
+      "statuses": {
+        "INVALIDATION_QUEUED": 64,
+        "REQUIRED_UNCHANGED": 192
+      },
+      "west_committed_seq": 132
+    },
+    "same_clock_retry": {
+      "east_committed_seq": 133,
+      "effective_tick": 42,
+      "prefix_calls": 2,
+      "source_connection_opens": 2,
+      "source_snapshot_begins": 2,
+      "statuses": {
+        "INVALIDATION_ACKNOWLEDGED": 1,
+        "INVALIDATION_PENDING": 95,
+        "REQUIRED_UNCHANGED": 160
+      },
+      "west_committed_seq": 132
+    },
+    "same_frontier_retry": {
+      "east_committed_seq": 133,
+      "effective_tick": 41,
+      "prefix_calls": 2,
+      "source_connection_opens": 2,
+      "source_snapshot_begins": 2,
+      "statuses": {
+        "INVALIDATION_ACKNOWLEDGED": 1,
+        "INVALIDATION_PENDING": 63,
+        "REQUIRED_UNCHANGED": 192
+      },
+      "west_committed_seq": 132
+    },
+    "unpublished_east": {
+      "east_committed_seq": null,
+      "effective_tick": 41,
+      "prefix_calls": 1,
+      "source_connection_opens": 2,
+      "source_snapshot_begins": 2,
+      "statuses": {
+        "OBSERVATION_UNAVAILABLE": 128,
+        "REQUIRED_UNCHANGED": 128
+      },
+      "west_committed_seq": 132
+    }
+  },
+  "synthetic_only": true,
+  "verified_lifecycle": [
+    "queued",
+    "pending",
+    "acknowledged",
+    "same_frontier_deduplicated"
+  ]
+}

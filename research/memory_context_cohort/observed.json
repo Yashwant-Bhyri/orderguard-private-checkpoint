@@ -1,0 +1,16 @@
+{
+  "deduplicated_distinct_consumer_notices": 2,
+  "effective_time_only_notices": true,
+  "entire_cohort_matches_single_observations": true,
+  "same_claim_foreign_book_not_interrupted": true,
+  "scan_counts_partial_initial_expiry_retry": [
+    1,
+    2,
+    2,
+    2
+  ],
+  "schema": "og.memory-context-cohort.local-observation/v1",
+  "subscriptions": 4,
+  "unpublished_group_scanned_or_created_inbox": false,
+  "wrong_pin_no_inbox": true
+}

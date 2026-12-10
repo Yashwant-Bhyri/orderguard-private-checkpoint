@@ -51,13 +51,55 @@ def load_subscription(path: Path, pin: str) -> Subscription:
     return Subscription(actual, raw["consumer"], raw["shard"], raw["layout_sha256"], raw["prior_receipt_sha256"])
 
 
-def _required(store, rows, roots, effective_tick, producer):
-    by_seq = {row["seq"]: row for row in rows}
-    closure = store._close(store._heads(rows, effective_tick), by_seq, roots)
+def project_required(store, by_seq, heads, roots, producer):
+    closure = store._close(heads, by_seq, roots)
     evidence = tuple(store._evidence(row) for row in closure)
     if any(v.get("producer") != producer for v in evidence):
         raise Unavailable("required evidence has no enrolled producer")
     return evidence
+
+
+def _required(store, rows, roots, effective_tick, producer):
+    return project_required(store, {row["seq"]: row for row in rows}, store._heads(rows, effective_tick),
+                            roots, producer)
+
+
+def validate_prior(prior, enrollment, effective_tick):
+    if prior is None or prior["status"] != "RESOLVED" or prior["authorizes_action"] is not False:
+        raise Unavailable("missing exact stored receipt")
+    original = prior["cut"]
+    frontier = native.Frontier(original["committed_seq"], original["head_sha256"])
+    roots = tuple(prior["roots"])
+    tick = original["effective_tick"]
+    if (not routes.valid_tick(tick)
+            or effective_tick < max(enrollment.effective_tick, tick)
+            or frontier not in enrollment.publications):
+        raise Unavailable("prior cut or clock is not enrolled")
+    routes.Store._validate_request(routes.Request(
+        routes.Cut(enrollment.scope, frontier.committed_seq, tick, frontier.head_sha256),
+        roots, "", enrollment.byte_budget, 0,
+    ))
+    return frontier, roots, tick
+
+
+def compare_required(prior, prior_spec, committed, rows, effective_tick, required):
+    """Exact before/after oracle; required(rows, roots, tick) never ranks."""
+    prior_frontier, roots, prior_tick = prior_spec
+    if committed.committed_seq < prior_frontier.committed_seq:
+        raise Unavailable("prior cut is ahead of the published frontier")
+    old_rows = rows[:prior_frontier.committed_seq]
+    if (old_rows[-1]["head"] != prior_frontier.head_sha256
+            or tuple(prior["required"]) != required(old_rows, roots, prior_tick)):
+        raise Unavailable("prior producer closure not verified at old cut")
+    try:
+        current = required(rows, roots, effective_tick)
+    except routes.Gap as e:
+        if str(e) not in CHANGES:
+            raise
+        reason = str(e)
+    else:
+        reason = "REQUIRED_EVIDENCE_CHANGED" if current != tuple(prior["required"]) else None
+    return Observation(committed, effective_tick, reason)
 
 
 def verify_observation(subscription: Subscription, layout_path: Path, effective_tick: int) -> Observation:
@@ -68,43 +110,19 @@ def verify_observation(subscription: Subscription, layout_path: Path, effective_
         raise Unavailable("invalid host effective clock")
     with native.ReadOnlyStore(bound.db_path) as store:
         prior = store.reopen(enrollment.scope, subscription.prior_receipt_sha256)
-        if prior is None or prior["status"] != "RESOLVED" or prior["authorizes_action"] is not False:
-            raise Unavailable("missing exact stored receipt")
-        original = prior["cut"]
-        prior_frontier = native.Frontier(original["committed_seq"], original["head_sha256"])
-        roots = tuple(prior["roots"])
-        prior_tick = original["effective_tick"]
-        if (not routes.valid_tick(prior_tick)
-                or effective_tick < max(enrollment.effective_tick, prior_tick)
-                or prior_frontier not in enrollment.publications):
-            raise Unavailable("prior cut or clock is not enrolled")
-        routes.Store._validate_request(routes.Request(
-            routes.Cut(enrollment.scope, prior_frontier.committed_seq, prior_tick, prior_frontier.head_sha256),
-            roots, "", enrollment.byte_budget, 0,
-        ))
+        prior_spec = validate_prior(prior, enrollment, effective_tick)
         with store._transaction():
             if not registry.snapshot_validator(layout, bound)(store):
                 raise Unavailable("writer not enrolled")
             # Establish real SQLite read snapshot before consulting publication.
             committed = native.Frontier(*store._last(enrollment.scope))
             published = native.load_publication(bound.publication_path, enrollment)
-            if committed != published or committed.committed_seq < prior_frontier.committed_seq:
+            if committed != published:
                 raise Unavailable("current publication unavailable")
             rows = store._prefix(routes.Cut(enrollment.scope, committed.committed_seq,
                                            effective_tick, committed.head_sha256))
-            old_rows = rows[:prior_frontier.committed_seq]
-            if (old_rows[-1]["head"] != prior_frontier.head_sha256
-                    or tuple(prior["required"]) != _required(store, old_rows, roots, prior_tick, enrollment.producer)):
-                raise Unavailable("prior producer closure not verified at old cut")
-            try:
-                current = _required(store, rows, roots, effective_tick, enrollment.producer)
-            except routes.Gap as e:
-                if str(e) not in CHANGES:
-                    raise
-                reason = str(e)
-            else:
-                reason = "REQUIRED_EVIDENCE_CHANGED" if current != tuple(prior["required"]) else None
-            return Observation(committed, effective_tick, reason)
+            return compare_required(prior, prior_spec, committed, rows, effective_tick,
+                                    lambda r, roots, tick: _required(store, r, roots, tick, enrollment.producer))
 
 
 def _checked_path(path: Path) -> Path:
@@ -221,6 +239,11 @@ def observe(path: Path, subscription: Subscription, layout_path: Path, effective
         reading = verify_observation(subscription, layout_path, effective_tick)
     except (OSError, ValueError, KeyError, TypeError, sqlite3.Error, routes.Gap):
         return _result("OBSERVATION_UNAVAILABLE")
+    return record_observation(path, subscription, reading)
+
+
+def record_observation(path: Path, subscription: Subscription, reading: Observation):
+    """Record an already scoped/verified observation (trusted host entry point)."""
     path = _checked_path(path)
     if not os.path.lexists(path):
         _new_inbox(path, subscription)
@@ -248,6 +271,8 @@ def observe(path: Path, subscription: Subscription, layout_path: Path, effective
         row = (db.execute("SELECT * FROM events WHERE seq=?", (seq,)).fetchone()
                if reading.reason is not None else
                db.execute("SELECT * FROM events ORDER BY acknowledged, seq LIMIT 1").fetchone())
+        if reading.reason is not None and row is None:
+            raise Unavailable("required event was not recorded")
         db.execute("UPDATE subscription SET last_seq=?, last_head=?, last_tick=? WHERE singleton=1",
                    (seq, head, reading.effective_tick))
         db.execute("COMMIT")
