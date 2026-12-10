@@ -1,0 +1,14 @@
+{
+  "candidates_each_arm": [
+    "evidence",
+    "picnic"
+  ],
+  "control_exact_old_topical": true,
+  "disabled_technical_state_not_scored": true,
+  "invalid_rank_shapes_refused": 6,
+  "mandatory_lane_touched": false,
+  "messages_sent": 0,
+  "model_verified": false,
+  "schema": "og.memory-optional-local-ranking.local-observation/v1",
+  "scoring_cards_omit_source_ref_scope_and_reserved": true
+}

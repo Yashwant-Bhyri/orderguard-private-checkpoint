@@ -1,0 +1,22 @@
+{
+  "actual_local_output_ids": [
+    "evidence"
+  ],
+  "candidates_each_arm": [
+    "evidence",
+    "picnic"
+  ],
+  "control_exact_old_topical": true,
+  "disabled_technical_state_not_scored": true,
+  "external_socket_probe_kernel_denied": true,
+  "invalid_rank_shapes_refused": 6,
+  "mandatory_lane_touched": false,
+  "messages_sent": 0,
+  "model": "qwen3:4b",
+  "model_sha256": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "model_verified": true,
+  "runtime_version": "0.40.18",
+  "schema": "og.memory-optional-local-ranking.local-observation/v1",
+  "scoring_cards_omit_source_ref_scope_and_reserved": true,
+  "wrong_digest_refused": true
+}

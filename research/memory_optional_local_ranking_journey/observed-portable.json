@@ -1,0 +1,146 @@
+{
+  "analogy_content_tokens_do_not_overlap": true,
+  "authorizes_action": false,
+  "candidate_ids": [
+    "figure-packet-register",
+    "catalog-signoff-roster",
+    "contrast-workboard",
+    "approval-report-metadata",
+    "museum-empty-hook",
+    "blue-slip-on-dry-dock",
+    "tombstone-merge-check",
+    "shipment-label-queue"
+  ],
+  "invalid_reply_controls_refused": 5,
+  "local": null,
+  "max_ref_array_bytes_per_worker": 185,
+  "max_refs_per_worker": 3,
+  "model_reply_is_strict_allowlisted_id_json_not_confidence": true,
+  "portable_no_model_totals": {
+    "heuristic": {
+      "irrelevant": 6,
+      "missed_relevant": 3,
+      "reference_array_bytes": 523,
+      "refs": 6,
+      "relevant": 3,
+      "true_positives": 0,
+      "workers_scored": 3
+    },
+    "local": null
+  },
+  "portable_no_model_workers": {
+    "contrast-review": {
+      "heuristic": {
+        "grade": {
+          "irrelevant": 2,
+          "missed_relevant": 0,
+          "relevant": 0,
+          "true_positives": 0
+        },
+        "hypothetical_next_checks_exposed": [],
+        "no_positive_case_abstained": false,
+        "ranked_ids": [
+          "contrast-workboard",
+          "approval-report-metadata",
+          "tombstone-merge-check",
+          "figure-packet-register",
+          "shipment-label-queue"
+        ],
+        "ref_bytes": 169,
+        "ref_ids": [
+          "contrast-workboard",
+          "approval-report-metadata"
+        ],
+        "status": "HEURISTIC"
+      },
+      "local": {
+        "grade": null,
+        "hypothetical_next_checks_exposed": [],
+        "model_verified": false,
+        "no_positive_case_abstained": null,
+        "ranked_ids": [],
+        "reason": "DISABLED",
+        "ref_bytes": 2,
+        "ref_ids": [],
+        "status": "LOCAL_UNAVAILABLE"
+      }
+    },
+    "page-merge": {
+      "heuristic": {
+        "grade": {
+          "irrelevant": 2,
+          "missed_relevant": 2,
+          "relevant": 2,
+          "true_positives": 0
+        },
+        "hypothetical_next_checks_exposed": [],
+        "no_positive_case_abstained": null,
+        "ranked_ids": [
+          "figure-packet-register",
+          "approval-report-metadata",
+          "tombstone-merge-check"
+        ],
+        "ref_bytes": 177,
+        "ref_ids": [
+          "figure-packet-register",
+          "approval-report-metadata"
+        ],
+        "status": "HEURISTIC"
+      },
+      "local": {
+        "grade": null,
+        "hypothetical_next_checks_exposed": [],
+        "model_verified": false,
+        "no_positive_case_abstained": null,
+        "ranked_ids": [],
+        "reason": "DISABLED",
+        "ref_bytes": 2,
+        "ref_ids": [],
+        "status": "LOCAL_UNAVAILABLE"
+      }
+    },
+    "signoff-route": {
+      "heuristic": {
+        "grade": {
+          "irrelevant": 2,
+          "missed_relevant": 1,
+          "relevant": 1,
+          "true_positives": 0
+        },
+        "hypothetical_next_checks_exposed": [],
+        "no_positive_case_abstained": null,
+        "ranked_ids": [
+          "catalog-signoff-roster",
+          "approval-report-metadata",
+          "figure-packet-register",
+          "museum-empty-hook",
+          "tombstone-merge-check",
+          "shipment-label-queue"
+        ],
+        "ref_bytes": 177,
+        "ref_ids": [
+          "catalog-signoff-roster",
+          "approval-report-metadata"
+        ],
+        "status": "HEURISTIC"
+      },
+      "local": {
+        "grade": null,
+        "hypothetical_next_checks_exposed": [],
+        "model_verified": false,
+        "no_positive_case_abstained": null,
+        "ranked_ids": [],
+        "reason": "DISABLED",
+        "ref_bytes": 2,
+        "ref_ids": [],
+        "status": "LOCAL_UNAVAILABLE"
+      }
+    }
+  },
+  "schema": "og.memory-optional-local-ranking.journey/v1",
+  "sends": 0,
+  "synthetic_only": true,
+  "touches_mandatory_lane": false,
+  "unsupported_model_refused_before_any_comparison": true,
+  "wrong_scope_future_expired_ungrounded_not_admitted": true
+}
