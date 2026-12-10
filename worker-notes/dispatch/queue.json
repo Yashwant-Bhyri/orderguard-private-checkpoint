@@ -659,7 +659,7 @@
     {
       "id": "memory-mixed-real-reader-calibration-probe",
       "role": "builder",
-      "state": "active",
+      "state": "done",
       "needs": [
         "memory-mixed-real-reader-calibration-design"
       ],
@@ -671,7 +671,22 @@
       "gate": "Run preregistered bounded open-loop actual MCP/Memory writer benchmark, reconcile IDs and timings, prove held/caught-up publication plus independent scope. No prior reruns or default activation.",
       "pin": "d9b6e00d0415602baa6e41167b84cc59177b4d08",
       "attempt": "workspace/path-1-memory:memory-mixed-real-reader-calibration-probe:builder:d9b6e00d0415602baa6e41167b84cc59177b4d08",
-      "start_evidence": "Verified exact Git reservation 1d209765cfdf62f1b1997340e19449743c5e088d; invoked Builder and observed running."
+      "start_evidence": "Verified exact Git reservation 1d209765cfdf62f1b1997340e19449743c5e088d; invoked Builder and observed running.",
+      "candidate": "42cbea990b091338d3914d276f543d48d268b149",
+      "evidence": "Both author seeds complete; 2280 offered, 1440 commits, 840 actual replies, 103 resolved, no stale output. Independent acceptance pending."
+    },
+    {
+      "id": "memory-mixed-real-reader-calibration-review",
+      "role": "challenger",
+      "state": "reserved",
+      "needs": [
+        "memory-mixed-real-reader-calibration-probe"
+      ],
+      "review_of": "memory-mixed-real-reader-calibration-probe",
+      "writes": [],
+      "gate": "Reproduce exact two-seed real scoped Memory load; independently reconcile due/commit/reply counts, lag/catch-up, separate scope, fault and complete proof oracle.",
+      "pin": "42cbea990b091338d3914d276f543d48d268b149",
+      "attempt": "workspace/path-1-memory:memory-mixed-real-reader-calibration-review:challenger:42cbea990b091338d3914d276f543d48d268b149"
     }
   ]
 }
