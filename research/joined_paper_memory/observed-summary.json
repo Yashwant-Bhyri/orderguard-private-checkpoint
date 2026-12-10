@@ -1,0 +1,202 @@
+{
+  "claims": {
+    "default_product_integration": false,
+    "live_freshness": false,
+    "model_reasoning": false,
+    "trading_authority": false
+  },
+  "closed_ledger_images_unchanged": 4,
+  "fresh_stock_setups": 2,
+  "full_entrypoint_refusals": {
+    "same_book_new_generation": {
+      "authorizes_action": false,
+      "mcp_invocations_attempted": 0,
+      "reason": "TARGET_STOCK_BINDING_WITHHELD",
+      "status": "JOINED_MEMORY_WITHHELD"
+    },
+    "same_book_other_review": {
+      "authorizes_action": false,
+      "mcp_invocations_attempted": 0,
+      "reason": "TARGET_STOCK_BINDING_WITHHELD",
+      "status": "JOINED_MEMORY_WITHHELD"
+    }
+  },
+  "independent_economics": [
+    {
+      "books": {
+        "foreign": {
+          "counts": {
+            "cancelled": 0,
+            "filled": 0,
+            "held": 1
+          },
+          "grossNotionalUsdCents": {
+            "cancelled": 0,
+            "filled": 0,
+            "held": 20000
+          },
+          "target": {
+            "notionalUsdCents": 20000,
+            "status": "held"
+          }
+        },
+        "sibling": {
+          "counts": {
+            "cancelled": 0,
+            "filled": 0,
+            "held": 2
+          },
+          "grossNotionalUsdCents": {
+            "cancelled": 0,
+            "filled": 0,
+            "held": 50000
+          },
+          "target": {
+            "notionalUsdCents": 30000,
+            "status": "held"
+          }
+        },
+        "target": {
+          "counts": {
+            "cancelled": 0,
+            "filled": 0,
+            "held": 2
+          },
+          "grossNotionalUsdCents": {
+            "cancelled": 0,
+            "filled": 0,
+            "held": 50000
+          },
+          "target": {
+            "notionalUsdCents": 20000,
+            "status": "held"
+          }
+        }
+      },
+      "cashBalance": "unobserved",
+      "receiverSends": "unobserved",
+      "unchanged": true
+    },
+    {
+      "books": {
+        "foreign": {
+          "counts": {
+            "cancelled": 0,
+            "filled": 0,
+            "held": 1
+          },
+          "grossNotionalUsdCents": {
+            "cancelled": 0,
+            "filled": 0,
+            "held": 20000
+          },
+          "target": {
+            "notionalUsdCents": 20000,
+            "status": "held"
+          }
+        },
+        "sibling": {
+          "counts": {
+            "cancelled": 0,
+            "filled": 0,
+            "held": 2
+          },
+          "grossNotionalUsdCents": {
+            "cancelled": 0,
+            "filled": 0,
+            "held": 50000
+          },
+          "target": {
+            "notionalUsdCents": 30000,
+            "status": "held"
+          }
+        },
+        "target": {
+          "counts": {
+            "cancelled": 0,
+            "filled": 0,
+            "held": 2
+          },
+          "grossNotionalUsdCents": {
+            "cancelled": 0,
+            "filled": 0,
+            "held": 50000
+          },
+          "target": {
+            "notionalUsdCents": 20000,
+            "status": "held"
+          }
+        }
+      },
+      "cashBalance": "unobserved",
+      "receiverSends": "unobserved",
+      "unchanged": true
+    }
+  ],
+  "mcp_phase_count": 7,
+  "memory_base": "21d4a4b8c9bc19f294b75f60be10edc6df1f22d0",
+  "network_control": {
+    "boundary": "macos-sandbox-exec-deny-network",
+    "confined_loopback_control": "permission_denied_no_connection_observed",
+    "loopback_control": "connected_and_observed",
+    "os_release": "27.0.0",
+    "profile_sha256": "0a5222386587bf836d30a070bd759c0194f999bf5503ba76c6c0f8cb84b19db2",
+    "proof_limit": "new IPv4 TCP connection control; no payload traffic or ledger write attestation"
+  },
+  "paper_base": "27c66b030ecaab80948161d2283b668b94d9fedd",
+  "phases": {
+    "corrected": {
+      "consumer_status": "EVIDENCE_RESOLVED",
+      "reader_quote": "Fictional context limit = 15 cartons.",
+      "reader_status": "EVIDENCE_RESOLVED"
+    },
+    "foreign_same_order": {
+      "consumer_status": "WITHHELD_WRONG_STOCK_BINDING",
+      "reader_quote": "Fictional context limit = 25 cartons.",
+      "reader_status": "EVIDENCE_RESOLVED"
+    },
+    "lag": {
+      "consumer_status": "PUBLICATION_LAG",
+      "reader_quote": null,
+      "reader_status": "PUBLICATION_LAG"
+    },
+    "prior": {
+      "consumer_status": "EVIDENCE_RESOLVED",
+      "reader_quote": "Fictional context limit = 25 cartons.",
+      "reader_status": "EVIDENCE_RESOLVED"
+    },
+    "sibling_after": {
+      "consumer_status": "EVIDENCE_RESOLVED",
+      "reader_quote": "Independent fictional context remains unchanged.",
+      "reader_status": "EVIDENCE_RESOLVED"
+    },
+    "sibling_during_lag": {
+      "consumer_status": "EVIDENCE_RESOLVED",
+      "reader_quote": "Independent fictional context remains unchanged.",
+      "reader_status": "EVIDENCE_RESOLVED"
+    },
+    "sibling_prior": {
+      "consumer_status": "EVIDENCE_RESOLVED",
+      "reader_quote": "Independent fictional context remains unchanged.",
+      "reader_status": "EVIDENCE_RESOLVED"
+    }
+  },
+  "schema": "og.joined-paper-memory/screened-observation-v1",
+  "sibling_kind": "SAME_BOOK_INDEPENDENT_MEMORY_WRITER",
+  "transplants": {
+    "same_order_foreign_book": {
+      "mcp_invocations_attempted_before_refusal": 0,
+      "own_scope_status": "STOCK_HISTORICAL_BINDING_MATCH",
+      "target_binding": null,
+      "target_scope_reason": "STOCK_SCOPE_PIN_MISMATCH",
+      "target_scope_status": "STOCK_BINDING_WITHHELD"
+    },
+    "same_order_same_book_other_generation": {
+      "mcp_invocations_attempted_before_refusal": 0,
+      "own_scope_status": "STOCK_HISTORICAL_BINDING_MATCH",
+      "target_binding": null,
+      "target_scope_reason": "STOCK_SCOPE_PIN_MISMATCH",
+      "target_scope_status": "STOCK_BINDING_WITHHELD"
+    }
+  }
+}

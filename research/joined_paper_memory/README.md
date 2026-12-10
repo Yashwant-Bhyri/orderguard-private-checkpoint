@@ -1,0 +1,11 @@
+# Reproduce the joined historical paper review
+
+This development test combines the stock signed paper producer from draft #6 (27c66b03) and the Memory acceptance surfaces from draft #5 (21d4a4b8). It is a separately runnable historical workflow, not a production entry point. Run from the combined tree with the existing Node/tsx dependencies and a Python 3.11+ environment containing the project's MCP dependency on macOS with sandbox-exec:
+
+    python -B research/joined_paper_memory/run_joined.py
+
+The runner creates two independent disposable stock setups. All signed paper holds happen during fixture setup. Each setup includes two distinct persisted held reviews in one book and a second book. It performs a cold restart, closes and independently pins the native ledgers, then runs Memory under a measured deny-network policy with fresh processes. An independent raw SQLite witness compares the exact two holds, raw order/event accounting and frontier before and after; the coordinator separately compares physical bytes. There is no claim that a stored historical frontier remains current.
+
+Memory validates a producer response and its expected scope, review, order, signer and head before attaching evidence, independently of the Memory writer's own revision frontier. The test checks the original synthetic measurement, committed-but-unpublished correction, published correction, and unchanged sibling. A valid capture from another healthy setup must not confer scope or proof. In-scope Memory notes are fictional annotations, not claims about the source of a native order, and cannot alter any ledger. Only the opted-in experimental subprocess is authorized to attach illustrative evidence in this test.
+
+Keep the native and Memory clocks separate. No network in the Memory phase establishes the confinement boundary, not wire telemetry for the entire fixture setup. Stopped ledger verification establishes neither spendable cash nor buying power. No live connectors, owner actions, model judgment, production defaults, load targets, or release. A missing local dependency, platform sandbox, incompatible observation, or unverified economics is a failed experiment, not a passing substitute.
