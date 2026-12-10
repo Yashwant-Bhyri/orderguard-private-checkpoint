@@ -1,0 +1,19 @@
+{
+  "bad_layout_pin_refused": true,
+  "duplicate_scope_refused": true,
+  "foreign_generation_in_writer_withheld": true,
+  "independent_routes": 2,
+  "north_quote": "25 seed trays.",
+  "physical_alias_and_migration_controls": {
+    "new_inode_same_bytes": true,
+    "same_lock": true,
+    "same_pointer": true,
+    "same_writer": true,
+    "symlink_writer": true
+  },
+  "publication_bytes_unchanged": true,
+  "schema": "og.memory-book-shards.dev-observation/v1",
+  "south_quote": "91 seed trays.",
+  "unknown_and_case_alias_refused": true,
+  "unrelated_shard_read_exact_after_collision": true
+}

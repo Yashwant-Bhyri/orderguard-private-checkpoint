@@ -94,7 +94,7 @@ def _sync_directory(path):
 
 def publish(db_path: Path, enrollment: Enrollment, publication_path: Path, target: Frontier, *,
             expected_previous_sha256: str | None, initialize=False, before_replace=None,
-            lock_timeout=2.0) -> Result:
+            lock_timeout=2.0, validate_snapshot=None) -> Result:
     """CAS-publish the enrolled current frontier; never infer a new cut.
 
     The optional before_replace callback is an offline fault-injection seam.
@@ -103,6 +103,7 @@ def publish(db_path: Path, enrollment: Enrollment, publication_path: Path, targe
     if (not isinstance(enrollment, Enrollment) or not isinstance(target, Frontier)
             or type(initialize) is not bool or type(lock_timeout) not in (int, float)
             or not 0 <= lock_timeout <= 5 or before_replace is not None and not callable(before_replace)
+            or validate_snapshot is not None and not callable(validate_snapshot)
             or (initialize and expected_previous_sha256 is not None)
             or (not initialize and (type(expected_previous_sha256) is not str
                                      or not routes.HASH.fullmatch(expected_previous_sha256)))):
@@ -134,6 +135,8 @@ def publish(db_path: Path, enrollment: Enrollment, publication_path: Path, targe
                     return Result("PREVIOUS_PUBLICATION_MISMATCH")
 
             with _writer_snapshot(db_path, lock_timeout) as store:
+                if validate_snapshot is not None and not validate_snapshot(store):
+                    return Result("SHARD_UNAVAILABLE")
                 scope = enrollment.scope
                 owner = store.db.execute("SELECT producer FROM scope_producers WHERE scope=?",
                                          (scope.sql,)).fetchone()
