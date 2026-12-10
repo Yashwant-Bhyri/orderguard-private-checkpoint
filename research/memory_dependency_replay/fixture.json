@@ -1,0 +1,21 @@
+{
+  "events": [
+    {"seq": 1, "scope": "book/unrelated", "key": "needs-review", "occurrence": "sibling",
+     "valid_from": 0, "expires_at": 100, "body": "Independent disposition stays exact."},
+    {"seq": 2, "scope": "book/foreign", "key": "needs-review", "occurrence": "case-17",
+     "valid_from": 10, "expires_at": 20, "body": "审查 — exact scoped note."},
+    {"seq": 3, "scope": "book/target", "key": "needs-review", "occurrence": "case-17",
+     "valid_from": 10, "expires_at": 20, "body": "审查 — exact scoped note."}
+  ],
+  "queries": {
+    "target": {"scope": "book/target", "key": "needs-review"},
+    "unrelated": {"scope": "book/unrelated", "key": "needs-review"}
+  },
+  "cuts": [
+    {"label": "prior_empty", "known_through": 1, "effective_at": 12},
+    {"label": "foreign_lookalike_arrives", "known_through": 2, "effective_at": 12},
+    {"label": "target_relevant_occurrence_arrives", "known_through": 3, "effective_at": 12},
+    {"label": "clock_one_tick_before_expiry", "known_through": 3, "effective_at": 19},
+    {"label": "clock_reaches_exclusive_expiry", "known_through": 3, "effective_at": 20}
+  ]
+}
