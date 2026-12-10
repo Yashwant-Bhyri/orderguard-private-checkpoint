@@ -809,7 +809,7 @@
     {
       "id": "memory-work-normalized-publication-probe",
       "role": "builder",
-      "state": "active",
+      "state": "done",
       "needs": [
         "memory-work-normalized-publication-design",
         "memory-work-normalized-quota-scout",
@@ -823,7 +823,35 @@
       "gate": "Run exact frozen shared publication slots, require matched actual completion and verification work; same traces/thresholds. Genuine fit then four measured pairs; no force-match.",
       "pin": "4c2424c9aa6cff437de129aeb440f2b92f64a8e5",
       "attempt": "workspace/path-1-memory:memory-work-normalized-publication-probe:builder:4c2424c9aa6cff437de129aeb440f2b92f64a8e5",
-      "start_evidence": "Exact Git reservation 0733ef14f9d85f08eb0d406fd90354ababaf8f4e verified; invoked Builder and observed running."
+      "start_evidence": "Exact Git reservation 0733ef14f9d85f08eb0d406fd90354ababaf8f4e verified; invoked Builder and observed running.",
+      "candidate": "f490a5bfb6cc4b70ba4dd5d1d48b75e4224e7dfe",
+      "evidence": "Author full fit completed 72 matched slots per arm, 5.918687% B/pre-hold verified byte mismatch plus proof gates, no measured ranks; receipt exact and independent review pending."
+    },
+    {
+      "id": "memory-work-normalized-publication-review",
+      "role": "challenger",
+      "state": "reserved",
+      "needs": [
+        "memory-work-normalized-publication-probe"
+      ],
+      "review_of": "memory-work-normalized-publication-probe",
+      "writes": [],
+      "gate": "Independent exact full unscored fit on real stock MCP/WAL, proof/hold/catch-up and equality result, no measured start.",
+      "pin": "f490a5bfb6cc4b70ba4dd5d1d48b75e4224e7dfe",
+      "attempt": "workspace/path-1-memory:memory-work-normalized-publication-review:challenger:f490a5bfb6cc4b70ba4dd5d1d48b75e4224e7dfe"
+    },
+    {
+      "id": "memory-work-normalized-receipt-audit",
+      "role": "orchestrator",
+      "state": "reserved",
+      "needs": [
+        "memory-work-normalized-publication-probe"
+      ],
+      "review_of": "memory-work-normalized-publication-probe",
+      "writes": [],
+      "gate": "Audit author's saved receipt counts, slots and logical bytes, all hold reads and gaps, Git handoff next owner. Do not rerun runtime.",
+      "pin": "f490a5bfb6cc4b70ba4dd5d1d48b75e4224e7dfe",
+      "attempt": "workspace/path-1-memory:memory-work-normalized-receipt-audit:orchestrator:f490a5bfb6cc4b70ba4dd5d1d48b75e4224e7dfe"
     }
   ]
 }
