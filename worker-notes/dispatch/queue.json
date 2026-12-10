@@ -518,7 +518,7 @@
     {
       "id": "scoped-mcp-session-reuse-design",
       "role": "architect",
-      "state": "active",
+      "state": "done",
       "needs": [
         "dense-history-real-mcp-independent-review"
       ],
@@ -526,12 +526,13 @@
       "gate": "Propose exact synthetic launch-vs-reuse comparison; predeclare complete source-cut, publication advancement, stale/gap/cross-scope fail-closed parity, and first-start versus warm-read measurement. Read-only research; no default activation.",
       "pin": "9d4952fb3ef4c14412fc1a3aaaa204dad0d612b6",
       "attempt": "workspace/path-1-memory:scoped-mcp-session-reuse-design:architect:9d4952fb3ef4c14412fc1a3aaaa204dad0d612b6",
-      "start_evidence": "Verified Git reservation 45a3ed2ee63e07a3a59052212eb5359411489754; root invoked architect and observed running."
+      "start_evidence": "Verified Git reservation 45a3ed2ee63e07a3a59052212eb5359411489754; root invoked architect and observed running.",
+      "evidence": "Predeclared timing, alternatives, acceptance and fallback in research/memory_architecture/w1_scoped_mcp_reuse/DESIGN.md."
     },
     {
       "id": "scoped-mcp-session-stock-seam",
       "role": "scout",
-      "state": "active",
+      "state": "done",
       "needs": [
         "dense-history-real-mcp-independent-review"
       ],
@@ -539,7 +540,25 @@
       "gate": "Independently inspect the exact replay and source-publisher seams; identify what a retained, scope-bound actual MCP session can and cannot observe without restart.",
       "pin": "9d4952fb3ef4c14412fc1a3aaaa204dad0d612b6",
       "attempt": "workspace/path-1-memory:scoped-mcp-session-stock-seam:scout:9d4952fb3ef4c14412fc1a3aaaa204dad0d612b6",
-      "start_evidence": "Verified Git reservation 45a3ed2ee63e07a3a59052212eb5359411489754; root invoked scout and observed running."
+      "start_evidence": "Verified Git reservation 45a3ed2ee63e07a3a59052212eb5359411489754; root invoked scout and observed running.",
+      "evidence": "Verified exact base stock test uses one stdio ClientSession through real WAL writer append, publication lag and atomic active-manifest replacement; resolver reads current paths each call."
+    },
+    {
+      "id": "scoped-mcp-session-reuse-probe",
+      "role": "builder",
+      "state": "reserved",
+      "needs": [
+        "scoped-mcp-session-reuse-design",
+        "scoped-mcp-session-stock-seam"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_scoped_mcp_reuse/probe.py",
+        "research/memory_architecture/w1_scoped_mcp_reuse/README.md",
+        "research/memory_architecture/w1_scoped_mcp_reuse/observed.json"
+      ],
+      "gate": "Execute exact frozen DESIGN with actual stock stdio in synthetic isolated fresh/retained sessions. Show 12 paired session costs, byte/status/frontier parity, lag and no foreign evidence, restart controls. No product changes.",
+      "pin": "9d4952fb3ef4c14412fc1a3aaaa204dad0d612b6",
+      "attempt": "workspace/path-1-memory:scoped-mcp-session-reuse-probe:builder:9d4952fb3ef4c14412fc1a3aaaa204dad0d612b6"
     }
   ]
 }
