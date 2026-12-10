@@ -1,0 +1,372 @@
+{
+  "lane": "workspace/path-1-memory",
+  "tasks": [
+    {
+      "id": "long-history-comparator",
+      "role": "builder",
+      "state": "done",
+      "needs": [],
+      "writes": [
+        "research/memory_architecture/w1_longer_history_selection"
+      ],
+      "gate": "Exact primary proof parity and measurements",
+      "evidence": "Observed report SHA-256 7215c2b1bd2aae776dc1b0f04a52e506c41008a845da7d69829390ab02774330; independent rerun and falsifier"
+    },
+    {
+      "id": "operator-briefing",
+      "role": "scout",
+      "state": "done",
+      "needs": [],
+      "writes": [
+        "python/orderguard_memory/evidence_briefing.py",
+        "python/orderguard_memory/EVIDENCE_BRIEFING.md",
+        "python/tests/memory/test_evidence_briefing.py"
+      ],
+      "gate": "Actual terminal fixture checks",
+      "evidence": "Author candidate cee9bb27fd6b204af7a00236c8c6a0927e9c4261; not yet independently accepted",
+      "candidate": "cee9bb27fd6b204af7a00236c8c6a0927e9c4261"
+    },
+    {
+      "id": "operator-briefing-review",
+      "role": "challenger",
+      "state": "done",
+      "needs": [
+        "operator-briefing"
+      ],
+      "review_of": "operator-briefing",
+      "writes": [],
+      "gate": "Independent real terminal run, lag without stale quote, exact recovered Unicode and flags",
+      "candidate": "cee9bb27fd6b204af7a00236c8c6a0927e9c4261",
+      "start_evidence": "Orchestrator confirmed author handoff; lead invoked and observed reviewer active.",
+      "evidence": "Independent terminal tests passed on cee9bb27; one narrow stderr escaping fix is required before publication."
+    },
+    {
+      "id": "held-review-acceptance-grid",
+      "role": "architect",
+      "state": "done",
+      "needs": [],
+      "writes": [],
+      "gate": "Freeze held/recovered/no-effect test",
+      "evidence": "The dispatch README records the acceptance gate and the read-only boundary"
+    },
+    {
+      "id": "held-review-evidence-probe",
+      "role": "builder",
+      "state": "done",
+      "needs": [
+        "held-review-acceptance-grid",
+        "long-history-comparator"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_held_review_evidence_binding"
+      ],
+      "gate": "One bound held-review evidence result using real local tools, explicit lag and stable economic state",
+      "base": "78b3c6e3c30d416de15eb76fd96b48c350fea7f3",
+      "start_evidence": "Orchestrator requested bounded probe; lead invoked and observed builder active.",
+      "candidate": "66a8e8c4690b4b29e2d1dd5145b5b5d30d35d507",
+      "evidence": "Orchestrator confirmed clean pinned research candidate and reserved scope; author actual stdio twice, independent acceptance pending."
+    },
+    {
+      "id": "held-review-probe-review",
+      "role": "architect",
+      "state": "done",
+      "needs": [
+        "held-review-evidence-probe"
+      ],
+      "review_of": "held-review-evidence-probe",
+      "writes": [],
+      "gate": "Independent binding, lag and zero-economic-effect verification",
+      "pin": "66a8e8c4690b4b29e2d1dd5145b5b5d30d35d507",
+      "attempt": "workspace/path-1-memory:held-review-probe-review:architect:66a8e8c4690b4b29e2d1dd5145b5b5d30d35d507",
+      "start_evidence": "Pinned Git reservation preceded invocation; architect observed running with exact candidate review.",
+      "evidence": "Independent exact candidate 66a8e8c4 passed real stdio, scoped exact bytes, lag, look-alike, wrong identity and unchanged synthetic held state; native durable binding still absent."
+    },
+    {
+      "id": "native-compaction",
+      "role": "scout",
+      "state": "blocked",
+      "needs": [],
+      "writes": [],
+      "gate": "Fresh genuine compaction and model-boundary capture",
+      "reason": "Suitable isolated local runtime is not available"
+    },
+    {
+      "id": "operator-briefing-terminal-fix",
+      "role": "scout",
+      "state": "done",
+      "needs": [
+        "operator-briefing-review"
+      ],
+      "writes": [
+        "python/orderguard_memory/evidence_briefing.py",
+        "python/tests/memory/test_evidence_briefing.py"
+      ],
+      "gate": "Controlled invalid argv produces fixed terminal-safe stderr; functional suite remains passing.",
+      "base": "cee9bb27fd6b204af7a00236c8c6a0927e9c4261",
+      "start_evidence": "Independent review flagged malformed-argument stderr; dispatch planned only the fix, lead invoked and verified original writer active.",
+      "candidate": "66624e7724c19cd64b8909f7f93f9d77b3a8ff7a",
+      "evidence": "Orchestrator verified pinned author remediation; 4 CLI and 3 regression tests reported, independent review pending."
+    },
+    {
+      "id": "operator-briefing-fix-review",
+      "role": "challenger",
+      "state": "done",
+      "needs": [
+        "operator-briefing-terminal-fix"
+      ],
+      "writes": [],
+      "review_of": "operator-briefing-terminal-fix",
+      "gate": "Independently confirm new exact SHA rejects raw controls in malformed input.",
+      "pin": "66624e7724c19cd64b8909f7f93f9d77b3a8ff7a",
+      "attempt": "workspace/path-1-memory:operator-briefing-fix-review:challenger:66624e7724c19cd64b8909f7f93f9d77b3a8ff7a",
+      "start_evidence": "Git-pinned reservation preceded the lead's invocation; the reviewer was independently observed active on this exact candidate.",
+      "evidence": "Independent 7/7 on 66624e77 and fresh process valid/lag/malformed behavior; lead reran same suites against exact staged code."
+    },
+    {
+      "id": "prepared-brief-archive",
+      "role": "scout",
+      "state": "done",
+      "needs": [
+        "operator-briefing-fix-review"
+      ],
+      "writes": [
+        "python/orderguard_memory/briefing_archive.py",
+        "python/orderguard_memory/BRIEFING_ARCHIVE.md",
+        "python/tests/memory/test_briefing_archive.py"
+      ],
+      "gate": "Actual successful prepared briefing bytes reopen exactly after producer advances; wrong scope, missing receipt and conflict withhold bytes.",
+      "pin": "918e05cf460d940d49490ad59bf401a3da990c4a",
+      "attempt": "workspace/path-1-memory:prepared-brief-archive:scout:918e05cf460d940d49490ad59bf401a3da990c4a",
+      "start_evidence": "Committed pinned reservation; lead invoked the work order and observed source-and-fixture worker active.",
+      "candidate": "05fe67967542b7dd6627cf3c6685106bf1db5343",
+      "evidence": "Orchestrator confirmed clean candidate and expected ownership; author passed 11, independent acceptance pending."
+    },
+    {
+      "id": "prepared-brief-archive-review",
+      "role": "challenger",
+      "state": "done",
+      "needs": [
+        "prepared-brief-archive"
+      ],
+      "review_of": "prepared-brief-archive",
+      "writes": [],
+      "gate": "Independent fresh subprocess proves exact bytes, scope, failure behavior, and no implied delivery.",
+      "pin": "05fe67967542b7dd6627cf3c6685106bf1db5343",
+      "attempt": "workspace/path-1-memory:prepared-brief-archive-review:challenger:05fe67967542b7dd6627cf3c6685106bf1db5343",
+      "start_evidence": "Committed exact candidate reservation before non-author invocation; reviewer independently observed active.",
+      "evidence": "Non-author acceptance blocked by archive/export source-separation regression. Do not publish this candidate; bounded remediation required."
+    },
+    {
+      "id": "local-sink-receipt-probe",
+      "role": "builder",
+      "state": "done",
+      "needs": [
+        "held-review-probe-review"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_local_sink_ack"
+      ],
+      "gate": "Actual local process commits exact bytes before ACK; restart and identical retry keep one receipt; mismatch and no proof remain unavailable.",
+      "pin": "88fb5f5f3ae74830285bb579220ef4f80bf06d9f",
+      "attempt": "workspace/path-1-memory:local-sink-receipt-probe:builder:88fb5f5f3ae74830285bb579220ef4f80bf06d9f",
+      "start_evidence": "Orchestrator requested isolated local witness; exact Git reservation preceded invocation, and the implementation worker was observed active.",
+      "candidate": "d7f893d496594edbd9d009f16be6d8d6720c706d",
+      "evidence": "Orchestrator verified exact isolated candidate and bounds; author repeated local process receipt witness, non-author review pending."
+    },
+    {
+      "id": "local-sink-receipt-review",
+      "role": "architect",
+      "state": "done",
+      "needs": [
+        "local-sink-receipt-probe"
+      ],
+      "review_of": "local-sink-receipt-probe",
+      "writes": [],
+      "gate": "Non-author verifies exact committed bytes, row count, real process interruption and not an owner delivery claim.",
+      "pin": "d7f893d496594edbd9d009f16be6d8d6720c706d",
+      "attempt": "workspace/path-1-memory:local-sink-receipt-review:architect:d7f893d496594edbd9d009f16be6d8d6720c706d",
+      "start_evidence": "Committed exact reservation before invocation; worker independently observed active.",
+      "evidence": "Independent exact d7f893d4 plus repeat on draft verified actual process kill, one committed row, exact bytes and identical retry. Not owner delivery."
+    },
+    {
+      "id": "prepared-brief-archive-source-separation-fix",
+      "role": "scout",
+      "state": "done",
+      "needs": [
+        "prepared-brief-archive-review"
+      ],
+      "writes": [
+        "python/orderguard_memory/briefing_archive.py",
+        "python/orderguard_memory/BRIEFING_ARCHIVE.md",
+        "python/tests/memory/test_briefing_archive.py"
+      ],
+      "gate": "Reject mixed/source-aliased archive enrollment without mutating writer or immutable exports, retain valid exact archive.",
+      "pin": "05fe67967542b7dd6627cf3c6685106bf1db5343",
+      "attempt": "workspace/path-1-memory:prepared-brief-archive-source-separation-fix:scout:05fe67967542b7dd6627cf3c6685106bf1db5343",
+      "start_evidence": "Committed exact reservation before invocation; worker independently observed active.",
+      "candidate": "a2e393a02942e1f0baf4e14c3a8b8c02dddc346d",
+      "evidence": "Author reported 14 targeted tests, including dedicated archive/source separation. Independent acceptance pending."
+    },
+    {
+      "id": "prepared-brief-archive-separation-review",
+      "role": "challenger",
+      "state": "done",
+      "needs": [
+        "prepared-brief-archive-source-separation-fix"
+      ],
+      "review_of": "prepared-brief-archive-source-separation-fix",
+      "writes": [],
+      "gate": "Independently verify archive separation and unchanged proof plus normal reopen path.",
+      "pin": "a2e393a02942e1f0baf4e14c3a8b8c02dddc346d",
+      "attempt": "workspace/path-1-memory:prepared-brief-archive-separation-review:challenger:a2e393a02942e1f0baf4e14c3a8b8c02dddc346d",
+      "start_evidence": "Git reservation recorded exact remediation; non-author reviewer observed active before publication.",
+      "evidence": "Independent exact a2e393a0 passed 14 checks and fresh separation/reopen verification; blocker closed under trusted host config."
+    },
+    {
+      "id": "prepared-archive-local-sink-join",
+      "role": "builder",
+      "state": "done",
+      "needs": [
+        "prepared-brief-archive-separation-review",
+        "local-sink-receipt-review"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_prepared_local_sink_join"
+      ],
+      "gate": "Actual archive bytes and independently committed local sink receipt match; no automatic send or duplicate across correction/lost ACK.",
+      "pin": "1c86675c308822c23ee8a35fdd473715fea39e43",
+      "attempt": "workspace/path-1-memory:prepared-archive-local-sink-join:builder:1c86675c308822c23ee8a35fdd473715fea39e43",
+      "start_evidence": "Both reviewed blobs verified on exact combined feature base; Git reservation preceded invocation, and implementation worker was observed active.",
+      "candidate": "e54b7f0967ef3bc3fa21af538bb048ab0a43603e",
+      "evidence": "Orchestrator verified clean pinned three-file candidate and known base; author repeat passed; independent review pending."
+    },
+    {
+      "id": "prepared-archive-local-sink-join-review",
+      "role": "architect",
+      "state": "done",
+      "needs": [
+        "prepared-archive-local-sink-join"
+      ],
+      "review_of": "prepared-archive-local-sink-join",
+      "writes": [],
+      "gate": "Exact subprocess/archive/SQLite bytes and independent local receipt verified; no external delivery claim.",
+      "pin": "e54b7f0967ef3bc3fa21af538bb048ab0a43603e",
+      "attempt": "workspace/path-1-memory:prepared-archive-local-sink-join-review:architect:e54b7f0967ef3bc3fa21af538bb048ab0a43603e",
+      "start_evidence": "Exact reviewed-base join candidate reserved, lead invoked, and research architect independently observed active.",
+      "evidence": "Non-author exact e54b7f09 and lead fresh repeat matched saved witness except checkout; old raw proof, no auto-handoff, one recovered local receipt."
+    },
+    {
+      "id": "canonical-memory-intake-oracle",
+      "role": "scout",
+      "state": "done",
+      "needs": [
+        "long-history-comparator"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_canonical_memory_intake"
+      ],
+      "gate": "Freeze fresh canonical intake cases and a raw-record reducer distinguishing effective, observed and committed clocks with negative controls.",
+      "pin": "b770de10c1bb3f501a5a8cee15fdc0cb39024cef",
+      "attempt": "workspace/path-1-memory:canonical-memory-intake-oracle:scout:b770de10c1bb3f501a5a8cee15fdc0cb39024cef",
+      "start_evidence": "Exact reserved synthetic oracle work order was invoked and source-and-fixture worker was observed active.",
+      "candidate": "a9dce8baceb0adfa30281ce4e79d96ae6f6bd6a2",
+      "evidence": "Orchestrator verified clean bounded Stage 0 pin; frozen raw reference authored 8 cases and 6 negative controls, not a runtime result."
+    },
+    {
+      "id": "canonical-intake-oracle-review",
+      "role": "challenger",
+      "state": "done",
+      "needs": [
+        "canonical-memory-intake-oracle"
+      ],
+      "review_of": "canonical-memory-intake-oracle",
+      "writes": [],
+      "gate": "Verify frozen independent expectations, deliberately failing clock/scope/coverage controls and no runtime/load claim.",
+      "pin": "a9dce8baceb0adfa30281ce4e79d96ae6f6bd6a2",
+      "attempt": "workspace/path-1-memory:canonical-intake-oracle-review:challenger:a9dce8baceb0adfa30281ce4e79d96ae6f6bd6a2",
+      "start_evidence": "Pinned canonical frozen input candidate was reserved in Git; independent reviewer now observed active.",
+      "evidence": "Exact a9dce8ba non-author reviewed; 8 cases/6 negatives and 16 exact scoped references; no candidate runtime evaluated."
+    },
+    {
+      "id": "historical-conflict-inspection",
+      "role": "builder",
+      "state": "done",
+      "needs": [
+        "canonical-intake-oracle-review"
+      ],
+      "writes": [
+        "python/orderguard_memory/evidence_bundle.py",
+        "python/orderguard_memory/historical_conflict.py",
+        "python/orderguard_mcp/server.py",
+        "python/tests/memory/test_mcp_historical_conflict.py",
+        "python/orderguard_memory/HISTORICAL_CONFLICT.md"
+      ],
+      "gate": "Opt-in exact historical conflict inspection shows contenders without choosing a winner, or withholds all on missing/pin/scope/limit issues. Existing authority and proof reads unchanged.",
+      "pin": "f1775008f189a867a6c4dd9a35db945ab9b69286",
+      "attempt": "workspace/path-1-memory:historical-conflict-inspection:builder:f1775008f189a867a6c4dd9a35db945ab9b69286",
+      "start_evidence": "Exact historical conflict component reservation committed, builder invoked and observed active.",
+      "candidate": "97355a1f799a9976af36de93e694035d8c17dd59",
+      "evidence": "Exact clean five-file candidate: 211 tests and 40 subtests passed offline; two sparse generated HTTP doc examples failed identically on the unchanged base and are excluded."
+    },
+    {
+      "id": "historical-conflict-inspection-review",
+      "role": "architect",
+      "state": "done",
+      "needs": [
+        "historical-conflict-inspection"
+      ],
+      "review_of": "historical-conflict-inspection",
+      "writes": [],
+      "gate": "Independent real MCP case proves exact scoped eligible contender spans without operative result; missing/foreign/over-limit withhold all.",
+      "pin": "97355a1f799a9976af36de93e694035d8c17dd59",
+      "attempt": "workspace/path-1-memory:historical-conflict-inspection-review:architect:97355a1f799a9976af36de93e694035d8c17dd59",
+      "start_evidence": "Clean exact conflict candidate scheduled after committed reservation; independent architect observed active.",
+      "evidence": "Non-author exact 97355a1f passed all 8 Memory stdio tests and 101 Memory tests / 40 subtests. Exact pair or neither, no authority or ranking, normal ambiguity unchanged."
+    },
+    {
+      "id": "native-persisted-review-integration",
+      "role": "scout",
+      "state": "blocked",
+      "needs": [
+        "canonical-intake-oracle-review",
+        "native-held-review-consumer-preflight-review"
+      ],
+      "writes": [],
+      "gate": "Observe Path 3 owner-produced persisted scoped review and context across restart with unchanged economics.",
+      "reason": "Awaiting Path 3 producer confirmation of persisted scoped review identity, stock read-only reader/exact frontier, and isolated paper runner; proposal in issue #4 comment 7583051612. Consumer preflight can proceed separately."
+    },
+    {
+      "id": "native-held-review-consumer-preflight",
+      "role": "scout",
+      "state": "done",
+      "needs": [
+        "canonical-intake-oracle-review",
+        "historical-conflict-inspection-review"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_native_held_review_acceptance"
+      ],
+      "gate": "Prepare executable consumer acceptance assertions using the frozen intake oracle; no native result, placeholder cannot pass.",
+      "pin": "b0d5218d1861f6013883b34781c632e165158b12",
+      "attempt": "workspace/path-1-memory:native-held-review-consumer-preflight:scout:b0d5218d1861f6013883b34781c632e165158b12",
+      "start_evidence": "Exact predecessor reserved on feature, Scout invoked and observed running. This is acceptance preparation only.",
+      "candidate": "2f02701b3dfb902b58809b492ef109f084c1a5e9",
+      "evidence": "Clean 4-file author handoff. 7 discrimination tests, 7 actual fresh MCP reads of synthetic inputs; official native mode exits 3 blocked. Independent review pending."
+    },
+    {
+      "id": "native-held-review-consumer-preflight-review",
+      "role": "challenger",
+      "state": "done",
+      "needs": [
+        "native-held-review-consumer-preflight"
+      ],
+      "review_of": "native-held-review-consumer-preflight",
+      "writes": [],
+      "gate": "Independently verify synthetic checker discrimination, fresh MCP observation and fail-closed official native mode; cannot certify native integration.",
+      "pin": "2f02701b3dfb902b58809b492ef109f084c1a5e9",
+      "attempt": "workspace/path-1-memory:native-held-review-consumer-preflight-review:challenger:2f02701b3dfb902b58809b492ef109f084c1a5e9",
+      "start_evidence": "Exact reservation verified on PR head, Challenger invoked and then observed running.",
+      "evidence": "Independent exact pin: 7 of 7 tests and seven actual fresh MCP children with synthetic inputs. Exact UTF-8 proofs, no lag or wrong-scope attachment, sibling unchanged. Native mode exits 3 for absent, empty and pinned synthetic input."
+    }
+  ]
+}

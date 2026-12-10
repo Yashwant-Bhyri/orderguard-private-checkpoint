@@ -1,0 +1,23 @@
+[
+  ["old_before_review", "old", "north", "review", 70, 1, "NOT_YET_KNOWN", "review", []],
+  ["old_first_effective_day", "old", "north", "rate", 20, 1, "EVIDENCE_RESOLVED", null, ["src/north/rate/n1"]],
+  ["old_review_complete", "old", "north", "review", 70, 10, "EVIDENCE_RESOLVED", null, ["src/north/rate/n1", "src/north/basis/b1", "src/north/review/r1"]],
+  ["edge_before_first_correction", "edge", "north", "review", 70, 69, "EVIDENCE_RESOLVED", null, ["src/north/rate/n1", "src/north/basis/b1", "src/north/review/r1"]],
+  ["edge_first_correction_stale_review", "edge", "north", "review", 70, 70, "SUPERSEDED", "rate", []],
+  ["edge_first_correction_rebuilt", "edge", "north", "review", 70, 71, "EVIDENCE_RESOLVED", null, ["src/north/rate/n2", "src/north/basis/b1", "src/north/review/r2"]],
+  ["edge_second_correction_stale_review", "edge", "north", "review", 70, 130, "SUPERSEDED", "rate", []],
+  ["edge_second_correction_rebuilt", "edge", "north", "review", 70, 131, "EVIDENCE_RESOLVED", null, ["src/north/rate/n3", "src/north/basis/b1", "src/north/review/r3"]],
+  ["edge_before_effective_start", "edge", "north", "rate", 19, 181, "OUTSIDE_VALIDITY", "rate", []],
+  ["edge_at_effective_end", "edge", "north", "rate", 120, 181, "OUTSIDE_VALIDITY", "rate", []],
+  ["new_last_original_bytes_before_reattest", "new", "north", "rate", 70, 159, "EVIDENCE_RESOLVED", null, ["src/north/rate/n3"]],
+  ["new_same_value_new_occurrence", "new", "north", "rate", 70, 160, "EVIDENCE_RESOLVED", null, ["src/north/rate/n4"]],
+  ["new_reattest_invalidates_old_dependency", "new", "north", "review", 70, 160, "SUPERSEDED", "rate", []],
+  ["new_missing_signed_source", "new", "north", "review", 70, 161, "MISSING_EVIDENCE", "signoff", []],
+  ["new_missing_remains_explicit", "new", "north", "review", 70, 181, "MISSING_EVIDENCE", "signoff", []],
+  ["new_past_export_frontier", "new", "north", "rate", 70, 182, "COVERAGE_GAP", null, []],
+  ["old_unrelated_scope", "old", "south", "rate", 70, 10, "EVIDENCE_RESOLVED", null, ["src/south/rate/s1"]],
+  ["new_unrelated_scope", "new", "south", "rate", 70, 181, "EVIDENCE_RESOLVED", null, ["src/south/rate/s1"]],
+  ["new_foreign_scope_claim", "new", "south", "review", 70, 181, "MISSING_EVIDENCE", "review", []],
+  ["new_eligible_distraction_north", "new", "north", "unrelated-000", 70, 181, "EVIDENCE_RESOLVED", null, ["src/north/unrelated-000/u1"]],
+  ["new_eligible_distraction_south", "new", "south", "unrelated-127", 70, 181, "EVIDENCE_RESOLVED", null, ["src/south/unrelated-127/u1"]]
+]

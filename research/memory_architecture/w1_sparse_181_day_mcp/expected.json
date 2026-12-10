@@ -1,0 +1,16 @@
+[
+ ["north","stored_count",30,34,"NOT_YET_KNOWN",[]],
+ ["north","stored_count",23,181,"OUTSIDE_VALIDITY",[]],
+ ["north","stored_count",24,35,"EVIDENCE_RESOLVED",["n1"]],
+ ["north","stored_count",30,104,"EVIDENCE_RESOLVED",["n1"]],
+ ["north","stored_count",30,105,"EVIDENCE_RESOLVED",["n2"]],
+ ["north","stored_count",30,153,"EVIDENCE_RESOLVED",["n3"]],
+ ["north","stored_count",160,181,"OUTSIDE_VALIDITY",[]],
+ ["north","review",30,104,"EVIDENCE_RESOLVED",["n1","r1"]],
+ ["north","review",30,105,"SUPERSEDED",[]],
+ ["north","review",30,108,"EVIDENCE_RESOLVED",["n2","r2"]],
+ ["north","review",30,170,"MISSING_EVIDENCE",[]],
+ ["north","review",30,181,"MISSING_EVIDENCE",[]],
+ ["south","stored_count",30,104,"EVIDENCE_RESOLVED",["s2"]],
+ ["south","stored_count",30,181,"EVIDENCE_RESOLVED",["s2"]]
+]
