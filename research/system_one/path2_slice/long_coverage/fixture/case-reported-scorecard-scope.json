@@ -1,0 +1,40 @@
+{
+  "version": "path2-long-coverage-v1",
+  "cut": {
+    "scope": "mina-incident-review",
+    "as_of": "2026-11-23T12:00:00Z",
+    "required_ids": [
+      "P04",
+      "P06"
+    ],
+    "question": "What scope did the coordinator reports describe for the proposed intake drill and for application of the scorecard in the November summary?"
+  },
+  "sources": [
+    {
+      "path": "chapter-b.txt",
+      "sha256": "3539966ef38c7b143bcf2f64506dad041c24215562cfee5cc4c1e744a61fee1b",
+      "scope": "mina-incident-review",
+      "known_at": "2026-11-12T10:30:00Z",
+      "spans": [
+        {
+          "id": "P04",
+          "known_at": "2026-09-22T14:00:00Z",
+          "start": 0,
+          "end": 211,
+          "sha256": "b1f7b4151ee5df920fcce2027ecf3db9590c27d4c788f872f0a221f3ae3bf3e2",
+          "requires": []
+        },
+        {
+          "id": "P06",
+          "known_at": "2026-11-12T10:30:00Z",
+          "start": 417,
+          "end": 686,
+          "sha256": "e5ea4c7858a53c34ced822e25101d707c1dfcb3cc6cf3efa6fb9172e7f3e625c",
+          "requires": [
+            "P04"
+          ]
+        }
+      ]
+    }
+  ]
+}

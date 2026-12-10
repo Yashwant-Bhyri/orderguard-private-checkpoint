@@ -449,11 +449,26 @@
     {
       "id": "public-dev-capacity-recovery-handoff",
       "owner": "evidence-compiler-worker-and-non-author",
-      "state": "queued",
+      "state": "done",
       "depends_on": [
         "public-dev-required-context-budget"
       ],
-      "summary": "After a broad Mina capacity block, offer an explicitly chosen separate question about proposed intake scorecard scope vs coordinator-reported application. Compile its own pinned required P04 and P06 with a separate digest. Keep the broad review unresolved and fail closed if the narrow source pair is incomplete or too large. No automatic fallback or owner-intent/execution inference."
+      "summary": "Verified explicit distinct coordinator-reports route with P04+P06 1361-byte closure, separate scope-equivalent cut/digest, no broad fallback or owner inference. Fresh reader distinguished what remains unanswered. Original broad output unchanged.",
+      "evidence": [
+        "research/system_one/path2_slice/long_coverage/review_handoff.py",
+        "research/system_one/path2_slice/long_coverage/fixture/case-reported-scorecard-scope.json",
+        "python/tests/review/test_path2_capacity_handoff.py",
+        "Actual broad/narrow open trace, one-under/missing-source result and fresh first-read passed. Non-author 41 focused; lead 212 targeted."
+      ]
+    },
+    {
+      "id": "public-dev-verified-evidence-intake",
+      "owner": "evidence-intake-worker-and-non-author",
+      "state": "queued",
+      "depends_on": [
+        "public-dev-capacity-recovery-handoff"
+      ],
+      "summary": "Close the downstream evidence-only handoff without rebuilding/losing compiler proof fields. Independently re-resolve explicit expected question selector, same scope, knowledge cut and byte cap from pinned public files; compare actual canonical bytes rather than trusting a caller hash. Withhold blocked/missing packet, a narrow packet relabeled broad, or self-rehashed broad with required P07 dropped. No model/advice, authenticated provenance or native claim."
     }
   ]
 }

@@ -150,3 +150,14 @@ python "$D/compile_review.py" --case case-027 --budget-bytes 4601
 ```
 
 Capacity counts compact sorted UTF-8 bytes of the exact consumer packet hashed by the compiler, not pretty output, its envelope, or model tokens. The seven required later-cut spans and their metadata need 4,127 bytes; 4,126 returns a capacity blocker without a packet or digest. At 4,127 the packet exactly matches the unbudgeted evidence, with an outer notice that optional content was omitted. The separately pinned same-scope inventory note makes 4,601 bytes; it fits exactly there, but not at 4,600. A missing required proof stays unavailable before sizing; an invalid surplus source cannot replace any required evidence. Neither the capacity probe nor a blocked budget returns a consumer packet. Normal unbudgeted output remains unchanged.
+
+#### Choose a narrower question explicitly
+
+```sh
+D=research/system_one/path2_slice/long_coverage
+python "$D/review_handoff.py" --route broad --budget-bytes 1361
+python "$D/review_handoff.py" --route reported-scorecard-scope --budget-bytes 1361
+python "$D/review_handoff.py" --route reported-scorecard-scope --budget-bytes 1360
+```
+
+A broad capacity blocker may suggest a different question, but never switches routes or promises it will fit. An explicit narrower choice verifies P04 and P06 for the same Mina scope and cut, with its own 1,361-byte canonical packet and question. Both are coordinator reports about the one-day proposal and later reported application. They don't decide owner intent, prove what happened, or grant permission. The narrow route does not evaluate the broad question, and one byte under its own requirement still returns no packet.
