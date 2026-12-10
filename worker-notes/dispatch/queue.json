@@ -243,7 +243,7 @@
     {
       "id": "prepared-archive-local-sink-join-review",
       "role": "architect",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "prepared-archive-local-sink-join"
       ],
@@ -251,7 +251,8 @@
       "writes": [],
       "gate": "Exact subprocess/archive/SQLite bytes and independent local receipt verified; no external delivery claim.",
       "pin": "e54b7f0967ef3bc3fa21af538bb048ab0a43603e",
-      "attempt": "workspace/path-1-memory:prepared-archive-local-sink-join-review:architect:e54b7f0967ef3bc3fa21af538bb048ab0a43603e"
+      "attempt": "workspace/path-1-memory:prepared-archive-local-sink-join-review:architect:e54b7f0967ef3bc3fa21af538bb048ab0a43603e",
+      "start_evidence": "Exact reviewed-base join candidate reserved, lead invoked, and research architect independently observed active."
     },
     {
       "id": "canonical-memory-intake-oracle",
