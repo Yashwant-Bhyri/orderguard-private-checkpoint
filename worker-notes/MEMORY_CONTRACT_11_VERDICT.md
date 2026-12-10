@@ -1,0 +1,25 @@
+# Path 2 verdict: exact Memory contract #11
+
+**Path 2 lead and independent non-author reviewer: accept the full-source interface for bounded read-only local research; do not adopt it as a product interface.** Reviewed draft #11 head `8921775afedf6ebd934f0a7a52c8f7eba87bbde1`; separately recorded actual Memory producer pin `80679d7093396f7fce59cd3620a67a65b6cbbb63`. [Memory/Path 1's sign-off on the same pin](https://github.com/Yashwant-Bhyri/orderguard-private-checkpoint/pull/11#issuecomment-7586056141) confirms only host-enrolled full-source research. [Path 2 scope confirmation request](https://github.com/Yashwant-Bhyri/orderguard-private-checkpoint/pull/11#issuecomment-7586826107) makes the same boundary explicit. No source-free mode, native reader adoption, merge or default change is approved.
+
+## What each side verified
+
+- Memory/Path 1 independently ran the actual pinned Memory MCP producer and System One consumer under Linux network denial. See [producer-side execution and evidence](https://github.com/Yashwant-Bhyri/orderguard-private-checkpoint/commit/4a12292014385e37aa3d8d4552a2d82685e38f8e).
+- Path 2 lead and a distinct non-author each ran the **exact System One stdin CLI** against canonical packets independently reconstructed from the pinned synthetic declarations and checked against the frozen `observed.json` receipt. Path 2 did not rerun the actual Memory producer or Mac launcher. Six upstream receiver tests passed; three Mac-only tests were not run.
+- Enroll scope `fictional/joined-evidence/paper-work`, claim `purpose/root`, effective tick 46, Memory knowledge cut 3 or 5, and exact required keys `purpose/appendix`, `purpose/root` **outside** the input. Whole source bodies and the expected packet SHA-256 are host inputs. Knowledge cuts are Memory sequence positions, not wall clocks or native review generations.
+
+| Frozen phase | Memory cut | Consumer status | Wire bytes | Exact spans |
+| --- | ---: | --- | ---: | ---: |
+| Prior | 3 | RESOLVED | 904 | 2, both containing 25 |
+| Committed but not published | 5 | UNAVAILABLE | 268 | 0, no output packet digest |
+| Corrected and published | 5 | RESOLVED | 904 | 2, both containing 15 |
+
+All three wire SHA-256 values matched [the frozen receipt](https://github.com/Yashwant-Bhyri/orderguard-private-checkpoint/blob/8921775afedf6ebd934f0a7a52c8f7eba87bbde1/research/joined_evidence_contract/observed.json). Both resolved displays matched the pinned original byte slices: appendix [82,119), root [78,111). Against cut-5/full-closure enrollment, the old cut-3 packet, a self-consistent narrower question, and a full-request packet lacking the appendix each exited 2 with **zero stdout**, even when the test trusted the exact new input's SHA-256. That isolates the request/closure checks from mere transport integrity. Gap is unavailable, not unchanged. No authority or product effects are demonstrated.
+
+**Reproduce the consumer check:** at the exact #11 head, from `research/joined_evidence_contract`, run `python -B -m unittest -v test_system_one_read`. For the exact-fixture check, use `test_memory_export.declarations()` for complete source bodies and span descriptors, build the resolved envelopes at their pinned cuts and the empty lag envelope at cut 5, and match the byte lengths and digests above against `observed.json`. Feed canonical JSON (sorted keys, compact separators, UTF-8, no newline) to `python -B system_one_read.py --enrollment operator.json`. Keep expected request and source bodies fixed on negative controls; recompute only the test transport pin. This is receipt-matching synthetic consumer evidence, not another producer run.
+
+## Why it stays research-only
+
+The full-source flag proves that the quote exists at the **offered** coordinates in a complete source. The trusted original pin rejects replacing appendix [82,119) with the same literal at earlier [29,66); both reviewers confirmed that supplying a fresh host pin for those earlier offsets instead lets it through. This is a boundary of the trust model, not a failure of the frozen research fixture: the consumer does not bind expected revision/source/occurrence independently of the packet pin. It also permits an explicitly unchecked source-free view, outside the accepted mode. No trusted issuer, approval for native data, undeclared semantic completeness, authenticated owner, actual model receipt, or human utility was established.
+
+**Next owner and trigger:** Memory maintainer owns any proposal for independently provisioned and authenticated request/signature/pin issuance and exact revision/source/occurrence binding, with mandatory full sources and approved native scope. Path 2 lead and non-author then validate an explicitly authorized joined read-only run and its isolation/no-change controls before reconsidering adoption. Until such a proposal exists, no implementation or rerun is queued. The separate local narrow-to-broad task stays closed; #14 continuity is complementary, not a second adoption verdict. Evidence-only stays default. Held-out and human pilots still require independent custody and eligible readers.

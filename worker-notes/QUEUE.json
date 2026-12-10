@@ -490,13 +490,26 @@
       ]
     },
     {
+      "id": "path2-exact-11-research-verdict",
+      "owner": "path-2-lead-and-independent-reviewer",
+      "state": "done",
+      "depends_on": [
+        "path2-maintainer-acceptance-handoff"
+      ],
+      "summary": "Exact Memory #11 contract accepted for bounded full-source research, not native or product adoption.",
+      "evidence": [
+        "worker-notes/MEMORY_CONTRACT_11_VERDICT.md",
+        "Exact consumer positives match frozen full-source fixture; rehashed wrong cut, narrower, and incomplete exit 2 with zero stdout; fixed pin only rejects a substituted same-literal occurrence."
+      ]
+    },
+    {
       "id": "path2-joined-review-contract",
       "owner": "path-2-lead-and-authorized-maintainer",
       "state": "waiting",
       "depends_on": [
         "path2-maintainer-acceptance-handoff"
       ],
-      "summary": "Await a maintainer-confirmed read-only handoff contract and actual matching scope/cut/source evidence. Do not claim native/joined acceptance or enable a default; owner handoff next."
+      "summary": "Research #11 is accepted at its exact pin. Await an authorized native proposal with mandatory independently bound full sources, revision/occurrence coordinates, trusted issuer and pin provisioning, and approved scope plus explicit read-only joined/negative/no-change controls. Never enable defaults by this gate."
     }
   ]
 }
