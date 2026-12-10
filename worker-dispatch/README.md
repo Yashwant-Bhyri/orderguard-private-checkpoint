@@ -27,4 +27,6 @@ In your first discovery round, map **at least 30 distinct angles; aim for 40**. 
 
 ## Where the three meet
 
+Use the [product harness direction and shared proof gates](PRODUCT-HARNESS.md) to link all three streams to the installable runtime and the founder PRD.
+
 Use the same small fictional paper story (see [context](CONTEXT.md)), plus separate lane-specific experiments. Path 3 can begin with a sample packet; Path 2 can begin with a frozen Memory example; Path 1 need not wait for model choices. The lead reconciles interface proposals and owns the integrated verdict. Use an early working journey to learn and integrate, not to narrow the product to that story. The milestone is the intended MVP capabilities working together, not three unrelated demos. A blocked model run does not block a paper recovery prototype, and a successful paper prototype does not prove System One's judgment.
