@@ -1,0 +1,51 @@
+{
+  "authorizes_action": false,
+  "authorizes_reuse": false,
+  "baseline_and_replays_via_stock_cli": 4,
+  "explicit_local_ack_control_calls": 1,
+  "fixture_plan_sha256": "6e47e2a8b46b3b00d71fd3d21bbdd8a8eb1c7bc201efa39d84cd77858e272743",
+  "fresh_stock_inbox_process_reads": 24,
+  "optional_or_foreign_notices": 0,
+  "post_write_barrier": "STOCK_RECORD_RETURNED",
+  "reaped_real_sigkill_without_success_stdout": true,
+  "roles": [
+    "direct",
+    "transitive",
+    "optional_only",
+    "foreign_book"
+  ],
+  "same_effective_tick": 57,
+  "schema": "og.memory-required-cohort-restart.journey/v1",
+  "source_and_publication_storage_unchanged": true,
+  "stages_in_enrollment_order": {
+    "after_explicit_ack": [
+      "INVALIDATION_ACKNOWLEDGED",
+      "INVALIDATION_PENDING",
+      "REQUIRED_UNCHANGED",
+      "REQUIRED_UNCHANGED"
+    ],
+    "baseline": [
+      "REQUIRED_UNCHANGED",
+      "REQUIRED_UNCHANGED",
+      "REQUIRED_UNCHANGED",
+      "REQUIRED_UNCHANGED"
+    ],
+    "fresh_replay": [
+      "INVALIDATION_PENDING",
+      "INVALIDATION_QUEUED",
+      "REQUIRED_UNCHANGED",
+      "REQUIRED_UNCHANGED"
+    ],
+    "repeat": [
+      "INVALIDATION_PENDING",
+      "INVALIDATION_PENDING",
+      "REQUIRED_UNCHANGED",
+      "REQUIRED_UNCHANGED"
+    ]
+  },
+  "synthetic_only": true,
+  "unwritten_inboxes_byte_and_identity_unchanged": 3,
+  "verified_distinct_exact_ids": 2,
+  "witnessed_pending_after_sigkill": 1,
+  "witnessed_pending_during_barrier": 1
+}

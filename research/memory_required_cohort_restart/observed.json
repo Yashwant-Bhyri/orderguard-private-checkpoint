@@ -1,0 +1,55 @@
+{
+  "acknowledged_notices": 0,
+  "authorizes_action": false,
+  "authorizes_reuse": false,
+  "controls": [
+    "same-book-optional",
+    "other-book"
+  ],
+  "distinct_exact_event_ids_verified_within_fixture": true,
+  "events_at_cut": [
+    {
+      "delivery_state": "PENDING",
+      "invalidated_frontier": {
+        "committed_seq": 6,
+        "head_sha256": "c9baaff597c63b439e5c55836dc10370964de1677d16015b08e1568fffbd880c"
+      },
+      "observed_effective_tick": 5,
+      "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+      "schema": "og.memory-required-context.event/v1"
+    },
+    {
+      "delivery_state": "PENDING",
+      "invalidated_frontier": {
+        "committed_seq": 6,
+        "head_sha256": "c9baaff597c63b439e5c55836dc10370964de1677d16015b08e1568fffbd880c"
+      },
+      "observed_effective_tick": 5,
+      "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+      "schema": "og.memory-required-context.event/v1"
+    }
+  ],
+  "fault": "SIGKILL_AFTER_FIRST_DURABLE_INBOX_COMMIT_BEFORE_COHORT_OUTPUT",
+  "first_pending_verified_before_and_after_kill": true,
+  "killed_child_returned_cohort_success": false,
+  "optional_or_foreign_notices": 0,
+  "receipts_and_source_publications_unchanged": true,
+  "required_consumers": 2,
+  "rest_of_roster_unadvanced_at_crash": true,
+  "schema": "og.memory-required-cohort-restart.portable-observation/v1",
+  "stage_statuses_in_roster_order": {
+    "caught_up": [
+      "INVALIDATION_PENDING",
+      "INVALIDATION_QUEUED",
+      "REQUIRED_UNCHANGED",
+      "REQUIRED_UNCHANGED"
+    ],
+    "settled": [
+      "INVALIDATION_PENDING",
+      "INVALIDATION_PENDING",
+      "REQUIRED_UNCHANGED",
+      "REQUIRED_UNCHANGED"
+    ]
+  },
+  "synthetic_only": true
+}
