@@ -329,7 +329,8 @@
       "state": "blocked",
       "needs": [
         "canonical-intake-oracle-review",
-        "native-held-review-consumer-preflight-review"
+        "native-held-review-consumer-preflight-review",
+        "joined-stock-offline-consumer-prep-review"
       ],
       "writes": [
         "research/memory_architecture/w1_native_held_review_joined"
@@ -395,7 +396,7 @@
     {
       "id": "joined-stock-offline-consumer-prep-review",
       "role": "challenger",
-      "state": "active",
+      "state": "done",
       "needs": [
         "joined-stock-offline-consumer-prep"
       ],
@@ -404,7 +405,8 @@
       "gate": "Independently assess exact bounded offline component; no native pass.",
       "pin": "49eda32bc5d351d80999078425987678d62c56cb",
       "attempt": "workspace/path-1-memory:joined-stock-offline-consumer-prep-review:challenger:49eda32bc5d351d80999078425987678d62c56cb",
-      "start_evidence": "Verified reservation at draft #2, invoked Challenger, observed running. Native integration separate and blocked."
+      "start_evidence": "Verified reservation at draft #2, invoked Challenger, observed running. Native integration separate and blocked.",
+      "evidence": "Independent exact 49eda32b: four tests and six fresh fenced MCP subprocesses passed. No native fixture, receiver, cold restart, hold or exposure verified in Path 1. Official native gate exits 3."
     }
   ]
 }
