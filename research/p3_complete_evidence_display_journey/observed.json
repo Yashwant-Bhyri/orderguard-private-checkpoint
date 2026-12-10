@@ -1,0 +1,571 @@
+{
+  "actual_display_invocations": 9,
+  "aligned_negative_stock_witness": {
+    "active_root_exact": true,
+    "active_root_still_depends_on_withdrawn_occurrence": true,
+    "aligned_stock_proof": "REQUIRED_UNAVAILABLE",
+    "optional_lookalike_independently_retrieved_at_same_cut": true,
+    "reason": "WITHDRAWN_REQUIRED_CLAIM"
+  },
+  "atomic_observation": false,
+  "authorizes_action": false,
+  "exact_inventories_separately_verified": {
+    "after_lag": {
+      "complete": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "complete-C1",
+          "invalidated_frontier": {
+            "committed_seq": 5,
+            "head_sha256": "fe6d716dd25a20dccebb089a4a49e96e6093ae5158668964715847d9c8bf86ef"
+          },
+          "observed_effective_tick": 107,
+          "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "complete-C2",
+          "invalidated_frontier": {
+            "committed_seq": 6,
+            "head_sha256": "60f54fe33f577c4f577abc4f103421162183d4c79e3ab29db230fda0a62c7115"
+          },
+          "observed_effective_tick": 107,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "foreign": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "foreign-C1",
+          "invalidated_frontier": {
+            "committed_seq": 5,
+            "head_sha256": "7a66aa5259a50662b2a5022e25bfecb9067466ab812eb969cc7f887ef5a473b2"
+          },
+          "observed_effective_tick": 107,
+          "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "foreign-C2",
+          "invalidated_frontier": {
+            "committed_seq": 6,
+            "head_sha256": "731674b1c6992eeb34e12f890fea3c263fdccc17cd9b28f86a2124447adcb89e"
+          },
+          "observed_effective_tick": 107,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "required-withdrawn": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "required-withdrawn-C1",
+          "invalidated_frontier": {
+            "committed_seq": 5,
+            "head_sha256": "fe6d716dd25a20dccebb089a4a49e96e6093ae5158668964715847d9c8bf86ef"
+          },
+          "observed_effective_tick": 107,
+          "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "required-withdrawn-C2",
+          "invalidated_frontier": {
+            "committed_seq": 7,
+            "head_sha256": "075a8e570864f006aa41ecc44dd4ad8088e3eaf002f20de4a7ec4ed358efe297"
+          },
+          "observed_effective_tick": 107,
+          "reason": "WITHDRAWN_REQUIRED_CLAIM",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ]
+    },
+    "after_scoped": {
+      "complete": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "complete-C1",
+          "invalidated_frontier": {
+            "committed_seq": 5,
+            "head_sha256": "fe6d716dd25a20dccebb089a4a49e96e6093ae5158668964715847d9c8bf86ef"
+          },
+          "observed_effective_tick": 107,
+          "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "complete-C2",
+          "invalidated_frontier": {
+            "committed_seq": 6,
+            "head_sha256": "60f54fe33f577c4f577abc4f103421162183d4c79e3ab29db230fda0a62c7115"
+          },
+          "observed_effective_tick": 107,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "foreign": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "foreign-C1",
+          "invalidated_frontier": {
+            "committed_seq": 5,
+            "head_sha256": "7a66aa5259a50662b2a5022e25bfecb9067466ab812eb969cc7f887ef5a473b2"
+          },
+          "observed_effective_tick": 107,
+          "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "foreign-C2",
+          "invalidated_frontier": {
+            "committed_seq": 6,
+            "head_sha256": "731674b1c6992eeb34e12f890fea3c263fdccc17cd9b28f86a2124447adcb89e"
+          },
+          "observed_effective_tick": 107,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "required-withdrawn": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "required-withdrawn-C1",
+          "invalidated_frontier": {
+            "committed_seq": 5,
+            "head_sha256": "fe6d716dd25a20dccebb089a4a49e96e6093ae5158668964715847d9c8bf86ef"
+          },
+          "observed_effective_tick": 107,
+          "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "required-withdrawn-C2",
+          "invalidated_frontier": {
+            "committed_seq": 7,
+            "head_sha256": "075a8e570864f006aa41ecc44dd4ad8088e3eaf002f20de4a7ec4ed358efe297"
+          },
+          "observed_effective_tick": 107,
+          "reason": "WITHDRAWN_REQUIRED_CLAIM",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ]
+    },
+    "before": {
+      "complete": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "complete-C1",
+          "invalidated_frontier": {
+            "committed_seq": 5,
+            "head_sha256": "fe6d716dd25a20dccebb089a4a49e96e6093ae5158668964715847d9c8bf86ef"
+          },
+          "observed_effective_tick": 107,
+          "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "complete-C2",
+          "invalidated_frontier": {
+            "committed_seq": 6,
+            "head_sha256": "60f54fe33f577c4f577abc4f103421162183d4c79e3ab29db230fda0a62c7115"
+          },
+          "observed_effective_tick": 107,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "foreign": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "foreign-C1",
+          "invalidated_frontier": {
+            "committed_seq": 5,
+            "head_sha256": "7a66aa5259a50662b2a5022e25bfecb9067466ab812eb969cc7f887ef5a473b2"
+          },
+          "observed_effective_tick": 107,
+          "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "foreign-C2",
+          "invalidated_frontier": {
+            "committed_seq": 6,
+            "head_sha256": "731674b1c6992eeb34e12f890fea3c263fdccc17cd9b28f86a2124447adcb89e"
+          },
+          "observed_effective_tick": 107,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "required-withdrawn": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "required-withdrawn-C1",
+          "invalidated_frontier": {
+            "committed_seq": 5,
+            "head_sha256": "fe6d716dd25a20dccebb089a4a49e96e6093ae5158668964715847d9c8bf86ef"
+          },
+          "observed_effective_tick": 107,
+          "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "required-withdrawn-C2",
+          "invalidated_frontier": {
+            "committed_seq": 7,
+            "head_sha256": "075a8e570864f006aa41ecc44dd4ad8088e3eaf002f20de4a7ec4ed358efe297"
+          },
+          "observed_effective_tick": 107,
+          "reason": "WITHDRAWN_REQUIRED_CLAIM",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ]
+    }
+  },
+  "newer_unpublished_control": "PUBLICATION_LAG",
+  "no_observer_writes_or_transports": true,
+  "observer_byte_file_and_directory_identity_unchanged": true,
+  "result": "PASS",
+  "root_only_rehashed_input_at_this_display": "NOT_EXERCISED_NO_PERMITTED_PACKET_INPUT_SEAM",
+  "schema": "og.memory-complete-evidence.independent-review/v1",
+  "standalone_operator_output": {
+    "exact_two_required_spans": {
+      "audited_counts": {
+        "fresh_reads": 1,
+        "inventory_reads": 1,
+        "sqlite_connections_read_only": 2
+      },
+      "operator_output_aliasing_dynamic_ids_after_check": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "cut": {
+            "committed_seq": 6,
+            "effective_tick": 107,
+            "head_sha256": "60f54fe33f577c4f577abc4f103421162183d4c79e3ab29db230fda0a62c7115",
+            "scope": {
+              "book": "blue-table",
+              "generation": "g3",
+              "tenant": "fictional-bindery"
+            }
+          },
+          "receipt_sha256": "exact-independent-c2-receipt",
+          "spans": [
+            {
+              "arrival_id": "leaf-measure-current",
+              "claim_key": "primary-shim-measure",
+              "end": 22,
+              "producer": "fictional-bindery-steward",
+              "quote": "left shim 4 mm",
+              "role": "required dependency",
+              "seq": 5,
+              "source_sha256": "048edddd242fae9c07de1dac4960a3efa2ada27f79f5c06a98abcefebc788309",
+              "span_sha256": "3a85c85282cc0b2247141eb0c23b53e21d8c2e433a81c091fd612ca7025dfb0e",
+              "start": 8
+            },
+            {
+              "arrival_id": "root-layout-b",
+              "claim_key": "alignment-review",
+              "end": 26,
+              "producer": "fictional-bindery-steward",
+              "quote": "set tray layout B",
+              "role": "root",
+              "seq": 6,
+              "source_sha256": "92949f663eef09fbf7114ffd4a3adb88ba7460dfe861accd61b9de46359314bd",
+              "span_sha256": "25fa694fc2071862fcb36def7e42f4b3384a3f14c5b8b709bc060f1c2cf230be",
+              "start": 9
+            }
+          ],
+          "status": "verified for this read"
+        },
+        "notice": {
+          "authorizes_action": false,
+          "cut": {
+            "committed_seq": 5,
+            "effective_tick": 107,
+            "head_sha256": "fe6d716dd25a20dccebb089a4a49e96e6093ae5158668964715847d9c8bf86ef"
+          },
+          "historical_relative_to": {
+            "committed_seq": 6,
+            "head_sha256": "60f54fe33f577c4f577abc4f103421162183d4c79e3ab29db230fda0a62c7115"
+          },
+          "id": "complete-C1",
+          "label": "historical and pending"
+        },
+        "schema": "og.memory-complete-evidence.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "fresh_call_at_publication_lag": {
+      "audited_counts": {
+        "fresh_reads": 1,
+        "inventory_reads": 1,
+        "sqlite_connections_read_only": 2
+      },
+      "operator_output_aliasing_dynamic_ids_after_check": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "status": "current evidence unavailable"
+        },
+        "notice": {
+          "authorizes_action": false,
+          "cut": {
+            "committed_seq": 5,
+            "effective_tick": 107,
+            "head_sha256": "fe6d716dd25a20dccebb089a4a49e96e6093ae5158668964715847d9c8bf86ef"
+          },
+          "historical_relative_to": {
+            "committed_seq": 6,
+            "head_sha256": "60f54fe33f577c4f577abc4f103421162183d4c79e3ab29db230fda0a62c7115"
+          },
+          "id": "complete-C1",
+          "label": "historical and pending"
+        },
+        "schema": "og.memory-complete-evidence.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "matching_direct_cli": {
+      "audited_counts": null,
+      "operator_output_aliasing_dynamic_ids_after_check": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "cut": {
+            "committed_seq": 6,
+            "effective_tick": 107,
+            "head_sha256": "60f54fe33f577c4f577abc4f103421162183d4c79e3ab29db230fda0a62c7115",
+            "scope": {
+              "book": "blue-table",
+              "generation": "g3",
+              "tenant": "fictional-bindery"
+            }
+          },
+          "receipt_sha256": "exact-independent-c2-receipt",
+          "spans": [
+            {
+              "arrival_id": "leaf-measure-current",
+              "claim_key": "primary-shim-measure",
+              "end": 22,
+              "producer": "fictional-bindery-steward",
+              "quote": "left shim 4 mm",
+              "role": "required dependency",
+              "seq": 5,
+              "source_sha256": "048edddd242fae9c07de1dac4960a3efa2ada27f79f5c06a98abcefebc788309",
+              "span_sha256": "3a85c85282cc0b2247141eb0c23b53e21d8c2e433a81c091fd612ca7025dfb0e",
+              "start": 8
+            },
+            {
+              "arrival_id": "root-layout-b",
+              "claim_key": "alignment-review",
+              "end": 26,
+              "producer": "fictional-bindery-steward",
+              "quote": "set tray layout B",
+              "role": "root",
+              "seq": 6,
+              "source_sha256": "92949f663eef09fbf7114ffd4a3adb88ba7460dfe861accd61b9de46359314bd",
+              "span_sha256": "25fa694fc2071862fcb36def7e42f4b3384a3f14c5b8b709bc060f1c2cf230be",
+              "start": 9
+            }
+          ],
+          "status": "verified for this read"
+        },
+        "notice": {
+          "authorizes_action": false,
+          "cut": {
+            "committed_seq": 5,
+            "effective_tick": 107,
+            "head_sha256": "fe6d716dd25a20dccebb089a4a49e96e6093ae5158668964715847d9c8bf86ef"
+          },
+          "historical_relative_to": {
+            "committed_seq": 6,
+            "head_sha256": "60f54fe33f577c4f577abc4f103421162183d4c79e3ab29db230fda0a62c7115"
+          },
+          "id": "complete-C1",
+          "label": "historical and pending"
+        },
+        "schema": "og.memory-complete-evidence.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "mismatched_independently_pinned_leaf": {
+      "audited_counts": {
+        "fresh_reads": 1,
+        "inventory_reads": 1,
+        "sqlite_connections_read_only": 2
+      },
+      "operator_output_aliasing_dynamic_ids_after_check": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "status": "current evidence unavailable"
+        },
+        "notice": {
+          "authorizes_action": false,
+          "cut": {
+            "committed_seq": 5,
+            "effective_tick": 107,
+            "head_sha256": "fe6d716dd25a20dccebb089a4a49e96e6093ae5158668964715847d9c8bf86ef"
+          },
+          "historical_relative_to": {
+            "committed_seq": 6,
+            "head_sha256": "60f54fe33f577c4f577abc4f103421162183d4c79e3ab29db230fda0a62c7115"
+          },
+          "id": "complete-C1",
+          "label": "historical and pending"
+        },
+        "schema": "og.memory-complete-evidence.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "real_foreign_id": {
+      "audited_counts": {
+        "fresh_reads": 1,
+        "inventory_reads": 1,
+        "sqlite_connections_read_only": 2
+      },
+      "operator_output_aliasing_dynamic_ids_after_check": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "cut": {
+            "committed_seq": 6,
+            "effective_tick": 107,
+            "head_sha256": "60f54fe33f577c4f577abc4f103421162183d4c79e3ab29db230fda0a62c7115",
+            "scope": {
+              "book": "blue-table",
+              "generation": "g3",
+              "tenant": "fictional-bindery"
+            }
+          },
+          "receipt_sha256": "exact-independent-c2-receipt",
+          "spans": [
+            {
+              "arrival_id": "leaf-measure-current",
+              "claim_key": "primary-shim-measure",
+              "end": 22,
+              "producer": "fictional-bindery-steward",
+              "quote": "left shim 4 mm",
+              "role": "required dependency",
+              "seq": 5,
+              "source_sha256": "048edddd242fae9c07de1dac4960a3efa2ada27f79f5c06a98abcefebc788309",
+              "span_sha256": "3a85c85282cc0b2247141eb0c23b53e21d8c2e433a81c091fd612ca7025dfb0e",
+              "start": 8
+            },
+            {
+              "arrival_id": "root-layout-b",
+              "claim_key": "alignment-review",
+              "end": 26,
+              "producer": "fictional-bindery-steward",
+              "quote": "set tray layout B",
+              "role": "root",
+              "seq": 6,
+              "source_sha256": "92949f663eef09fbf7114ffd4a3adb88ba7460dfe861accd61b9de46359314bd",
+              "span_sha256": "25fa694fc2071862fcb36def7e42f4b3384a3f14c5b8b709bc060f1c2cf230be",
+              "start": 9
+            }
+          ],
+          "status": "verified for this read"
+        },
+        "notice": null,
+        "schema": "og.memory-complete-evidence.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "required_leaf_withdrawn_and_optional_lookalike": {
+      "audited_counts": {
+        "fresh_reads": 1,
+        "inventory_reads": 1,
+        "sqlite_connections_read_only": 2
+      },
+      "operator_output_aliasing_dynamic_ids_after_check": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "status": "current evidence unavailable"
+        },
+        "notice": {
+          "authorizes_action": false,
+          "cut": {
+            "committed_seq": 5,
+            "effective_tick": 107,
+            "head_sha256": "fe6d716dd25a20dccebb089a4a49e96e6093ae5158668964715847d9c8bf86ef"
+          },
+          "historical_relative_to": {
+            "committed_seq": 7,
+            "head_sha256": "075a8e570864f006aa41ecc44dd4ad8088e3eaf002f20de4a7ec4ed358efe297"
+          },
+          "id": "required-withdrawn-C1",
+          "label": "historical and pending"
+        },
+        "schema": "og.memory-complete-evidence.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "wrong_generation": {
+      "audited_counts": {
+        "fresh_reads": 0,
+        "inventory_reads": 0,
+        "sqlite_connections_read_only": 0
+      },
+      "operator_output_aliasing_dynamic_ids_after_check": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "status": "current evidence unavailable"
+        },
+        "notice": null,
+        "schema": "og.memory-complete-evidence.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "wrong_review": {
+      "audited_counts": {
+        "fresh_reads": 0,
+        "inventory_reads": 0,
+        "sqlite_connections_read_only": 0
+      },
+      "operator_output_aliasing_dynamic_ids_after_check": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "status": "current evidence unavailable"
+        },
+        "notice": null,
+        "schema": "og.memory-complete-evidence.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "wrong_scope": {
+      "audited_counts": {
+        "fresh_reads": 0,
+        "inventory_reads": 0,
+        "sqlite_connections_read_only": 0
+      },
+      "operator_output_aliasing_dynamic_ids_after_check": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "status": "current evidence unavailable"
+        },
+        "notice": null,
+        "schema": "og.memory-complete-evidence.offline-view/v1",
+        "synthetic_offline": true
+      }
+    }
+  },
+  "stock_inventory_invocations_separate_from_display": 9,
+  "synthetic_offline": true
+}
