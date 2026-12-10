@@ -210,7 +210,7 @@
     {
       "id": "prepared-brief-archive-separation-review",
       "role": "challenger",
-      "state": "active",
+      "state": "done",
       "needs": [
         "prepared-brief-archive-source-separation-fix"
       ],
@@ -219,7 +219,32 @@
       "gate": "Independently verify archive separation and unchanged proof plus normal reopen path.",
       "pin": "a2e393a02942e1f0baf4e14c3a8b8c02dddc346d",
       "attempt": "workspace/path-1-memory:prepared-brief-archive-separation-review:challenger:a2e393a02942e1f0baf4e14c3a8b8c02dddc346d",
-      "start_evidence": "Git reservation recorded exact remediation; non-author reviewer observed active before publication."
+      "start_evidence": "Git reservation recorded exact remediation; non-author reviewer observed active before publication.",
+      "evidence": "Independent exact a2e393a0 passed 14 checks and fresh separation/reopen verification; blocker closed under trusted host config."
+    },
+    {
+      "id": "prepared-archive-local-sink-join",
+      "role": "builder",
+      "state": "ready",
+      "needs": [
+        "prepared-brief-archive-separation-review",
+        "local-sink-receipt-review"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_prepared_local_sink_join"
+      ],
+      "gate": "Actual archive bytes and independently committed local sink receipt match; no automatic send or duplicate across correction/lost ACK."
+    },
+    {
+      "id": "prepared-archive-local-sink-join-review",
+      "role": "architect",
+      "state": "ready",
+      "needs": [
+        "prepared-archive-local-sink-join"
+      ],
+      "review_of": "prepared-archive-local-sink-join",
+      "writes": [],
+      "gate": "Exact subprocess/archive/SQLite bytes and independent local receipt verified; no external delivery claim."
     }
   ]
 }
