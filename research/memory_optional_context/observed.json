@@ -1,0 +1,31 @@
+{
+  "archival_relevance_missed_by_common_candidate_cap": 1,
+  "foreign_future_expired_required_hidden": true,
+  "gold_altered_routes": false,
+  "mandatory_lane_touched": false,
+  "messages_sent": 0,
+  "oversized_complete_reference_withheld": true,
+  "same_budget_comparison": {
+    "broadcast": {
+      "irrelevant": 1,
+      "missed_relevant": 2,
+      "relevant": 2,
+      "true_positives": 0
+    },
+    "pull": {
+      "irrelevant": 0,
+      "missed_relevant": 2,
+      "relevant": 2,
+      "true_positives": 0
+    },
+    "topical": {
+      "irrelevant": 0,
+      "missed_relevant": 1,
+      "relevant": 2,
+      "true_positives": 1
+    }
+  },
+  "schema": "og.memory-optional-context.local-observation/v1",
+  "scope_before_scoring": true,
+  "unapproved_scoring_result_refused": true
+}

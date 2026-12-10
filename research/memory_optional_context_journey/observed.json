@@ -1,0 +1,378 @@
+{
+  "authorizes_action": false,
+  "corpus_records": 41,
+  "did_not_touch_required_lane": true,
+  "exact_shuffling_invariant": true,
+  "fixed_scorer_diagnostics_after_routing": {
+    "blue-sheet-custody": {
+      "consumer": "recovery",
+      "rank": null,
+      "score": 0,
+      "stage": "ZERO_TOPICAL_SCORE"
+    },
+    "closed-font-survey": {
+      "consumer": "formatting",
+      "rank": 1,
+      "score": 16,
+      "stage": "IN_FEED"
+    },
+    "cold-open-epoch": {
+      "consumer": "recovery",
+      "rank": 5,
+      "score": 12,
+      "stage": "RANKED_BUT_NOT_PACKED"
+    },
+    "prior-owner-exception": {
+      "consumer": "joiner",
+      "rank": null,
+      "score": null,
+      "stage": "OUTSIDE_COMMON_CANDIDATE_WINDOW"
+    }
+  },
+  "formatting_topical_extra_refs": 1,
+  "hypothetical_broadcast_unbounded_eligible_refs": 142,
+  "hypothetical_broadcast_unbounded_reference_bytes": 10409,
+  "label_free_route_equal_to_evaluated_route": true,
+  "required_control": {
+    "before_after_inbox_and_source_bytes_identical": true,
+    "optional_routes_excluded_cue": true,
+    "pending_exact_notice": true,
+    "target": "dependent"
+  },
+  "same_case": {
+    "candidate_cap": 32,
+    "canonical_reference_array_byte_cap": 250,
+    "reference_item_cap": 4,
+    "scope_channel_and_effective_cut": true
+  },
+  "schema": "og.memory-optional-context-journey/v1",
+  "sends": 0,
+  "synthetic_only": true,
+  "totals": {
+    "broadcast": {
+      "irrelevant": 13,
+      "matched_before_packing": 130,
+      "missed_relevant": 4,
+      "ref_bytes": 1041,
+      "refs": 14,
+      "relevant": 5,
+      "true_positives": 1
+    },
+    "pull": {
+      "irrelevant": 4,
+      "matched_before_packing": 5,
+      "missed_relevant": 4,
+      "ref_bytes": 419,
+      "refs": 5,
+      "relevant": 5,
+      "true_positives": 1
+    },
+    "topical": {
+      "irrelevant": 9,
+      "matched_before_packing": 25,
+      "missed_relevant": 3,
+      "ref_bytes": 860,
+      "refs": 11,
+      "relevant": 5,
+      "true_positives": 2
+    }
+  },
+  "useful_cases": {
+    "joiner": true,
+    "recovery": false
+  },
+  "workers": {
+    "dependent": {
+      "bounded_candidates": 32,
+      "eligible_in_scope": 35,
+      "routes": {
+        "broadcast": {
+          "hypothetical_next_checks_exposed": [],
+          "ids": [
+            "current-ledger-shared",
+            "fresh-noise-00",
+            "fresh-noise-01"
+          ],
+          "irrelevant": 3,
+          "matched_before_packing": 32,
+          "missed_relevant": 0,
+          "missed_relevant_ids": [],
+          "ref_bytes": 222,
+          "relevant": 0,
+          "relevant_ids": [],
+          "true_positives": 0
+        },
+        "pull": {
+          "hypothetical_next_checks_exposed": [],
+          "ids": [
+            "current-ledger-shared"
+          ],
+          "irrelevant": 1,
+          "matched_before_packing": 1,
+          "missed_relevant": 0,
+          "missed_relevant_ids": [],
+          "ref_bytes": 84,
+          "relevant": 0,
+          "relevant_ids": [],
+          "true_positives": 0
+        },
+        "topical": {
+          "hypothetical_next_checks_exposed": [],
+          "ids": [
+            "current-ledger-shared",
+            "outside-team-note",
+            "handoff-contrast"
+          ],
+          "irrelevant": 3,
+          "matched_before_packing": 7,
+          "missed_relevant": 0,
+          "missed_relevant_ids": [],
+          "ref_bytes": 232,
+          "relevant": 0,
+          "relevant_ids": [],
+          "true_positives": 0
+        }
+      },
+      "unbounded_scope_ref_bytes": 2564
+    },
+    "formatting": {
+      "bounded_candidates": 32,
+      "eligible_in_scope": 35,
+      "routes": {
+        "broadcast": {
+          "hypothetical_next_checks_exposed": [],
+          "ids": [
+            "current-ledger-shared",
+            "fresh-noise-00",
+            "fresh-noise-01"
+          ],
+          "irrelevant": 3,
+          "matched_before_packing": 32,
+          "missed_relevant": 0,
+          "missed_relevant_ids": [],
+          "ref_bytes": 222,
+          "relevant": 0,
+          "relevant_ids": [],
+          "true_positives": 0
+        },
+        "pull": {
+          "hypothetical_next_checks_exposed": [],
+          "ids": [],
+          "irrelevant": 0,
+          "matched_before_packing": 0,
+          "missed_relevant": 0,
+          "missed_relevant_ids": [],
+          "ref_bytes": 2,
+          "relevant": 0,
+          "relevant_ids": [],
+          "true_positives": 0
+        },
+        "topical": {
+          "hypothetical_next_checks_exposed": [],
+          "ids": [
+            "closed-font-survey"
+          ],
+          "irrelevant": 1,
+          "matched_before_packing": 1,
+          "missed_relevant": 0,
+          "missed_relevant_ids": [],
+          "ref_bytes": 78,
+          "relevant": 0,
+          "relevant_ids": [],
+          "true_positives": 0
+        }
+      },
+      "unbounded_scope_ref_bytes": 2564
+    },
+    "joiner": {
+      "bounded_candidates": 32,
+      "eligible_in_scope": 35,
+      "routes": {
+        "broadcast": {
+          "hypothetical_next_checks_exposed": [],
+          "ids": [
+            "current-ledger-shared",
+            "fresh-noise-00",
+            "fresh-noise-01"
+          ],
+          "irrelevant": 3,
+          "matched_before_packing": 32,
+          "missed_relevant": 2,
+          "missed_relevant_ids": [
+            "first-review-map",
+            "prior-owner-exception"
+          ],
+          "ref_bytes": 222,
+          "relevant": 2,
+          "relevant_ids": [],
+          "true_positives": 0
+        },
+        "pull": {
+          "hypothetical_next_checks_exposed": [],
+          "ids": [
+            "handoff-branch-label"
+          ],
+          "irrelevant": 1,
+          "matched_before_packing": 1,
+          "missed_relevant": 2,
+          "missed_relevant_ids": [
+            "first-review-map",
+            "prior-owner-exception"
+          ],
+          "ref_bytes": 82,
+          "relevant": 2,
+          "relevant_ids": [],
+          "true_positives": 0
+        },
+        "topical": {
+          "hypothetical_next_checks_exposed": [
+            "OPEN_SOURCE_AND_ROUTE_TO_EVIDENCE_OWNER"
+          ],
+          "ids": [
+            "handoff-branch-label",
+            "first-review-map",
+            "outside-team-note"
+          ],
+          "irrelevant": 2,
+          "matched_before_packing": 10,
+          "missed_relevant": 1,
+          "missed_relevant_ids": [
+            "prior-owner-exception"
+          ],
+          "ref_bytes": 230,
+          "relevant": 2,
+          "relevant_ids": [
+            "first-review-map"
+          ],
+          "true_positives": 1
+        }
+      },
+      "unbounded_scope_ref_bytes": 2564
+    },
+    "recovery": {
+      "bounded_candidates": 32,
+      "eligible_in_scope": 35,
+      "routes": {
+        "broadcast": {
+          "hypothetical_next_checks_exposed": [],
+          "ids": [
+            "current-ledger-shared",
+            "fresh-noise-00",
+            "fresh-noise-01"
+          ],
+          "irrelevant": 3,
+          "matched_before_packing": 32,
+          "missed_relevant": 2,
+          "missed_relevant_ids": [
+            "blue-sheet-custody",
+            "cold-open-epoch"
+          ],
+          "ref_bytes": 222,
+          "relevant": 2,
+          "relevant_ids": [],
+          "true_positives": 0
+        },
+        "pull": {
+          "hypothetical_next_checks_exposed": [],
+          "ids": [
+            "decoupled-recovery-noise",
+            "approved-generic-recovery"
+          ],
+          "irrelevant": 2,
+          "matched_before_packing": 2,
+          "missed_relevant": 2,
+          "missed_relevant_ids": [
+            "blue-sheet-custody",
+            "cold-open-epoch"
+          ],
+          "ref_bytes": 181,
+          "relevant": 2,
+          "relevant_ids": [],
+          "true_positives": 0
+        },
+        "topical": {
+          "hypothetical_next_checks_exposed": [],
+          "ids": [
+            "approved-generic-recovery",
+            "decoupled-recovery-noise",
+            "old-plan-draft"
+          ],
+          "irrelevant": 3,
+          "matched_before_packing": 6,
+          "missed_relevant": 2,
+          "missed_relevant_ids": [
+            "blue-sheet-custody",
+            "cold-open-epoch"
+          ],
+          "ref_bytes": 250,
+          "relevant": 2,
+          "relevant_ids": [],
+          "true_positives": 0
+        }
+      },
+      "unbounded_scope_ref_bytes": 2564
+    },
+    "west-review": {
+      "bounded_candidates": 2,
+      "eligible_in_scope": 2,
+      "routes": {
+        "broadcast": {
+          "hypothetical_next_checks_exposed": [
+            "GET_WEST_PROVENANCE_SIGNOFF"
+          ],
+          "ids": [
+            "west-similar-recovery",
+            "west-owner-map"
+          ],
+          "irrelevant": 1,
+          "matched_before_packing": 2,
+          "missed_relevant": 0,
+          "missed_relevant_ids": [],
+          "ref_bytes": 153,
+          "relevant": 1,
+          "relevant_ids": [
+            "west-owner-map"
+          ],
+          "true_positives": 1
+        },
+        "pull": {
+          "hypothetical_next_checks_exposed": [
+            "GET_WEST_PROVENANCE_SIGNOFF"
+          ],
+          "ids": [
+            "west-owner-map"
+          ],
+          "irrelevant": 0,
+          "matched_before_packing": 1,
+          "missed_relevant": 0,
+          "missed_relevant_ids": [],
+          "ref_bytes": 70,
+          "relevant": 1,
+          "relevant_ids": [
+            "west-owner-map"
+          ],
+          "true_positives": 1
+        },
+        "topical": {
+          "hypothetical_next_checks_exposed": [
+            "GET_WEST_PROVENANCE_SIGNOFF"
+          ],
+          "ids": [
+            "west-owner-map"
+          ],
+          "irrelevant": 0,
+          "matched_before_packing": 1,
+          "missed_relevant": 0,
+          "missed_relevant_ids": [],
+          "ref_bytes": 70,
+          "relevant": 1,
+          "relevant_ids": [
+            "west-owner-map"
+          ],
+          "true_positives": 1
+        }
+      },
+      "unbounded_scope_ref_bytes": 153
+    }
+  }
+}
