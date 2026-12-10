@@ -1,0 +1,14 @@
+{
+  "baseline_matches_previous_path": true,
+  "disabled_and_empty_are_unscored": true,
+  "metadata_and_source_refs_withheld_from_model_and_result": true,
+  "model_invoked": false,
+  "no_candidate_backfill": true,
+  "refused_manifest_controls": 7,
+  "rights_and_caps_unchanged": true,
+  "schema": "og.memory-optional-source-applicability.portable-observation/v1",
+  "sends": 0,
+  "treatment_excluded_rank_refused": true,
+  "verified_match_and_two_unknown_kinds_retained": true,
+  "verified_mismatch_removed_before_ranking": true
+}

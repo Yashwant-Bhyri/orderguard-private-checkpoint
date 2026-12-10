@@ -1,0 +1,316 @@
+{
+  "authorizes_action": false,
+  "call_order": "baseline-first",
+  "candidate_totals": {
+    "baseline": {
+      "candidate_count": 24,
+      "irrelevant": 22,
+      "missed_relevant": 0,
+      "relevant": 2,
+      "true_positives": 2
+    },
+    "treatment": {
+      "candidate_count": 21,
+      "irrelevant": 19,
+      "missed_relevant": 0,
+      "relevant": 2,
+      "true_positives": 2
+    }
+  },
+  "classification_totals": {
+    "UNKNOWN": 20,
+    "VERIFIED_MATCH": 1,
+    "VERIFIED_MISMATCH": 3
+  },
+  "consumers": {
+    "aluminum-bench": {
+      "applicability": {
+        "aluminum-ticket-label": "UNKNOWN",
+        "display-cabinet-drawing": "UNKNOWN",
+        "duplicate-schedule-review": "UNKNOWN",
+        "general-restoration-note": "UNKNOWN",
+        "maple-witness-measurement": "VERIFIED_MISMATCH",
+        "seam-ownership-precedent": "UNKNOWN",
+        "steel-witness-measurement": "VERIFIED_MISMATCH",
+        "unwitnessed-card-claim": "UNKNOWN"
+      },
+      "baseline_candidates": [
+        "steel-witness-measurement",
+        "aluminum-ticket-label",
+        "unwitnessed-card-claim",
+        "maple-witness-measurement",
+        "duplicate-schedule-review",
+        "seam-ownership-precedent",
+        "general-restoration-note",
+        "display-cabinet-drawing"
+      ],
+      "candidate_counts": {
+        "baseline": {
+          "candidate_count": 8,
+          "irrelevant": 8,
+          "missed_relevant": 0,
+          "relevant": 0,
+          "true_positives": 0
+        },
+        "treatment": {
+          "candidate_count": 6,
+          "irrelevant": 6,
+          "missed_relevant": 0,
+          "relevant": 0,
+          "true_positives": 0
+        }
+      },
+      "protocols": {
+        "baseline": {
+          "feed_ids": [
+            "steel-witness-measurement"
+          ],
+          "matched_semantic_grade": null,
+          "model_verified": true,
+          "ranked_ids": [
+            "steel-witness-measurement"
+          ],
+          "reason": null,
+          "reference_bytes": 100,
+          "status": "LOCAL_RANKED"
+        },
+        "treatment": {
+          "feed_ids": [],
+          "matched_semantic_grade": null,
+          "model_verified": true,
+          "ranked_ids": [],
+          "reason": "INVALID_COMPACT_COVERAGE",
+          "reference_bytes": 2,
+          "status": "LOCAL_REFUSED"
+        }
+      },
+      "scope": {
+        "book": "east",
+        "generation": "g1",
+        "tenant": "fictional-publication"
+      },
+      "treatment_candidates": [
+        "aluminum-ticket-label",
+        "unwitnessed-card-claim",
+        "duplicate-schedule-review",
+        "seam-ownership-precedent",
+        "general-restoration-note",
+        "display-cabinet-drawing"
+      ]
+    },
+    "maple-bench": {
+      "applicability": {
+        "aluminum-ticket-label": "UNKNOWN",
+        "display-cabinet-drawing": "UNKNOWN",
+        "duplicate-schedule-review": "UNKNOWN",
+        "general-restoration-note": "UNKNOWN",
+        "maple-witness-measurement": "VERIFIED_MATCH",
+        "seam-ownership-precedent": "UNKNOWN",
+        "steel-witness-measurement": "VERIFIED_MISMATCH",
+        "unwitnessed-card-claim": "UNKNOWN"
+      },
+      "baseline_candidates": [
+        "steel-witness-measurement",
+        "aluminum-ticket-label",
+        "unwitnessed-card-claim",
+        "maple-witness-measurement",
+        "duplicate-schedule-review",
+        "seam-ownership-precedent",
+        "general-restoration-note",
+        "display-cabinet-drawing"
+      ],
+      "candidate_counts": {
+        "baseline": {
+          "candidate_count": 8,
+          "irrelevant": 7,
+          "missed_relevant": 0,
+          "relevant": 1,
+          "true_positives": 1
+        },
+        "treatment": {
+          "candidate_count": 7,
+          "irrelevant": 6,
+          "missed_relevant": 0,
+          "relevant": 1,
+          "true_positives": 1
+        }
+      },
+      "protocols": {
+        "baseline": {
+          "feed_ids": [
+            "maple-witness-measurement"
+          ],
+          "matched_semantic_grade": null,
+          "model_verified": true,
+          "ranked_ids": [
+            "maple-witness-measurement"
+          ],
+          "reason": null,
+          "reference_bytes": 100,
+          "status": "LOCAL_RANKED"
+        },
+        "treatment": {
+          "feed_ids": [],
+          "matched_semantic_grade": null,
+          "model_verified": true,
+          "ranked_ids": [],
+          "reason": "INVALID_COMPACT_COVERAGE",
+          "reference_bytes": 2,
+          "status": "LOCAL_REFUSED"
+        }
+      },
+      "scope": {
+        "book": "east",
+        "generation": "g1",
+        "tenant": "fictional-publication"
+      },
+      "treatment_candidates": [
+        "aluminum-ticket-label",
+        "unwitnessed-card-claim",
+        "maple-witness-measurement",
+        "duplicate-schedule-review",
+        "seam-ownership-precedent",
+        "general-restoration-note",
+        "display-cabinet-drawing"
+      ]
+    },
+    "recovery-splice": {
+      "applicability": {
+        "aluminum-ticket-label": "UNKNOWN",
+        "display-cabinet-drawing": "UNKNOWN",
+        "duplicate-schedule-review": "UNKNOWN",
+        "general-restoration-note": "UNKNOWN",
+        "maple-witness-measurement": "UNKNOWN",
+        "seam-ownership-precedent": "UNKNOWN",
+        "steel-witness-measurement": "UNKNOWN",
+        "unwitnessed-card-claim": "UNKNOWN"
+      },
+      "baseline_candidates": [
+        "steel-witness-measurement",
+        "aluminum-ticket-label",
+        "unwitnessed-card-claim",
+        "maple-witness-measurement",
+        "duplicate-schedule-review",
+        "seam-ownership-precedent",
+        "general-restoration-note",
+        "display-cabinet-drawing"
+      ],
+      "candidate_counts": {
+        "baseline": {
+          "candidate_count": 8,
+          "irrelevant": 7,
+          "missed_relevant": 0,
+          "relevant": 1,
+          "true_positives": 1
+        },
+        "treatment": {
+          "candidate_count": 8,
+          "irrelevant": 7,
+          "missed_relevant": 0,
+          "relevant": 1,
+          "true_positives": 1
+        }
+      },
+      "protocols": {
+        "baseline": {
+          "feed_ids": [
+            "duplicate-schedule-review"
+          ],
+          "matched_semantic_grade": {
+            "irrelevant": 1,
+            "missed_relevant": 1,
+            "relevant": 1,
+            "true_positives": 0
+          },
+          "model_verified": true,
+          "ranked_ids": [
+            "duplicate-schedule-review"
+          ],
+          "reason": null,
+          "reference_bytes": 100,
+          "status": "LOCAL_RANKED"
+        },
+        "treatment": {
+          "feed_ids": [
+            "duplicate-schedule-review"
+          ],
+          "matched_semantic_grade": {
+            "irrelevant": 1,
+            "missed_relevant": 1,
+            "relevant": 1,
+            "true_positives": 0
+          },
+          "model_verified": true,
+          "ranked_ids": [
+            "duplicate-schedule-review"
+          ],
+          "reason": null,
+          "reference_bytes": 100,
+          "status": "LOCAL_RANKED"
+        }
+      },
+      "scope": {
+        "book": "east",
+        "generation": "g1",
+        "tenant": "fictional-publication"
+      },
+      "treatment_candidates": [
+        "steel-witness-measurement",
+        "aluminum-ticket-label",
+        "unwitnessed-card-claim",
+        "maple-witness-measurement",
+        "duplicate-schedule-review",
+        "seam-ownership-precedent",
+        "general-restoration-note",
+        "display-cabinet-drawing"
+      ]
+    }
+  },
+  "format_coverage": {
+    "baseline": {
+      "operational_unavailable": 0,
+      "protocol_refused": 0,
+      "valid_empty": 0,
+      "valid_ranked": 3
+    },
+    "treatment": {
+      "operational_unavailable": 0,
+      "protocol_refused": 2,
+      "valid_empty": 0,
+      "valid_ranked": 1
+    }
+  },
+  "low_overlap_label_kept_unknown": true,
+  "matched_semantic_totals": {
+    "baseline": {
+      "irrelevant": 1,
+      "missed_relevant": 1,
+      "reference_bytes": 100,
+      "relevant": 1,
+      "roles_scored": 1,
+      "true_positives": 0
+    },
+    "treatment": {
+      "irrelevant": 1,
+      "missed_relevant": 1,
+      "reference_bytes": 100,
+      "relevant": 1,
+      "roles_scored": 1,
+      "true_positives": 0
+    }
+  },
+  "paired_known_no_fit_roles": [],
+  "paired_semantic_roles": [
+    "recovery-splice"
+  ],
+  "reference_caps": {
+    "bytes": 185,
+    "items": 3
+  },
+  "schema": "og.memory-optional-source-applicability.journey/v1",
+  "sends": 0,
+  "status": "VERIFIED_COMPARISON",
+  "synthetic_only": true,
+  "touches_mandatory_lane": false,
+  "untrusted_card_label_kept_unknown": true
+}
