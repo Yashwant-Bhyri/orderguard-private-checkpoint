@@ -1,0 +1,50 @@
+{
+  "actual_stdio_reads": 14,
+  "arms": {
+    "advanced_before_retry": {
+      "killed_process_reaped": true,
+      "killed_process_returned_ack": false,
+      "observed_pointer_replace_calls_during_retry": 0,
+      "old_archive_byte_exact": true,
+      "pointer_identity_and_bytes_preserved_by_retry": true,
+      "publisher_db_file_unchanged_across_all_calls": true,
+      "reader_states": [
+        "25",
+        "lag",
+        "15_with_publisher_paused",
+        "15_after_process_loss",
+        "lag_after_writer_advanced",
+        "lag_after_refused_old_retry",
+        "required_unavailable_after_new_pointer",
+        "lag_after_rebind",
+        "11_after_newest_publication"
+      ],
+      "retry_status": "FRONTIER_CHANGED",
+      "retry_successful_fsyncs": []
+    },
+    "same_frontier": {
+      "killed_process_reaped": true,
+      "killed_process_returned_ack": false,
+      "observed_pointer_replace_calls_during_retry": 0,
+      "old_archive_byte_exact": true,
+      "pointer_identity_and_bytes_preserved_by_retry": true,
+      "publisher_db_file_unchanged_across_all_calls": true,
+      "reader_states": [
+        "25",
+        "lag",
+        "15_with_publisher_paused",
+        "15_after_process_loss",
+        "15_after_same_target_retry"
+      ],
+      "retry_status": "ALREADY_PUBLISHED",
+      "retry_successful_fsyncs": [
+        "current_pointer",
+        "publication_directory"
+      ]
+    }
+  },
+  "base": "a95c0404e2e7ba5f10d4c06f7b18e4b2f0eae302",
+  "publisher_processes": 8,
+  "reader_processes": 4,
+  "schema": "og.memory.postreplace.process-loss/v1"
+}
