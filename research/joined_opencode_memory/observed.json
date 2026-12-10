@@ -1,0 +1,53 @@
+{
+  "authorizes_action": false,
+  "default_changed": false,
+  "loopback_connect_denied": true,
+  "memory_pin": "80679d7093396f7fce59cd3620a67a65b6cbbb63",
+  "native_host_processes": 4,
+  "native_sessions": 1,
+  "new_native_reads": 3,
+  "opencode_sha256": "4f5979c2dadb06fbff1335335afaaea274e58f92e79aa43cf2ed98618d555422",
+  "owner_intent": "not_established",
+  "real_model_used": false,
+  "schema": "og.native.host-memory-system-one-review/v1",
+  "stages": {
+    "corrected": {
+      "display": "Fictional appendix: limit 15 widgets. | Fictional root: scope 15 widgets.",
+      "earlier_rows_unchanged": true,
+      "known_cut": 5,
+      "native_output_equals_reader_stdin": true,
+      "new_read": true,
+      "packet_sha256": "b9a1b5a17da3b97863d8ac42350148bdb9c1cba1816f2f434c14bc8c1bdce2ed",
+      "spans": 2,
+      "status": "RESOLVED",
+      "tool_status": "EVIDENCE_RESOLVED"
+    },
+    "lag": {
+      "display": "UNAVAILABLE",
+      "earlier_rows_unchanged": true,
+      "known_cut": 5,
+      "native_output_equals_reader_stdin": true,
+      "new_read": true,
+      "packet_sha256": "32190a55c509c81f8f058a0751cbbd30b178943ecc527ce8b27d56d48838dd97",
+      "spans": 0,
+      "status": "UNAVAILABLE",
+      "tool_status": "PUBLICATION_LAG"
+    },
+    "prior": {
+      "display": "Fictional appendix: limit 25 widgets. | Fictional root: scope 25 widgets.",
+      "earlier_rows_unchanged": true,
+      "known_cut": 3,
+      "native_output_equals_reader_stdin": true,
+      "new_read": true,
+      "packet_sha256": "ecaccb1e128e31a535043c6229b1234e6d113aa4d55f55f03ab95691ab3dae38",
+      "spans": 2,
+      "status": "RESOLVED",
+      "tool_status": "EVIDENCE_RESOLVED"
+    },
+    "retained_only": {
+      "new_read": false,
+      "new_transcript_observation": false,
+      "retained_native_results": 1
+    }
+  }
+}
