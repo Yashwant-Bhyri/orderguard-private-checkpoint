@@ -611,7 +611,7 @@
     {
       "id": "scoped-mcp-phase-batching-probe",
       "role": "builder",
-      "state": "active",
+      "state": "done",
       "needs": [
         "scoped-mcp-phase-batching-design"
       ],
@@ -623,7 +623,22 @@
       "gate": "Run frozen stronger phase baseline vs capped same-scope reuse with real cap/reap/restart and no stale proof across expiry. Independent review before decision.",
       "pin": "1b4dac652a65702fbbe8c8deb0be805538a04744",
       "attempt": "workspace/path-1-memory:scoped-mcp-phase-batching-probe:builder:1b4dac652a65702fbbe8c8deb0be805538a04744",
-      "start_evidence": "Verified reservation b16adaba1a7838621cdfe7a888976c9fb3b21f66; lead invoked Builder and observed running."
+      "start_evidence": "Verified reservation b16adaba1a7838621cdfe7a888976c9fb3b21f66; lead invoked Builder and observed running.",
+      "candidate": "c618558797664c25a4252707183be5c1f2c6b62e",
+      "evidence": "Author full run completed 16 paired and 2 warmups, first-after-expiry guard veto. Independent confirmation pending."
+    },
+    {
+      "id": "scoped-mcp-phase-batching-independent",
+      "role": "challenger",
+      "state": "reserved",
+      "needs": [
+        "scoped-mcp-phase-batching-probe"
+      ],
+      "review_of": "scoped-mcp-phase-batching-probe",
+      "writes": [],
+      "gate": "Confirm exact 16-pair kept-fresh decision, receipt parity, first-after-expiry veto vs warm phase baseline without retuning.",
+      "pin": "c618558797664c25a4252707183be5c1f2c6b62e",
+      "attempt": "workspace/path-1-memory:scoped-mcp-phase-batching-independent:challenger:c618558797664c25a4252707183be5c1f2c6b62e"
     }
   ]
 }
