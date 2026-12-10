@@ -290,7 +290,7 @@
     {
       "id": "historical-conflict-inspection",
       "role": "builder",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "canonical-intake-oracle-review"
       ],
@@ -303,7 +303,8 @@
       ],
       "gate": "Opt-in exact historical conflict inspection shows contenders without choosing a winner, or withholds all on missing/pin/scope/limit issues. Existing authority and proof reads unchanged.",
       "pin": "f1775008f189a867a6c4dd9a35db945ab9b69286",
-      "attempt": "workspace/path-1-memory:historical-conflict-inspection:builder:f1775008f189a867a6c4dd9a35db945ab9b69286"
+      "attempt": "workspace/path-1-memory:historical-conflict-inspection:builder:f1775008f189a867a6c4dd9a35db945ab9b69286",
+      "start_evidence": "Exact historical conflict component reservation committed, builder invoked and observed active."
     },
     {
       "id": "historical-conflict-inspection-review",
