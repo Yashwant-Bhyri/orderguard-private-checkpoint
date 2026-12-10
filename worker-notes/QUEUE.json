@@ -568,6 +568,19 @@
       ]
     },
     {
+      "id": "public-dev-materiality-source-choice",
+      "owner": "path-2-lead-and-independent-adjudicator",
+      "state": "done",
+      "depends_on": [
+        "public-dev-materiality-first-read"
+      ],
+      "summary": "New domain and real first-source distinction; six single-view synthetic readings and non-author score all 3/3 per arm, no added advice value.",
+      "evidence": [
+        "research/system_one/path2_slice/source_choice/FIRST_SOURCE_RESULT.md",
+        "Frozen fixture commit 22cb9f3d7fdee034f103d38250f88aa267cdf14a"
+      ]
+    },
+    {
       "id": "path2-joined-review-contract",
       "owner": "path-2-lead-and-authorized-maintainer",
       "state": "waiting",
