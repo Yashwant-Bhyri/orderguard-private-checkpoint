@@ -555,6 +555,19 @@
       ]
     },
     {
+      "id": "public-dev-materiality-first-read",
+      "owner": "path-2-lead-and-independent-adjudicator",
+      "state": "done",
+      "depends_on": [
+        "public-dev-correction-handoff-first-read"
+      ],
+      "summary": "Eight fresh single-view internal reads of four public materiality cases. One label difference, no operational reopen/no-reopen difference; keep evidence-only.",
+      "evidence": [
+        "research/system_one/path2_slice/materiality_contrast/FIRST_READ_RESULT.md",
+        "Frozen preflight commit 4d77313c8fcce5b1d2cc6d1f3240aa02c7f96a6e"
+      ]
+    },
+    {
       "id": "path2-joined-review-contract",
       "owner": "path-2-lead-and-authorized-maintainer",
       "state": "waiting",
