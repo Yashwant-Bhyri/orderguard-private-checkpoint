@@ -1,0 +1,658 @@
+{
+  "all_memory_fixture_bytes_inode_mode_mtime_unchanged": true,
+  "independent_c3_stock_proof_sha256": "2398e9e8f3ef51acb98f985518a8d6265838040006317eb7a76b60bd98e07397",
+  "initial_job_state": {
+    "completed": {
+      "fern-cabinet-review": {
+        "receipt": {
+          "authorizes_action": false,
+          "cut": {
+            "committed_seq": 6,
+            "effective_tick": 112,
+            "head_sha256": "d6aa0d23c040a632490566338d99db98ef457768f8c93dea531714fec3a946aa",
+            "scope": {
+              "book": "fern-cabinet",
+              "generation": "winter-4",
+              "tenant": "fictional-herbarium"
+            }
+          },
+          "optional": [],
+          "optional_truncated": false,
+          "receipt_sha256": "f6f93139c6b3bd83bb3df0b5a408b8c8e17771cad1d7709291597321ac03db12",
+          "required": [
+            {
+              "arrival_id": "meter-c2",
+              "claim_key": "fern-humidity-cap",
+              "end": 43,
+              "kind": "revision",
+              "producer": "fictional-herbarium-desk",
+              "quote": "Fern humidity cap: 55 percent.",
+              "seq": 5,
+              "source_sha256": "79a27d73aac5e8f467d3346e3bc5f71c6f658886140cc96849f2d407f81dabe3",
+              "span_sha256": "55fc141790208cfa17620462bcff9c2df08ec1d4c7b883bee3aecad8c40bd612",
+              "start": 13
+            },
+            {
+              "arrival_id": "plan-c2",
+              "claim_key": "fern-cabinet-plan",
+              "end": 44,
+              "kind": "decision",
+              "producer": "fictional-herbarium-desk",
+              "quote": "Inspect cabinet within 9 hours.",
+              "seq": 6,
+              "source_sha256": "1b513c566487ae6188f2a4a5c84f779f85bd7b834999dc4e75862350e34cc560",
+              "span_sha256": "d6fbd04a8b0109c8903855dfbd51a89ed9819516469370269d66b1d27683a5f8",
+              "start": 13
+            }
+          ],
+          "roots": [
+            "fern-cabinet-plan"
+          ],
+          "schema": "orderguard.decision-memory.route/v1",
+          "status": "RESOLVED"
+        },
+        "sha256": "e2a6103ac9e7b84e0b5db4cc1bf65fab85b02c47b4f7ffca4e41669da25f7d9c"
+      },
+      "unrelated-seed-drawer-review": {
+        "receipt": {
+          "kind": "synthetic-sibling-completion",
+          "result": "seed drawer dry"
+        },
+        "sha256": "1d68361d69e4d6f28236e2509830309c983e3a1adb5ce6e38b2a3644181c3345"
+      }
+    },
+    "pending": {},
+    "schema": "og.review-job.synthetic-state/v1"
+  },
+  "job_store_byte_identical_noop_count": 5,
+  "job_transitions": {
+    "exact_completed": {
+      "audit": {
+        "disposable_rw": 0,
+        "inventory_reads": 1,
+        "memory_reads": 0,
+        "sqlite_ro": 2
+      },
+      "offered_cut": {
+        "committed_seq": 6,
+        "head_sha256": "d6aa0d23c040a632490566338d99db98ef457768f8c93dea531714fec3a946aa"
+      },
+      "offered_notice_id": "2c0e69260cc0d940a02c20c554f3c4a4969f330041a9dea5c7bfdbeddc4deb57",
+      "operator_stdout": {
+        "authorizes_action": false,
+        "new_jobs": 0,
+        "reopened": 0,
+        "status": "DUPLICATE_COMPLETED"
+      },
+      "read_jobs_stdout": {
+        "completed": {
+          "fern-cabinet-review": {
+            "receipt": {
+              "authorizes_action": false,
+              "cut": {
+                "committed_seq": 6,
+                "effective_tick": 112,
+                "head_sha256": "d6aa0d23c040a632490566338d99db98ef457768f8c93dea531714fec3a946aa",
+                "scope": {
+                  "book": "fern-cabinet",
+                  "generation": "winter-4",
+                  "tenant": "fictional-herbarium"
+                }
+              },
+              "optional": [],
+              "optional_truncated": false,
+              "receipt_sha256": "f6f93139c6b3bd83bb3df0b5a408b8c8e17771cad1d7709291597321ac03db12",
+              "required": [
+                {
+                  "arrival_id": "meter-c2",
+                  "claim_key": "fern-humidity-cap",
+                  "end": 43,
+                  "kind": "revision",
+                  "producer": "fictional-herbarium-desk",
+                  "quote": "Fern humidity cap: 55 percent.",
+                  "seq": 5,
+                  "source_sha256": "79a27d73aac5e8f467d3346e3bc5f71c6f658886140cc96849f2d407f81dabe3",
+                  "span_sha256": "55fc141790208cfa17620462bcff9c2df08ec1d4c7b883bee3aecad8c40bd612",
+                  "start": 13
+                },
+                {
+                  "arrival_id": "plan-c2",
+                  "claim_key": "fern-cabinet-plan",
+                  "end": 44,
+                  "kind": "decision",
+                  "producer": "fictional-herbarium-desk",
+                  "quote": "Inspect cabinet within 9 hours.",
+                  "seq": 6,
+                  "source_sha256": "1b513c566487ae6188f2a4a5c84f779f85bd7b834999dc4e75862350e34cc560",
+                  "span_sha256": "d6fbd04a8b0109c8903855dfbd51a89ed9819516469370269d66b1d27683a5f8",
+                  "start": 13
+                }
+              ],
+              "roots": [
+                "fern-cabinet-plan"
+              ],
+              "schema": "orderguard.decision-memory.route/v1",
+              "status": "RESOLVED"
+            },
+            "sha256": "e2a6103ac9e7b84e0b5db4cc1bf65fab85b02c47b4f7ffca4e41669da25f7d9c"
+          },
+          "unrelated-seed-drawer-review": {
+            "receipt": {
+              "kind": "synthetic-sibling-completion",
+              "result": "seed drawer dry"
+            },
+            "sha256": "1d68361d69e4d6f28236e2509830309c983e3a1adb5ce6e38b2a3644181c3345"
+          }
+        },
+        "pending": {},
+        "schema": "og.review-job.synthetic-state/v1"
+      }
+    },
+    "exact_newer_repeat": {
+      "audit": {
+        "disposable_rw": 0,
+        "inventory_reads": 1,
+        "memory_reads": 1,
+        "sqlite_ro": 3
+      },
+      "offered_cut": {
+        "committed_seq": 8,
+        "head_sha256": "4575c99032fc646efed8c7432121476486dfbdf9f8cb1ec3b7bf4f51aded241c"
+      },
+      "offered_notice_id": "1cb1a90ba373c826a1e19f4cb6b068a852cbc74c1547e04166ad8678f34af28d",
+      "operator_stdout": {
+        "authorizes_action": false,
+        "new_jobs": 0,
+        "reopened": 0,
+        "status": "DUPLICATE_PENDING"
+      },
+      "read_jobs_stdout": {
+        "completed": {
+          "fern-cabinet-review": {
+            "receipt": {
+              "authorizes_action": false,
+              "cut": {
+                "committed_seq": 6,
+                "effective_tick": 112,
+                "head_sha256": "d6aa0d23c040a632490566338d99db98ef457768f8c93dea531714fec3a946aa",
+                "scope": {
+                  "book": "fern-cabinet",
+                  "generation": "winter-4",
+                  "tenant": "fictional-herbarium"
+                }
+              },
+              "optional": [],
+              "optional_truncated": false,
+              "receipt_sha256": "f6f93139c6b3bd83bb3df0b5a408b8c8e17771cad1d7709291597321ac03db12",
+              "required": [
+                {
+                  "arrival_id": "meter-c2",
+                  "claim_key": "fern-humidity-cap",
+                  "end": 43,
+                  "kind": "revision",
+                  "producer": "fictional-herbarium-desk",
+                  "quote": "Fern humidity cap: 55 percent.",
+                  "seq": 5,
+                  "source_sha256": "79a27d73aac5e8f467d3346e3bc5f71c6f658886140cc96849f2d407f81dabe3",
+                  "span_sha256": "55fc141790208cfa17620462bcff9c2df08ec1d4c7b883bee3aecad8c40bd612",
+                  "start": 13
+                },
+                {
+                  "arrival_id": "plan-c2",
+                  "claim_key": "fern-cabinet-plan",
+                  "end": 44,
+                  "kind": "decision",
+                  "producer": "fictional-herbarium-desk",
+                  "quote": "Inspect cabinet within 9 hours.",
+                  "seq": 6,
+                  "source_sha256": "1b513c566487ae6188f2a4a5c84f779f85bd7b834999dc4e75862350e34cc560",
+                  "span_sha256": "d6fbd04a8b0109c8903855dfbd51a89ed9819516469370269d66b1d27683a5f8",
+                  "start": 13
+                }
+              ],
+              "roots": [
+                "fern-cabinet-plan"
+              ],
+              "schema": "orderguard.decision-memory.route/v1",
+              "status": "RESOLVED"
+            },
+            "sha256": "e2a6103ac9e7b84e0b5db4cc1bf65fab85b02c47b4f7ffca4e41669da25f7d9c"
+          },
+          "unrelated-seed-drawer-review": {
+            "receipt": {
+              "kind": "synthetic-sibling-completion",
+              "result": "seed drawer dry"
+            },
+            "sha256": "1d68361d69e4d6f28236e2509830309c983e3a1adb5ce6e38b2a3644181c3345"
+          }
+        },
+        "pending": {
+          "fern-cabinet-review": {
+            "evidence_receipt_sha256": "2398e9e8f3ef51acb98f985518a8d6265838040006317eb7a76b60bd98e07397",
+            "notice_id": "1cb1a90ba373c826a1e19f4cb6b068a852cbc74c1547e04166ad8678f34af28d",
+            "sequence": 8,
+            "writer_head": "4575c99032fc646efed8c7432121476486dfbdf9f8cb1ec3b7bf4f51aded241c"
+          }
+        },
+        "schema": "og.review-job.synthetic-state/v1"
+      }
+    },
+    "genuine_newer": {
+      "audit": {
+        "disposable_rw": 1,
+        "inventory_reads": 1,
+        "memory_reads": 1,
+        "sqlite_ro": 3
+      },
+      "offered_cut": {
+        "committed_seq": 8,
+        "head_sha256": "4575c99032fc646efed8c7432121476486dfbdf9f8cb1ec3b7bf4f51aded241c"
+      },
+      "offered_notice_id": "1cb1a90ba373c826a1e19f4cb6b068a852cbc74c1547e04166ad8678f34af28d",
+      "operator_stdout": {
+        "authorizes_action": false,
+        "new_jobs": 0,
+        "reopened": 1,
+        "status": "REOPENED_PENDING"
+      },
+      "read_jobs_stdout": {
+        "completed": {
+          "fern-cabinet-review": {
+            "receipt": {
+              "authorizes_action": false,
+              "cut": {
+                "committed_seq": 6,
+                "effective_tick": 112,
+                "head_sha256": "d6aa0d23c040a632490566338d99db98ef457768f8c93dea531714fec3a946aa",
+                "scope": {
+                  "book": "fern-cabinet",
+                  "generation": "winter-4",
+                  "tenant": "fictional-herbarium"
+                }
+              },
+              "optional": [],
+              "optional_truncated": false,
+              "receipt_sha256": "f6f93139c6b3bd83bb3df0b5a408b8c8e17771cad1d7709291597321ac03db12",
+              "required": [
+                {
+                  "arrival_id": "meter-c2",
+                  "claim_key": "fern-humidity-cap",
+                  "end": 43,
+                  "kind": "revision",
+                  "producer": "fictional-herbarium-desk",
+                  "quote": "Fern humidity cap: 55 percent.",
+                  "seq": 5,
+                  "source_sha256": "79a27d73aac5e8f467d3346e3bc5f71c6f658886140cc96849f2d407f81dabe3",
+                  "span_sha256": "55fc141790208cfa17620462bcff9c2df08ec1d4c7b883bee3aecad8c40bd612",
+                  "start": 13
+                },
+                {
+                  "arrival_id": "plan-c2",
+                  "claim_key": "fern-cabinet-plan",
+                  "end": 44,
+                  "kind": "decision",
+                  "producer": "fictional-herbarium-desk",
+                  "quote": "Inspect cabinet within 9 hours.",
+                  "seq": 6,
+                  "source_sha256": "1b513c566487ae6188f2a4a5c84f779f85bd7b834999dc4e75862350e34cc560",
+                  "span_sha256": "d6fbd04a8b0109c8903855dfbd51a89ed9819516469370269d66b1d27683a5f8",
+                  "start": 13
+                }
+              ],
+              "roots": [
+                "fern-cabinet-plan"
+              ],
+              "schema": "orderguard.decision-memory.route/v1",
+              "status": "RESOLVED"
+            },
+            "sha256": "e2a6103ac9e7b84e0b5db4cc1bf65fab85b02c47b4f7ffca4e41669da25f7d9c"
+          },
+          "unrelated-seed-drawer-review": {
+            "receipt": {
+              "kind": "synthetic-sibling-completion",
+              "result": "seed drawer dry"
+            },
+            "sha256": "1d68361d69e4d6f28236e2509830309c983e3a1adb5ce6e38b2a3644181c3345"
+          }
+        },
+        "pending": {
+          "fern-cabinet-review": {
+            "evidence_receipt_sha256": "2398e9e8f3ef51acb98f985518a8d6265838040006317eb7a76b60bd98e07397",
+            "notice_id": "1cb1a90ba373c826a1e19f4cb6b068a852cbc74c1547e04166ad8678f34af28d",
+            "sequence": 8,
+            "writer_head": "4575c99032fc646efed8c7432121476486dfbdf9f8cb1ec3b7bf4f51aded241c"
+          }
+        },
+        "schema": "og.review-job.synthetic-state/v1"
+      }
+    },
+    "older_1": {
+      "audit": {
+        "disposable_rw": 0,
+        "inventory_reads": 1,
+        "memory_reads": 0,
+        "sqlite_ro": 2
+      },
+      "offered_cut": {
+        "committed_seq": 4,
+        "head_sha256": "3e1fdea2ec0c9833ca52551687aa0389a29f496338ee4c7525e6e34b6407863e"
+      },
+      "offered_notice_id": "d75dbd00fb6852ce665711a4d2618701d4e806d6a3398182c9261869c4636cb0",
+      "operator_stdout": {
+        "authorizes_action": false,
+        "new_jobs": 0,
+        "reopened": 0,
+        "status": "HISTORICAL_PENDING"
+      },
+      "read_jobs_stdout": {
+        "completed": {
+          "fern-cabinet-review": {
+            "receipt": {
+              "authorizes_action": false,
+              "cut": {
+                "committed_seq": 6,
+                "effective_tick": 112,
+                "head_sha256": "d6aa0d23c040a632490566338d99db98ef457768f8c93dea531714fec3a946aa",
+                "scope": {
+                  "book": "fern-cabinet",
+                  "generation": "winter-4",
+                  "tenant": "fictional-herbarium"
+                }
+              },
+              "optional": [],
+              "optional_truncated": false,
+              "receipt_sha256": "f6f93139c6b3bd83bb3df0b5a408b8c8e17771cad1d7709291597321ac03db12",
+              "required": [
+                {
+                  "arrival_id": "meter-c2",
+                  "claim_key": "fern-humidity-cap",
+                  "end": 43,
+                  "kind": "revision",
+                  "producer": "fictional-herbarium-desk",
+                  "quote": "Fern humidity cap: 55 percent.",
+                  "seq": 5,
+                  "source_sha256": "79a27d73aac5e8f467d3346e3bc5f71c6f658886140cc96849f2d407f81dabe3",
+                  "span_sha256": "55fc141790208cfa17620462bcff9c2df08ec1d4c7b883bee3aecad8c40bd612",
+                  "start": 13
+                },
+                {
+                  "arrival_id": "plan-c2",
+                  "claim_key": "fern-cabinet-plan",
+                  "end": 44,
+                  "kind": "decision",
+                  "producer": "fictional-herbarium-desk",
+                  "quote": "Inspect cabinet within 9 hours.",
+                  "seq": 6,
+                  "source_sha256": "1b513c566487ae6188f2a4a5c84f779f85bd7b834999dc4e75862350e34cc560",
+                  "span_sha256": "d6fbd04a8b0109c8903855dfbd51a89ed9819516469370269d66b1d27683a5f8",
+                  "start": 13
+                }
+              ],
+              "roots": [
+                "fern-cabinet-plan"
+              ],
+              "schema": "orderguard.decision-memory.route/v1",
+              "status": "RESOLVED"
+            },
+            "sha256": "e2a6103ac9e7b84e0b5db4cc1bf65fab85b02c47b4f7ffca4e41669da25f7d9c"
+          },
+          "unrelated-seed-drawer-review": {
+            "receipt": {
+              "kind": "synthetic-sibling-completion",
+              "result": "seed drawer dry"
+            },
+            "sha256": "1d68361d69e4d6f28236e2509830309c983e3a1adb5ce6e38b2a3644181c3345"
+          }
+        },
+        "pending": {},
+        "schema": "og.review-job.synthetic-state/v1"
+      }
+    },
+    "older_2": {
+      "audit": {
+        "disposable_rw": 0,
+        "inventory_reads": 1,
+        "memory_reads": 0,
+        "sqlite_ro": 2
+      },
+      "offered_cut": {
+        "committed_seq": 4,
+        "head_sha256": "3e1fdea2ec0c9833ca52551687aa0389a29f496338ee4c7525e6e34b6407863e"
+      },
+      "offered_notice_id": "d75dbd00fb6852ce665711a4d2618701d4e806d6a3398182c9261869c4636cb0",
+      "operator_stdout": {
+        "authorizes_action": false,
+        "new_jobs": 0,
+        "reopened": 0,
+        "status": "HISTORICAL_PENDING"
+      },
+      "read_jobs_stdout": {
+        "completed": {
+          "fern-cabinet-review": {
+            "receipt": {
+              "authorizes_action": false,
+              "cut": {
+                "committed_seq": 6,
+                "effective_tick": 112,
+                "head_sha256": "d6aa0d23c040a632490566338d99db98ef457768f8c93dea531714fec3a946aa",
+                "scope": {
+                  "book": "fern-cabinet",
+                  "generation": "winter-4",
+                  "tenant": "fictional-herbarium"
+                }
+              },
+              "optional": [],
+              "optional_truncated": false,
+              "receipt_sha256": "f6f93139c6b3bd83bb3df0b5a408b8c8e17771cad1d7709291597321ac03db12",
+              "required": [
+                {
+                  "arrival_id": "meter-c2",
+                  "claim_key": "fern-humidity-cap",
+                  "end": 43,
+                  "kind": "revision",
+                  "producer": "fictional-herbarium-desk",
+                  "quote": "Fern humidity cap: 55 percent.",
+                  "seq": 5,
+                  "source_sha256": "79a27d73aac5e8f467d3346e3bc5f71c6f658886140cc96849f2d407f81dabe3",
+                  "span_sha256": "55fc141790208cfa17620462bcff9c2df08ec1d4c7b883bee3aecad8c40bd612",
+                  "start": 13
+                },
+                {
+                  "arrival_id": "plan-c2",
+                  "claim_key": "fern-cabinet-plan",
+                  "end": 44,
+                  "kind": "decision",
+                  "producer": "fictional-herbarium-desk",
+                  "quote": "Inspect cabinet within 9 hours.",
+                  "seq": 6,
+                  "source_sha256": "1b513c566487ae6188f2a4a5c84f779f85bd7b834999dc4e75862350e34cc560",
+                  "span_sha256": "d6fbd04a8b0109c8903855dfbd51a89ed9819516469370269d66b1d27683a5f8",
+                  "start": 13
+                }
+              ],
+              "roots": [
+                "fern-cabinet-plan"
+              ],
+              "schema": "orderguard.decision-memory.route/v1",
+              "status": "RESOLVED"
+            },
+            "sha256": "e2a6103ac9e7b84e0b5db4cc1bf65fab85b02c47b4f7ffca4e41669da25f7d9c"
+          },
+          "unrelated-seed-drawer-review": {
+            "receipt": {
+              "kind": "synthetic-sibling-completion",
+              "result": "seed drawer dry"
+            },
+            "sha256": "1d68361d69e4d6f28236e2509830309c983e3a1adb5ce6e38b2a3644181c3345"
+          }
+        },
+        "pending": {},
+        "schema": "og.review-job.synthetic-state/v1"
+      }
+    },
+    "same_sequence_wrong_head": {
+      "audit": {
+        "disposable_rw": 0,
+        "inventory_reads": 0,
+        "memory_reads": 0,
+        "sqlite_ro": 0
+      },
+      "offered_cut": {
+        "committed_seq": 6,
+        "head_sha256": "32491c6adbdb4780e339515f25b6850caf1cee5f0179161794994958f96a06d5"
+      },
+      "offered_notice_id": "36ae1f0d89830b79d64d3334b83f89e23a6db7ca9ea460be05b2ad67c2b51658",
+      "operator_stdout": {
+        "authorizes_action": false,
+        "new_jobs": 0,
+        "reopened": 0,
+        "status": "WITHHELD_UNVERIFIED"
+      },
+      "read_jobs_stdout": {
+        "completed": {
+          "fern-cabinet-review": {
+            "receipt": {
+              "authorizes_action": false,
+              "cut": {
+                "committed_seq": 6,
+                "effective_tick": 112,
+                "head_sha256": "d6aa0d23c040a632490566338d99db98ef457768f8c93dea531714fec3a946aa",
+                "scope": {
+                  "book": "fern-cabinet",
+                  "generation": "winter-4",
+                  "tenant": "fictional-herbarium"
+                }
+              },
+              "optional": [],
+              "optional_truncated": false,
+              "receipt_sha256": "f6f93139c6b3bd83bb3df0b5a408b8c8e17771cad1d7709291597321ac03db12",
+              "required": [
+                {
+                  "arrival_id": "meter-c2",
+                  "claim_key": "fern-humidity-cap",
+                  "end": 43,
+                  "kind": "revision",
+                  "producer": "fictional-herbarium-desk",
+                  "quote": "Fern humidity cap: 55 percent.",
+                  "seq": 5,
+                  "source_sha256": "79a27d73aac5e8f467d3346e3bc5f71c6f658886140cc96849f2d407f81dabe3",
+                  "span_sha256": "55fc141790208cfa17620462bcff9c2df08ec1d4c7b883bee3aecad8c40bd612",
+                  "start": 13
+                },
+                {
+                  "arrival_id": "plan-c2",
+                  "claim_key": "fern-cabinet-plan",
+                  "end": 44,
+                  "kind": "decision",
+                  "producer": "fictional-herbarium-desk",
+                  "quote": "Inspect cabinet within 9 hours.",
+                  "seq": 6,
+                  "source_sha256": "1b513c566487ae6188f2a4a5c84f779f85bd7b834999dc4e75862350e34cc560",
+                  "span_sha256": "d6fbd04a8b0109c8903855dfbd51a89ed9819516469370269d66b1d27683a5f8",
+                  "start": 13
+                }
+              ],
+              "roots": [
+                "fern-cabinet-plan"
+              ],
+              "schema": "orderguard.decision-memory.route/v1",
+              "status": "RESOLVED"
+            },
+            "sha256": "e2a6103ac9e7b84e0b5db4cc1bf65fab85b02c47b4f7ffca4e41669da25f7d9c"
+          },
+          "unrelated-seed-drawer-review": {
+            "receipt": {
+              "kind": "synthetic-sibling-completion",
+              "result": "seed drawer dry"
+            },
+            "sha256": "1d68361d69e4d6f28236e2509830309c983e3a1adb5ce6e38b2a3644181c3345"
+          }
+        },
+        "pending": {},
+        "schema": "og.review-job.synthetic-state/v1"
+      }
+    }
+  },
+  "separate_stock_inventory_after": {
+    "authorizes_action": false,
+    "authorizes_reuse": false,
+    "events": [
+      {
+        "delivery_state": "PENDING",
+        "event_id": "d75dbd00fb6852ce665711a4d2618701d4e806d6a3398182c9261869c4636cb0",
+        "invalidated_frontier": {
+          "committed_seq": 4,
+          "head_sha256": "3e1fdea2ec0c9833ca52551687aa0389a29f496338ee4c7525e6e34b6407863e"
+        },
+        "observed_effective_tick": 112,
+        "reason": "REQUIRED_EVIDENCE_CHANGED",
+        "schema": "og.memory-required-context.event/v1"
+      },
+      {
+        "delivery_state": "PENDING",
+        "event_id": "2c0e69260cc0d940a02c20c554f3c4a4969f330041a9dea5c7bfdbeddc4deb57",
+        "invalidated_frontier": {
+          "committed_seq": 6,
+          "head_sha256": "d6aa0d23c040a632490566338d99db98ef457768f8c93dea531714fec3a946aa"
+        },
+        "observed_effective_tick": 112,
+        "reason": "REQUIRED_EVIDENCE_CHANGED",
+        "schema": "og.memory-required-context.event/v1"
+      },
+      {
+        "delivery_state": "PENDING",
+        "event_id": "1cb1a90ba373c826a1e19f4cb6b068a852cbc74c1547e04166ad8678f34af28d",
+        "invalidated_frontier": {
+          "committed_seq": 8,
+          "head_sha256": "4575c99032fc646efed8c7432121476486dfbdf9f8cb1ec3b7bf4f51aded241c"
+        },
+        "observed_effective_tick": 112,
+        "reason": "REQUIRED_EVIDENCE_CHANGED",
+        "schema": "og.memory-required-context.event/v1"
+      }
+    ],
+    "schema": "og.memory-required-context.result/v1",
+    "status": "INBOX"
+  },
+  "separate_stock_inventory_before": {
+    "authorizes_action": false,
+    "authorizes_reuse": false,
+    "events": [
+      {
+        "delivery_state": "PENDING",
+        "event_id": "d75dbd00fb6852ce665711a4d2618701d4e806d6a3398182c9261869c4636cb0",
+        "invalidated_frontier": {
+          "committed_seq": 4,
+          "head_sha256": "3e1fdea2ec0c9833ca52551687aa0389a29f496338ee4c7525e6e34b6407863e"
+        },
+        "observed_effective_tick": 112,
+        "reason": "REQUIRED_EVIDENCE_CHANGED",
+        "schema": "og.memory-required-context.event/v1"
+      },
+      {
+        "delivery_state": "PENDING",
+        "event_id": "2c0e69260cc0d940a02c20c554f3c4a4969f330041a9dea5c7bfdbeddc4deb57",
+        "invalidated_frontier": {
+          "committed_seq": 6,
+          "head_sha256": "d6aa0d23c040a632490566338d99db98ef457768f8c93dea531714fec3a946aa"
+        },
+        "observed_effective_tick": 112,
+        "reason": "REQUIRED_EVIDENCE_CHANGED",
+        "schema": "og.memory-required-context.event/v1"
+      },
+      {
+        "delivery_state": "PENDING",
+        "event_id": "1cb1a90ba373c826a1e19f4cb6b068a852cbc74c1547e04166ad8678f34af28d",
+        "invalidated_frontier": {
+          "committed_seq": 8,
+          "head_sha256": "4575c99032fc646efed8c7432121476486dfbdf9f8cb1ec3b7bf4f51aded241c"
+        },
+        "observed_effective_tick": 112,
+        "reason": "REQUIRED_EVIDENCE_CHANGED",
+        "schema": "og.memory-required-context.event/v1"
+      }
+    ],
+    "schema": "og.memory-required-context.result/v1",
+    "status": "INBOX"
+  }
+}
