@@ -275,7 +275,7 @@
     {
       "id": "canonical-intake-oracle-review",
       "role": "challenger",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "canonical-memory-intake-oracle"
       ],
@@ -283,7 +283,8 @@
       "writes": [],
       "gate": "Verify frozen independent expectations, deliberately failing clock/scope/coverage controls and no runtime/load claim.",
       "pin": "a9dce8baceb0adfa30281ce4e79d96ae6f6bd6a2",
-      "attempt": "workspace/path-1-memory:canonical-intake-oracle-review:challenger:a9dce8baceb0adfa30281ce4e79d96ae6f6bd6a2"
+      "attempt": "workspace/path-1-memory:canonical-intake-oracle-review:challenger:a9dce8baceb0adfa30281ce4e79d96ae6f6bd6a2",
+      "start_evidence": "Pinned canonical frozen input candidate was reserved in Git; independent reviewer now observed active."
     }
   ]
 }
