@@ -326,14 +326,22 @@
     {
       "id": "native-persisted-review-integration",
       "role": "scout",
-      "state": "blocked",
+      "state": "reserved",
       "needs": [
         "canonical-intake-oracle-review",
         "native-held-review-consumer-preflight-review"
       ],
-      "writes": [],
-      "gate": "Observe Path 3 owner-produced persisted scoped review and context across restart with unchanged economics.",
-      "reason": "Awaiting Path 3 producer confirmation of persisted scoped review identity, stock read-only reader/exact frontier, and isolated paper runner; proposal in issue #4 comment 7583051612. Consumer preflight can proceed separately."
+      "writes": [
+        "research/memory_architecture/w1_native_held_review_joined"
+      ],
+      "gate": "Joined run pending; use exact #5 and #6 in isolated disposable stock paper fixture, independent hold/economic oracle and fresh MCP consumer.",
+      "inputs": {
+        "memory_binding": "21d4a4b8c9bc19f294b75f60be10edc6df1f22d0",
+        "stock_producer": "27c66b030ecaab80948161d2283b668b94d9fedd"
+      },
+      "pin": "ea804ac0ccd44b7a68d310d520cf8448b57b79a1",
+      "attempt": "workspace/path-1-memory:native-persisted-review-integration:scout:ea804ac0ccd44b7a68d310d520cf8448b57b79a1",
+      "start_evidence": "Verified both published upstream consumer/producer source pins, reserved exact Path 1 predecessor before Scout invocation."
     },
     {
       "id": "native-held-review-consumer-preflight",
