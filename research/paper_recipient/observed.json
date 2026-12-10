@@ -1,0 +1,18 @@
+{
+  "actual_external_custody_proven": false,
+  "authentic_historical_occurrences": 2,
+  "authorizes_action": false,
+  "live_currentness_proven": false,
+  "producer_tree_denied_to_recipient": true,
+  "recipient_files_unchanged": 7,
+  "recipient_write_denial_measured": true,
+  "refused": [
+    "foreign_bundle_and_signer",
+    "foreign_proof_correct_public_key",
+    "missing_bundle",
+    "wrong_expectation_pin"
+  ],
+  "schema": "og.clean-paper-recipient-fixture/v1",
+  "sqlite_images_transferred": false,
+  "writer_credentials_transferred": false
+}
