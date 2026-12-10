@@ -332,12 +332,12 @@
       ],
       "writes": [],
       "gate": "Observe Path 3 owner-produced persisted scoped review and context across restart with unchanged economics.",
-      "reason": "Path 3 verified native review lifecycle, persisted scoped identity and isolated paper runner are not available on the observed branch."
+      "reason": "Awaiting Path 3 producer confirmation of persisted scoped review identity, stock read-only reader/exact frontier, and isolated paper runner; proposal in issue #4 comment 7583051612. Consumer preflight can proceed separately."
     },
     {
       "id": "native-held-review-consumer-preflight",
       "role": "scout",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "canonical-intake-oracle-review",
         "historical-conflict-inspection-review"
@@ -348,7 +348,7 @@
       "gate": "Prepare executable consumer acceptance assertions using the frozen intake oracle; no native result, placeholder cannot pass.",
       "pin": "b0d5218d1861f6013883b34781c632e165158b12",
       "attempt": "workspace/path-1-memory:native-held-review-consumer-preflight:scout:b0d5218d1861f6013883b34781c632e165158b12",
-      "start_evidence": "Eligible on an observed available scout; reserve exact Path 1 predecessor before actual start."
+      "start_evidence": "Exact predecessor reserved on feature, Scout invoked and observed running. This is acceptance preparation only."
     }
   ]
 }
