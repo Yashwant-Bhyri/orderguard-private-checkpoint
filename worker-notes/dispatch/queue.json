@@ -830,7 +830,7 @@
     {
       "id": "memory-work-normalized-publication-review",
       "role": "challenger",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "memory-work-normalized-publication-probe"
       ],
@@ -838,12 +838,13 @@
       "writes": [],
       "gate": "Independent exact full unscored fit on real stock MCP/WAL, proof/hold/catch-up and equality result, no measured start.",
       "pin": "f490a5bfb6cc4b70ba4dd5d1d48b75e4224e7dfe",
-      "attempt": "workspace/path-1-memory:memory-work-normalized-publication-review:challenger:f490a5bfb6cc4b70ba4dd5d1d48b75e4224e7dfe"
+      "attempt": "workspace/path-1-memory:memory-work-normalized-publication-review:challenger:f490a5bfb6cc4b70ba4dd5d1d48b75e4224e7dfe",
+      "start_evidence": "Exact Git reservation 1b73c86097ce4cd6dd8ccd6ea09dbb4e25b27298 verified; invoked challenger and observed running."
     },
     {
       "id": "memory-work-normalized-receipt-audit",
       "role": "orchestrator",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "memory-work-normalized-publication-probe"
       ],
@@ -851,7 +852,8 @@
       "writes": [],
       "gate": "Audit author's saved receipt counts, slots and logical bytes, all hold reads and gaps, Git handoff next owner. Do not rerun runtime.",
       "pin": "f490a5bfb6cc4b70ba4dd5d1d48b75e4224e7dfe",
-      "attempt": "workspace/path-1-memory:memory-work-normalized-receipt-audit:orchestrator:f490a5bfb6cc4b70ba4dd5d1d48b75e4224e7dfe"
+      "attempt": "workspace/path-1-memory:memory-work-normalized-receipt-audit:orchestrator:f490a5bfb6cc4b70ba4dd5d1d48b75e4224e7dfe",
+      "start_evidence": "Exact Git reservation 1b73c86097ce4cd6dd8ccd6ea09dbb4e25b27298 verified; invoked orchestrator and observed running."
     }
   ]
 }
