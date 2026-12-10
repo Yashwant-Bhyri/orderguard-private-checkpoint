@@ -85,11 +85,12 @@ def _read(mem, sid, kind, scope):
     return body, raw
 
 
-def _parse(body, scope, known):
+def _parse(body, scope, known, required_through=None):
     cat = json.loads(body, object_pairs_hook=_unique)
     _need(isinstance(cat, dict) and set(cat) == {"schema", "scope", "through_cut", "revisions"}
           and cat["schema"] == CATALOG and cat["scope"] == scope and _tick(cat["through_cut"]), "INVALID_CATALOG")
     _need(known <= cat["through_cut"], "COVERAGE_GAP")
+    _need(required_through is None or required_through == cat["through_cut"], "CATALOG_FRONTIER_MISMATCH")
     versions = cat["revisions"]
     _need(isinstance(versions, list) and len(versions) <= MAX_VERSIONS, "RESOURCE_LIMIT")
     index = {}
@@ -118,7 +119,7 @@ def _parse(body, scope, known):
 
 
 def read_evidence_bundle(snapshot: bytes, pin: CatalogPin, requests: tuple[ClaimRequest, ...], *,
-                         valid_at: int, known_cut: int) -> dict:
+                         valid_at: int, known_cut: int, required_catalog_through: int | None = None) -> dict:
     """JSON-compatible paper-preview evidence; fail closed without returning partial spans.
 
     The exact supplied key(s) and every pinned dependency must resolve. A pin names a
@@ -134,6 +135,7 @@ def read_evidence_bundle(snapshot: bytes, pin: CatalogPin, requests: tuple[Claim
     try:
         _need(isinstance(pin,CatalogPin) and _id(pin.scope) and _hex(pin.snapshot_sha256)
               and _tick(valid_at) and _tick(known_cut) and isinstance(requests,tuple) and 0<len(requests)<=MAX_CLAIMS
+              and (required_catalog_through is None or _tick(required_catalog_through))
               and all(isinstance(r,ClaimRequest) and _id(r.key) and (r.expected_revision is None or _id(r.expected_revision)) for r in requests)
               and len({r.key for r in requests})==len(requests), "INVALID_REQUEST")
         base.update(scope=pin.scope,valid_at=valid_at,known_cut=known_cut)
@@ -163,7 +165,7 @@ def read_evidence_bundle(snapshot: bytes, pin: CatalogPin, requests: tuple[Claim
         mem=Memory(db=conn)
         body,raw=_read(mem,pin.catalog_id,"memory-evidence-catalog-v1",pin.scope)
         _need(_h(raw)==pin.catalog_sha256, "CATALOG_DIGEST_MISMATCH")
-        index=_parse(body,pin.scope,known_cut)
+        index=_parse(body,pin.scope,known_cut,required_catalog_through)
         done={};visiting=set();used=0
         def resolve(key,expected):
             nonlocal used

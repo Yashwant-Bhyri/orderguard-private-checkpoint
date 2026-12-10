@@ -63,22 +63,39 @@ class EnrolledExport:
         return cls(Path(path), CatalogPin(image_hash, scope, catalog, catalog_hash))
 
     def compare(self, *, claim_key: str, valid_at: int, earlier_known_cut: int, later_known_cut: int) -> dict:
-        # Only read the bounded, host-selected file. Both cuts see this same captured input.
+        # Both cuts see the same bounded, host-selected bytes.
         try:
-            if any(os.path.lexists(str(self.path) + suffix) for suffix in ("-wal", "-shm", "-journal")):
-                return _result("STANDALONE_EXPORT_REQUIRED")
-            flags = os.O_RDONLY | getattr(os, "O_NONBLOCK", 0) | getattr(os, "O_NOFOLLOW", 0)
-            with os.fdopen(os.open(self.path, flags), "rb") as source:
-                info = os.fstat(source.fileno())
-                if not stat.S_ISREG(info.st_mode) or not 0 < info.st_size <= MAX_SNAPSHOT:
-                    return _result("EXPORT_UNAVAILABLE")
-                snapshot = source.read(MAX_SNAPSHOT + 1)
-            if len(snapshot) != info.st_size:
-                return _result("EXPORT_UNAVAILABLE")
-        except (OSError, ValueError):
-            return _result("EXPORT_UNAVAILABLE")
+            snapshot = read_closed_export(self.path)
+        except ExportUnavailable as e:
+            return _result(str(e))
         return compare_evidence(snapshot, self.pin, claim_key=claim_key, valid_at=valid_at,
                                 earlier_known_cut=earlier_known_cut, later_known_cut=later_known_cut)
+
+
+class ExportUnavailable(ValueError):
+    pass
+
+
+def read_host_file(path: Path, limit: int) -> bytes:
+    """A bounded, regular, non-symlink file from host configuration."""
+    flags = os.O_RDONLY | getattr(os, "O_NONBLOCK", 0) | getattr(os, "O_NOFOLLOW", 0)
+    with os.fdopen(os.open(path, flags), "rb") as source:
+        info = os.fstat(source.fileno())
+        if not stat.S_ISREG(info.st_mode) or not 0 < info.st_size <= limit:
+            raise ValueError("file bounds")
+        data = source.read(limit + 1)
+        if len(data) != info.st_size:
+            raise ValueError("file size changed")
+    return data
+
+
+def read_closed_export(path: Path) -> bytes:
+    if any(os.path.lexists(str(path) + suffix) for suffix in ("-wal", "-shm", "-journal")):
+        raise ExportUnavailable("STANDALONE_EXPORT_REQUIRED")
+    try:
+        return read_host_file(path, MAX_SNAPSHOT)
+    except (OSError, ValueError) as e:
+        raise ExportUnavailable("EXPORT_UNAVAILABLE") from e
 
 
 ClaimKey = Annotated[str, Field(min_length=1, max_length=128)]
