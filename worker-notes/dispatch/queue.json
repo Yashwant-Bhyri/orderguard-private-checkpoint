@@ -248,6 +248,31 @@
       "review_of": "prepared-archive-local-sink-join",
       "writes": [],
       "gate": "Exact subprocess/archive/SQLite bytes and independent local receipt verified; no external delivery claim."
+    },
+    {
+      "id": "canonical-memory-intake-oracle",
+      "role": "scout",
+      "state": "reserved",
+      "needs": [
+        "long-history-comparator"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_canonical_memory_intake"
+      ],
+      "gate": "Freeze fresh canonical intake cases and a raw-record reducer distinguishing effective, observed and committed clocks with negative controls.",
+      "pin": "b770de10c1bb3f501a5a8cee15fdc0cb39024cef",
+      "attempt": "workspace/path-1-memory:canonical-memory-intake-oracle:scout:b770de10c1bb3f501a5a8cee15fdc0cb39024cef"
+    },
+    {
+      "id": "canonical-intake-oracle-review",
+      "role": "challenger",
+      "state": "ready",
+      "needs": [
+        "canonical-memory-intake-oracle"
+      ],
+      "review_of": "canonical-memory-intake-oracle",
+      "writes": [],
+      "gate": "Verify frozen independent expectations, deliberately failing clock/scope/coverage controls and no runtime/load claim."
     }
   ]
 }
