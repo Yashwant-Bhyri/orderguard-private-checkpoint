@@ -1,0 +1,64 @@
+{
+  "mcp_processes": 1,
+  "model_argument_override_refused": true,
+  "network_denied_by_profile": true,
+  "no_runtime_defaults_changed": true,
+  "observations": [
+    {
+      "cut": 2,
+      "spans": 2,
+      "stage": "prior",
+      "status": "RESOLVED",
+      "text_bytes": 1166,
+      "text_sha256": "25c47d2f113dfc6bf20a8eef01895258584d18db99e6f0513e2e1510a149781e"
+    },
+    {
+      "stage": "ahead",
+      "status": "PUBLICATION_MISMATCH",
+      "text_bytes": 114,
+      "text_sha256": "ff7d30642d8ddd14186b84c01db5da9780717c82f8e27b249348fe59208eb191"
+    },
+    {
+      "stage": "lag",
+      "status": "PUBLICATION_LAG",
+      "text_bytes": 109,
+      "text_sha256": "391b21535bad01be641aad566ebf52562c5e8396b2c9ed2d6cd6178afe2972c9"
+    },
+    {
+      "stage": "unenrolled",
+      "status": "PUBLICATION_UNAVAILABLE",
+      "text_bytes": 117,
+      "text_sha256": "13b38a7086a29554f926796e21e650199941fcde2fa1b49c7125a89445b30bc6"
+    },
+    {
+      "cut": 4,
+      "spans": 2,
+      "stage": "corrected",
+      "status": "RESOLVED",
+      "text_bytes": 1167,
+      "text_sha256": "a9612645b24c62e28c713101bdaf38561d727a423c8a6d325c0e3616da013059"
+    },
+    {
+      "cut": 5,
+      "reason": "WITHDRAWN_REQUIRED_CLAIM",
+      "spans": 0,
+      "stage": "withdrawn",
+      "status": "REQUIRED_UNAVAILABLE",
+      "text_bytes": 496,
+      "text_sha256": "dbf7b2cace753d62f8fefb1f18b0f641e69dc191c279e5b1e34e8454f9f10728"
+    },
+    {
+      "cut": 5,
+      "reason": "WITHDRAWN_REQUIRED_CLAIM",
+      "spans": 0,
+      "stage": "withdrawn_repeat",
+      "status": "REQUIRED_UNAVAILABLE",
+      "text_bytes": 496,
+      "text_sha256": "dbf7b2cace753d62f8fefb1f18b0f641e69dc191c279e5b1e34e8454f9f10728"
+    }
+  ],
+  "schema": "og.memory-native-tool.dev-observation/v1",
+  "tool_count": 1,
+  "writer_bytes_unchanged_during_reads": true,
+  "writer_write_probe_refused": true
+}
