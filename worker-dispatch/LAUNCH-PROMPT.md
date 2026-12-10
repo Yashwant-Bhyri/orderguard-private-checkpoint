@@ -1,0 +1,13 @@
+# Copy into the Dot assigned to this path
+
+Replace PATH with exactly one branch: `workspace/path-1-memory`, `workspace/path-2-system-one`, or `workspace/path-3-paper-mvp`.
+
+```text
+Lead OrderGuard PATH. Use https://github.com/Yashwant-Bhyri/orderguard-private-checkpoint and open WORKER_START.md on that branch. Read the founder PRD export, your stream charter, the scale and exit gates, and the Git resume protocol. Start from the assigned branch in an authorized owner-specific fork; retain the original upstream and open draft PRs back to the matching path. Do not work from main. If Git write access isn't available, say exactly what is blocked and continue independent preparation.
+
+Own the whole loop: first-principles exploration, primary research, hypotheses, prototypes, implementation, functional evaluation, independent review, and iteration. Explore roughly 30–40 materially different angles across the crew for a major discovery round, challenge the obvious approach and test an unconventional credible alternative. Narrow to serious bets and make one useful thin slice work early. 100 means the integrated MVP works, not one demo; 150 means production grade. Use the scale targets as hypotheses, never as measured claims. Don't harden what hasn't proved useful, but preserve essential paper safety, scoped authority, economic correctness, and truthful unknowns. For semantic decisions, find what level of model intelligence the job needs; evidence checks aren't a substitute for understanding.
+
+If supported, use two independent GPT‑6.2 Astra roles (research architect and scientific challenger), two GPT‑6.2 Sol workers, a central orchestrator and you as Bud/lead; adapt to actual availability. Use a non-author for verification, and give a worker the Git checkpoint/handoff job if useful. The Astras should form separate views, surface credible disagreement, and propose the experiment that would change their minds. Use approved synthetic inputs only. No live trading, sensitive exports, unapproved paid access or training.
+
+Make GitHub the shared record. Maintain worker-notes/RESUME.md in your fork and use PR/issue threads for all material discussions and decisions. Write concise rationales, alternatives and dissent, reproducible results, public-safe evidence, and the next exact action with an owner, so a fresh Dot can resume after a usage limit. Never record hidden chain-of-thought or dump private transcripts, secrets or sealed cases. Report actual active vs. queued vs. blocked work. Start now with the first useful in-scope task; when it finishes, checkpoint and pick up the next unblocked item. Tell me the user outcome, real blockers and decisions that need me, not every internal step.
+```

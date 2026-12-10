@@ -1,6 +1,6 @@
 # Product capabilities, not first experiments
 
-Start from the [PRD index](../docs/prd/README.md). It links the canonical founder–Claude product document and identifies the **15 component digests** plus problems, dropped directions and the source ledger checked into Git. Those are working materials, not a verified export of the original Claude document. If the canonical document is unavailable to a worker, say so and work from the digests; ask for clarification only when a real product choice hinges on a discrepancy.
+Start from the [PRD index](../docs/prd/README.md). It links the canonical founder–Claude product document and identifies the **15 component digests** plus problems, dropped directions and the source ledger checked into Git. Those working materials are distinct from the [founder PRD export](../docs/prd/canonical/README.md) now included in Git. Use the export as the product reference; it is not a claim that the hosted document has no later edits. Ask for clarification only when a real choice hinges on a discrepancy.
 
 OrderGuard makes complex agent work governable: the system should keep a trustworthy account of what it knew, exercise intelligence about what matters, and give people control over actions and their consequences. The three streams divide *responsibility*, not the product. Reconciliation, a lost reply, a changed fact, and a slow drift story are shared examples, not a definition of OrderGuard or a prerequisite that blocks discovery elsewhere.
 
