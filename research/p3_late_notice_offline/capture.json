@@ -1,0 +1,417 @@
+{
+  "all_durable_fixture_bytes_and_modes_unchanged_within_each_baseline": true,
+  "operator_stdout": {
+    "acknowledged_selected": {
+      "atomic_observation": false,
+      "authorizes_action": false,
+      "current": {
+        "cut": {
+          "committed_seq": 3,
+          "effective_tick": 71,
+          "head_sha256": "be32f4c6b4b27bf2150ef839bbbb630e7221bfdb309eaec3a8cc7e0b1f50a96d",
+          "scope": {
+            "book": "light-meter",
+            "generation": "exhibit-4",
+            "tenant": "fictional-museum"
+          }
+        },
+        "receipt_sha256": "1220b50ac72f557e470fd17f7a28d46a42770f82278bf42d42792b602ed6e91f",
+        "span": {
+          "arrival_id": "reading-two",
+          "claim_key": "gallery-lux",
+          "end": 46,
+          "producer": "fictional-light-curator",
+          "quote": "Gallery illuminance: 47 lux.",
+          "seq": 3,
+          "source_sha256": "87e22651590365a2dca2e5f190ff3b38d399a8368d4a4d625320562898fe702a",
+          "span_sha256": "cf1f124286570b8c33fc30d3a0edbed7490d6a4174bcfa38b35141a6617bbdcf",
+          "start": 18
+        },
+        "status": "verified for this read"
+      },
+      "notice": null,
+      "schema": "og.memory-late-notice.offline-view/v1",
+      "synthetic_offline": true
+    },
+    "current": {
+      "atomic_observation": false,
+      "authorizes_action": false,
+      "current": {
+        "cut": {
+          "committed_seq": 3,
+          "effective_tick": 71,
+          "head_sha256": "be32f4c6b4b27bf2150ef839bbbb630e7221bfdb309eaec3a8cc7e0b1f50a96d",
+          "scope": {
+            "book": "light-meter",
+            "generation": "exhibit-4",
+            "tenant": "fictional-museum"
+          }
+        },
+        "receipt_sha256": "1220b50ac72f557e470fd17f7a28d46a42770f82278bf42d42792b602ed6e91f",
+        "span": {
+          "arrival_id": "reading-two",
+          "claim_key": "gallery-lux",
+          "end": 46,
+          "producer": "fictional-light-curator",
+          "quote": "Gallery illuminance: 47 lux.",
+          "seq": 3,
+          "source_sha256": "87e22651590365a2dca2e5f190ff3b38d399a8368d4a4d625320562898fe702a",
+          "span_sha256": "cf1f124286570b8c33fc30d3a0edbed7490d6a4174bcfa38b35141a6617bbdcf",
+          "start": 18
+        },
+        "status": "verified for this read"
+      },
+      "notice": {
+        "authorizes_action": false,
+        "cut": {
+          "committed_seq": 2,
+          "effective_tick": 71,
+          "head_sha256": "55dbf873f4f5cb47d01d0d65cc53debf107c357251b803535eb59827ff93cdea"
+        },
+        "historical_relative_to": {
+          "committed_seq": 3,
+          "head_sha256": "be32f4c6b4b27bf2150ef839bbbb630e7221bfdb309eaec3a8cc7e0b1f50a96d"
+        },
+        "id": "758f5243f15d2076a7381782bcdc2b80869e7bd4237dad768c62d828136204ad",
+        "label": "historical and pending"
+      },
+      "schema": "og.memory-late-notice.offline-view/v1",
+      "synthetic_offline": true
+    },
+    "foreign_id": {
+      "atomic_observation": false,
+      "authorizes_action": false,
+      "current": {
+        "cut": {
+          "committed_seq": 3,
+          "effective_tick": 71,
+          "head_sha256": "be32f4c6b4b27bf2150ef839bbbb630e7221bfdb309eaec3a8cc7e0b1f50a96d",
+          "scope": {
+            "book": "light-meter",
+            "generation": "exhibit-4",
+            "tenant": "fictional-museum"
+          }
+        },
+        "receipt_sha256": "1220b50ac72f557e470fd17f7a28d46a42770f82278bf42d42792b602ed6e91f",
+        "span": {
+          "arrival_id": "reading-two",
+          "claim_key": "gallery-lux",
+          "end": 46,
+          "producer": "fictional-light-curator",
+          "quote": "Gallery illuminance: 47 lux.",
+          "seq": 3,
+          "source_sha256": "87e22651590365a2dca2e5f190ff3b38d399a8368d4a4d625320562898fe702a",
+          "span_sha256": "cf1f124286570b8c33fc30d3a0edbed7490d6a4174bcfa38b35141a6617bbdcf",
+          "start": 18
+        },
+        "status": "verified for this read"
+      },
+      "notice": null,
+      "schema": "og.memory-late-notice.offline-view/v1",
+      "synthetic_offline": true
+    },
+    "foreign_inbox": {
+      "atomic_observation": false,
+      "authorizes_action": false,
+      "current": {
+        "cut": {
+          "committed_seq": 3,
+          "effective_tick": 71,
+          "head_sha256": "be32f4c6b4b27bf2150ef839bbbb630e7221bfdb309eaec3a8cc7e0b1f50a96d",
+          "scope": {
+            "book": "light-meter",
+            "generation": "exhibit-4",
+            "tenant": "fictional-museum"
+          }
+        },
+        "receipt_sha256": "1220b50ac72f557e470fd17f7a28d46a42770f82278bf42d42792b602ed6e91f",
+        "span": {
+          "arrival_id": "reading-two",
+          "claim_key": "gallery-lux",
+          "end": 46,
+          "producer": "fictional-light-curator",
+          "quote": "Gallery illuminance: 47 lux.",
+          "seq": 3,
+          "source_sha256": "87e22651590365a2dca2e5f190ff3b38d399a8368d4a4d625320562898fe702a",
+          "span_sha256": "cf1f124286570b8c33fc30d3a0edbed7490d6a4174bcfa38b35141a6617bbdcf",
+          "start": 18
+        },
+        "status": "verified for this read"
+      },
+      "notice": null,
+      "schema": "og.memory-late-notice.offline-view/v1",
+      "synthetic_offline": true
+    },
+    "missing_id": {
+      "atomic_observation": false,
+      "authorizes_action": false,
+      "current": {
+        "cut": {
+          "committed_seq": 3,
+          "effective_tick": 71,
+          "head_sha256": "be32f4c6b4b27bf2150ef839bbbb630e7221bfdb309eaec3a8cc7e0b1f50a96d",
+          "scope": {
+            "book": "light-meter",
+            "generation": "exhibit-4",
+            "tenant": "fictional-museum"
+          }
+        },
+        "receipt_sha256": "1220b50ac72f557e470fd17f7a28d46a42770f82278bf42d42792b602ed6e91f",
+        "span": {
+          "arrival_id": "reading-two",
+          "claim_key": "gallery-lux",
+          "end": 46,
+          "producer": "fictional-light-curator",
+          "quote": "Gallery illuminance: 47 lux.",
+          "seq": 3,
+          "source_sha256": "87e22651590365a2dca2e5f190ff3b38d399a8368d4a4d625320562898fe702a",
+          "span_sha256": "cf1f124286570b8c33fc30d3a0edbed7490d6a4174bcfa38b35141a6617bbdcf",
+          "start": 18
+        },
+        "status": "verified for this read"
+      },
+      "notice": null,
+      "schema": "og.memory-late-notice.offline-view/v1",
+      "synthetic_offline": true
+    },
+    "publication_lag": {
+      "atomic_observation": false,
+      "authorizes_action": false,
+      "current": {
+        "status": "current evidence unavailable"
+      },
+      "notice": {
+        "authorizes_action": false,
+        "cut": {
+          "committed_seq": 2,
+          "effective_tick": 71,
+          "head_sha256": "55dbf873f4f5cb47d01d0d65cc53debf107c357251b803535eb59827ff93cdea"
+        },
+        "historical_relative_to": {
+          "committed_seq": 3,
+          "head_sha256": "be32f4c6b4b27bf2150ef839bbbb630e7221bfdb309eaec3a8cc7e0b1f50a96d"
+        },
+        "id": "758f5243f15d2076a7381782bcdc2b80869e7bd4237dad768c62d828136204ad",
+        "label": "historical and pending"
+      },
+      "schema": "og.memory-late-notice.offline-view/v1",
+      "synthetic_offline": true
+    },
+    "wrong_book": {
+      "atomic_observation": false,
+      "authorizes_action": false,
+      "current": {
+        "status": "current evidence unavailable"
+      },
+      "notice": null,
+      "schema": "og.memory-late-notice.offline-view/v1",
+      "synthetic_offline": true
+    },
+    "wrong_generation": {
+      "atomic_observation": false,
+      "authorizes_action": false,
+      "current": {
+        "status": "current evidence unavailable"
+      },
+      "notice": null,
+      "schema": "og.memory-late-notice.offline-view/v1",
+      "synthetic_offline": true
+    },
+    "wrong_review": {
+      "atomic_observation": false,
+      "authorizes_action": false,
+      "current": {
+        "status": "current evidence unavailable"
+      },
+      "notice": null,
+      "schema": "og.memory-late-notice.offline-view/v1",
+      "synthetic_offline": true
+    },
+    "wrong_tenant": {
+      "atomic_observation": false,
+      "authorizes_action": false,
+      "current": {
+        "status": "current evidence unavailable"
+      },
+      "notice": null,
+      "schema": "og.memory-late-notice.offline-view/v1",
+      "synthetic_offline": true
+    }
+  },
+  "plain_cli_matches_audited_current": true,
+  "producer_only_lag_transition": "C3 writer advanced separately; publication stayed at C2",
+  "read_inventory_ro_sqlite_counts": {
+    "acknowledged_selected": [
+      1,
+      1,
+      2
+    ],
+    "current": [
+      1,
+      1,
+      2
+    ],
+    "foreign_id": [
+      1,
+      1,
+      2
+    ],
+    "foreign_inbox": [
+      1,
+      1,
+      2
+    ],
+    "missing_id": [
+      1,
+      1,
+      2
+    ],
+    "publication_lag": [
+      1,
+      1,
+      2
+    ],
+    "wrong_book": [
+      0,
+      0,
+      0
+    ],
+    "wrong_generation": [
+      0,
+      0,
+      0
+    ],
+    "wrong_review": [
+      0,
+      0,
+      0
+    ],
+    "wrong_tenant": [
+      0,
+      0,
+      0
+    ]
+  },
+  "separate_inventory_stdout": {
+    "foreign_before_and_after_matched": {
+      "authorizes_action": false,
+      "authorizes_reuse": false,
+      "events": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "401912da9c3c594b7dd65568e64dd952095d916ed092cce0be058970521c63fd",
+          "invalidated_frontier": {
+            "committed_seq": 2,
+            "head_sha256": "0a2174a04730a5d56737a8065fbf2d56b7b917d9d099ac3c3e929bf7839ec5c8"
+          },
+          "observed_effective_tick": 71,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "798211034075286bf28f0202b0e898580e6c4cb66ade65d9413869181fe358e8",
+          "invalidated_frontier": {
+            "committed_seq": 3,
+            "head_sha256": "3c1fc2cc34ab06988c50e1739c7c34dfdc964d7b2a26d530a3f3b91cd7674d79"
+          },
+          "observed_effective_tick": 71,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "schema": "og.memory-required-context.result/v1",
+      "status": "INBOX"
+    },
+    "target_after_current": {
+      "authorizes_action": false,
+      "authorizes_reuse": false,
+      "events": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "758f5243f15d2076a7381782bcdc2b80869e7bd4237dad768c62d828136204ad",
+          "invalidated_frontier": {
+            "committed_seq": 2,
+            "head_sha256": "55dbf873f4f5cb47d01d0d65cc53debf107c357251b803535eb59827ff93cdea"
+          },
+          "observed_effective_tick": 71,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "02deba87d97c9e949938ba75bc43f7a327c0e5ed4e83b3573b85a244ce4c1401",
+          "invalidated_frontier": {
+            "committed_seq": 3,
+            "head_sha256": "be32f4c6b4b27bf2150ef839bbbb630e7221bfdb309eaec3a8cc7e0b1f50a96d"
+          },
+          "observed_effective_tick": 71,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "schema": "og.memory-required-context.result/v1",
+      "status": "INBOX"
+    },
+    "target_after_lag": {
+      "authorizes_action": false,
+      "authorizes_reuse": false,
+      "events": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "758f5243f15d2076a7381782bcdc2b80869e7bd4237dad768c62d828136204ad",
+          "invalidated_frontier": {
+            "committed_seq": 2,
+            "head_sha256": "55dbf873f4f5cb47d01d0d65cc53debf107c357251b803535eb59827ff93cdea"
+          },
+          "observed_effective_tick": 71,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "02deba87d97c9e949938ba75bc43f7a327c0e5ed4e83b3573b85a244ce4c1401",
+          "invalidated_frontier": {
+            "committed_seq": 3,
+            "head_sha256": "be32f4c6b4b27bf2150ef839bbbb630e7221bfdb309eaec3a8cc7e0b1f50a96d"
+          },
+          "observed_effective_tick": 71,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "schema": "og.memory-required-context.result/v1",
+      "status": "INBOX"
+    },
+    "target_before": {
+      "authorizes_action": false,
+      "authorizes_reuse": false,
+      "events": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "758f5243f15d2076a7381782bcdc2b80869e7bd4237dad768c62d828136204ad",
+          "invalidated_frontier": {
+            "committed_seq": 2,
+            "head_sha256": "55dbf873f4f5cb47d01d0d65cc53debf107c357251b803535eb59827ff93cdea"
+          },
+          "observed_effective_tick": 71,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "event_id": "02deba87d97c9e949938ba75bc43f7a327c0e5ed4e83b3573b85a244ce4c1401",
+          "invalidated_frontier": {
+            "committed_seq": 3,
+            "head_sha256": "be32f4c6b4b27bf2150ef839bbbb630e7221bfdb309eaec3a8cc7e0b1f50a96d"
+          },
+          "observed_effective_tick": 71,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "schema": "og.memory-required-context.result/v1",
+      "status": "INBOX"
+    }
+  }
+}
