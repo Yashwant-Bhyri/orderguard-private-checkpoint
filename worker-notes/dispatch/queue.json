@@ -412,7 +412,7 @@
     {
       "id": "joined-stock-pr8-contract-review",
       "role": "architect",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "joined-stock-offline-consumer-prep-review"
       ],
@@ -420,7 +420,7 @@
       "gate": "Non-author inspect the exact #8 joined fixture and evidence limits; do not run stock on an unapproved platform or change Path 1 default.",
       "pin": "4304f47507902267fa4277a655b8f184825c8a5e",
       "attempt": "workspace/path-1-memory:joined-stock-pr8-contract-review:architect:4304f47507902267fa4277a655b8f184825c8a5e",
-      "start_evidence": "Exact clean GitHub draft #8 candidate resolved and reserved before independent read-only review."
+      "start_evidence": "Draft #2 reservation verified; actual Architect invocation observed active."
     }
   ]
 }
