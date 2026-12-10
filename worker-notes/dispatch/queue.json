@@ -482,6 +482,20 @@
       "writes": [],
       "gate": "Approve and independently verify a separate full-source native contract with expected revision/source/occurrence binding and trusted pin issuance.",
       "reason": "Research verdict is not product approval. Memory lead owns a separate proposal if an approved native scope and independently provisioned issuer/request/pin are established."
+    },
+    {
+      "id": "dense-history-real-mcp-calibration",
+      "role": "builder",
+      "state": "reserved",
+      "needs": [
+        "long-history-comparator"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_dense_history_mcp"
+      ],
+      "gate": "At 181 days and a new 8,688-occurrence synthetic tier, exercise the actual pinned Memory MCP with unchanged independent proof expectations; separate writer verification, closure/publication, and MCP time. Non-author verifies before publication.",
+      "pin": "b3c94bb763fbfa0b712cacf4e85b20b69730131f",
+      "attempt": "workspace/path-1-memory:dense-history-real-mcp-calibration:builder:b3c94bb763fbfa0b712cacf4e85b20b69730131f"
     }
   ]
 }
