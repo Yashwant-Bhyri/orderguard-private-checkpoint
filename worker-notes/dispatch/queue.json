@@ -707,7 +707,7 @@
     {
       "id": "memory-mixed-publisher-freshness-comparison-probe",
       "role": "builder",
-      "state": "active",
+      "state": "done",
       "needs": [
         "memory-mixed-publisher-freshness-comparison-design"
       ],
@@ -719,7 +719,22 @@
       "gate": "Run exact frozen four-pair fixed cadence vs bounded commit-aware current evidence comparison on real stock Memory, equal attempt caps and independent review.",
       "pin": "312cfadefd2bd299b71e797901e773c1106c0ec7",
       "attempt": "workspace/path-1-memory:memory-mixed-publisher-freshness-comparison-probe:builder:312cfadefd2bd299b71e797901e773c1106c0ec7",
-      "start_evidence": "Verified exact Git reservation 252622e1aa2906d5f6035d264c8fe7afc9bce043; invoked Builder and observed running."
+      "start_evidence": "Verified exact Git reservation 252622e1aa2906d5f6035d264c8fe7afc9bce043; invoked Builder and observed running.",
+      "candidate": "639ca6c2b1edce3d01d821595afffbf764a89ed1",
+      "evidence": "Author frozen functional pair recorded incomplete: both arms miss inherited scheduled corrected ≥3 in shortened horizon, but final exact controls pass. Zero measured pairs. Not yet independently reviewed."
+    },
+    {
+      "id": "memory-mixed-publisher-freshness-comparison-review",
+      "role": "challenger",
+      "state": "reserved",
+      "needs": [
+        "memory-mixed-publisher-freshness-comparison-probe"
+      ],
+      "review_of": "memory-mixed-publisher-freshness-comparison-probe",
+      "writes": [],
+      "gate": "Independent exact functional reproduction and audit of recovery gate versus timing/cadence limits; do not run measured pairs or change design after data.",
+      "pin": "639ca6c2b1edce3d01d821595afffbf764a89ed1",
+      "attempt": "workspace/path-1-memory:memory-mixed-publisher-freshness-comparison-review:challenger:639ca6c2b1edce3d01d821595afffbf764a89ed1"
     }
   ]
 }
