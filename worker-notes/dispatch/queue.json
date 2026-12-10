@@ -767,7 +767,7 @@
     {
       "id": "memory-work-normalized-publication-design",
       "role": "architect",
-      "state": "active",
+      "state": "done",
       "needs": [
         "memory-publication-four-pair-measured"
       ],
@@ -775,12 +775,13 @@
       "gate": "Only distinct next learned question: fix work at the same realized publication budget and compare alignment or introduce fresh-proof deadline-aware scheduling; no old comparison replay, no product/default change.",
       "pin": "4c2424c9aa6cff437de129aeb440f2b92f64a8e5",
       "attempt": "workspace/path-1-memory:memory-work-normalized-publication-design:architect:4c2424c9aa6cff437de129aeb440f2b92f64a8e5",
-      "start_evidence": "Verified reservation 499a5a878d311afc778a8f8cc2c4bac12891a1d1; invoked architect and observed running."
+      "start_evidence": "Verified reservation 499a5a878d311afc778a8f8cc2c4bac12891a1d1; invoked architect and observed running.",
+      "evidence": "Architect froze shared slots, exact completed builds and symmetric 5% verified-byte matching; unchanged decision thresholds."
     },
     {
       "id": "memory-work-normalized-quota-scout",
       "role": "scout",
-      "state": "active",
+      "state": "done",
       "needs": [
         "memory-publication-four-pair-measured"
       ],
@@ -788,12 +789,13 @@
       "gate": "Derive a feasible work-matching strategy from actual fixed-prefix admission receipts; distinguish jitter and exact realized cost; no run or edits.",
       "pin": "4c2424c9aa6cff437de129aeb440f2b92f64a8e5",
       "attempt": "workspace/path-1-memory:memory-work-normalized-quota-scout:scout:4c2424c9aa6cff437de129aeb440f2b92f64a8e5",
-      "start_evidence": "Verified reservation 499a5a878d311afc778a8f8cc2c4bac12891a1d1; invoked scout and observed running."
+      "start_evidence": "Verified reservation 499a5a878d311afc778a8f8cc2c4bac12891a1d1; invoked scout and observed running.",
+      "evidence": "Scout reconciled prior fixed 46–49 A / 59–61 B realized and asymmetric rolling skips; defined feasible every-other-slot shared budgets unaffected by rolling jitter."
     },
     {
       "id": "memory-work-normalized-measurement-design",
       "role": "orchestrator",
-      "state": "active",
+      "state": "done",
       "needs": [
         "memory-publication-four-pair-measured"
       ],
@@ -801,7 +803,26 @@
       "gate": "Independently specify workload/metrics equality, arithmetic and work admission contract; assess order and timing bias, Git handoff sequence.",
       "pin": "4c2424c9aa6cff437de129aeb440f2b92f64a8e5",
       "attempt": "workspace/path-1-memory:memory-work-normalized-measurement-design:orchestrator:4c2424c9aa6cff437de129aeb440f2b92f64a8e5",
-      "start_evidence": "Verified reservation 499a5a878d311afc778a8f8cc2c4bac12891a1d1; invoked orchestrator and observed running."
+      "start_evidence": "Verified reservation 499a5a878d311afc778a8f8cc2c4bac12891a1d1; invoked orchestrator and observed running.",
+      "evidence": "Orchestrator preregistered actual admitted/completed/published work by scope and phase, frozen offered/commit parity, no filler, exact no-proof and comparative arithmetic."
+    },
+    {
+      "id": "memory-work-normalized-publication-probe",
+      "role": "builder",
+      "state": "reserved",
+      "needs": [
+        "memory-work-normalized-publication-design",
+        "memory-work-normalized-quota-scout",
+        "memory-work-normalized-measurement-design"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_memory_publish_equal_work/probe.py",
+        "research/memory_architecture/w1_memory_publish_equal_work/README.md",
+        "research/memory_architecture/w1_memory_publish_equal_work/observed.json"
+      ],
+      "gate": "Run exact frozen shared publication slots, require matched actual completion and verification work; same traces/thresholds. Genuine fit then four measured pairs; no force-match.",
+      "pin": "4c2424c9aa6cff437de129aeb440f2b92f64a8e5",
+      "attempt": "workspace/path-1-memory:memory-work-normalized-publication-probe:builder:4c2424c9aa6cff437de129aeb440f2b92f64a8e5"
     }
   ]
 }
