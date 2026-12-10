@@ -5,7 +5,7 @@
 Use the [capability charter](STREAM-CHARTER.md) alongside the founder PRD materials. The example at the bottom is an early slice, not the product scope.
 
 1. [Product purpose](../PRODUCT.md), [repo overview](../README.md), [release scope](../RELEASE.md). The shipping evidence here is paper/synthetic. These are not proof of production readiness.
-2. [PRD index and dated decision sources](../docs/prd/README.md), [founder operating brief](../docs/rms/03_FOUNDER_OPERATING_BRIEF.md), [build sequence](../docs/rms/11_PRODUCT_BUILD_SEQUENCE.md), [component map](../docs/components/MAP.md). The checked-in PRD digest is a navigation aid, not the authenticated source itself. On conflicting notes, follow the newest founder direction and verify claims against runnable code.
+2. [PRD index and dated decision sources](../docs/prd/README.md), [founder operating brief](../docs/rms/03_FOUNDER_OPERATING_BRIEF.md), [build sequence](../docs/rms/11_PRODUCT_BUILD_SEQUENCE.md), [component map](../docs/components/MAP.md). The digest is a navigation aid. Read the [founder PRD export](../docs/prd/canonical/README.md) for the full located document. On conflicting notes, follow the newest founder direction and verify claims against runnable code.
 3. [Paper runtime trace](../docs/rms/16_RUNTIME_TRACE_AND_DIRECTORY.md), [recovery contract](../docs/rms/10_PAPER_RECOVERY_CONTRACT.md), [decision lineage](../docs/rms/15_DECISION_LINEAGE.md), [readiness evidence](../docs/rms/18_READINESS_SCORE.md). Do not mistake the internal 62/100 rubric for completion or certification.
 
 ## What lives where
