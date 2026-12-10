@@ -2,7 +2,7 @@
 // OrderGuard receiver bridge (CONTRACT 5.1).
 //   node receiver/bridge/serve.mjs [--port P] --mandate mandate.json [--pub signing.pub] [--revocations FILE]
 //                                [--anchor-ttl-sec S] [--anchor-renew-frac F|off]
-//                                [--ledger FILE|:ephemeral]     (or ORDERGUARD_LEDGER)
+//                                [--paper-review-source ENROLLMENT_JSON] [--ledger FILE|:ephemeral]     (or ORDERGUARD_LEDGER)
 //
 // The mandate must be signed by the owner (`orderguard init`, or a {payload, signature} parent proof) and verify against the
 // PINNED owner key: --pub FILE, default signing.pub next to the mandate. Limits come only from the signed bytes; no flag can
@@ -30,6 +30,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { createInterface } from "node:readline";
 import { virtualPasskey, registrationResponse, authenticationResponse } from "./synthetic-passkey.mjs";
 import { HttpError, failure, readJsonBody, scrub } from "./http-util.mjs";
+import { paperReviewBoot } from "./paper-review-source.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, "../..");
@@ -85,6 +86,7 @@ async function main() {
       : `cannot read the mandate file ${mandatePath} (${error?.code ?? "error"})`);
   });
   let signedPolicy;
+  let pinnedOwnerPub;
   let mandate;
   let demoMandate;
   if (demoUnsigned) {
@@ -105,7 +107,8 @@ async function main() {
         : `cannot read the owner public key ${pubPath} (${error?.code ?? "error"})`);
     });
     try {
-      signedPolicy = new SignedPaperPolicy(parentProofFromFile(mandateText), pub.trim());
+      pinnedOwnerPub = pub.trim();
+      signedPolicy = new SignedPaperPolicy(parentProofFromFile(mandateText), pinnedOwnerPub);
     } catch (error) {
       throw new Error(`the mandate cannot be enforced: ${error?.message || error}. It must be signed by the owner whose key is pinned with --pub`);
     }
@@ -139,6 +142,13 @@ async function main() {
   // ---- the effect ledger: opened and verified first, before any port or child process exists ----
   const ledgerRaw = arg("--ledger") ?? process.env.ORDERGUARD_LEDGER;
   const persistent = ledgerRaw !== undefined && ledgerRaw !== "" && ledgerRaw !== ":ephemeral";
+  const sourceArg = arg("--paper-review-source");
+  const sourceFlags = process.argv.filter((x) => x === "--paper-review-source" || x.startsWith("--paper-review-source="));
+  if (sourceFlags.length && (sourceFlags.length !== 1 || sourceFlags[0] !== "--paper-review-source" ||
+      !sourceArg || sourceArg.startsWith("--") || !signedPolicy || !persistent || !arg("--ledger"))) {
+    throw new Error("Paper review enrollment requires a signed mandate and explicit persistent --ledger FILE.");
+  }
+  const reviewOptions = sourceArg ? paperReviewBoot(sourceArg, resolve(ledgerRaw), pinnedOwnerPub) : {};
   const scratch = await mkdtemp(join(await realpath(tmpdir()), "orderguard-bridge-"));
   // Stable across restarts: orders, idempotency keys and order ids are bound to it. (The r5 anchor id changes every start.)
   const files = await import(pathToFileURL(join(root, "receiver/core/ledger-files.ts")).href);
@@ -151,7 +161,7 @@ async function main() {
       releaseLedger = files.acquireLedgerLock(ledgerPath);
     }
     process.on("exit", () => releaseLedger());
-    core = new ReceiverCore({ ledgerPath, mandateId, mandate, signedPolicy,
+    core = new ReceiverCore({ ledgerPath, mandateId, mandate, signedPolicy, ...reviewOptions,
       authority: { isActive: () => authorityImpl() }, webauthn: { origin: "http://127.0.0.1:0", rpId: "127.0.0.1" } });
   } catch (error) {
     releaseLedger();

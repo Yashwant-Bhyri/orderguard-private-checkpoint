@@ -3,11 +3,15 @@
 //   node receiver/bridge/ledger-tool.mjs verify --ledger FILE [--expect-head SEQ:HASH]
 //   node receiver/bridge/ledger-tool.mjs export --ledger FILE --out FILE|-
 //   node receiver/bridge/ledger-tool.mjs backup --ledger FILE --out FILE [--allow-tampered]
+//   node receiver/bridge/ledger-tool.mjs read-held-review --ledger FILE --review-id ID --scope FILE --source-pub PEM --expect-head SEQ:HASH
 // Exit status: 0 verified, 1 the ledger failed verification, 2 usage or file problem. Works while the receiver runs.
 import { writeFileSync } from "node:fs";
 import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { register } from "tsx/esm/api";
+import { createPublicKey } from "node:crypto";
+import { DatabaseSync } from "node:sqlite";
+import { boundedFile, closedPaperLedger, flatHostJson, paperReviewHead } from "./paper-review-source.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const argv = process.argv.slice(2);
@@ -23,7 +27,41 @@ function parseHead(text) {
   return { seq: Number(m[1]), hash: m[2] };
 }
 
+function readReview() {
+  const withheld = { status: "unavailable", identity: null, actionAuthority: false };
+  let db;
+  try {
+    const pairs = argv.slice(1);
+    const fields = ["--ledger", "--review-id", "--scope", "--source-pub", "--expect-head"];
+    if (pairs.length !== 2 * fields.length || fields.some((f) => pairs.filter((x, i) => i % 2 === 0 && x === f).length !== 1)) {
+      say(withheld); return 2;
+    }
+    const ledgerPath = resolve(arg("--ledger"));
+    const pre = closedPaperLedger(ledgerPath);
+    const uri = pathToFileURL(ledgerPath);
+    uri.search = "mode=ro&immutable=1";
+    db = new DatabaseSync(uri.href, { readOnly: true, allowExtension: false });
+    db.exec("PRAGMA query_only=ON; PRAGMA trusted_schema=OFF");
+    const result = readHeldReview(db, { reviewId: arg("--review-id"),
+      scope: parseHeldReviewScope(flatHostJson(boundedFile(arg("--scope")))),
+      trustedPublicKey: createPublicKey(boundedFile(arg("--source-pub"))), exactHead: paperReviewHead(arg("--expect-head")) });
+    const post = closedPaperLedger(ledgerPath);
+    if (pre.dev !== post.dev || pre.ino !== post.ino || pre.size !== post.size || pre.mtimeMs !== post.mtimeMs || pre.ctimeMs !== post.ctimeMs) {
+      say(withheld); return 1;
+    }
+    say(result); return result.status === "verified_historical_hold" ? 0 : 1;
+  } catch {
+    say(withheld); return 1;
+  } finally { db?.close(); }
+}
+let readHeldReview, parseHeldReviewScope;
+
 try {
+  if (command === "read-held-review") {
+    register();
+    ({ readHeldReview, parseHeldReviewScope } = await import(pathToFileURL(join(root, "receiver/core/paper-held-review.ts")).href));
+    process.exitCode = readReview();
+  } else {
   const ledger = arg("--ledger");
   if (!["verify", "export", "backup"].includes(command) || !ledger) { process.stderr.write(usage + "\n"); process.exit(2); }
   register();
@@ -48,6 +86,7 @@ try {
   const check = files.backupLedger(ledger, out, { allowTampered: argv.includes("--allow-tampered") });
   say({ ledger: name, backup: basename(out), ok: check.ok, events: check.events, orders: check.orders, head: `${check.head.seq}:${check.head.hash}`, problems: check.problems });
   process.exit(check.ok ? 0 : 1);
+  }
 } catch (error) {
   const text = String(error?.message ?? error);
   const code = error?.code === "EEXIST" ? "that output file already exists; choose a new name" : text;

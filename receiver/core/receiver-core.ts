@@ -12,6 +12,7 @@ import { DatabaseSync, type StatementSync } from 'node:sqlite';
 import { openSync, closeSync, existsSync } from 'node:fs';
 import { originScope, issueOriginal, type NativeMaterial, type OriginalScope, type SourceOptions } from './paper-execution-original.js';
 import { randomBytes } from 'node:crypto';
+import { issueHeldReview } from './paper-held-review.js';
 import { verifyAuthenticationResponse, verifyRegistrationResponse, type AuthenticationResponseJSON, type RegistrationResponseJSON } from '@simplewebauthn/server';
 import { B4FaultScheduler, applyLogicalDelay } from '../r5/fault-scheduler.js';
 import { buildTrustedPrices, normaliseSymbol, notionalCents, withinBand, type DenyCode, type QuoteSource } from './valuation.js';
@@ -52,6 +53,8 @@ export interface Decision {
   reason: string;
   reasons: string[];
   orderId?: string;
+  /** Opaque persisted review handle, only in explicitly enrolled signed paper mode. */
+  reviewId?: string;
   /** True only if THIS call created a ledger effect. A replayed delivery returns false. */
   ledgerEffect: boolean;
   replay?: boolean;
@@ -84,6 +87,8 @@ export interface CoreOptions {
   authorityTimeoutMs?: number;
   /** Boot-only. Local paper source identity; never accepted in a proposal or enabled by the bridge. */
   paperExecutionSourceV1?: SourceOptions;
+  /** Produce signed held-review identities on newly enrolled paper sources. */
+  paperHeldReviewV1?: boolean;
   /** A head (seq, hash) recorded outside the ledger; opening fails if the ledger no longer contains it. */
   expectHead?: LedgerHead;
 }
@@ -141,10 +146,13 @@ export class ReceiverCore {
   private readonly pending = new Map<string, PendingApproval>();
 
   private originalScope: OriginalScope | null = null;
+  private webauthn: CoreOptions['webauthn'];
   constructor(private readonly opts: CoreOptions) {
     // The caller's mutable boot object must not be able to replace an enrolled signing handle or scope.
     if (opts.paperExecutionSourceV1) this.opts = opts = Object.freeze({...opts,
       paperExecutionSourceV1: Object.freeze({...opts.paperExecutionSourceV1})});
+    this.webauthn = opts.webauthn;
+    if (opts.paperHeldReviewV1 && !opts.paperExecutionSourceV1) throw new LedgerError('bound_elsewhere', 'Held reviews require a signed paper source.');
     this.now = opts.now ?? Date.now;
     const parent = opts.signedPolicy?.parent ?? opts.mandate;
     this.prices = buildTrustedPrices({ referencePrices: parent.referencePrices, quoteSource: opts.quoteSource });
@@ -242,6 +250,12 @@ export class ReceiverCore {
             throw new LedgerError('bound_elsewhere','Wrong local paper source, scope or incarnation.');
           this.originalScope=Object.freeze(scope);
         }
+        if (this.opts.paperHeldReviewV1) {
+          if (effectiveSchema === null) this.setMeta('paper_held_review_v1', 'enabled');
+          else if (this.meta('paper_held_review_v1') !== 'enabled') throw new LedgerError('bound_elsewhere', 'No held-review source enrollment to resume.');
+        } else if (this.meta('paper_held_review_v1') !== null) {
+          throw new LedgerError('bound_elsewhere', 'This ledger needs held-review source enrollment.');
+        }
         if (this.meta('mandate_id') === null) this.setMeta('mandate_id', this.opts.mandateId);
         if (this.meta('max_daily_cents') === null) this.setMeta('max_daily_cents', String(Math.round(scope.maxDailyNotionalUsd * 100)));
         if (effectiveSchema === null) this.setMeta('schema', String(source ? 2 : SCHEMA_VERSION));
@@ -293,6 +307,12 @@ export class ReceiverCore {
       payload={...payload,paperExecutionOriginalV1:issueOriginal(this.opts.paperExecutionSourceV1!.signingKey,this.originalScope,material,
         {type,seq,prevHash:prev,reportedAtMs:this.now()})};
     }
+    if (this.originalScope && this.opts.paperHeldReviewV1 && type === 'held') {
+      if (!material || material.orderId !== orderId) throw new Error('Missing exact native held occurrence.');
+      const { orderId: heldOrderId, clientOrderId, actionHash } = material;
+      payload = { ...payload, paperHeldReviewV1: issueHeldReview(this.opts.paperExecutionSourceV1!.signingKey,
+        this.originalScope, { orderId: heldOrderId, clientOrderId, actionHash }, { seq, previousHash: prev }) };
+    }
     const body = JSON.stringify(payload);
     const hash = sha([prev, seq, type, orderId ?? '', body].join('|'));
     this.q('INSERT INTO events (seq, type, order_id, payload, prev_hash, hash) VALUES (?, ?, ?, ?, ?, ?)').run(seq, type, orderId, body, prev, hash);
@@ -330,7 +350,7 @@ export class ReceiverCore {
   }
 
   /** Set once the HTTP port is known; the owner passkey ceremony checks this origin. */
-  setWebauthn(webauthn: { origin: string; rpId: string }): void { this.opts.webauthn = webauthn; }
+  setWebauthn(webauthn: { origin: string; rpId: string }): void { this.webauthn = webauthn; }
 
   // ---------- revocation ----------
 
@@ -396,6 +416,13 @@ export class ReceiverCore {
     return this.q('SELECT * FROM orders WHERE client_order_id = ? ORDER BY seq LIMIT 1').get(clientOrderId) as LedgerRow | undefined;
   }
 
+  private reviewHandle(seq: number) {
+    if (!this.opts.paperHeldReviewV1) return {};
+    const event = this.q("SELECT payload FROM events WHERE seq=? AND type='held'").get(seq);
+    const reviewId = event && JSON.parse(String(event.payload))?.paperHeldReviewV1?.body?.reviewId;
+    return typeof reviewId === 'string' ? { reviewId } : {};
+  }
+
   private replayOf(row: LedgerRow): Decision {
     if (row.status === 'cancelled') {
       const reason = this.revoked ? 'mandate_revoked' : 'mandate_changed'; // a held order is cancelled by revocation or by a policy change
@@ -404,6 +431,7 @@ export class ReceiverCore {
     return {
       decision: row.status === 'held' ? 'held' : 'filled', reason: row.status === 'held' ? 'step_up_required' : 'replay_of_committed_order',
       reasons: [], orderId: row.order_id, ledgerEffect: false, replay: true,
+      ...(row.status === 'held' ? this.reviewHandle(row.seq) : {}),
       trustedPrice: row.trusted_price, notionalUsd: row.notional_cents / 100,
     };
   }
@@ -590,7 +618,7 @@ export class ReceiverCore {
       return c.seq === (h?.seq ?? 0) && c.hash === (h?.hash ?? GENESIS);
     })();
     const eventSeq = this.appendEvent(r.status, orderId, { clientOrderId: r.clientOrderId, symbol: r.symbol, side: r.side, quantity: r.quantity, limitPrice: r.limitPrice, trustedPrice: r.trusted, notionalCents: r.cents, revision: r.revision },
-      this.originalScope && r.status==='filled' ? {orderId,clientOrderId:r.clientOrderId,actionHash:r.actionHash,symbol:r.symbol,side:r.side,quantity:r.quantity,price:r.trusted,notionalCents:r.cents} : undefined);
+      this.originalScope && (r.status==='filled' || this.opts.paperHeldReviewV1) ? {orderId,clientOrderId:r.clientOrderId,actionHash:r.actionHash,symbol:r.symbol,side:r.side,quantity:r.quantity,price:r.trusted,notionalCents:r.cents} : undefined);
     this.q(`INSERT INTO orders (seq, order_id, client_order_id, action_hash, symbol, side, quantity, limit_price, trusted_price, notional_cents, status, fill_price, day)
       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`).run(eventSeq, orderId, r.clientOrderId, r.actionHash, r.symbol, r.side, r.quantity, r.limitPrice, r.trusted, r.cents, r.status, r.status === 'filled' ? r.trusted : null, day);
     if (fresh && c && this.lastAppended) {
@@ -610,6 +638,7 @@ export class ReceiverCore {
     }
     return {
       decision: r.status, reason: r.status === 'held' ? 'step_up_required' : 'within_mandate', reasons: [], orderId,
+      ...(r.status === 'held' ? this.reviewHandle(eventSeq) : {}),
       ledgerEffect: r.status === 'filled', trustedPrice: r.trusted, notionalUsd: r.cents / 100,
     };
   }
@@ -651,8 +680,8 @@ export class ReceiverCore {
   // ---------- owner passkey: registration and step-up approval ----------
 
   private requireWebauthn(): { origin: string; rpId: string } {
-    if (!this.opts.webauthn) throw new Error('webauthn origin and rpId were not configured');
-    return this.opts.webauthn;
+    if (!this.webauthn) throw new Error('webauthn origin and rpId were not configured');
+    return this.webauthn;
   }
 
   passkeyRegistrationChallenge(): string {
