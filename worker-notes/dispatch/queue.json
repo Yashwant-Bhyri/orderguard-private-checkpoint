@@ -645,14 +645,15 @@
     {
       "id": "memory-mixed-real-reader-calibration-design",
       "role": "architect",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "scoped-mcp-phase-batching-independent"
       ],
       "writes": [],
       "gate": "Predeclare small synthetic open-loop real writer/current MCP calibration with exact proof oracle, intentional publish lag, unaffected independent scope, receipt/backlog reconciliation and staged timing. Not 90k certification or product deployment.",
       "pin": "d9b6e00d0415602baa6e41167b84cc59177b4d08",
-      "attempt": "workspace/path-1-memory:memory-mixed-real-reader-calibration-design:architect:d9b6e00d0415602baa6e41167b84cc59177b4d08"
+      "attempt": "workspace/path-1-memory:memory-mixed-real-reader-calibration-design:architect:d9b6e00d0415602baa6e41167b84cc59177b4d08",
+      "start_evidence": "Exact Git reservation fea3d42cb9f68715fec8e5b14722b00ec096c779; invoked Architect and observed running."
     }
   ]
 }
