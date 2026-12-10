@@ -1,0 +1,83 @@
+{
+  "transcript": {
+    "authorizes_action": false,
+    "evidence_only": true,
+    "meaning_of_last_observation": "last enrolled read shown; not wall-clock freshness",
+    "observations": [
+      {
+        "evidence": [
+          {
+            "end": 119,
+            "key": "purpose/appendix",
+            "quote": "Fictional appendix: limit 25 widgets.",
+            "revision": "appendix-r1",
+            "source_id": "synthetic-source/appendix-r1",
+            "source_sha256": "b4894c5de9635dce6db1f6cf3751aa475e1f15e3beebc76dfbf38af66f8c9caa",
+            "span_sha256": "67961e85be4e966a3152664a633e8047657cdc6b7a7ef61505aaa38056c6d971",
+            "start": 82
+          },
+          {
+            "end": 111,
+            "key": "purpose/root",
+            "quote": "Fictional root: scope 25 widgets.",
+            "revision": "root-r1",
+            "source_id": "synthetic-source/root-r1",
+            "source_sha256": "2d29e95d3048f863d05c45c4990386a13b94f8c0b801dbeee6dd981bc8063656",
+            "span_sha256": "76b2b8b2e1ca862a546d0efea7468192f462fd95f845f643e9a3c19d49809ffc",
+            "start": 78
+          }
+        ],
+        "known_cut": 3,
+        "observation": "archived_read",
+        "status": "RESOLVED"
+      },
+      {
+        "evidence": null,
+        "known_cut": 5,
+        "observation": "later_read",
+        "status": "UNAVAILABLE"
+      },
+      {
+        "evidence": [
+          {
+            "end": 119,
+            "key": "purpose/appendix",
+            "quote": "Fictional appendix: limit 15 widgets.",
+            "revision": "appendix-r2",
+            "source_id": "synthetic-source/appendix-r2",
+            "source_sha256": "e1976a84c2a99f75678011172823b7c7873d2b220534bcda754148da64b8fa9d",
+            "span_sha256": "fdf63d84495c554d8fd1579a6da71204c069788ff8a019402910f2099181cd2a",
+            "start": 82
+          },
+          {
+            "end": 111,
+            "key": "purpose/root",
+            "quote": "Fictional root: scope 15 widgets.",
+            "revision": "root-r2",
+            "source_id": "synthetic-source/root-r2",
+            "source_sha256": "5c2c8a5e9a0b2c48a9c3bd494f437d474f1b813da98f836331d3b5354d0e424a",
+            "span_sha256": "8e329bf0769615dfd94e67c1d2415ea9c97534572265ba98915f8d35c88f027f",
+            "start": 78
+          }
+        ],
+        "known_cut": 5,
+        "observation": "later_reread",
+        "status": "RESOLVED"
+      }
+    ],
+    "owner_intent": "not_established",
+    "role": "evidence-reviewer",
+    "schema": "orderguard.paper-operator-evidence-transcript/v1",
+    "scope": "fictional/joined-evidence/paper-work",
+    "valid_at": 46
+  },
+  "checks": {
+    "frozen_prefixes_before_and_after_correction": true,
+    "unavailable_has_no_evidence": true,
+    "wrong_role_scope_or_cut_emits_nothing": true,
+    "missing_original_emits_nothing": true,
+    "same_cut_lag_relabelled_as_corrected_emits_nothing": true,
+    "genuine_lag_still_readable": true,
+    "native_memory_pin": "80679d7093396f7fce59cd3620a67a65b6cbbb63"
+  }
+}
