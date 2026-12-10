@@ -886,6 +886,19 @@
       ],
       "gate": "Implement preregistered four synthetic paired windows with actual stock paths only after approval to move beyond design; then independent Challenger verifies.",
       "reason": "Current user request is design-only. No implementation or measurement dispatched."
+    },
+    {
+      "id": "memory-identical-prefix-visibility-design-review",
+      "role": "challenger",
+      "state": "reserved",
+      "needs": [
+        "memory-identical-prefix-visibility-timing-design"
+      ],
+      "review_of": "memory-identical-prefix-visibility-timing-design",
+      "writes": [],
+      "gate": "Independent document-only review of exact pin and builder-ready fixture/protocol; no implementation or execution.",
+      "pin": "56c4c0e9413674fdff9770e33ab3514fad3eec38",
+      "attempt": "workspace/path-1-memory:memory-identical-prefix-visibility-design-review:challenger:56c4c0e9413674fdff9770e33ab3514fad3eec38"
     }
   ]
 }
