@@ -1,0 +1,13 @@
+{
+  "scope_entries_at_original": 132,
+  "original_enrolled_exception_sequence": 2,
+  "archived_original_reopens_byte_identically_after_repair_and_restart": true,
+  "same_words_other_occurrence_rejected_by_independent_oracle": true,
+  "zero_query_overlap_exception_survives_128_lexical_distractors": true,
+  "absent_required_root_or_no_space_or_stale_dependency_yields_no_partial": true,
+  "damaged_required_source_withholds_target_while_separate_scope_progresses": true,
+  "late_unrelated_event_leaves_required_basis_unchanged": true,
+  "cross_scope_attach_and_dependency_ref_denied": true,
+  "within_source_occurrence_enrollment": "NOT_SUPPORTED_BY_THIS_WHOLE_RECORD_ROUTE",
+  "candidate_sha": "8aeedf0d5091972a8afef8c7fedbbedc29750a18"
+}

@@ -1,0 +1,12 @@
+{
+  "fresh_mcp_checks": 15,
+  "phase_root_pairs": 15,
+  "oracle_mutants_rejected": [
+    "same_source_same_words_wrong_occurrence",
+    "wrong_scope",
+    "missing_required_shared_clause",
+    "old_proof_reused_during_publication_lag"
+  ],
+  "missing_source_withholds_affected_roots_only_when_published": true,
+  "baseline_only": "No dense-ranker, model delivery, or ownership authentication was evaluated."
+}
