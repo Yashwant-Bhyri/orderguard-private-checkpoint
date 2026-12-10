@@ -48,3 +48,18 @@ Two fresh Sol operator proxies separately committed a next step on the short dev
 ### Next blinded pilot proposal
 
 Use the same evidence timeline and read-only response controls, with or without the advisory card. Randomize independent readers by root; no reader sees both arms or neighboring cuts of the same history. Keep evaluation cases and judgments out of the authored branch. Have separate adjudicators score actual next steps, citation entailment, consequential misses and needless questions without seeing the method labels. Record time and charge one interruption for each question, including vague ones. Count an answer as decision-changing only if it can change the next review step. Stop a build with any cross-scope, post-cut, or authority leak. A pilot with no useful improvement at matched burden favors keeping evidence only; it does not justify repeated tuning on the held-out roots. Tentative pilot threshold: 30 roots, a positive lower endpoint of a prespecified paired 95% root-level interval for acceptable next steps, no increase in observed consequential misses, at most one additional needless interruption per ten clean roots, and at most 30 seconds higher median reading time. Validate the workload and thresholds with an operator before unblinding. Even a pass would justify wider validation, not a release claim.
+
+## Separate the operator presentation from scoring
+
+For the **development smoke only**, export one operator presentation from a local case:
+
+```sh
+PYTHONPATH=python python research/system_one/path2_slice/trial_export.py \
+  --cases research/system_one/path2_slice/long_dev_cases.json --case-id case-014
+```
+
+Add `--card CARD.json --expect-variant decision-fork` to attach a previously rendered advice card. Keep the original case selector, variant, card digest and the assignment/export crosswalk on the steward side. The two displays preserve exactly the same time, question, ordered evidence and quote text. Public source IDs become neutral references; each presentation gets a fresh opaque identifier. An advice card is visibly present in one display, so operator exposure is not double-blind. Invariants and explicit label checks do not prove arbitrary prose cannot cue an answer.
+
+See [the operator study design](operator_trial_design.md) and [the custody plan](trial_custody.md) for separate feasibility and confirmation stages. Do not put external identities, privately held examples, labels or raw trial logs in this branch. The published fixtures are diagnostic only.
+
+To prepare a scorer parcel, run `python research/system_one/path2_slice/scorer_parcel.py --presentation VIEW.json --decision STEP.json` on a screened operator presentation and its structured next step. The custodian, not the scorer, keeps the crosswalk, card, method metadata and timing. The scorer gets only shared evidence and the operator's structural decision fields. On public development case-014, the evidence-only and advice presentations produced byte-identical scorer parcels when given the same next step; random presentation IDs and the card did not cross the boundary. That is a mechanics test, not a measured absence of inferred cues. Screen prose and score unsupported citations or superficially distinct but practically identical answer branches as such.

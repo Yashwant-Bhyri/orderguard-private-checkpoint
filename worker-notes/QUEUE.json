@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "baseline": "082dbddf2a1b53935b790d2595269c50488bf486",
+  "tasks": [
+    {
+      "id": "published-baseline",
+      "owner": "bud",
+      "state": "done",
+      "depends_on": [],
+      "summary": "Provide the evidence-only control and longer development history as the pilot baseline.",
+      "evidence": [
+        "082dbddf2a1b53935b790d2595269c50488bf486",
+        "research/system_one/path2_slice/README.md",
+        "worker-notes/RESUME.md"
+      ]
+    },
+    {
+      "id": "blinded-eval-export",
+      "owner": "sol-export-worker",
+      "state": "done",
+      "depends_on": [
+        "published-baseline"
+      ],
+      "summary": "Export comparable case-blind development packets with opaque identifiers and no method or condition metadata for scorers.",
+      "evidence": [
+        "research/system_one/path2_slice/trial_export.py",
+        "python/tests/review/test_path2_trial_export.py",
+        "Export author reports 20 focused and shadow regression tests passed; non-author verification tracked separately.",
+        "Lead used the CLI on opaque public development case-014: question, evidence and time matched across surfaces; advice had six neutral exact citations and did not expose the request digest."
+      ]
+    },
+    {
+      "id": "rubric-quality-gates",
+      "owner": "astra-research-architect",
+      "state": "done",
+      "depends_on": [
+        "published-baseline"
+      ],
+      "summary": "Define decision-change, interruption, support, abstention and blinding gates without using exact wording as an oracle.",
+      "evidence": [
+        "research/system_one/path2_slice/operator_trial_design.md"
+      ]
+    },
+    {
+      "id": "anonymous-eval-feasibility",
+      "owner": "astra-scientific-challenger",
+      "state": "done",
+      "depends_on": [
+        "published-baseline"
+      ],
+      "summary": "Audit anonymous evaluation feasibility: public source-ID prefixes and source-linkable digests cue conditions; use neutral references, one-root-per-scorer partitions, a steward-only crosswalk, and isolated unseen roots. Real custody remains a separate pilot gate.",
+      "evidence": [
+        "082dbddf2a1b53935b790d2595269c50488bf486:research/system_one/path2_slice/long_dev_cases.json",
+        "082dbddf2a1b53935b790d2595269c50488bf486:python/orderguard_review/purpose_shadow.py"
+      ]
+    },
+    {
+      "id": "unseen-root-custody",
+      "owner": "sol-custody-steward",
+      "state": "done",
+      "depends_on": [
+        "published-baseline"
+      ],
+      "summary": "Define distinct 120–180-day scenario families and an independent custody procedure; keep held-out examples and labels out of Git.",
+      "evidence": [
+        "research/system_one/path2_slice/trial_custody.md",
+        "Steward verified dummy manifest and local reference links; no actual held-out roots or labels created."
+      ]
+    },
+    {
+      "id": "queue-checker",
+      "owner": "bud",
+      "state": "done",
+      "depends_on": [
+        "published-baseline"
+      ],
+      "summary": "Implement a read-only gate for queue validation, completed prerequisites and next runnable work.",
+      "evidence": [
+        "scripts/path2_queue.py",
+        "python/tests/review/test_path2_queue.py",
+        "Six focused tests and explicit-active, no-observation, and invalid-observation CLI checks independently passed.",
+        "worker-notes/WORK_LOOP.md"
+      ]
+    },
+    {
+      "id": "iteration-orchestration",
+      "owner": "central-orchestrator",
+      "state": "done",
+      "depends_on": [
+        "published-baseline"
+      ],
+      "summary": "Reconciled named owner reports, routed non-author checks, captured the integration defect and verified repair, and handed off the eligible assignment dry run. No agent represents ongoing work.",
+      "evidence": [
+        "worker-notes/RESUME.md",
+        "worker-notes/WORK_LOOP.md",
+        "worker-notes/QUEUE.json"
+      ]
+    },
+    {
+      "id": "independent-design-review",
+      "owner": "astra-scientific-challenger",
+      "state": "done",
+      "depends_on": [
+        "rubric-quality-gates",
+        "anonymous-eval-feasibility"
+      ],
+      "summary": "Non-author review found three pilot gates to reconcile: separate eight-root feasibility and 30-root confirmation estimands, require more wins than losses with safety veto first, and prespecify balanced reader assignment and crossed reader/root analysis.",
+      "evidence": [
+        "research/system_one/path2_slice/operator_trial_design.md",
+        "research/system_one/path2_slice/trial_custody.md",
+        "worker-notes/RESUME.md"
+      ]
+    },
+    {
+      "id": "independent-export-review",
+      "owner": "sol-independent-reviewer",
+      "state": "done",
+      "depends_on": [
+        "blinded-eval-export",
+        "rubric-quality-gates"
+      ],
+      "summary": "Independently reproduced equal packet content, exact reference normalization, stale/malformed rejection and focused tests; verified visible prose can still disclose method hints or another case’s digest.",
+      "evidence": [
+        "research/system_one/path2_slice/trial_export.py",
+        "python/tests/review/test_path2_trial_export.py",
+        "Non-author passed 20 focused tests and checked all five development fixtures; reproducible prose leak findings are tracked in the follow-up."
+      ]
+    },
+    {
+      "id": "reconcile-trial-protocols",
+      "owner": "astra-research-architect",
+      "state": "done",
+      "depends_on": [
+        "independent-design-review",
+        "unseen-root-custody"
+      ],
+      "summary": "Non-author rechecked aligned feasibility and 30-root confirmation cohorts, one frozen primary cut per root, separate siblings, and matching clear denominator. Protocol only; no study ran.",
+      "evidence": [
+        "research/system_one/path2_slice/operator_trial_design.md",
+        "research/system_one/path2_slice/trial_custody.md"
+      ]
+    },
+    {
+      "id": "export-leakage-hardening",
+      "owner": "sol-export-worker",
+      "state": "done",
+      "depends_on": [
+        "independent-export-review"
+      ],
+      "summary": "Non-author verified all four witnessed prose leaks now reject without echo. Manual screening still applies to implicit cues and diagnostics stay private.",
+      "evidence": [
+        "research/system_one/path2_slice/trial_export.py",
+        "python/tests/review/test_path2_trial_export.py",
+        "Author reports 25 focused export/shadow tests passed; verification of the fixes tracked separately.",
+        "Non-author rechecked all four original probes and passed the 41-test combined exporter/scorer suite."
+      ]
+    },
+    {
+      "id": "scorer-parcel",
+      "owner": "sol-custody-steward",
+      "state": "done",
+      "depends_on": [
+        "rubric-quality-gates"
+      ],
+      "summary": "Non-author verified the clean sibling now preserves its valid admitted phrase and renders the same scorer-only record for evidence-only, direct and decision-fork. Explicit cue checks remain; empty attribution and semantic quality still require judging.",
+      "evidence": [
+        "research/system_one/path2_slice/scorer_parcel.py",
+        "python/tests/review/test_path2_scorer_parcel.py",
+        "Lead’s public-development CLI smoke produced byte-identical scorer parcels for the same evidence and decision on both surfaces, with six neutral references and no case, card or assignment keys. Non-author verification active.",
+        "Scorer parcel author passed 22 focused tests. Non-author verified both exporter and scorer in 41 combined tests.",
+        "Non-author cross-tool probe found the clean sibling rejected; phrase came from admitted evidence, not trial metadata.",
+        "Author reports the actual case-051 regression retained legitimate source prose and produced identical records for both arms; 48 targeted tests passed.",
+        "Lead reran the full targeted queue/export/scorer/purpose suite after the repair: 60 passed.",
+        "Non-author reran the three case-051 surfaces with distinct presentation IDs: scorer bytes matched, exact C04 was preserved, and explicit method/model/hash and generic operator-prose cues still reject without echo. Combined exporter/scorer: 48 passed."
+      ]
+    },
+    {
+      "id": "public-dev-parcel-smoke",
+      "owner": "sol-independent-reviewer",
+      "state": "done",
+      "depends_on": [
+        "independent-export-review",
+        "scorer-parcel",
+        "export-leakage-hardening"
+      ],
+      "summary": "Independent cross-tool probes now cover all five public development fixtures. Equal inputs and decisions produced matched scorer records across surfaces; the clean sibling's legitimate domain phrase survived. No held-out claim.",
+      "evidence": [
+        "research/system_one/path2_slice/trial_export.py",
+        "research/system_one/path2_slice/scorer_parcel.py",
+        "Four original fixtures matched all three surfaces on independent probe. After fixing case-051, non-author independently matched all three surfaces for that fixture too. Combined exporter/scorer: 48; lead full targeted suite: 60."
+      ]
+    },
+    {
+      "id": "public-dev-assignment-dry-run",
+      "owner": "assignment-worker",
+      "state": "queued",
+      "depends_on": [
+        "public-dev-parcel-smoke",
+        "reconcile-trial-protocols"
+      ],
+      "summary": "Build and dry-run a constrained assignment generator using only opaque identifiers and public development packets; verify balanced exposure, separate readers per root, no neighboring cuts/siblings per reader, and no private crosswalk in evaluator parcels. Assess a separately controlled steward route without creating sealed data."
+    },
+    {
+      "id": "unseen-custody-setup",
+      "owner": "bud-and-independent-steward",
+      "state": "waiting",
+      "depends_on": [
+        "unseen-root-custody",
+        "anonymous-eval-feasibility",
+        "independent-design-review",
+        "reconcile-trial-protocols"
+      ],
+      "summary": "Waiting for a verified independent custodian and a route that keeps unseen scenarios, crosswalk and judgments inaccessible to builders and out of public Git. Do not substitute procedural receiver anonymity for verified isolation."
+    },
+    {
+      "id": "unseen-pilot",
+      "owner": "bud-and-independent-steward",
+      "state": "queued",
+      "depends_on": [
+        "independent-export-review",
+        "anonymous-eval-feasibility",
+        "unseen-root-custody",
+        "independent-design-review",
+        "unseen-custody-setup"
+      ],
+      "summary": "Run only after a viable isolation decision and real custody are independently verified; otherwise document the remaining gate before any comparative claim."
+    }
+  ]
+}
