@@ -372,11 +372,27 @@
     {
       "id": "public-dev-retrieval-choice-smoke",
       "owner": "astra-research-architect-and-non-author-reviewer",
-      "state": "queued",
+      "state": "done",
       "depends_on": [
         "scoped-owner-source-positive-control"
       ],
-      "summary": "Run a bounded public-development reviewer journey comparing evidence only with one grounded advisory question at the same admitted owner cut, only if a predeclared applicability uncertainty can change which record to seek. Separate unavailable-before and usable-after owner sources while paper disposition remains fixed. If advice does not change a supported next step, keep evidence only, document the error class, and do not expand joins. Not human efficacy."
+      "summary": "One verified fictional first-lookup comparison: both views selected the relevant meeting record when ambiguous; neither initiated a needless lookup when clear. Fresh arm-hidden evaluator accepted all four. Keep evidence-only; study is diagnostic, not efficacy.",
+      "evidence": [
+        "research/system_one/path2_slice/retrieval_choice/protocol.md",
+        "research/system_one/path2_slice/retrieval_choice/RESULTS.md",
+        "python/tests/review/test_path2_retrieval_choice.py",
+        "Non-author verified independent evidence/full view seals and exact one-record reveal; 32 focused. Lead 160 targeted."
+      ]
+    },
+    {
+      "id": "public-dev-correction-review-delta",
+      "owner": "native-review-worker-and-non-author",
+      "state": "queued",
+      "depends_on": [
+        "public-dev-retrieval-choice-smoke",
+        "native-shadow-advisory-dry-run"
+      ],
+      "summary": "Create a tiny offline evidence-only review delta for a late correction and a disjoint sibling. Preserve archived bytes, show exact source versions/spans and why only the explicitly linked review needs recheck; unavailable or wrong-scope successor never rewrites either view. No Memory, writer, native authority or routing changes."
     }
   ]
 }
