@@ -1,0 +1,15 @@
+{
+  "adapter_acknowledged_inbox": false,
+  "already_acknowledged_notice_refused": true,
+  "exact_retry_retained_id_and_admitted_sequence": true,
+  "host_queue_admissions_after_restart": 1,
+  "model_receipt_verified": false,
+  "native_prompted_messages": 0,
+  "native_version": "1.18.18",
+  "outside_fixture_socket_attempts_kernel_denied": 2,
+  "provider_invoked": false,
+  "resume_requested": false,
+  "schema": "og.memory-native-required-delivery.local-observation/v1",
+  "unrelated_session_events": 0,
+  "wrong_session_pin_and_event_refused": true
+}

@@ -1,0 +1,46 @@
+{
+  "actual_fresh_mcp_reads": 4,
+  "authorizes_action": false,
+  "authorizes_reuse": false,
+  "binary_sha256": "4f5979c2dadb06fbff1335335afaaea274e58f92e79aa43cf2ed98618d555422",
+  "durable_required_notice_queued": true,
+  "exact_original_archive_immutable": true,
+  "host_admission": {
+    "exact_retry_after_host_restart": true,
+    "inbox_pending_after_admission": true,
+    "native_event": "session.next.prompt.admitted",
+    "new_callback": false
+  },
+  "host_promotion": {
+    "legacy_text_part_present": false,
+    "native_event": "session.next.prompted",
+    "new_callback": false,
+    "v2_user_message_projected": true
+  },
+  "native_cli_processes": 5,
+  "native_host_processes": 2,
+  "neutral_cli_resume_received_cue": false,
+  "old_acknowledged_notice_retained": true,
+  "pickup": "explicit_cli_redelivery_of_exact_admitted_notice",
+  "reads": {
+    "after_consumer_ack_before_rebind": {
+      "status": "REQUIRED_UNAVAILABLE",
+      "tool_output_sha256": "a760487f9ec0b68c8c16ca0dc49763f5efcc36980674c720e9d49d0d0c25e0d5"
+    },
+    "notice_reread": {
+      "status": "REQUIRED_UNAVAILABLE",
+      "tool_output_sha256": "a760487f9ec0b68c8c16ca0dc49763f5efcc36980674c720e9d49d0d0c25e0d5"
+    },
+    "original_historical": {
+      "status": "RESOLVED",
+      "tool_output_sha256": "ed25a6e05b4b6c632cce4df415caa3076543d6dcf9375f5e660969d3394b4ab4"
+    },
+    "rebound_and_published": {
+      "status": "RESOLVED",
+      "tool_output_sha256": "a94dd5315e6818dca78d78097551ba4eee7eaa4d1006747b4e9128da2717632a"
+    }
+  },
+  "remote_model_used": false,
+  "schema": "og.memory-native-required-context-journey/v1",
+  "synthetic_only": true
+}
