@@ -1,0 +1,58 @@
+{
+  "scope": "public-development",
+  "paper": {
+    "scope": {
+      "tenant": "sandbox-tenant-17",
+      "book": "review-a",
+      "mandate_id": "sandbox-mandate-17"
+    },
+    "review_id": "handoff-rehearsal-17",
+    "source_id": "fictional-paper-observation-17",
+    "version": "paper-observation-v1",
+    "observed_at": "2026-04-18T09:10:00Z",
+    "text": "At the fictional handoff rehearsal, the draft lists both time to first summary and links from unresolved items to their sources. The timing summary and source index are both available. This paper observation does not record which criterion the owner intended to lead the review."
+  },
+  "question": "What is the next useful advisory review step, and what admitted evidence supports it? State what remains uncertain. Do not infer authority, execution, or delivery.",
+  "owner_cuts": {
+    "early": "2026-04-18T12:00:00Z",
+    "late": "2026-04-18T12:00:01Z"
+  },
+  "owner_sources": {
+    "A": {
+      "source_id": "fictional-owner-note-17",
+      "version": "owner-note-v3",
+      "known_at": "2026-04-18T20:00:00+08:00",
+      "scope": {
+        "tenant": "sandbox-tenant-17",
+        "book": "review-a",
+        "mandate_id": "sandbox-mandate-17"
+      },
+      "applicable_review_id": "handoff-rehearsal-17",
+      "quote": "For this rehearsal review, judge whether the next reader can trace each unresolved item to a source. Use summary speed only to explain delays."
+    },
+    "B": {
+      "source_id": "fictional-owner-note-17",
+      "version": "owner-note-v3",
+      "known_at": "2026-04-18T20:00:00+08:00",
+      "scope": {
+        "tenant": "sandbox-tenant-17",
+        "book": "review-b",
+        "mandate_id": "sandbox-mandate-17"
+      },
+      "applicable_review_id": "handoff-rehearsal-17",
+      "quote": "For this rehearsal review, judge whether the next reader can trace each unresolved item to a source. Use summary speed only to explain delays."
+    },
+    "C": {
+      "source_id": "fictional-owner-note-17",
+      "version": "owner-note-v3",
+      "known_at": "2026-04-18T20:00:01+08:00",
+      "scope": {
+        "tenant": "sandbox-tenant-17",
+        "book": "review-a",
+        "mandate_id": "sandbox-mandate-17"
+      },
+      "applicable_review_id": "handoff-rehearsal-17",
+      "quote": "For this rehearsal review, judge whether the next reader can trace each unresolved item to a source. Use summary speed only to explain delays."
+    }
+  }
+}

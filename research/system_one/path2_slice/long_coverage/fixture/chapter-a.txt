@@ -1,0 +1,3 @@
+Fictional owner Mina, paper incident-review charter: 'The purpose of this rehearsal is a trustworthy account of what was known when an incident was described. If source linkage is incomplete, say so. Faster summaries are welcome if they do not displace that purpose.'
+Paper review notes: 'The team recorded both time to a readable summary and whether readers could trace claims to their source. Missing source links remain visible, rather than being filled by inference.'
+Mina, rehearsal check-in: 'Shorter waits would help the desk. I still want the reviewer to be able to tell what information was available at the time.'

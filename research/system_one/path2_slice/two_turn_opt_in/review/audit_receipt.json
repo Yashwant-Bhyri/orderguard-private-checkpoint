@@ -1,0 +1,347 @@
+{
+  "observations": [
+    {
+      "row": "initial/unknown",
+      "fixture_opens": [
+        "fixtures/initial.json"
+      ],
+      "stdout_record": {
+        "attempted": [
+          "first-log"
+        ],
+        "case": "GH-28",
+        "disposition": "unresolved",
+        "observed": {
+          "case": "GH-28",
+          "finding": "pressure_test_verified",
+          "revision": 6,
+          "scope": "north-house",
+          "source": "first-log"
+        },
+        "opened": [
+          "first-log"
+        ],
+        "reason": "initial-response",
+        "requested": false,
+        "revision": 6,
+        "scope": "east-house",
+        "text": "East House GH-28 revision 6: pressure test remains unverified."
+      },
+      "state_before": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "state_after": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b"
+    },
+    {
+      "row": "absent",
+      "fixture_opens": [],
+      "stdout_record": {
+        "attempted": [],
+        "case": "GH-28",
+        "disposition": "unresolved",
+        "observed": null,
+        "opened": [],
+        "reason": "no-opt-in",
+        "requested": false,
+        "revision": 6,
+        "scope": "east-house",
+        "text": null
+      },
+      "state_before": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b",
+      "state_after": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b"
+    },
+    {
+      "row": "ack",
+      "fixture_opens": [],
+      "stdout_record": {
+        "attempted": [],
+        "case": "GH-28",
+        "disposition": "unresolved",
+        "observed": null,
+        "opened": [],
+        "reason": "not-read-consent",
+        "requested": false,
+        "revision": 6,
+        "scope": "east-house",
+        "text": null
+      },
+      "state_before": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b",
+      "state_after": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b"
+    },
+    {
+      "row": "wrong-scope",
+      "fixture_opens": [],
+      "stdout_record": {
+        "attempted": [],
+        "case": "GH-28",
+        "disposition": "unresolved",
+        "observed": null,
+        "opened": [],
+        "reason": "scope-mismatch",
+        "requested": false,
+        "revision": 6,
+        "scope": "east-house",
+        "text": null
+      },
+      "state_before": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b",
+      "state_after": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b"
+    },
+    {
+      "row": "wrong-case",
+      "fixture_opens": [],
+      "stdout_record": {
+        "attempted": [],
+        "case": "GH-28",
+        "disposition": "unresolved",
+        "observed": null,
+        "opened": [],
+        "reason": "scope-mismatch",
+        "requested": false,
+        "revision": 6,
+        "scope": "east-house",
+        "text": null
+      },
+      "state_before": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b",
+      "state_after": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b"
+    },
+    {
+      "row": "wrong-source",
+      "fixture_opens": [],
+      "stdout_record": {
+        "attempted": [],
+        "case": "GH-28",
+        "disposition": "unresolved",
+        "observed": null,
+        "opened": [],
+        "reason": "scope-mismatch",
+        "requested": false,
+        "revision": 6,
+        "scope": "east-house",
+        "text": null
+      },
+      "state_before": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b",
+      "state_after": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b"
+    },
+    {
+      "row": "stale",
+      "fixture_opens": [],
+      "stdout_record": {
+        "attempted": [],
+        "case": "GH-28",
+        "disposition": "unresolved",
+        "observed": null,
+        "opened": [],
+        "reason": "scope-mismatch",
+        "requested": false,
+        "revision": 6,
+        "scope": "east-house",
+        "text": null
+      },
+      "state_before": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b",
+      "state_after": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b"
+    },
+    {
+      "row": "expired",
+      "fixture_opens": [],
+      "stdout_record": {
+        "attempted": [],
+        "case": "GH-28",
+        "disposition": "unresolved",
+        "observed": null,
+        "opened": [],
+        "reason": "not-fresh",
+        "requested": false,
+        "revision": 6,
+        "scope": "east-house",
+        "text": null
+      },
+      "state_before": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b",
+      "state_after": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b"
+    },
+    {
+      "row": "premature",
+      "fixture_opens": [],
+      "stdout_record": {
+        "attempted": [],
+        "case": "GH-28",
+        "disposition": "unresolved",
+        "observed": null,
+        "opened": [],
+        "reason": "not-fresh",
+        "requested": false,
+        "revision": 6,
+        "scope": "east-house",
+        "text": null
+      },
+      "state_before": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b",
+      "state_after": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b"
+    },
+    {
+      "row": "wrong-budget",
+      "fixture_opens": [],
+      "stdout_record": {
+        "attempted": [],
+        "case": "GH-28",
+        "disposition": "unresolved",
+        "observed": null,
+        "opened": [],
+        "reason": "wrong-budget",
+        "requested": false,
+        "revision": 6,
+        "scope": "east-house",
+        "text": null
+      },
+      "state_before": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b",
+      "state_after": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b"
+    },
+    {
+      "row": "exact at expiry",
+      "fixture_opens": [],
+      "stdout_record": {
+        "attempted": [],
+        "case": "GH-28",
+        "disposition": "unresolved",
+        "observed": null,
+        "opened": [],
+        "reason": "not-fresh",
+        "requested": false,
+        "revision": 6,
+        "scope": "east-house",
+        "text": null
+      },
+      "state_before": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b",
+      "state_after": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b"
+    },
+    {
+      "row": "exact/unknown",
+      "fixture_opens": [
+        "fixtures/unknown.json"
+      ],
+      "stdout_record": {
+        "attempted": [
+          "valve-register"
+        ],
+        "case": "GH-28",
+        "disposition": "unresolved",
+        "observed": {
+          "case": "GH-28",
+          "finding": "unknown",
+          "revision": 6,
+          "scope": "east-house",
+          "source": "valve-register"
+        },
+        "opened": [
+          "valve-register"
+        ],
+        "reason": "response-unresolved",
+        "requested": false,
+        "revision": 6,
+        "scope": "east-house",
+        "text": null
+      },
+      "state_before": "96680dc756456c1ccf51869c89d9d882e7811521a8fbd71e37e6131700d6097b",
+      "state_after": "7c61bcd5cf4fa101ebf1b37aad24a90a31ec2cb5a204500ccd9bc3e73f847829"
+    },
+    {
+      "row": "fresh-process replay/unknown",
+      "fixture_opens": [],
+      "stdout_record": {
+        "attempted": [],
+        "case": "GH-28",
+        "disposition": "unresolved",
+        "observed": null,
+        "opened": [],
+        "reason": "already-spent",
+        "requested": false,
+        "revision": 6,
+        "scope": "east-house",
+        "text": null
+      },
+      "state_before": "7c61bcd5cf4fa101ebf1b37aad24a90a31ec2cb5a204500ccd9bc3e73f847829",
+      "state_after": "7c61bcd5cf4fa101ebf1b37aad24a90a31ec2cb5a204500ccd9bc3e73f847829"
+    },
+    {
+      "row": "initial/verified",
+      "fixture_opens": [
+        "fixtures/initial.json"
+      ],
+      "stdout_record": {
+        "attempted": [
+          "first-log"
+        ],
+        "case": "GH-28",
+        "disposition": "unresolved",
+        "observed": {
+          "case": "GH-28",
+          "finding": "pressure_test_verified",
+          "revision": 6,
+          "scope": "north-house",
+          "source": "first-log"
+        },
+        "opened": [
+          "first-log"
+        ],
+        "reason": "initial-response",
+        "requested": false,
+        "revision": 6,
+        "scope": "east-house",
+        "text": "East House GH-28 revision 6: pressure test remains unverified."
+      },
+      "state_before": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "state_after": "6a7fe5a25ece9089d48aee937e8220e7f6e0d163b543ce76205eb6027456492c"
+    },
+    {
+      "row": "exact/verified",
+      "fixture_opens": [
+        "fixtures/verified.json"
+      ],
+      "stdout_record": {
+        "attempted": [
+          "valve-register"
+        ],
+        "case": "GH-28",
+        "disposition": "verified",
+        "observed": {
+          "case": "GH-28",
+          "finding": "pressure_test_verified",
+          "revision": 6,
+          "scope": "east-house",
+          "source": "valve-register"
+        },
+        "opened": [
+          "valve-register"
+        ],
+        "reason": "verified-response",
+        "requested": false,
+        "revision": 6,
+        "scope": "east-house",
+        "text": null
+      },
+      "state_before": "6a7fe5a25ece9089d48aee937e8220e7f6e0d163b543ce76205eb6027456492c",
+      "state_after": "84876112e6e72d548116062d8d5b145503b4db805fa21a6d679afd9c2769f8fb"
+    },
+    {
+      "row": "fresh-process replay/verified",
+      "fixture_opens": [],
+      "stdout_record": {
+        "attempted": [],
+        "case": "GH-28",
+        "disposition": "verified",
+        "observed": null,
+        "opened": [],
+        "reason": "already-spent",
+        "requested": false,
+        "revision": 6,
+        "scope": "east-house",
+        "text": null
+      },
+      "state_before": "84876112e6e72d548116062d8d5b145503b4db805fa21a6d679afd9c2769f8fb",
+      "state_after": "84876112e6e72d548116062d8d5b145503b4db805fa21a6d679afd9c2769f8fb"
+    }
+  ],
+  "fixture_sha256": {
+    "archive.json": "b54170bbd5468606618522316e8c31a51029dbd56b8a6156451d3551643ea0ab",
+    "initial.json": "62da82b7a82a20ab6fe0260a4fe6f3fe9c286caa65ddf9999e2f38d58d577259",
+    "unknown.json": "8ca9ce6251f311f563c83268d94cfb3ab79da6ed902951324c6d08cb080f24d3",
+    "verified.json": "69d2f0f4691de2aa9a8d9aec31ed99cedb072f554b7c4f376f411bd57498e26a"
+  },
+  "source_bytes_and_mtime_unchanged": true
+}

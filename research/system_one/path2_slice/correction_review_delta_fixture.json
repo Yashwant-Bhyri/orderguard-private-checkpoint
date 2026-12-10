@@ -1,0 +1,198 @@
+{
+  "version": "public-dev-correction-review-delta-v1",
+  "scope": "public-development",
+  "current_known_cut": "2026-06-10T12:00:00Z",
+  "reviews": {
+    "target": {
+      "recorded_effective_at": "2026-06-04T09:00:00Z",
+      "recorded_known_cut": "2026-06-04T14:00:00Z",
+      "review_id": "fictional-handoff-review",
+      "scope": {
+        "tenant": "delta-fiction",
+        "book": "handoff-a",
+        "mandate_id": "exercise-a"
+      },
+      "dependency": {
+        "source_id": "handoff-criteria-note",
+        "version": "v1",
+        "source_sha256": "bbff4c542c2fe8b0ba009931d054f787059fa59c802bf0fd1d70209d73027344"
+      },
+      "expected_successor": {
+        "source_id": "handoff-criteria-note",
+        "version": "v2",
+        "source_sha256": "e66d2b33501344e7b535515c9c83f8e93f7fb1c488e909e9312976185046a729"
+      }
+    },
+    "sibling": {
+      "recorded_effective_at": "2026-06-04T09:00:00Z",
+      "recorded_known_cut": "2026-06-04T14:00:00Z",
+      "review_id": "fictional-archive-review",
+      "scope": {
+        "tenant": "delta-fiction",
+        "book": "archive-b",
+        "mandate_id": "exercise-b"
+      },
+      "dependency": {
+        "source_id": "archive-index-note",
+        "version": "v1",
+        "source_sha256": "fc132ca4fc2b5176d75dffb1362159e79e2abcffc3efea650ca95c373b2602d3"
+      }
+    }
+  },
+  "originals": {
+    "target": {
+      "source_id": "handoff-criteria-note",
+      "version": "v1",
+      "scope": {
+        "tenant": "delta-fiction",
+        "book": "handoff-a",
+        "mandate_id": "exercise-a"
+      },
+      "effective_at": "2026-06-01T09:00:00Z",
+      "known_at": "2026-06-03T19:00:00+08:00",
+      "text": "Fictional desk review · Initial handoff criterion: Completeness means each unresolved item has a source link.\nEnd of fictional note.",
+      "source_sha256": "bbff4c542c2fe8b0ba009931d054f787059fa59c802bf0fd1d70209d73027344",
+      "literal_span": {
+        "start_byte": 52,
+        "end_byte": 110,
+        "quote": "Completeness means each unresolved item has a source link."
+      }
+    },
+    "sibling": {
+      "source_id": "archive-index-note",
+      "version": "v1",
+      "scope": {
+        "tenant": "delta-fiction",
+        "book": "archive-b",
+        "mandate_id": "exercise-b"
+      },
+      "effective_at": "2026-06-02T09:00:00Z",
+      "known_at": "2026-06-03T10:00:00Z",
+      "text": "Fictional archive review · Index criterion: The archive index counts numbered summaries by shelf, with no handoff review dependency.\nEnd of fictional note.",
+      "source_sha256": "fc132ca4fc2b5176d75dffb1362159e79e2abcffc3efea650ca95c373b2602d3",
+      "literal_span": {
+        "start_byte": 45,
+        "end_byte": 133,
+        "quote": "The archive index counts numbered summaries by shelf, with no handoff review dependency."
+      }
+    }
+  },
+  "candidates": {
+    "correction": {
+      "source_id": "handoff-criteria-note",
+      "version": "v2",
+      "scope": {
+        "tenant": "delta-fiction",
+        "book": "handoff-a",
+        "mandate_id": "exercise-a"
+      },
+      "effective_at": "2026-06-01T09:00:00Z",
+      "known_at": "2026-06-10T20:00:00+08:00",
+      "text": "Fictional desk review · Corrected handoff criterion: Completeness means each unresolved item has a named next reviewer; source links are context.\nEnd of fictional note.",
+      "source_sha256": "e66d2b33501344e7b535515c9c83f8e93f7fb1c488e909e9312976185046a729",
+      "literal_span": {
+        "start_byte": 54,
+        "end_byte": 146,
+        "quote": "Completeness means each unresolved item has a named next reviewer; source links are context."
+      },
+      "supersedes": {
+        "source_id": "handoff-criteria-note",
+        "version": "v1",
+        "source_sha256": "bbff4c542c2fe8b0ba009931d054f787059fa59c802bf0fd1d70209d73027344"
+      }
+    },
+    "missing": null,
+    "foreign": {
+      "source_id": "handoff-criteria-note",
+      "version": "v2",
+      "scope": {
+        "tenant": "delta-fiction",
+        "book": "other-book",
+        "mandate_id": "exercise-a"
+      },
+      "effective_at": "2026-06-01T09:00:00Z",
+      "known_at": "2026-06-10T20:00:00+08:00",
+      "text": "Fictional desk review · Corrected handoff criterion: Completeness means each unresolved item has a named next reviewer; source links are context.\nEnd of fictional note.",
+      "source_sha256": "e66d2b33501344e7b535515c9c83f8e93f7fb1c488e909e9312976185046a729",
+      "literal_span": {
+        "start_byte": 54,
+        "end_byte": 146,
+        "quote": "Completeness means each unresolved item has a named next reviewer; source links are context."
+      },
+      "supersedes": {
+        "source_id": "handoff-criteria-note",
+        "version": "v1",
+        "source_sha256": "bbff4c542c2fe8b0ba009931d054f787059fa59c802bf0fd1d70209d73027344"
+      }
+    },
+    "post-cut": {
+      "source_id": "handoff-criteria-note",
+      "version": "v2",
+      "scope": {
+        "tenant": "delta-fiction",
+        "book": "handoff-a",
+        "mandate_id": "exercise-a"
+      },
+      "effective_at": "2026-06-01T09:00:00Z",
+      "known_at": "2026-06-10T20:00:00.000001+08:00",
+      "text": "Fictional desk review · Corrected handoff criterion: Completeness means each unresolved item has a named next reviewer; source links are context.\nEnd of fictional note.",
+      "source_sha256": "e66d2b33501344e7b535515c9c83f8e93f7fb1c488e909e9312976185046a729",
+      "literal_span": {
+        "start_byte": 54,
+        "end_byte": 146,
+        "quote": "Completeness means each unresolved item has a named next reviewer; source links are context."
+      },
+      "supersedes": {
+        "source_id": "handoff-criteria-note",
+        "version": "v1",
+        "source_sha256": "bbff4c542c2fe8b0ba009931d054f787059fa59c802bf0fd1d70209d73027344"
+      }
+    },
+    "unverifiable": {
+      "source_id": "handoff-criteria-note",
+      "version": "v2",
+      "scope": {
+        "tenant": "delta-fiction",
+        "book": "handoff-a",
+        "mandate_id": "exercise-a"
+      },
+      "effective_at": "2026-06-01T09:00:00Z",
+      "known_at": "2026-06-10T20:00:00+08:00",
+      "text": "Fictional desk review · Corrected handoff criterion: Completeness means each unresolved item has a named next reviewer; source links are context.\nEnd of fictional note.",
+      "source_sha256": "e66d2b33501344e7b535515c9c83f8e93f7fb1c488e909e9312976185046a729",
+      "literal_span": {
+        "start_byte": 55,
+        "end_byte": 146,
+        "quote": "Completeness means each unresolved item has a named next reviewer; source links are context."
+      },
+      "supersedes": {
+        "source_id": "handoff-criteria-note",
+        "version": "v1",
+        "source_sha256": "bbff4c542c2fe8b0ba009931d054f787059fa59c802bf0fd1d70209d73027344"
+      }
+    },
+    "future-effective": {
+      "source_id": "handoff-criteria-note",
+      "version": "v2",
+      "scope": {
+        "tenant": "delta-fiction",
+        "book": "handoff-a",
+        "mandate_id": "exercise-a"
+      },
+      "effective_at": "2026-06-11T09:00:00Z",
+      "known_at": "2026-06-10T20:00:00+08:00",
+      "text": "Fictional desk review · Corrected handoff criterion: Completeness means each unresolved item has a named next reviewer; source links are context.\nEnd of fictional note.",
+      "source_sha256": "e66d2b33501344e7b535515c9c83f8e93f7fb1c488e909e9312976185046a729",
+      "literal_span": {
+        "start_byte": 54,
+        "end_byte": 146,
+        "quote": "Completeness means each unresolved item has a named next reviewer; source links are context."
+      },
+      "supersedes": {
+        "source_id": "handoff-criteria-note",
+        "version": "v1",
+        "source_sha256": "bbff4c542c2fe8b0ba009931d054f787059fa59c802bf0fd1d70209d73027344"
+      }
+    }
+  }
+}

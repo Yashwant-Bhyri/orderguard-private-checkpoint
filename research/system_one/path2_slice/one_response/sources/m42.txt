@@ -1,0 +1,6 @@
+Source S4 | Municipal lantern register
+Requested: North Depot / lantern L-17 / cut 12 / original request N34
+Returned record: South Depot / lantern L-17 / cut 12
+Scope check: returned depot differs from the requested depot.
+Inspection entry on returned record: cleared for issue.
+Notification on returned record: delivered for South Depot request S34.

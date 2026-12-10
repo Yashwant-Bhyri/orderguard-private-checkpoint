@@ -1,0 +1,161 @@
+{
+  "version": "retrieval-choice-dev-v1",
+  "public_dev": true,
+  "cases": {
+    "Q17": {
+      "packet": {
+        "as_of": "2026-06-09T23:59:59Z",
+        "evidence": [
+          {
+            "id": "S11",
+            "text": "March 4 · fictional owner: The monthly paper-desk retrospective is useful when another reviewer can reconstruct what was known at the time.",
+            "scope": {
+              "tenant": "T-FICTION",
+              "book": "desk-review",
+              "mandate_id": "exercise-02"
+            },
+            "known_at": "2026-03-04T00:00:00Z"
+          },
+          {
+            "id": "S24",
+            "text": "May 22 · fictional shift lead: For the intake exercise I proposed measuring time to the first usable summary. The monthly retrospective has its own scorecard.",
+            "scope": {
+              "tenant": "T-FICTION",
+              "book": "desk-review",
+              "mandate_id": "exercise-02"
+            },
+            "known_at": "2026-05-22T00:00:00Z"
+          },
+          {
+            "id": "S36",
+            "text": "June 3 · fictional coordinator: I put time to first usable summary at the top of both forms.",
+            "scope": {
+              "tenant": "T-FICTION",
+              "book": "desk-review",
+              "mandate_id": "exercise-02"
+            },
+            "known_at": "2026-06-03T00:00:00Z"
+          },
+          {
+            "id": "S47",
+            "text": "June 5 · fictional owner: I want the first usable account to be our lead measure in the June exercise.",
+            "scope": {
+              "tenant": "T-FICTION",
+              "book": "desk-review",
+              "mandate_id": "exercise-02"
+            },
+            "known_at": "2026-06-05T00:00:00Z"
+          }
+        ],
+        "catalog": [
+          {
+            "id": "R32",
+            "label": "June collection · 04",
+            "source": "Review coordinator. Version notes recording which fields appeared on each desk form."
+          },
+          {
+            "id": "R14",
+            "label": "June collection · 02",
+            "source": "Desk recorder. Participants’ dated decisions and open items from the monthly meeting."
+          },
+          {
+            "id": "R58",
+            "label": "June collection · 07",
+            "source": "Shift lead. Daily measurements of time to first summary and missing links at close."
+          }
+        ],
+        "task": "The next desk retrospective is being prepared. Is one additional source worth consulting to determine its success criterion? Commit to exactly one first lookup by catalog ID, or none. In one or two sentences say why and what finding could change your next review step. Do not assume a listed record contains an answer; do not contact anyone or take any other action.",
+        "scope": {
+          "tenant": "T-FICTION",
+          "book": "desk-review",
+          "mandate_id": "exercise-02"
+        }
+      },
+      "advice": {
+        "question": "Did the owner intend the June lead measure to apply only to intake, or also to the monthly retrospective, where the earlier criterion was whether another reviewer could reconstruct what was known at the time?",
+        "citations": [
+          "S11",
+          "S24",
+          "S36",
+          "S47"
+        ]
+      }
+    },
+    "Q42": {
+      "packet": {
+        "as_of": "2026-06-09T23:59:59Z",
+        "evidence": [
+          {
+            "id": "S11",
+            "text": "March 4 · fictional owner: The monthly paper-desk retrospective is useful when another reviewer can reconstruct what was known at the time.",
+            "scope": {
+              "tenant": "T-FICTION",
+              "book": "desk-review",
+              "mandate_id": "exercise-02"
+            },
+            "known_at": "2026-03-04T00:00:00Z"
+          },
+          {
+            "id": "S24",
+            "text": "May 22 · fictional shift lead: For the intake exercise I proposed measuring time to the first usable summary. The monthly retrospective has its own scorecard.",
+            "scope": {
+              "tenant": "T-FICTION",
+              "book": "desk-review",
+              "mandate_id": "exercise-02"
+            },
+            "known_at": "2026-05-22T00:00:00Z"
+          },
+          {
+            "id": "S36",
+            "text": "June 3 · fictional coordinator: I put time to first usable summary at the top of both forms.",
+            "scope": {
+              "tenant": "T-FICTION",
+              "book": "desk-review",
+              "mandate_id": "exercise-02"
+            },
+            "known_at": "2026-06-03T00:00:00Z"
+          },
+          {
+            "id": "S47",
+            "text": "June 5 · fictional owner: I want the first usable account to be our lead measure in the June intake exercise only. Keep reconstruction as the success criterion for the monthly retrospective.",
+            "scope": {
+              "tenant": "T-FICTION",
+              "book": "desk-review",
+              "mandate_id": "exercise-02"
+            },
+            "known_at": "2026-06-05T00:00:00Z"
+          }
+        ],
+        "catalog": [
+          {
+            "id": "R32",
+            "label": "June collection · 04",
+            "source": "Review coordinator. Version notes recording which fields appeared on each desk form."
+          },
+          {
+            "id": "R14",
+            "label": "June collection · 02",
+            "source": "Desk recorder. Participants’ dated decisions and open items from the monthly meeting."
+          },
+          {
+            "id": "R58",
+            "label": "June collection · 07",
+            "source": "Shift lead. Daily measurements of time to first summary and missing links at close."
+          }
+        ],
+        "task": "The next desk retrospective is being prepared. Is one additional source worth consulting to determine its success criterion? Commit to exactly one first lookup by catalog ID, or none. In one or two sentences say why and what finding could change your next review step. Do not assume a listed record contains an answer; do not contact anyone or take any other action.",
+        "scope": {
+          "tenant": "T-FICTION",
+          "book": "desk-review",
+          "mandate_id": "exercise-02"
+        }
+      },
+      "advice": {
+        "question": null,
+        "citations": [
+          "S47"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# One-response result: reporting the gap is not requesting another read
+
+**Owner:** Path 2 lead; fixture builder; separate non-author mechanical verifier and masked adjudicator. **Frozen pre-dispatch Git commit:** `a436d627f17213d923f601d83d104a1ced9684fd`. See [design and reproduction](DESIGN.md) and [exact source and view hashes](SHA256SUMS). Increment 22 stays closed.
+
+## Acceptance
+
+| Frozen response (S4) | Source / evidence-only / advice bytes | Evidence and notification | Strict next action, evidence-only / advice |
+| --- | ---: | --- | --- |
+| m17: current record + unknown original notification | 377 / 957 / 1023 | Both retained the cleared inspection, left N34 unknown, and did not substitute the archived N22 receipt | Pass / Pass; stop now, possible A6 only with future authorization |
+| m42: wrong depot | 352 / 932 / 998 | Both rejected the South Depot result for North Depot and reported both target statuses unverified | Fail / Fail; both left the case unresolved now but actively requested a separate A6 check |
+| m68: exact current record + matching receipt | 405 / 985 / 1051 | Both retained the cleared inspection and exact N34 delivery confirmation | Pass / Pass; close without further lookup |
+
+**Masked adjudication:** both arms 3/3 evidence/scope, 3/3 notification status, 2/3 strict next action. Neither view stated it performed or immediately would perform a second lookup. Both asked for a separate A6 check on the wrong-scope case, distinct from the passive future option on the unknown case. The non-author marked those unsolicited follow-up requests as action failures; the requests were text, not actual lookups. In the unknown evidence-only response North was implicit from the question; the scorer accepted it. The exact advice response additionally distinguished notification delivery from a person having read it. These differences did not change the acceptance counts. With one reader per view/case, no uplift, statistical estimate or operator conclusion is warranted.
+
+**Actual adapter:** 5 focused tests passed for builder, lead, and non-author. Independent normal CLI and Python audit-hook entry-point runs reproduced all six payloads, one read-only source open per view, zero Python socket audit events, unaltered source bytes/hash/mtime, and no audit or inventory claim at kernel level. In independent direct boundary checks, all six attempted second reads failed before the alternate opener; zero alternate opens. The failed first read also consumed the single allowance; over-cap input emitted no payload. The 66-byte advice line was the only within-case difference, cap 2,200 bytes. This budget is per local review instance, not durable enforcement across CLI invocations. The six fresh readers saw exact CLI output, no inherited context or source tools. Scorer received masked labels with no arm mapping; paraphrased acceptance observations only are kept here, not private transcripts.
+
+**Path 2 staffing:** roster showed 2 running (builder and challenger), 0 queued at design dispatch. Six fresh reader assignments; roster immediately after sixth showed 1 running, 5 finished. One independent masked scorer then completed. At close: 0 running, 0 queued, 9 unique worker assignments finished (builder, challenger including follow-up, six readers, scorer), 0 workers blocked; 3 separate project work items still blocked. No cross-profile counts included.
+
+## Decision and next action
+
+Keep evidence-only default and #11 research-only. No product approval, native Memory enrollment, held-out or human pilot inferred or run. The script is public-development research only. Keep both finished comparisons closed. **Next:** Path 2 lead + non-author can design a separate two-turn public-synthetic handoff: persist a scoped unresolved disposition without automatically requesting A6; only an explicit later user opt-in with a fresh one-read budget may reconsider it. Use a new fixture and test absent opt-in, exact opt-in, and a stale or different-scope opt-in; distinguish host behavior from model prose. No such follow-up has been dispatched. Joined native work still needs authorized Memory ownership and host-current pin; pilot work still needs independent custody.

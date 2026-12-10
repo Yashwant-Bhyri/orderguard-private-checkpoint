@@ -1,0 +1,619 @@
+{
+  "schema_version": 1,
+  "baseline": "0543f9c349fcf299a0107c6e6f819d97bcd3eaea",
+  "tasks": [
+    {
+      "id": "published-baseline",
+      "owner": "bud",
+      "state": "done",
+      "depends_on": [],
+      "summary": "Provide the evidence-only control and longer development history as the pilot baseline.",
+      "evidence": [
+        "082dbddf2a1b53935b790d2595269c50488bf486",
+        "research/system_one/path2_slice/README.md",
+        "worker-notes/RESUME.md"
+      ]
+    },
+    {
+      "id": "blinded-eval-export",
+      "owner": "sol-export-worker",
+      "state": "done",
+      "depends_on": [
+        "published-baseline"
+      ],
+      "summary": "Export comparable case-blind development packets with opaque identifiers and no method or condition metadata for scorers.",
+      "evidence": [
+        "research/system_one/path2_slice/trial_export.py",
+        "python/tests/review/test_path2_trial_export.py",
+        "Export author reports 20 focused and shadow regression tests passed; non-author verification tracked separately.",
+        "Lead used the CLI on opaque public development case-014: question, evidence and time matched across surfaces; advice had six neutral exact citations and did not expose the request digest."
+      ]
+    },
+    {
+      "id": "rubric-quality-gates",
+      "owner": "astra-research-architect",
+      "state": "done",
+      "depends_on": [
+        "published-baseline"
+      ],
+      "summary": "Define decision-change, interruption, support, abstention and blinding gates without using exact wording as an oracle.",
+      "evidence": [
+        "research/system_one/path2_slice/operator_trial_design.md"
+      ]
+    },
+    {
+      "id": "anonymous-eval-feasibility",
+      "owner": "astra-scientific-challenger",
+      "state": "done",
+      "depends_on": [
+        "published-baseline"
+      ],
+      "summary": "Audit anonymous evaluation feasibility: public source-ID prefixes and source-linkable digests cue conditions; use neutral references, one-root-per-scorer partitions, a steward-only crosswalk, and isolated unseen roots. Real custody remains a separate pilot gate.",
+      "evidence": [
+        "082dbddf2a1b53935b790d2595269c50488bf486:research/system_one/path2_slice/long_dev_cases.json",
+        "082dbddf2a1b53935b790d2595269c50488bf486:python/orderguard_review/purpose_shadow.py"
+      ]
+    },
+    {
+      "id": "unseen-root-custody",
+      "owner": "sol-custody-steward",
+      "state": "done",
+      "depends_on": [
+        "published-baseline"
+      ],
+      "summary": "Define distinct 120–180-day scenario families and an independent custody procedure; keep held-out examples and labels out of Git.",
+      "evidence": [
+        "research/system_one/path2_slice/trial_custody.md",
+        "Steward verified dummy manifest and local reference links; no actual held-out roots or labels created."
+      ]
+    },
+    {
+      "id": "queue-checker",
+      "owner": "bud",
+      "state": "done",
+      "depends_on": [
+        "published-baseline"
+      ],
+      "summary": "Implement a read-only gate for queue validation, completed prerequisites and next runnable work.",
+      "evidence": [
+        "scripts/path2_queue.py",
+        "python/tests/review/test_path2_queue.py",
+        "Six focused tests and explicit-active, no-observation, and invalid-observation CLI checks independently passed.",
+        "worker-notes/WORK_LOOP.md"
+      ]
+    },
+    {
+      "id": "iteration-orchestration",
+      "owner": "central-orchestrator",
+      "state": "done",
+      "depends_on": [
+        "published-baseline"
+      ],
+      "summary": "Reconciled named owner reports, routed non-author checks, captured the integration defect and verified repair, and handed off the eligible assignment dry run. No agent represents ongoing work.",
+      "evidence": [
+        "worker-notes/RESUME.md",
+        "worker-notes/WORK_LOOP.md",
+        "worker-notes/QUEUE.json"
+      ]
+    },
+    {
+      "id": "independent-design-review",
+      "owner": "astra-scientific-challenger",
+      "state": "done",
+      "depends_on": [
+        "rubric-quality-gates",
+        "anonymous-eval-feasibility"
+      ],
+      "summary": "Non-author review found three pilot gates to reconcile: separate eight-root feasibility and 30-root confirmation estimands, require more wins than losses with safety veto first, and prespecify balanced reader assignment and crossed reader/root analysis.",
+      "evidence": [
+        "research/system_one/path2_slice/operator_trial_design.md",
+        "research/system_one/path2_slice/trial_custody.md",
+        "worker-notes/RESUME.md"
+      ]
+    },
+    {
+      "id": "independent-export-review",
+      "owner": "sol-independent-reviewer",
+      "state": "done",
+      "depends_on": [
+        "blinded-eval-export",
+        "rubric-quality-gates"
+      ],
+      "summary": "Independently reproduced equal packet content, exact reference normalization, stale/malformed rejection and focused tests; verified visible prose can still disclose method hints or another case’s digest.",
+      "evidence": [
+        "research/system_one/path2_slice/trial_export.py",
+        "python/tests/review/test_path2_trial_export.py",
+        "Non-author passed 20 focused tests and checked all five development fixtures; reproducible prose leak findings are tracked in the follow-up."
+      ]
+    },
+    {
+      "id": "reconcile-trial-protocols",
+      "owner": "astra-research-architect",
+      "state": "done",
+      "depends_on": [
+        "independent-design-review",
+        "unseen-root-custody"
+      ],
+      "summary": "Non-author rechecked aligned feasibility and 30-root confirmation cohorts, one frozen primary cut per root, separate siblings, and matching clear denominator. Protocol only; no study ran.",
+      "evidence": [
+        "research/system_one/path2_slice/operator_trial_design.md",
+        "research/system_one/path2_slice/trial_custody.md"
+      ]
+    },
+    {
+      "id": "export-leakage-hardening",
+      "owner": "sol-export-worker",
+      "state": "done",
+      "depends_on": [
+        "independent-export-review"
+      ],
+      "summary": "Non-author verified all four witnessed prose leaks now reject without echo. Manual screening still applies to implicit cues and diagnostics stay private.",
+      "evidence": [
+        "research/system_one/path2_slice/trial_export.py",
+        "python/tests/review/test_path2_trial_export.py",
+        "Author reports 25 focused export/shadow tests passed; verification of the fixes tracked separately.",
+        "Non-author rechecked all four original probes and passed the 41-test combined exporter/scorer suite."
+      ]
+    },
+    {
+      "id": "scorer-parcel",
+      "owner": "sol-custody-steward",
+      "state": "done",
+      "depends_on": [
+        "rubric-quality-gates"
+      ],
+      "summary": "Non-author verified the clean sibling now preserves its valid admitted phrase and renders the same scorer-only record for evidence-only, direct and decision-fork. Explicit cue checks remain; empty attribution and semantic quality still require judging.",
+      "evidence": [
+        "research/system_one/path2_slice/scorer_parcel.py",
+        "python/tests/review/test_path2_scorer_parcel.py",
+        "Lead’s public-development CLI smoke produced byte-identical scorer parcels for the same evidence and decision on both surfaces, with six neutral references and no case, card or assignment keys.",
+        "Scorer parcel author passed 22 focused tests. Non-author verified both exporter and scorer in 41 combined tests.",
+        "Non-author cross-tool probe found the clean sibling rejected; phrase came from admitted evidence, not trial metadata.",
+        "Author reports the actual case-051 regression retained legitimate source prose and produced identical records for both arms; 48 targeted tests passed.",
+        "Lead reran the full targeted queue/export/scorer/purpose suite after the repair: 60 passed.",
+        "Non-author reran the three case-051 surfaces with distinct presentation IDs: scorer bytes matched, exact C04 was preserved, and explicit method/model/hash and generic operator-prose cues still reject without echo. Combined exporter/scorer: 48 passed."
+      ]
+    },
+    {
+      "id": "public-dev-parcel-smoke",
+      "owner": "sol-independent-reviewer",
+      "state": "done",
+      "depends_on": [
+        "independent-export-review",
+        "scorer-parcel",
+        "export-leakage-hardening"
+      ],
+      "summary": "Independent cross-tool probes now cover all five public development fixtures. Equal inputs and decisions produced matched scorer records across surfaces; the clean sibling's legitimate domain phrase survived. No held-out claim.",
+      "evidence": [
+        "research/system_one/path2_slice/trial_export.py",
+        "research/system_one/path2_slice/scorer_parcel.py",
+        "Four original fixtures matched all three surfaces on independent probe. After fixing case-051, non-author independently matched all three surfaces for that fixture too. Combined exporter/scorer: 48; lead full targeted suite: 60."
+      ]
+    },
+    {
+      "id": "public-dev-assignment-dry-run",
+      "owner": "sol-assignment-worker",
+      "state": "done",
+      "depends_on": [
+        "public-dev-parcel-smoke",
+        "reconcile-trial-protocols"
+      ],
+      "summary": "Local fictional-reader CLI produced balanced opaque assignments on five public cuts. Timezone-aware cutoff checks and fail-closed output were independently verified.",
+      "evidence": [
+        "Lead exercised actual CLI with five frozen public exports, three roots and four readers: 10 parcels, both surfaces per cut, no repeated root within a reader, per-reader and per-position imbalance at most one, deterministic route replay with fresh opaque IDs, and crosswalk absent from evaluator parcels. Author tests and non-author review are distinct gates.",
+        "research/system_one/path2_slice/trial_assignment.py",
+        "python/tests/review/test_path2_trial_assignment.py",
+        "Author reports 34 focused combined passes; exact 4×4 balance, sibling and prior-exposure disjointness, duplicate primary, impossible capacities, and unsafe output placement tested.",
+        "Lead's initial targeted umbrella passed 75 before independent adversarial probe. That probe demonstrated both surfaces carrying the same post-cut known_at still emitted output; passing narrow tests did not close the cutoff boundary.",
+        "Author reports 40 focused tests after repair, including equal offset instant, one microsecond after cut, and no output for malformed or post-cut timestamps.",
+        "Lead reran five-file targeted suite after repair: 81 passed."
+      ]
+    },
+    {
+      "id": "custody-boundary-preflight",
+      "owner": "sol-custody-steward",
+      "state": "done",
+      "depends_on": [
+        "unseen-root-custody",
+        "anonymous-eval-feasibility",
+        "reconcile-trial-protocols"
+      ],
+      "summary": "Negative preflight: available same-account shared execution let a separate task read a harmless steward sentinel behind owner-only modes. Dummy removed; no held-out content existed.",
+      "evidence": [
+        "worker-notes/RESUME.md",
+        "Separate task independently verified readability in the available shared mount, and verified dummy absent after the steward cleaned up."
+      ]
+    },
+    {
+      "id": "independent-assignment-review",
+      "owner": "non-author-assignment-reviewer",
+      "state": "done",
+      "depends_on": [
+        "public-dev-assignment-dry-run",
+        "assignment-constraint-audit"
+      ],
+      "summary": "Independently verified assignment balance, disjoint roots and opaque parcels; reproduced cutoff flaw, then proved repair on actual CLI. Tested equivalent timezone offsets and a one-microsecond post-cut rejection with no output.",
+      "evidence": [
+        "research/system_one/path2_slice/trial_assignment.py",
+        "python/tests/review/test_path2_trial_assignment.py",
+        "Independent final recheck: actual public manifest emits 10 valid parcels; original matched 2099 and +1 µs probes both exit 2 with no outputs. +08:00 equivalent accepted and preserved; 21 focused tests passed."
+      ]
+    },
+    {
+      "id": "assignment-constraint-audit",
+      "owner": "astra-scientific-challenger",
+      "state": "done",
+      "depends_on": [
+        "reconcile-trial-protocols",
+        "public-dev-parcel-smoke"
+      ],
+      "summary": "Non-author identified total-only balancing as order-confounded and specified per-reader/per-position controls, disjoint roots per reader, and hard infeasibility/eligibility gates.",
+      "evidence": [
+        "worker-notes/RESUME.md",
+        "research/system_one/path2_slice/operator_trial_design.md"
+      ]
+    },
+    {
+      "id": "adjudication-accounting-design",
+      "owner": "astra-research-architect",
+      "state": "done",
+      "depends_on": [
+        "reconcile-trial-protocols",
+        "scorer-parcel"
+      ],
+      "summary": "Proposed primary-pair and manifest checks, explicit timeout and contact accounting, introduced-miss veto, and duplicate/digest/leak/unknown invalidation. Design only; arithmetic implementation still gated.",
+      "evidence": [
+        "worker-notes/RESUME.md",
+        "research/system_one/path2_slice/operator_trial_design.md"
+      ]
+    },
+    {
+      "id": "public-dev-adjudication-dry-run",
+      "owner": "adjudication-tool-worker",
+      "state": "done",
+      "depends_on": [
+        "independent-assignment-review",
+        "reconcile-trial-protocols",
+        "adjudication-accounting-design"
+      ],
+      "summary": "Independently verified paired accounting on fabricated public-development receipts, including retained timeouts, clear-only contact burden, quarantine, role separation and diagnostic isolation. No semantic or human result.",
+      "evidence": [
+        "research/system_one/path2_slice/trial_adjudication.py",
+        "python/tests/review/test_path2_trial_adjudication.py",
+        "Non-author exercised an actual five-cut allocator receipt and an independent fabricated eight-primary plus diagnostic run; both witnessed gaps rejected after repair. Non-author focused suite 55 passed; lead six-file targeted suite 115 passed."
+      ]
+    },
+    {
+      "id": "unseen-custody-setup",
+      "owner": "bud-and-independent-steward",
+      "state": "waiting",
+      "depends_on": [
+        "unseen-root-custody",
+        "anonymous-eval-feasibility",
+        "independent-design-review",
+        "reconcile-trial-protocols",
+        "custody-boundary-preflight"
+      ],
+      "summary": "Available shared execution failed the harmless sentinel-denial check; the steward and builder used the same effective account. Require a separately controlled custodian/runner route with an actual unwanted-role read denial before creating sealed material.",
+      "evidence": [
+        "worker-notes/RESUME.md"
+      ]
+    },
+    {
+      "id": "unseen-pilot",
+      "owner": "bud-and-independent-steward",
+      "state": "queued",
+      "depends_on": [
+        "independent-export-review",
+        "anonymous-eval-feasibility",
+        "unseen-root-custody",
+        "independent-design-review",
+        "unseen-custody-setup"
+      ],
+      "summary": "Run only after a viable isolation decision and real custody are independently verified; otherwise document the remaining gate before any comparative claim."
+    },
+    {
+      "id": "scheduled-resume-orchestration",
+      "owner": "central-orchestrator",
+      "state": "done",
+      "depends_on": [
+        "iteration-orchestration"
+      ],
+      "summary": "Observed first 30-minute scheduled resume at 10:00 UTC, reconciled owners and negative custody, recorded non-author defect/repair, and handed off the public adjudication dry run with no continuous liveness claim.",
+      "evidence": [
+        "worker-notes/RESUME.md",
+        "worker-notes/QUEUE.json"
+      ]
+    },
+    {
+      "id": "native-shadow-source-preflight",
+      "owner": "central-orchestrator-and-bud",
+      "state": "done",
+      "depends_on": [
+        "published-baseline"
+      ],
+      "summary": "Actual pinned synthetic paper shadow returns an original hold and separate current cancellation while withholding wrong-scope or unavailable orders. Paper and Memory demo fixtures are not causally linked.",
+      "evidence": [
+        "worker-notes/RESUME.md",
+        "research/memory_architecture/w1_native_v2_review_demo/README.md",
+        "receiver/bridge/paper-v2-shadow.mjs"
+      ]
+    },
+    {
+      "id": "native-shadow-advisory-dry-run",
+      "owner": "native-shadow-tool-worker",
+      "state": "done",
+      "depends_on": [
+        "public-dev-adjudication-dry-run",
+        "native-shadow-source-preflight"
+      ],
+      "summary": "Independently verified opt-in local paper review through the actual native reader on the packaged synthetic fixture. Reports archived hold vs current local cancellation, unknown delivery and purpose, and a single relevant owner-source step. Wrong scope/missing order withhold facts without effects.",
+      "evidence": [
+        "research/system_one/path2_slice/native_paper_review.py",
+        "python/tests/review/test_path2_native_paper_review.py",
+        "Independent real Node call for all three statuses; exact source hashes/no sidecars unchanged and tampered scope replica rejected before launch. Non-author 13 focused tests; lead 128 targeted tests."
+      ]
+    },
+    {
+      "id": "scoped-owner-source-positive-control",
+      "owner": "purpose-evidence-worker",
+      "state": "done",
+      "depends_on": [
+        "native-shadow-advisory-dry-run"
+      ],
+      "summary": "Independently verified separate fictional owner-source binding. Matching note admits at the owner cutoff; wrong-book and late-at-early-cut output disclose no owner metadata. Later owner cut admits the same late note without changing early output or native O1. No advice or real source identity proven.",
+      "evidence": [
+        "research/system_one/path2_slice/owner_source_sandbox.py",
+        "research/system_one/path2_slice/owner_source_sandbox_fixture.json",
+        "python/tests/review/test_path2_owner_source_sandbox.py",
+        "Non-author reproduced the matrix, exact canonical hashes, and tamper/override/symlink rejection; 30 focused passed. Lead targeted umbrella: 139 passed."
+      ]
+    },
+    {
+      "id": "public-dev-retrieval-choice-smoke",
+      "owner": "astra-research-architect-and-non-author-reviewer",
+      "state": "done",
+      "depends_on": [
+        "scoped-owner-source-positive-control"
+      ],
+      "summary": "One verified fictional first-lookup comparison: both views selected the relevant meeting record when ambiguous; neither initiated a needless lookup when clear. Fresh arm-hidden evaluator accepted all four. Keep evidence-only; study is diagnostic, not efficacy.",
+      "evidence": [
+        "research/system_one/path2_slice/retrieval_choice/protocol.md",
+        "research/system_one/path2_slice/retrieval_choice/RESULTS.md",
+        "python/tests/review/test_path2_retrieval_choice.py",
+        "Non-author verified independent evidence/full view seals and exact one-record reveal; 32 focused. Lead 160 targeted."
+      ]
+    },
+    {
+      "id": "public-dev-correction-review-delta",
+      "owner": "native-review-worker-and-non-author",
+      "state": "done",
+      "depends_on": [
+        "public-dev-retrieval-choice-smoke",
+        "native-shadow-advisory-dry-run"
+      ],
+      "summary": "Independently verified exact v1 and v2 quote spans at separate knowledge cuts for fixed effective review, linked scope-only recheck, and byte-identical archive/disjoint sibling. No applicable successor means unavailable, no global no-change assurance.",
+      "evidence": [
+        "research/system_one/path2_slice/correction_review_delta.py",
+        "research/system_one/path2_slice/correction_review_delta_fixture.json",
+        "python/tests/review/test_path2_correction_review_delta.py",
+        "Non-author independent actual CLI and 35 focused tests; lead 171 targeted. Re-pinned wrong predecessor, raw alteration and wrong scope/time/span stayed fail-closed."
+      ]
+    },
+    {
+      "id": "public-dev-correction-handoff-first-read",
+      "owner": "research-architect-and-fresh-non-author-reader",
+      "state": "done",
+      "depends_on": [
+        "public-dev-correction-review-delta"
+      ],
+      "summary": "Fresh proxy read caught misleading sibling-current label; explicit archival-only status and requested vs verified cuts added only to sibling-current envelope. Fresh follow-ups correctly distinguished archive and no later check; command still sets expectation. Sealed packet remains unchanged.",
+      "evidence": [
+        "research/system_one/path2_slice/correction_review_delta.py",
+        "python/tests/review/test_path2_correction_review_delta.py",
+        "Non-author actual 36-output matrix: 30 unchanged bytes, six archive packets/digests identical, outer-only change. 11 focused and 171 lead targeted tests.",
+        "Additional owner-requested independent reader with CLI outputs alone identified linked review and cuts, preserved sibling boundary, and distinguished unavailable from unchanged."
+      ]
+    },
+    {
+      "id": "public-dev-long-journey-evidence-coverage",
+      "owner": "research-architect+evidence-compiler-worker+non-author",
+      "state": "done",
+      "depends_on": [
+        "public-dev-correction-handoff-first-read",
+        "scoped-owner-source-positive-control"
+      ],
+      "summary": "Verified scoped and cut-specific declared evidence assembly from distinct pinned source files in the 142/145-day Mina and 143-day Leena cases. Required proof missing surfaces a safe locator/opaque reference without a partial packet; no causal/native/semantic claim.",
+      "evidence": [
+        "research/system_one/path2_slice/long_coverage/compile_review.py",
+        "research/system_one/path2_slice/long_coverage/fixture/README.md",
+        "python/tests/review/test_path2_long_coverage.py",
+        "Independent actual CLI open tracing, all 19 exact spans, missing/altered no packet, archive and sibling stable; 28 focused and 188 lead targeted tests."
+      ]
+    },
+    {
+      "id": "public-dev-required-context-budget",
+      "owner": "evidence-compiler-worker-and-non-author",
+      "state": "done",
+      "depends_on": [
+        "public-dev-long-journey-evidence-coverage"
+      ],
+      "summary": "At 4127 canonical UTF-8 bytes, exact required later Mina packet; 4126 blocks with no packet. Optional verified P08 requires total 4601 and never replaces required proof. Original unbudgeted output byte-identical.",
+      "evidence": [
+        "research/system_one/path2_slice/long_coverage/compile_review.py",
+        "research/system_one/path2_slice/long_coverage/fixture/chapter-extra.txt",
+        "python/tests/review/test_path2_long_coverage.py",
+        "Non-author actual CLI/observed opens and canonical bytes of all four boundaries; 41 focused, lead 201 targeted."
+      ]
+    },
+    {
+      "id": "public-dev-capacity-recovery-handoff",
+      "owner": "evidence-compiler-worker-and-non-author",
+      "state": "done",
+      "depends_on": [
+        "public-dev-required-context-budget"
+      ],
+      "summary": "Verified explicit distinct coordinator-reports route with P04+P06 1361-byte closure, separate scope-equivalent cut/digest, no broad fallback or owner inference. Fresh reader distinguished what remains unanswered. Original broad output unchanged.",
+      "evidence": [
+        "research/system_one/path2_slice/long_coverage/review_handoff.py",
+        "research/system_one/path2_slice/long_coverage/fixture/case-reported-scorecard-scope.json",
+        "python/tests/review/test_path2_capacity_handoff.py",
+        "Actual broad/narrow open trace, one-under/missing-source result and fresh first-read passed. Non-author 41 focused; lead 212 targeted."
+      ]
+    },
+    {
+      "id": "public-dev-verified-evidence-intake",
+      "owner": "evidence-intake-worker-and-non-author",
+      "state": "done",
+      "depends_on": [
+        "public-dev-capacity-recovery-handoff"
+      ],
+      "summary": "Owner-requested local receiving-side acceptance: identical scope, cut and 4127-byte cap accept matching offers only. Authentic/relabelled narrow cannot pass as broad; self-rehashed incomplete broad rejected. Explicit evidence-only; not native receiver.",
+      "evidence": [
+        "research/system_one/path2_slice/long_coverage/receive_evidence.py",
+        "python/tests/review/test_path2_verified_evidence_intake.py",
+        "Genuine producer→consumer positive/negative CLI; wrong-route and pinned-closure failures exit 2 with no stdout. Independent 70 focused, lead 241 targeted."
+      ]
+    },
+    {
+      "id": "path2-maintainer-acceptance-handoff",
+      "owner": "path-2-lead-and-independent-reviewer",
+      "state": "done",
+      "depends_on": [
+        "public-dev-verified-evidence-intake"
+      ],
+      "summary": "Prepare a single reproducible PR #3 handoff for a future explicitly approved read-only native contract: local controls, exact request selector/scope/clocks, required source coverage and cap, independent wrong-link/no-effect proof and named maintainer re-entry condition. No outreach, external PR assumptions, branch/default change or further synthetic reruns if already concrete.",
+      "evidence": [
+        "worker-notes/MEMORY_MAINTAINER_ACCEPTANCE.md",
+        "Non-author ran the literal Bash recipe on the identical tracked tree, recomputed both documented digests, confirmed unchanged 4127/1361-byte receipts and same-cap wrong-route rejection with exit 2 and zero stdout.",
+        "Orchestrator verified remote draft and found no authorized successor without maintainer contract or independent custody."
+      ]
+    },
+    {
+      "id": "path2-exact-11-research-verdict",
+      "owner": "path-2-lead-and-independent-reviewer",
+      "state": "done",
+      "depends_on": [
+        "path2-maintainer-acceptance-handoff"
+      ],
+      "summary": "Exact Memory #11 contract accepted for bounded full-source research, not native or product adoption.",
+      "evidence": [
+        "worker-notes/MEMORY_CONTRACT_11_VERDICT.md",
+        "Exact consumer positives match frozen full-source fixture; rehashed wrong cut, narrower, and incomplete exit 2 with zero stdout; fixed pin only rejects a substituted same-literal occurrence."
+      ]
+    },
+    {
+      "id": "path2-source-occurrence-discriminator",
+      "owner": "path-2-lead-and-independent-reviewer",
+      "state": "done",
+      "depends_on": [
+        "path2-exact-11-research-verdict"
+      ],
+      "summary": "Investigate a separate bounded read-only occurrence check without changing #11 or defaults; chose host-enrolled revision/source/byte range.",
+      "evidence": [
+        "worker-notes/SOURCE_OCCURRENCE_OPTIONS.md",
+        "research/system_one/path2_slice/occurrence_probe/test_occurrence.py"
+      ]
+    },
+    {
+      "id": "path2-source-revision-reenrollment",
+      "owner": "path-2-lead-and-independent-reviewer",
+      "state": "done",
+      "depends_on": [
+        "path2-source-occurrence-discriminator"
+      ],
+      "summary": "Separate fictional r1/r2 test keeps the literal at the old offset while moving the intended occurrence. No silent enrollment update.",
+      "evidence": [
+        "research/system_one/path2_slice/occurrence_probe/test_source_revision.py",
+        "worker-notes/RESUME.md#increment-18-source-revision-requires-fresh-enrollment"
+      ]
+    },
+    {
+      "id": "path2-receiver-enrollment-withholding",
+      "owner": "path-2-lead-and-independent-reviewer",
+      "state": "done",
+      "depends_on": [
+        "path2-source-revision-reenrollment"
+      ],
+      "summary": "Test-only host-supplied receiver eligibility. One withdrawn required occurrence withholds the complete current packet before any source reads, without mutating source/revision/archive.",
+      "evidence": [
+        "research/system_one/path2_slice/occurrence_probe/test_receiver_withdrawal.py",
+        "worker-notes/RESUME.md#increment-19-receiver-withdrawal-without-a-source-change"
+      ]
+    },
+    {
+      "id": "path2-enrollment-role-separation",
+      "owner": "path-2-lead-and-independent-reviewer",
+      "state": "done",
+      "depends_on": [
+        "path2-receiver-enrollment-withholding"
+      ],
+      "summary": "Five first-run synthetic cases pin the source and receiver records independently, reject role substitution, and refuse approval for a different subject or a current withdrawal.",
+      "evidence": [
+        "research/system_one/path2_slice/occurrence_probe/test_enrollment_roles.py",
+        "worker-notes/RESUME.md#increment-20-separate-source-and-receiver-records"
+      ]
+    },
+    {
+      "id": "public-dev-materiality-first-read",
+      "owner": "path-2-lead-and-independent-adjudicator",
+      "state": "done",
+      "depends_on": [
+        "public-dev-correction-handoff-first-read"
+      ],
+      "summary": "Eight fresh single-view internal reads of four public materiality cases. One label difference, no operational reopen/no-reopen difference; keep evidence-only.",
+      "evidence": [
+        "research/system_one/path2_slice/materiality_contrast/FIRST_READ_RESULT.md",
+        "Frozen preflight commit 4d77313c8fcce5b1d2cc6d1f3240aa02c7f96a6e"
+      ]
+    },
+    {
+      "id": "public-dev-materiality-source-choice",
+      "owner": "path-2-lead-and-independent-adjudicator",
+      "state": "done",
+      "depends_on": [
+        "public-dev-materiality-first-read"
+      ],
+      "summary": "New domain and real first-source distinction; six single-view synthetic readings and non-author score all 3/3 per arm, no added advice value.",
+      "evidence": [
+        "research/system_one/path2_slice/source_choice/FIRST_SOURCE_RESULT.md",
+        "Frozen fixture commit 22cb9f3d7fdee034f103d38250f88aa267cdf14a"
+      ]
+    },
+    {
+      "id": "public-dev-one-response-stop-revise",
+      "owner": "path-2-lead-and-independent-adjudicator",
+      "state": "done",
+      "depends_on": [
+        "public-dev-materiality-source-choice"
+      ],
+      "summary": "One actual local source per CLI view; six readers, both arms 3/3 scope, 3/3 notification, 2/3 strict next action; wrong-scope readers request separate A6. Evidence-only unchanged.",
+      "evidence": [
+        "research/system_one/path2_slice/one_response/ONE_RESPONSE_RESULT.md",
+        "Frozen fixture commit a436d627f17213d923f601d83d104a1ced9684fd"
+      ]
+    },
+    {
+      "id": "public-dev-two-turn-exact-opt-in",
+      "owner": "path-2-lead-and-independent-reviewer",
+      "state": "done",
+      "depends_on": [
+        "public-dev-one-response-stop-revise"
+      ],
+      "summary": "Wrong-scope first response stays unresolved without asking. Ten deny and two spent replay runs open zero sources; each exact fresh grant opens one named source (unknown or scoped verified); wording measured separately.",
+      "evidence": [
+        "research/system_one/path2_slice/two_turn_opt_in/RESULT.md",
+        "Frozen non-author acceptance commit f4c813981561fcb867fb00a8be0026e70044a012"
+      ]
+    },
+    {
+      "id": "path2-joined-review-contract",
+      "owner": "path-2-lead-and-authorized-maintainer",
+      "state": "waiting",
+      "depends_on": [
+        "path2-maintainer-acceptance-handoff"
+      ],
+      "summary": "Memory PR #2 confirmed no independent approver is established. Await explicitly designated accountable receiving-side approver and independently controlled host-current expected-record reference under approved read-only scope; then joined stale-active-vs-current-withheld, no-read/no-fallback/no-change controls. Exact #11 remains research-only; never enable defaults by this gate."
+    }
+  ]
+}

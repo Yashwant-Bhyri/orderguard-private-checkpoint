@@ -1,0 +1,6 @@
+Source S4 | Municipal lantern register
+Requested: North Depot / lantern L-17 / cut 12 / original request N34
+Returned record: North Depot / lantern L-17 / cut 12
+Inspection entry: cleared for issue.
+Notification for original request N34: UNKNOWN. No matching notification receipt.
+Archived receipt: North Depot / lantern L-17 / cut 9 / request N22; delivery confirmed for N22.
