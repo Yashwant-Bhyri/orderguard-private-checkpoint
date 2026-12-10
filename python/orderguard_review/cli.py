@@ -99,7 +99,7 @@ def cmd_scope_report(a) -> int:
 
 
 def cmd_purpose_shadow(a) -> int:
-    from .purpose_shadow import make_request, review_card
+    from .purpose_shadow import evidence_card, make_request, review_card
 
     try:
         document = json.loads(Path(a.cases).read_text(encoding="utf-8"))
@@ -107,7 +107,7 @@ def cmd_purpose_shadow(a) -> int:
         if len(matches) != 1:
             raise ValueError("expected one matching case")
         request = make_request(matches[0], a.variant)
-        result = request
+        result = evidence_card(request) if a.evidence_only else request
         if a.response:
             answer = json.loads(Path(a.response).read_text(encoding="utf-8"))
             result = review_card(request, answer)
@@ -148,8 +148,10 @@ def main(argv=None) -> int:
     p = sub.add_parser("purpose-shadow", help="export a synthetic review request or render supplied advice; no network")
     p.add_argument("--cases", required=True)
     p.add_argument("--case-id", required=True)
+    outputs = p.add_mutually_exclusive_group()
+    outputs.add_argument("--evidence-only", action="store_true", help="show the admitted evidence without interpretation")
+    outputs.add_argument("--response", help="optional file containing the model's JSON answer")
     p.add_argument("--variant", choices=("direct", "decision-fork"), default="direct")
-    p.add_argument("--response", help="optional file containing the model's JSON answer")
     p.set_defaults(fn=cmd_purpose_shadow)
     a = ap.parse_args(argv)
     return a.fn(a)

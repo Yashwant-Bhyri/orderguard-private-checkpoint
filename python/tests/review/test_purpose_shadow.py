@@ -97,3 +97,43 @@ def test_late_correction_refreshes_current_card_but_not_archived_or_sibling_pack
         assert "does not match admitted evidence" in str(e)
     else:
         raise AssertionError("historical card accepted a future correction")
+
+
+def test_evidence_only_uses_same_packet_as_both_arms_and_has_no_interpretation(capsys):
+    case = json.loads(FIXTURE.read_text())["cases"][0]
+    args = ["purpose-shadow", "--cases", str(FIXTURE), "--case-id", case["id"]]
+    assert main(args + ["--evidence-only"]) == 0
+    control = json.loads(capsys.readouterr().out)
+    assert set(control) == {"view", "authority", "packet_sha256", "packet"}
+    assert control["view"] == "evidence_only"
+    assert control["authority"] == "advisory_only"
+    for variant in ("direct", "decision-fork"):
+        assert main(args + ["--variant", variant]) == 0
+        arm = json.loads(capsys.readouterr().out)
+        assert control["packet"] == arm["packet"]
+        assert control["packet_sha256"] == arm["packet_sha256"]
+    try:
+        main(args + ["--evidence-only", "--response", "unused.json"])
+    except SystemExit as error:
+        assert error.code == 2
+        assert "not allowed with argument" in capsys.readouterr().err
+    else:
+        raise AssertionError("evidence-only mode accepted a model response")
+
+
+def test_development_history_preserves_early_cut_and_unrelated_evidence():
+    cases = json.loads(FIXTURE.with_name("long_dev_cases.json").read_text())["cases"]
+    before, after, sibling = cases
+    original = make_request(before, "direct")["packet"]
+    updated = make_request(after, "direct")["packet"]
+    assert original["question"] == updated["question"]
+    assert updated["evidence"][:-1] == original["evidence"]
+    assert updated["evidence"][-1]["id"] == "P07"
+
+    # Even if a caller supplies the amended history to a historical request,
+    # its later-known clarification is not admitted at the old cut.
+    reconstructed = {**before, "evidence": after["evidence"]}
+    assert make_request(reconstructed, "direct") == make_request(before, "direct")
+
+    sibling_evidence = make_request(sibling, "direct")["packet"]["evidence"]
+    assert {r["id"] for r in sibling_evidence}.isdisjoint(r["id"] for r in updated["evidence"])

@@ -62,6 +62,16 @@ def make_request(case, variant):
     }
 
 
+def evidence_card(request):
+    """Evidence-only operator control: show the identical admitted packet without interpretation."""
+    return {
+        "view": "evidence_only",
+        "authority": "advisory_only",
+        "packet_sha256": request["packet_sha256"],
+        "packet": request["packet"],
+    }
+
+
 def review_card(request, answer):
     """Check exact citations, not whether the cited words support the interpretation."""
     if answer is None:
