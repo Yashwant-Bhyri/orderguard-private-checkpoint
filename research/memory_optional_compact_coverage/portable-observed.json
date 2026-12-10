@@ -1,0 +1,14 @@
+{
+  "authority_and_source_data_not_exposed": true,
+  "call_order_control_preserves_arm_roles": true,
+  "complete_empty_scored": true,
+  "disabled_inference_unscored": true,
+  "equivalent_gate_codes": 16,
+  "malformed_replies_refused": 13,
+  "model_invoked": false,
+  "representative_compact_bytes": 100,
+  "representative_verbose_bytes": 227,
+  "same_cards_caps_request_settings_rubric": true,
+  "schema": "og.memory-optional-compact-coverage.portable-observation/v1",
+  "sends": 0
+}

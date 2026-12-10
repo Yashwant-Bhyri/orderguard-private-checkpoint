@@ -1,0 +1,195 @@
+{
+  "authorizes_action": false,
+  "call_order": "verbose-first",
+  "candidate_ids": [
+    "setup-labor-ledger",
+    "alias-list-cleanup",
+    "adhesive-nominal-spec",
+    "pdf-registered-audience",
+    "audio-clock-plan",
+    "side-by-side-chorus",
+    "barge-two-flags",
+    "humidity-panel-timing"
+  ],
+  "format_coverage": {
+    "compact": {
+      "nonvalid_reasons": {
+        "DISABLED": 5
+      },
+      "operational_unavailable": 5,
+      "protocol_refused": 0,
+      "valid": 0,
+      "valid_empty": 0,
+      "valid_ranked": 0
+    },
+    "verbose": {
+      "nonvalid_reasons": {
+        "DISABLED": 5
+      },
+      "operational_unavailable": 5,
+      "protocol_refused": 0,
+      "valid": 0,
+      "valid_empty": 0,
+      "valid_ranked": 0
+    }
+  },
+  "matched_semantic_totals": {
+    "compact": null,
+    "verbose": null
+  },
+  "paired_known_no_fit_roles": [],
+  "paired_semantic_roles": [],
+  "portable_label_free_matches": true,
+  "portable_no_inference": true,
+  "ref_byte_cap": 185,
+  "ref_cap": 3,
+  "roles_attempted_per_protocol": 5,
+  "schema": "og.memory-optional-compact-coverage.journey/v1",
+  "sends": 0,
+  "status_pair_controls_passed": 5,
+  "synthetic_only": true,
+  "tampered_receipt_controls_refused": 3,
+  "touches_mandatory_lane": false,
+  "workers": {
+    "archive-aliases": {
+      "known_no_fit": false,
+      "paired_eligible_for_semantics": false,
+      "protocols": {
+        "compact": {
+          "format_class": "operational_unavailable",
+          "matched_pair_semantic_grade": null,
+          "model_verified": false,
+          "next_check_analogs_if_refs_read": null,
+          "ranked_ids": [],
+          "reason": "DISABLED",
+          "ref_bytes": 2,
+          "ref_ids": [],
+          "status": "LOCAL_UNAVAILABLE"
+        },
+        "verbose": {
+          "format_class": "operational_unavailable",
+          "matched_pair_semantic_grade": null,
+          "model_verified": false,
+          "next_check_analogs_if_refs_read": null,
+          "ranked_ids": [],
+          "reason": "DISABLED",
+          "ref_bytes": 2,
+          "ref_ids": [],
+          "status": "LOCAL_UNAVAILABLE"
+        }
+      }
+    },
+    "panel-span": {
+      "known_no_fit": false,
+      "paired_eligible_for_semantics": false,
+      "protocols": {
+        "compact": {
+          "format_class": "operational_unavailable",
+          "matched_pair_semantic_grade": null,
+          "model_verified": false,
+          "next_check_analogs_if_refs_read": null,
+          "ranked_ids": [],
+          "reason": "DISABLED",
+          "ref_bytes": 2,
+          "ref_ids": [],
+          "status": "LOCAL_UNAVAILABLE"
+        },
+        "verbose": {
+          "format_class": "operational_unavailable",
+          "matched_pair_semantic_grade": null,
+          "model_verified": false,
+          "next_check_analogs_if_refs_read": null,
+          "ranked_ids": [],
+          "reason": "DISABLED",
+          "ref_bytes": 2,
+          "ref_ids": [],
+          "status": "LOCAL_UNAVAILABLE"
+        }
+      }
+    },
+    "pdf-guest": {
+      "known_no_fit": true,
+      "paired_eligible_for_semantics": false,
+      "protocols": {
+        "compact": {
+          "format_class": "operational_unavailable",
+          "matched_pair_semantic_grade": null,
+          "model_verified": false,
+          "next_check_analogs_if_refs_read": null,
+          "ranked_ids": [],
+          "reason": "DISABLED",
+          "ref_bytes": 2,
+          "ref_ids": [],
+          "status": "LOCAL_UNAVAILABLE"
+        },
+        "verbose": {
+          "format_class": "operational_unavailable",
+          "matched_pair_semantic_grade": null,
+          "model_verified": false,
+          "next_check_analogs_if_refs_read": null,
+          "ranked_ids": [],
+          "reason": "DISABLED",
+          "ref_bytes": 2,
+          "ref_ids": [],
+          "status": "LOCAL_UNAVAILABLE"
+        }
+      }
+    },
+    "quiet-audio": {
+      "known_no_fit": true,
+      "paired_eligible_for_semantics": false,
+      "protocols": {
+        "compact": {
+          "format_class": "operational_unavailable",
+          "matched_pair_semantic_grade": null,
+          "model_verified": false,
+          "next_check_analogs_if_refs_read": null,
+          "ranked_ids": [],
+          "reason": "DISABLED",
+          "ref_bytes": 2,
+          "ref_ids": [],
+          "status": "LOCAL_UNAVAILABLE"
+        },
+        "verbose": {
+          "format_class": "operational_unavailable",
+          "matched_pair_semantic_grade": null,
+          "model_verified": false,
+          "next_check_analogs_if_refs_read": null,
+          "ranked_ids": [],
+          "reason": "DISABLED",
+          "ref_bytes": 2,
+          "ref_ids": [],
+          "status": "LOCAL_UNAVAILABLE"
+        }
+      }
+    },
+    "workshop-glue": {
+      "known_no_fit": false,
+      "paired_eligible_for_semantics": false,
+      "protocols": {
+        "compact": {
+          "format_class": "operational_unavailable",
+          "matched_pair_semantic_grade": null,
+          "model_verified": false,
+          "next_check_analogs_if_refs_read": null,
+          "ranked_ids": [],
+          "reason": "DISABLED",
+          "ref_bytes": 2,
+          "ref_ids": [],
+          "status": "LOCAL_UNAVAILABLE"
+        },
+        "verbose": {
+          "format_class": "operational_unavailable",
+          "matched_pair_semantic_grade": null,
+          "model_verified": false,
+          "next_check_analogs_if_refs_read": null,
+          "ranked_ids": [],
+          "reason": "DISABLED",
+          "ref_bytes": 2,
+          "ref_ids": [],
+          "status": "LOCAL_UNAVAILABLE"
+        }
+      }
+    }
+  }
+}

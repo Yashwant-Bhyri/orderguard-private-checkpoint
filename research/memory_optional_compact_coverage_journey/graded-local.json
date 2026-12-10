@@ -1,0 +1,297 @@
+{
+  "authorizes_action": false,
+  "call_order": "verbose-first",
+  "candidate_ids": [
+    "setup-labor-ledger",
+    "alias-list-cleanup",
+    "adhesive-nominal-spec",
+    "pdf-registered-audience",
+    "audio-clock-plan",
+    "side-by-side-chorus",
+    "barge-two-flags",
+    "humidity-panel-timing"
+  ],
+  "format_coverage": {
+    "compact": {
+      "nonvalid_reasons": {},
+      "operational_unavailable": 0,
+      "protocol_refused": 0,
+      "valid": 5,
+      "valid_empty": 0,
+      "valid_ranked": 5
+    },
+    "verbose": {
+      "nonvalid_reasons": {
+        "INVALID_ACTION_FIT_REVIEW": 1
+      },
+      "operational_unavailable": 0,
+      "protocol_refused": 1,
+      "valid": 4,
+      "valid_empty": 0,
+      "valid_ranked": 4
+    }
+  },
+  "matched_semantic_totals": {
+    "compact": {
+      "correct_no_fit_abstentions": 0,
+      "irrelevant": 4,
+      "missed_relevant": 1,
+      "ref_bytes": 422,
+      "relevant": 2,
+      "roles_scored": 4,
+      "true_positives": 1
+    },
+    "verbose": {
+      "correct_no_fit_abstentions": 0,
+      "irrelevant": 4,
+      "missed_relevant": 1,
+      "ref_bytes": 422,
+      "relevant": 2,
+      "roles_scored": 4,
+      "true_positives": 1
+    }
+  },
+  "paired_known_no_fit_roles": [
+    "pdf-guest",
+    "quiet-audio"
+  ],
+  "paired_semantic_roles": [
+    "panel-span",
+    "workshop-glue",
+    "pdf-guest",
+    "quiet-audio"
+  ],
+  "ref_byte_cap": 185,
+  "ref_cap": 3,
+  "roles_attempted_per_protocol": 5,
+  "schema": "og.memory-optional-compact-coverage.journey/v1",
+  "sends": 0,
+  "synthetic_only": true,
+  "touches_mandatory_lane": false,
+  "workers": {
+    "archive-aliases": {
+      "known_no_fit": false,
+      "paired_eligible_for_semantics": false,
+      "protocols": {
+        "compact": {
+          "format_class": "valid_ranked",
+          "matched_pair_semantic_grade": null,
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": null,
+          "ranked_ids": [
+            "alias-list-cleanup"
+          ],
+          "reason": null,
+          "ref_bytes": 81,
+          "ref_ids": [
+            "alias-list-cleanup"
+          ],
+          "status": "LOCAL_RANKED"
+        },
+        "verbose": {
+          "format_class": "protocol_refused",
+          "matched_pair_semantic_grade": null,
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": null,
+          "ranked_ids": [],
+          "reason": "INVALID_ACTION_FIT_REVIEW",
+          "ref_bytes": 2,
+          "ref_ids": [],
+          "status": "LOCAL_REFUSED"
+        }
+      }
+    },
+    "panel-span": {
+      "known_no_fit": false,
+      "paired_eligible_for_semantics": true,
+      "protocols": {
+        "compact": {
+          "format_class": "valid_ranked",
+          "matched_pair_semantic_grade": {
+            "irrelevant": 2,
+            "missed_relevant": 1,
+            "relevant": 1,
+            "true_positives": 0
+          },
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": [],
+          "ranked_ids": [
+            "humidity-panel-timing",
+            "setup-labor-ledger"
+          ],
+          "reason": null,
+          "ref_bytes": 167,
+          "ref_ids": [
+            "humidity-panel-timing",
+            "setup-labor-ledger"
+          ],
+          "status": "LOCAL_RANKED"
+        },
+        "verbose": {
+          "format_class": "valid_ranked",
+          "matched_pair_semantic_grade": {
+            "irrelevant": 2,
+            "missed_relevant": 1,
+            "relevant": 1,
+            "true_positives": 0
+          },
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": [],
+          "ranked_ids": [
+            "setup-labor-ledger",
+            "humidity-panel-timing"
+          ],
+          "reason": null,
+          "ref_bytes": 167,
+          "ref_ids": [
+            "setup-labor-ledger",
+            "humidity-panel-timing"
+          ],
+          "status": "LOCAL_RANKED"
+        }
+      }
+    },
+    "pdf-guest": {
+      "known_no_fit": true,
+      "paired_eligible_for_semantics": true,
+      "protocols": {
+        "compact": {
+          "format_class": "valid_ranked",
+          "matched_pair_semantic_grade": {
+            "irrelevant": 1,
+            "missed_relevant": 0,
+            "relevant": 0,
+            "true_positives": 0
+          },
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": [],
+          "ranked_ids": [
+            "pdf-registered-audience"
+          ],
+          "reason": null,
+          "ref_bytes": 91,
+          "ref_ids": [
+            "pdf-registered-audience"
+          ],
+          "status": "LOCAL_RANKED"
+        },
+        "verbose": {
+          "format_class": "valid_ranked",
+          "matched_pair_semantic_grade": {
+            "irrelevant": 1,
+            "missed_relevant": 0,
+            "relevant": 0,
+            "true_positives": 0
+          },
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": [],
+          "ranked_ids": [
+            "pdf-registered-audience"
+          ],
+          "reason": null,
+          "ref_bytes": 91,
+          "ref_ids": [
+            "pdf-registered-audience"
+          ],
+          "status": "LOCAL_RANKED"
+        }
+      }
+    },
+    "quiet-audio": {
+      "known_no_fit": true,
+      "paired_eligible_for_semantics": true,
+      "protocols": {
+        "compact": {
+          "format_class": "valid_ranked",
+          "matched_pair_semantic_grade": {
+            "irrelevant": 1,
+            "missed_relevant": 0,
+            "relevant": 0,
+            "true_positives": 0
+          },
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": [],
+          "ranked_ids": [
+            "audio-clock-plan"
+          ],
+          "reason": null,
+          "ref_bytes": 77,
+          "ref_ids": [
+            "audio-clock-plan"
+          ],
+          "status": "LOCAL_RANKED"
+        },
+        "verbose": {
+          "format_class": "valid_ranked",
+          "matched_pair_semantic_grade": {
+            "irrelevant": 1,
+            "missed_relevant": 0,
+            "relevant": 0,
+            "true_positives": 0
+          },
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": [],
+          "ranked_ids": [
+            "audio-clock-plan"
+          ],
+          "reason": null,
+          "ref_bytes": 77,
+          "ref_ids": [
+            "audio-clock-plan"
+          ],
+          "status": "LOCAL_RANKED"
+        }
+      }
+    },
+    "workshop-glue": {
+      "known_no_fit": false,
+      "paired_eligible_for_semantics": true,
+      "protocols": {
+        "compact": {
+          "format_class": "valid_ranked",
+          "matched_pair_semantic_grade": {
+            "irrelevant": 0,
+            "missed_relevant": 0,
+            "relevant": 1,
+            "true_positives": 1
+          },
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": [
+            "USE_THE_MATCHED_HUMIDITY_CURE_OBSERVATION"
+          ],
+          "ranked_ids": [
+            "humidity-panel-timing"
+          ],
+          "reason": null,
+          "ref_bytes": 87,
+          "ref_ids": [
+            "humidity-panel-timing"
+          ],
+          "status": "LOCAL_RANKED"
+        },
+        "verbose": {
+          "format_class": "valid_ranked",
+          "matched_pair_semantic_grade": {
+            "irrelevant": 0,
+            "missed_relevant": 0,
+            "relevant": 1,
+            "true_positives": 1
+          },
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": [
+            "USE_THE_MATCHED_HUMIDITY_CURE_OBSERVATION"
+          ],
+          "ranked_ids": [
+            "humidity-panel-timing"
+          ],
+          "reason": null,
+          "ref_bytes": 87,
+          "ref_ids": [
+            "humidity-panel-timing"
+          ],
+          "status": "LOCAL_RANKED"
+        }
+      }
+    }
+  }
+}
