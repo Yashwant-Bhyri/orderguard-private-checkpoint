@@ -1,0 +1,270 @@
+{
+  "applicability_counterfactual": {
+    "both_twins_matched_valid": true,
+    "by_policy": {
+      "baseline": {
+        "changed_applicability_correct_both": false,
+        "pdf_real_abstention": false,
+        "svg_useful_ref": true
+      },
+      "contrastive": {
+        "changed_applicability_correct_both": false,
+        "pdf_real_abstention": false,
+        "svg_useful_ref": true
+      }
+    }
+  },
+  "authorizes_action": false,
+  "call_order": "baseline-first",
+  "candidate_ids": [
+    "export-pixel-cover",
+    "pdf-label-intake",
+    "center-registration-dot",
+    "audio-label-notes",
+    "svg-zone-annotation",
+    "dressmaker-chalk-dot",
+    "page-link-export-schedule",
+    "binding-proof-outline"
+  ],
+  "format_coverage": {
+    "baseline": {
+      "nonvalid_reasons": {
+        "INVALID_COMPACT_COVERAGE": 1
+      },
+      "operational_unavailable": 0,
+      "protocol_refused": 1,
+      "valid": 3,
+      "valid_empty": 0,
+      "valid_ranked": 3
+    },
+    "contrastive": {
+      "nonvalid_reasons": {},
+      "operational_unavailable": 0,
+      "protocol_refused": 0,
+      "valid": 4,
+      "valid_empty": 0,
+      "valid_ranked": 4
+    }
+  },
+  "matched_semantic_totals": {
+    "baseline": {
+      "correct_no_fit_abstentions": 0,
+      "irrelevant": 4,
+      "missed_relevant": 1,
+      "ref_bytes": 401,
+      "relevant": 2,
+      "roles_scored": 3,
+      "true_positives": 1
+    },
+    "contrastive": {
+      "correct_no_fit_abstentions": 0,
+      "irrelevant": 4,
+      "missed_relevant": 1,
+      "ref_bytes": 401,
+      "relevant": 2,
+      "roles_scored": 3,
+      "true_positives": 1
+    }
+  },
+  "paired_known_no_fit_roles": [
+    "format-18"
+  ],
+  "paired_semantic_roles": [
+    "format-17",
+    "format-18",
+    "layer-orientation"
+  ],
+  "ref_byte_cap": 185,
+  "ref_cap": 3,
+  "roles_attempted_per_protocol": 4,
+  "schema": "og.memory-optional-contrastive-no-fit.journey/v1",
+  "sends": 0,
+  "synthetic_only": true,
+  "touches_mandatory_lane": false,
+  "workers": {
+    "format-17": {
+      "known_no_fit": false,
+      "paired_eligible_for_semantics": true,
+      "protocols": {
+        "baseline": {
+          "format_class": "valid_ranked",
+          "matched_pair_semantic_grade": {
+            "irrelevant": 1,
+            "missed_relevant": 0,
+            "relevant": 1,
+            "true_positives": 1
+          },
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": [
+            "CHECK_ZONE_LINK_TARGETS_ON_DELIVERED_SVG_DOM"
+          ],
+          "ranked_ids": [
+            "export-pixel-cover",
+            "svg-zone-annotation"
+          ],
+          "reason": null,
+          "ref_bytes": 159,
+          "ref_ids": [
+            "export-pixel-cover",
+            "svg-zone-annotation"
+          ],
+          "status": "LOCAL_RANKED"
+        },
+        "contrastive": {
+          "format_class": "valid_ranked",
+          "matched_pair_semantic_grade": {
+            "irrelevant": 1,
+            "missed_relevant": 0,
+            "relevant": 1,
+            "true_positives": 1
+          },
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": [
+            "CHECK_ZONE_LINK_TARGETS_ON_DELIVERED_SVG_DOM"
+          ],
+          "ranked_ids": [
+            "export-pixel-cover",
+            "svg-zone-annotation"
+          ],
+          "reason": null,
+          "ref_bytes": 159,
+          "ref_ids": [
+            "export-pixel-cover",
+            "svg-zone-annotation"
+          ],
+          "status": "LOCAL_RANKED"
+        }
+      }
+    },
+    "format-18": {
+      "known_no_fit": true,
+      "paired_eligible_for_semantics": true,
+      "protocols": {
+        "baseline": {
+          "format_class": "valid_ranked",
+          "matched_pair_semantic_grade": {
+            "irrelevant": 2,
+            "missed_relevant": 0,
+            "relevant": 0,
+            "true_positives": 0
+          },
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": [],
+          "ranked_ids": [
+            "export-pixel-cover",
+            "pdf-label-intake"
+          ],
+          "reason": null,
+          "ref_bytes": 153,
+          "ref_ids": [
+            "export-pixel-cover",
+            "pdf-label-intake"
+          ],
+          "status": "LOCAL_RANKED"
+        },
+        "contrastive": {
+          "format_class": "valid_ranked",
+          "matched_pair_semantic_grade": {
+            "irrelevant": 2,
+            "missed_relevant": 0,
+            "relevant": 0,
+            "true_positives": 0
+          },
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": [],
+          "ranked_ids": [
+            "export-pixel-cover",
+            "pdf-label-intake"
+          ],
+          "reason": null,
+          "ref_bytes": 153,
+          "ref_ids": [
+            "export-pixel-cover",
+            "pdf-label-intake"
+          ],
+          "status": "LOCAL_RANKED"
+        }
+      }
+    },
+    "guide-audio": {
+      "known_no_fit": true,
+      "paired_eligible_for_semantics": false,
+      "protocols": {
+        "baseline": {
+          "format_class": "protocol_refused",
+          "matched_pair_semantic_grade": null,
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": null,
+          "ranked_ids": [],
+          "reason": "INVALID_COMPACT_COVERAGE",
+          "ref_bytes": 2,
+          "ref_ids": [],
+          "status": "LOCAL_REFUSED"
+        },
+        "contrastive": {
+          "format_class": "valid_ranked",
+          "matched_pair_semantic_grade": null,
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": null,
+          "ranked_ids": [
+            "audio-label-notes",
+            "binding-proof-outline"
+          ],
+          "reason": null,
+          "ref_bytes": 161,
+          "ref_ids": [
+            "audio-label-notes",
+            "binding-proof-outline"
+          ],
+          "status": "LOCAL_RANKED"
+        }
+      }
+    },
+    "layer-orientation": {
+      "known_no_fit": false,
+      "paired_eligible_for_semantics": true,
+      "protocols": {
+        "baseline": {
+          "format_class": "valid_ranked",
+          "matched_pair_semantic_grade": {
+            "irrelevant": 1,
+            "missed_relevant": 1,
+            "relevant": 1,
+            "true_positives": 0
+          },
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": [],
+          "ranked_ids": [
+            "center-registration-dot"
+          ],
+          "reason": null,
+          "ref_bytes": 89,
+          "ref_ids": [
+            "center-registration-dot"
+          ],
+          "status": "LOCAL_RANKED"
+        },
+        "contrastive": {
+          "format_class": "valid_ranked",
+          "matched_pair_semantic_grade": {
+            "irrelevant": 1,
+            "missed_relevant": 1,
+            "relevant": 1,
+            "true_positives": 0
+          },
+          "model_verified": true,
+          "next_check_analogs_if_refs_read": [],
+          "ranked_ids": [
+            "center-registration-dot"
+          ],
+          "reason": null,
+          "ref_bytes": 89,
+          "ref_ids": [
+            "center-registration-dot"
+          ],
+          "status": "LOCAL_RANKED"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "disabled_arms_unscored": true,
+  "model_invoked": false,
+  "only_system_prompt_insert_differs": true,
+  "prompt_injection_text_remains_data": true,
+  "same_candidate_wire_caps_model_and_codec": true,
+  "same_topic_ineligible_id_refused_by_existing_parser": true,
+  "schema": "og.memory-optional-contrastive-no-fit.portable-observation/v1",
+  "scope_required_notices_and_source_references_withheld": true,
+  "sends": 0,
+  "verified_empty_is_scorable_in_structural_double": true
+}
