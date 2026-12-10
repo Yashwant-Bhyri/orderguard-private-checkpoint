@@ -1,0 +1,80 @@
+{
+  "checkouts": {
+    "operator": "f5f2149658b0d03a0744b11f0784250c69ac53bc"
+  },
+  "cli_subprocesses": 19,
+  "fixture_unchanged_across_each_cli_call_group": true,
+  "no_authority_or_evidence_claim": true,
+  "phases": [
+    [
+      "baseline",
+      [
+        "PHYSICAL_ROUTES_MATCH",
+        "PHYSICAL_ROUTES_MATCH"
+      ]
+    ],
+    [
+      "one_writer_missing",
+      [
+        "SELECTED_WRITER_DISPLACED",
+        "OTHER_WRITER_DISPLACED"
+      ]
+    ],
+    [
+      "same_bytes_other_file",
+      [
+        "SELECTED_WRITER_DISPLACED",
+        "OTHER_WRITER_DISPLACED"
+      ]
+    ],
+    [
+      "two_changed_writers",
+      [
+        "GLOBAL_OR_UNCLASSIFIED",
+        "GLOBAL_OR_UNCLASSIFIED"
+      ]
+    ],
+    [
+      "untrusted_layout_pin",
+      [
+        "GLOBAL_OR_UNCLASSIFIED",
+        "GLOBAL_OR_UNCLASSIFIED"
+      ]
+    ],
+    [
+      "unknown_member",
+      [
+        "GLOBAL_OR_UNCLASSIFIED"
+      ]
+    ],
+    [
+      "linked_writer",
+      [
+        "GLOBAL_OR_UNCLASSIFIED",
+        "GLOBAL_OR_UNCLASSIFIED"
+      ]
+    ],
+    [
+      "changed_stable_lock",
+      [
+        "GLOBAL_OR_UNCLASSIFIED",
+        "GLOBAL_OR_UNCLASSIFIED"
+      ]
+    ],
+    [
+      "changed_enrollment",
+      [
+        "GLOBAL_OR_UNCLASSIFIED",
+        "GLOBAL_OR_UNCLASSIFIED"
+      ]
+    ],
+    [
+      "originals_returned",
+      [
+        "PHYSICAL_ROUTES_MATCH",
+        "PHYSICAL_ROUTES_MATCH"
+      ]
+    ]
+  ],
+  "schema": "og.memory-operator.explain.author-smoke/v1"
+}

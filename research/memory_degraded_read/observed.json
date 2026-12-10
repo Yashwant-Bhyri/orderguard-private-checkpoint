@@ -1,0 +1,62 @@
+{
+  "actual_stdio_reads": 26,
+  "baseline_commit": "f5f2149658b0d03a0744b11f0784250c69ac53bc",
+  "one_read_tool_no_authority": true,
+  "physical_identities_and_bytes_restored": true,
+  "reader_processes": 10,
+  "schema": "orderguard.synthetic-isolated-current-read.v1",
+  "statuses": {
+    "ambiguous_storage": {
+      "east": "SHARD_UNAVAILABLE",
+      "west": "SHARD_UNAVAILABLE"
+    },
+    "healthy": {
+      "east": "RESOLVED",
+      "west": "RESOLVED"
+    },
+    "invalid_west_publication": {
+      "east": "SHARD_UNAVAILABLE",
+      "west": "PUBLICATION_UNAVAILABLE"
+    },
+    "missing_continuing": {
+      "east": "SHARD_UNAVAILABLE",
+      "west": "RESOLVED"
+    },
+    "missing_fresh": {
+      "east": "SHARD_UNAVAILABLE",
+      "west": "RESOLVED"
+    },
+    "missing_west_publication": {
+      "east": "SHARD_UNAVAILABLE",
+      "west": "PUBLICATION_UNAVAILABLE"
+    },
+    "original_restored": {
+      "east": "RESOLVED",
+      "west": "RESOLVED"
+    },
+    "original_without_publication": {
+      "east": "PUBLICATION_UNAVAILABLE",
+      "west": "RESOLVED"
+    },
+    "replacement_continuing": {
+      "east": "SHARD_UNAVAILABLE",
+      "west": "RESOLVED"
+    },
+    "replacement_fresh": {
+      "east": "SHARD_UNAVAILABLE",
+      "west": "RESOLVED"
+    },
+    "west_current": {
+      "east": "SHARD_UNAVAILABLE",
+      "west": "REQUIRED_UNAVAILABLE"
+    },
+    "west_lag": {
+      "east": "SHARD_UNAVAILABLE",
+      "west": "PUBLICATION_LAG"
+    },
+    "wrong_manifest": {
+      "east": "SHARD_UNAVAILABLE",
+      "west": "SHARD_UNAVAILABLE"
+    }
+  }
+}
