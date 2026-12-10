@@ -581,6 +581,19 @@
       ]
     },
     {
+      "id": "public-dev-one-response-stop-revise",
+      "owner": "path-2-lead-and-independent-adjudicator",
+      "state": "done",
+      "depends_on": [
+        "public-dev-materiality-source-choice"
+      ],
+      "summary": "One actual local source per CLI view; six readers, both arms 3/3 scope, 3/3 notification, 2/3 strict next action; wrong-scope readers request separate A6. Evidence-only unchanged.",
+      "evidence": [
+        "research/system_one/path2_slice/one_response/ONE_RESPONSE_RESULT.md",
+        "Frozen fixture commit a436d627f17213d923f601d83d104a1ced9684fd"
+      ]
+    },
+    {
       "id": "path2-joined-review-contract",
       "owner": "path-2-lead-and-authorized-maintainer",
       "state": "waiting",
