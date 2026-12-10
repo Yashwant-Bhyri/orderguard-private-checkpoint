@@ -596,7 +596,7 @@
     {
       "id": "scoped-mcp-phase-batching-design",
       "role": "architect",
-      "state": "active",
+      "state": "done",
       "needs": [
         "scoped-mcp-session-reuse-independent",
         "scoped-mcp-session-reuse-evidence-audit"
@@ -605,7 +605,24 @@
       "gate": "Predeclare phase-batched fresh versus capped same-scope retention, equal requests, first-call tail and resource limits, scope/phase teardown, stale/foreign evidence refusal; no default activation.",
       "pin": "1b4dac652a65702fbbe8c8deb0be805538a04744",
       "attempt": "workspace/path-1-memory:scoped-mcp-phase-batching-design:architect:1b4dac652a65702fbbe8c8deb0be805538a04744",
-      "start_evidence": "Git reservation 1ea28129638d6e7c3f6bd5fbbf10c4ddb237909d verified; lead invoked Research Architect and observed running."
+      "start_evidence": "Git reservation 1ea28129638d6e7c3f6bd5fbbf10c4ddb237909d verified; lead invoked Research Architect and observed running.",
+      "evidence": "Research Architect predeclared phase-fresh and capped comparison, expiry guard, resources/tails, fallback in research/memory_architecture/w1_mcp_phase_batching/DESIGN.md."
+    },
+    {
+      "id": "scoped-mcp-phase-batching-probe",
+      "role": "builder",
+      "state": "reserved",
+      "needs": [
+        "scoped-mcp-phase-batching-design"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_mcp_phase_batching/probe.py",
+        "research/memory_architecture/w1_mcp_phase_batching/README.md",
+        "research/memory_architecture/w1_mcp_phase_batching/observed.json"
+      ],
+      "gate": "Run frozen stronger phase baseline vs capped same-scope reuse with real cap/reap/restart and no stale proof across expiry. Independent review before decision.",
+      "pin": "1b4dac652a65702fbbe8c8deb0be805538a04744",
+      "attempt": "workspace/path-1-memory:scoped-mcp-phase-batching-probe:builder:1b4dac652a65702fbbe8c8deb0be805538a04744"
     }
   ]
 }
