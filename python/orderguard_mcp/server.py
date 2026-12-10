@@ -61,6 +61,10 @@ def build_server() -> FastMCP:
         mcp.tool(annotations=_READ_ONLY)(fn)
     mcp.tool(annotations=_ORDER)(core.submit_order)
     mcp.tool(annotations=_READ_ONLY)(core.ledger_view)
+    if os.environ.get("ORDERGUARD_MEMORY_EVIDENCE_EXPORT"):
+        from orderguard_memory.evidence_comparison import mcp_comparison_tool
+
+        mcp.tool(annotations=_READ_ONLY)(mcp_comparison_tool(os.environ))
     for fn in (core.check_owner_message, core.ledger_record, core.ledger_close):
         mcp.tool(annotations=_LEDGER)(fn)
 
