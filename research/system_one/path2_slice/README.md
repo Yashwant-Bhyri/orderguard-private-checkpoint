@@ -63,3 +63,15 @@ Add `--card CARD.json --expect-variant decision-fork` to attach a previously ren
 See [the operator study design](operator_trial_design.md) and [the custody plan](trial_custody.md) for separate feasibility and confirmation stages. Do not put external identities, privately held examples, labels or raw trial logs in this branch. The published fixtures are diagnostic only.
 
 To prepare a scorer parcel, run `python research/system_one/path2_slice/scorer_parcel.py --presentation VIEW.json --decision STEP.json` on a screened operator presentation and its structured next step. The custodian, not the scorer, keeps the crosswalk, card, method metadata and timing. The scorer gets only shared evidence and the operator's structural decision fields. On public development case-014, the evidence-only and advice presentations produced byte-identical scorer parcels when given the same next step; random presentation IDs and the card did not cross the boundary. That is a mechanics test, not a measured absence of inferred cues. Screen prose and score unsupported citations or superficially distinct but practically identical answer branches as such.
+
+### Public-development reader assignment
+
+```sh
+python research/system_one/path2_slice/trial_assignment.py \
+  --manifest PUBLIC-DEV.json --parcels-dir NEW-READER-PARCELS \
+  --private-map NEW-STEWARD-MAP.json --seed 17
+```
+
+Provide the two already-screened neutral presentations for each development cut as `evidence_only` and `evidence_plus_card`. Include its internal `case_id`, `root_id`, and `kind` (`primary` or `diagnostic`), plus a fictional reader roster. Optional eligibility, capacity, and prior-exposure constraints are declared before the run. Do not give readers the manifest or steward map. The CLI writes opaque parcel files and a separate map; it does not send or assign files to real people. The same seed reproduces the assignment and order, not the random parcel IDs; it is not a uniform random draw or a security boundary.
+
+The lead exercised the CLI with five actual exported public cuts from three root families, using four fictional readers. Ten parcels formed one matched pair per cut; each reader saw a root at most once. The two surface counts differed by at most one for each reader and each ordinal position. Two launches with the same seed produced the same routing decisions and different opaque parcel IDs. Two diagnostic cuts were not primary outcomes. This mixed workload tests no-repeat routing, not the real protocol’s separate collection phase or independent diagnostic readers. An independent probe edited both arms to the same future-known evidence timestamp; the first build accepted it. The repaired CLI rejected that input with no outputs, accepted an offset timestamp exactly at the cutoff, and rejected one microsecond later. This verified routing mechanics only; no human or held-out evaluation was run. The shared-workspace custody preflight failed; see [the custody note](trial_custody.md). Keep all real held-out data out of this workspace and public branch until the access boundary is independently verified.

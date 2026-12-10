@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "baseline": "082dbddf2a1b53935b790d2595269c50488bf486",
+  "baseline": "0543f9c349fcf299a0107c6e6f819d97bcd3eaea",
   "tasks": [
     {
       "id": "published-baseline",
@@ -166,7 +166,7 @@
       "evidence": [
         "research/system_one/path2_slice/scorer_parcel.py",
         "python/tests/review/test_path2_scorer_parcel.py",
-        "Lead’s public-development CLI smoke produced byte-identical scorer parcels for the same evidence and decision on both surfaces, with six neutral references and no case, card or assignment keys. Non-author verification active.",
+        "Lead’s public-development CLI smoke produced byte-identical scorer parcels for the same evidence and decision on both surfaces, with six neutral references and no case, card or assignment keys.",
         "Scorer parcel author passed 22 focused tests. Non-author verified both exporter and scorer in 41 combined tests.",
         "Non-author cross-tool probe found the clean sibling rejected; phrase came from admitted evidence, not trial metadata.",
         "Author reports the actual case-051 regression retained legitimate source prose and produced identical records for both arms; 48 targeted tests passed.",
@@ -192,13 +192,91 @@
     },
     {
       "id": "public-dev-assignment-dry-run",
-      "owner": "assignment-worker",
-      "state": "queued",
+      "owner": "sol-assignment-worker",
+      "state": "done",
       "depends_on": [
         "public-dev-parcel-smoke",
         "reconcile-trial-protocols"
       ],
-      "summary": "Build and dry-run a constrained assignment generator using only opaque identifiers and public development packets; verify balanced exposure, separate readers per root, no neighboring cuts/siblings per reader, and no private crosswalk in evaluator parcels. Assess a separately controlled steward route without creating sealed data."
+      "summary": "Local fictional-reader CLI produced balanced opaque assignments on five public cuts. Timezone-aware cutoff checks and fail-closed output were independently verified.",
+      "evidence": [
+        "Lead exercised actual CLI with five frozen public exports, three roots and four readers: 10 parcels, both surfaces per cut, no repeated root within a reader, per-reader and per-position imbalance at most one, deterministic route replay with fresh opaque IDs, and crosswalk absent from evaluator parcels. Author tests and non-author review are distinct gates.",
+        "research/system_one/path2_slice/trial_assignment.py",
+        "python/tests/review/test_path2_trial_assignment.py",
+        "Author reports 34 focused combined passes; exact 4×4 balance, sibling and prior-exposure disjointness, duplicate primary, impossible capacities, and unsafe output placement tested.",
+        "Lead's initial targeted umbrella passed 75 before independent adversarial probe. That probe demonstrated both surfaces carrying the same post-cut known_at still emitted output; passing narrow tests did not close the cutoff boundary.",
+        "Author reports 40 focused tests after repair, including equal offset instant, one microsecond after cut, and no output for malformed or post-cut timestamps.",
+        "Lead reran five-file targeted suite after repair: 81 passed."
+      ]
+    },
+    {
+      "id": "custody-boundary-preflight",
+      "owner": "sol-custody-steward",
+      "state": "done",
+      "depends_on": [
+        "unseen-root-custody",
+        "anonymous-eval-feasibility",
+        "reconcile-trial-protocols"
+      ],
+      "summary": "Negative preflight: available same-account shared execution let a separate task read a harmless steward sentinel behind owner-only modes. Dummy removed; no held-out content existed.",
+      "evidence": [
+        "worker-notes/RESUME.md",
+        "Separate task independently verified readability in the available shared mount, and verified dummy absent after the steward cleaned up."
+      ]
+    },
+    {
+      "id": "independent-assignment-review",
+      "owner": "non-author-assignment-reviewer",
+      "state": "done",
+      "depends_on": [
+        "public-dev-assignment-dry-run",
+        "assignment-constraint-audit"
+      ],
+      "summary": "Independently verified assignment balance, disjoint roots and opaque parcels; reproduced cutoff flaw, then proved repair on actual CLI. Tested equivalent timezone offsets and a one-microsecond post-cut rejection with no output.",
+      "evidence": [
+        "research/system_one/path2_slice/trial_assignment.py",
+        "python/tests/review/test_path2_trial_assignment.py",
+        "Independent final recheck: actual public manifest emits 10 valid parcels; original matched 2099 and +1 µs probes both exit 2 with no outputs. +08:00 equivalent accepted and preserved; 21 focused tests passed."
+      ]
+    },
+    {
+      "id": "assignment-constraint-audit",
+      "owner": "astra-scientific-challenger",
+      "state": "done",
+      "depends_on": [
+        "reconcile-trial-protocols",
+        "public-dev-parcel-smoke"
+      ],
+      "summary": "Non-author identified total-only balancing as order-confounded and specified per-reader/per-position controls, disjoint roots per reader, and hard infeasibility/eligibility gates.",
+      "evidence": [
+        "worker-notes/RESUME.md",
+        "research/system_one/path2_slice/operator_trial_design.md"
+      ]
+    },
+    {
+      "id": "adjudication-accounting-design",
+      "owner": "astra-research-architect",
+      "state": "done",
+      "depends_on": [
+        "reconcile-trial-protocols",
+        "scorer-parcel"
+      ],
+      "summary": "Proposed primary-pair and manifest checks, explicit timeout and contact accounting, introduced-miss veto, and duplicate/digest/leak/unknown invalidation. Design only; arithmetic implementation still gated.",
+      "evidence": [
+        "worker-notes/RESUME.md",
+        "research/system_one/path2_slice/operator_trial_design.md"
+      ]
+    },
+    {
+      "id": "public-dev-adjudication-dry-run",
+      "owner": "adjudication-tool-worker",
+      "state": "queued",
+      "depends_on": [
+        "independent-assignment-review",
+        "reconcile-trial-protocols",
+        "adjudication-accounting-design"
+      ],
+      "summary": "Mechanically dry-run paired scoring on fabricated public operator outcomes, one primary cut per root: wins/losses/ties, timeouts, needless clear-case contacts and quarantine. Preserve separate siblings and adjudicator disagreements; make no semantic or human usefulness claim."
     },
     {
       "id": "unseen-custody-setup",
@@ -208,9 +286,13 @@
         "unseen-root-custody",
         "anonymous-eval-feasibility",
         "independent-design-review",
-        "reconcile-trial-protocols"
+        "reconcile-trial-protocols",
+        "custody-boundary-preflight"
       ],
-      "summary": "Waiting for a verified independent custodian and a route that keeps unseen scenarios, crosswalk and judgments inaccessible to builders and out of public Git. Do not substitute procedural receiver anonymity for verified isolation."
+      "summary": "Available shared execution failed the harmless sentinel-denial check; the steward and builder used the same effective account. Require a separately controlled custodian/runner route with an actual unwanted-role read denial before creating sealed material.",
+      "evidence": [
+        "worker-notes/RESUME.md"
+      ]
     },
     {
       "id": "unseen-pilot",
@@ -224,6 +306,19 @@
         "unseen-custody-setup"
       ],
       "summary": "Run only after a viable isolation decision and real custody are independently verified; otherwise document the remaining gate before any comparative claim."
+    },
+    {
+      "id": "scheduled-resume-orchestration",
+      "owner": "central-orchestrator",
+      "state": "done",
+      "depends_on": [
+        "iteration-orchestration"
+      ],
+      "summary": "Observed first 30-minute scheduled resume at 10:00 UTC, reconciled owners and negative custody, recorded non-author defect/repair, and handed off the public adjudication dry run with no continuous liveness claim.",
+      "evidence": [
+        "worker-notes/RESUME.md",
+        "worker-notes/QUEUE.json"
+      ]
     }
   ]
 }
