@@ -144,7 +144,7 @@
     {
       "id": "prepared-brief-archive-review",
       "role": "challenger",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "prepared-brief-archive"
       ],
@@ -152,7 +152,8 @@
       "writes": [],
       "gate": "Independent fresh subprocess proves exact bytes, scope, failure behavior, and no implied delivery.",
       "pin": "05fe67967542b7dd6627cf3c6685106bf1db5343",
-      "attempt": "workspace/path-1-memory:prepared-brief-archive-review:challenger:05fe67967542b7dd6627cf3c6685106bf1db5343"
+      "attempt": "workspace/path-1-memory:prepared-brief-archive-review:challenger:05fe67967542b7dd6627cf3c6685106bf1db5343",
+      "start_evidence": "Committed exact candidate reservation before non-author invocation; reviewer independently observed active."
     },
     {
       "id": "local-sink-receipt-probe",
