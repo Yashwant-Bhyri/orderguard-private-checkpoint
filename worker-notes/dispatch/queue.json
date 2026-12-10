@@ -52,7 +52,7 @@
     {
       "id": "held-review-evidence-probe",
       "role": "builder",
-      "state": "active",
+      "state": "done",
       "needs": [
         "held-review-acceptance-grid",
         "long-history-comparator"
@@ -62,18 +62,22 @@
       ],
       "gate": "One bound held-review evidence result using real local tools, explicit lag and stable economic state",
       "base": "78b3c6e3c30d416de15eb76fd96b48c350fea7f3",
-      "start_evidence": "Orchestrator requested bounded probe; lead invoked and observed builder active."
+      "start_evidence": "Orchestrator requested bounded probe; lead invoked and observed builder active.",
+      "candidate": "66a8e8c4690b4b29e2d1dd5145b5b5d30d35d507",
+      "evidence": "Orchestrator confirmed clean pinned research candidate and reserved scope; author actual stdio twice, independent acceptance pending."
     },
     {
       "id": "held-review-probe-review",
       "role": "architect",
-      "state": "ready",
+      "state": "reserved",
       "needs": [
         "held-review-evidence-probe"
       ],
       "review_of": "held-review-evidence-probe",
       "writes": [],
-      "gate": "Independent binding, lag and zero-economic-effect verification"
+      "gate": "Independent binding, lag and zero-economic-effect verification",
+      "pin": "66a8e8c4690b4b29e2d1dd5145b5b5d30d35d507",
+      "attempt": "workspace/path-1-memory:held-review-probe-review:architect:66a8e8c4690b4b29e2d1dd5145b5b5d30d35d507"
     },
     {
       "id": "native-compaction",
@@ -104,7 +108,7 @@
     {
       "id": "operator-briefing-fix-review",
       "role": "challenger",
-      "state": "active",
+      "state": "done",
       "needs": [
         "operator-briefing-terminal-fix"
       ],
@@ -113,7 +117,8 @@
       "gate": "Independently confirm new exact SHA rejects raw controls in malformed input.",
       "pin": "66624e7724c19cd64b8909f7f93f9d77b3a8ff7a",
       "attempt": "workspace/path-1-memory:operator-briefing-fix-review:challenger:66624e7724c19cd64b8909f7f93f9d77b3a8ff7a",
-      "start_evidence": "Git-pinned reservation preceded the lead's invocation; the reviewer was independently observed active on this exact candidate."
+      "start_evidence": "Git-pinned reservation preceded the lead's invocation; the reviewer was independently observed active on this exact candidate.",
+      "evidence": "Independent 7/7 on 66624e77 and fresh process valid/lag/malformed behavior; lead reran same suites against exact staged code."
     }
   ]
 }
