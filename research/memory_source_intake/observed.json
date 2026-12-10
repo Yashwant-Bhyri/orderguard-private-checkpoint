@@ -1,0 +1,41 @@
+{
+  "authority": "local_fixture_enrollment_only",
+  "controls": {
+    "alternate_equal_bytes_not_a_retry": "REJECTED",
+    "changed_effective_interval": "REJECTED",
+    "invalid_utf8_span": "REJECTED",
+    "no_local_enrollment": "UNSUPPORTED_PRODUCER",
+    "out_of_scope": "UNSUPPORTED_PRODUCER",
+    "restart_producer_mismatch": "UNSUPPORTED_PRODUCER",
+    "stale_lineage_target": "REJECTED"
+  },
+  "decisions": [
+    {
+      "current": "25 g.",
+      "cut": 4,
+      "ends_at_first_occurrence": false,
+      "span_start_utf8": 34
+    },
+    {
+      "current": null,
+      "cut": 5,
+      "reason": "SUPERSEDED_REQUIRED_DEPENDENCY"
+    },
+    {
+      "current": "15 g.",
+      "cut": 6
+    },
+    {
+      "current": null,
+      "cut": 7,
+      "reason": "WITHDRAWN_REQUIRED_CLAIM"
+    }
+  ],
+  "expiry_cannot_resurrect": true,
+  "other_scope_unchanged": true,
+  "reopened_archives_byte_identical": 2,
+  "same_scope_independent_root_unchanged": true,
+  "schema": "og.source-intake.dev-observation/v1",
+  "separate_absence": "MISSING_REQUIRED_CLAIM",
+  "writer_rows": 7
+}

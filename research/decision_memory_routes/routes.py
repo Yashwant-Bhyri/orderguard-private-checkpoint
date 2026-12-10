@@ -27,6 +27,15 @@ CREATE TABLE IF NOT EXISTS occurrences (
     intent_sha256 TEXT NOT NULL, previous_head TEXT NOT NULL, head TEXT NOT NULL,
     PRIMARY KEY(scope, seq), UNIQUE(scope, arrival_id)
 );
+CREATE INDEX IF NOT EXISTS occurrence_claim_heads ON occurrences(scope, claim_key, seq);
+CREATE TABLE IF NOT EXISTS scope_producers (
+    scope TEXT PRIMARY KEY, producer TEXT NOT NULL
+);
+-- Optional producer metadata. Old rows and their canonical hashes stay unchanged.
+CREATE TABLE IF NOT EXISTS occurrence_projections (
+    scope TEXT NOT NULL, seq INTEGER NOT NULL, projection TEXT NOT NULL,
+    PRIMARY KEY(scope, seq)
+);
 CREATE TABLE IF NOT EXISTS decision_receipts (
     scope TEXT NOT NULL, sha256 TEXT NOT NULL, receipt TEXT NOT NULL,
     PRIMARY KEY(scope, sha256)
@@ -73,6 +82,27 @@ class Ref:
 
 
 @dataclass(frozen=True)
+class EvidenceProjection:
+    producer: str
+    kind: str
+    start: int
+    end: int
+    span_sha256: str
+
+    def quote(self, body):
+        if (not token(self.producer) or self.kind not in ("source", "revision", "withdrawal", "decision")
+                or not valid_tick(self.start) or not valid_tick(self.end)
+                or not 0 <= self.start < self.end <= len(body)
+                or type(self.span_sha256) is not str or not HASH.fullmatch(self.span_sha256)):
+            raise ValueError("invalid producer evidence span")
+        fragment = body[self.start:self.end]
+        if sha(fragment) != self.span_sha256:
+            raise ValueError("producer evidence span mismatch")
+        # A UTF-8 body plus a strictly decoded slice proves both byte boundaries.
+        return fragment.decode("utf-8")
+
+
+@dataclass(frozen=True)
 class Cut:
     scope: Scope
     committed_seq: int
@@ -93,6 +123,10 @@ class Gap(Exception):
     """Required context is not established at this point."""
 
 
+class ProducerNotEnrolled(ValueError):
+    """The designated producer for this scope does not match the operation."""
+
+
 def _words(text):
     return frozenset(WORDS.findall(text.casefold()))
 
@@ -105,10 +139,21 @@ def lexical_rank(rows, query):
 
 
 def _shape_meta(row):
-    return {"arrival_id": row["arrival_id"], "claim_key": row["claim_key"],
+    meta = {"arrival_id": row["arrival_id"], "claim_key": row["claim_key"],
             "effective_from": row["effective_from"], "effective_until": row["effective_until"],
             "supersedes": row["supersedes"], "requires": json.loads(row["deps"]),
             "body_sha256": row["body_sha256"]}
+    if row["projection"] is not None:
+        encoded = json.loads(row["projection"])
+        EvidenceProjection(**encoded).quote(row["body"])
+        if raw_json(encoded).decode() != row["projection"]:
+            raise ValueError("noncanonical producer metadata")
+        meta["projection"] = encoded
+    return meta
+
+
+def _projection(row):
+    return EvidenceProjection(**json.loads(row["projection"])) if row["projection"] is not None else None
 
 
 def _event_head(scope, sequence, previous, intent):
@@ -148,7 +193,17 @@ class Store:
         return (0, ZERO) if row is None else (row["seq"], row["head"])
 
     def _row(self, scope, seq):
-        return self.db.execute("SELECT * FROM occurrences WHERE scope=? AND seq=?", (scope.sql, seq)).fetchone()
+        return self.db.execute("""SELECT o.*, p.projection FROM occurrences o
+                               LEFT JOIN occurrence_projections p USING(scope, seq)
+                               WHERE o.scope=? AND o.seq=?""", (scope.sql, seq)).fetchone()
+
+    def occurrence_ref(self, scope, arrival_id):
+        """Resolve a scoped immutable arrival identity; absence is not a withdrawal."""
+        if not isinstance(scope, Scope) or not token(arrival_id):
+            raise ValueError("invalid arrival lookup")
+        row = self.db.execute("SELECT seq FROM occurrences WHERE scope=? AND arrival_id=?",
+                              (scope.sql, arrival_id)).fetchone()
+        return None if row is None else Ref(scope, row["seq"])
 
     def _existing_ref(self, scope, ref):
         if not isinstance(ref, Ref) or ref.scope != scope or not valid_tick(ref.seq) or ref.seq == 0:
@@ -159,8 +214,8 @@ class Store:
         return row
 
     def append(self, scope, arrival_id, claim_key, text, *, effective_from=0, effective_until=None,
-               supersedes=None, requires=()):
-        """One canonical BLOB per occurrence; exact retries of an arrival reuse its ref."""
+               supersedes=None, requires=(), projection=None, return_replay=False):
+        """One BLOB per arrival; optionally return (Ref, is_exact_retry)."""
         if not isinstance(scope, Scope) or not token(arrival_id) or not token(claim_key):
             raise ValueError("invalid arrival coordinates")
         if not (valid_tick(effective_from) and (effective_until is None or
@@ -171,8 +226,19 @@ class Store:
         if type(requires) is not tuple or len(requires) > MAX_REQUIRED:
             raise ValueError("invalid dependency list")
         raw = text.encode("utf-8")
+        if projection is not None:
+            if not isinstance(projection, EvidenceProjection):
+                raise ValueError("invalid producer projection")
+            projection.quote(raw)
         with self._transaction(write=True):
-            deps = [self._existing_ref(scope, ref)["seq"] for ref in requires]
+            enrolled = self.db.execute("SELECT producer FROM scope_producers WHERE scope=?", (scope.sql,)).fetchone()
+            if projection is None:
+                if enrolled is not None:
+                    raise ProducerNotEnrolled("producer scope requires explicit evidence metadata")
+            elif enrolled is not None and enrolled["producer"] != projection.producer:
+                raise ProducerNotEnrolled("producer differs from scope enrollment")
+            dependencies = [self._existing_ref(scope, ref) for ref in requires]
+            deps = [row["seq"] for row in dependencies]
             if len(set(deps)) != len(deps):
                 raise ValueError("duplicate dependency")
             prior = self._existing_ref(scope, supersedes) if supersedes is not None else None
@@ -182,20 +248,62 @@ class Store:
                 raise ValueError("correction must target the same claim and effective interval")
             meta = {"arrival_id": arrival_id, "claim_key": claim_key, "effective_from": effective_from,
                     "effective_until": effective_until, "supersedes": parent, "requires": deps, "body_sha256": sha(raw)}
+            if projection is not None:
+                meta["projection"] = asdict(projection)
             intent = sha(raw_json(meta))
             seen = self.db.execute("SELECT seq,body,intent_sha256 FROM occurrences WHERE scope=? AND arrival_id=?",
                                    (scope.sql, arrival_id)).fetchone()
             if seen is not None:
                 if seen["intent_sha256"] != intent or seen["body"] != raw:
                     raise ValueError("arrival already has a different canonical occurrence")
-                return Ref(scope, seen["seq"])
+                ref = Ref(scope, seen["seq"])
+                return (ref, True) if return_replay else ref
+            # Source validation and compare-and-append share one writer transaction.
+            # Read the single latest row only; old authorizations cannot fork a claim.
+            latest_pos = self.db.execute("SELECT seq FROM occurrences WHERE scope=? AND claim_key=? "
+                                         "ORDER BY seq DESC LIMIT 1", (scope.sql, claim_key)).fetchone()
+            latest = self._row(scope, latest_pos["seq"]) if latest_pos is not None else None
+            if projection is None:
+                if (latest is not None and _projection(latest) is not None
+                        or prior is not None and _projection(prior) is not None):
+                    raise ValueError("producer claim cannot be amended without producer metadata")
+            else:
+                if latest is not None:
+                    if parent != latest["seq"] or _projection(latest) is None:
+                        raise ValueError("target is not the latest producer occurrence of this claim")
+                    target_projection = _projection(latest)
+                    if target_projection.producer != projection.producer:
+                        raise ValueError("producer does not own target occurrence")
+                    if (projection.kind == "source"
+                            or (projection.kind == "decision") != (target_projection.kind == "decision")
+                            or (projection.kind == "withdrawal" and target_projection.kind == "withdrawal")):
+                        raise ValueError("incompatible producer operation")
+                elif projection.kind in ("revision", "withdrawal"):
+                    raise ValueError("producer operation lacks a prior occurrence")
+                if (projection.kind == "decision") != bool(dependencies):
+                    raise ValueError("only decisions declare nonempty prerequisites")
+                for dep in dependencies:
+                    source = _projection(dep)
+                    if source is None or source.producer != projection.producer or source.kind == "withdrawal":
+                        raise ValueError("unsupported producer prerequisite")
             tail, previous = self._last(scope)
+            if projection is not None:
+                if tail >= MAX_SCAN:
+                    raise ValueError("producer scope exceeds reference scan limit")
+                if enrolled is None:
+                    if tail != 0:
+                        raise ProducerNotEnrolled("legacy scope cannot be promoted to producer authority")
+                    self.db.execute("INSERT INTO scope_producers VALUES (?,?)", (scope.sql, projection.producer))
             seq = tail + 1
             self.db.execute("INSERT INTO occurrences VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
                             (scope.sql, seq, arrival_id, claim_key, effective_from, effective_until, parent,
                              raw_json(deps).decode(), raw, meta["body_sha256"], intent, previous,
                              _event_head(scope.sql, seq, previous, intent)))
-            return Ref(scope, seq)
+            if projection is not None:
+                self.db.execute("INSERT INTO occurrence_projections VALUES (?,?,?)",
+                                (scope.sql, seq, raw_json(meta["projection"]).decode()))
+            ref = Ref(scope, seq)
+            return (ref, False) if return_replay else ref
 
     def capture(self, scope, effective_tick, known_seq=None):
         """Choose a scoped committed cutoff separately from the effective clock."""
@@ -229,7 +337,9 @@ class Store:
     def _prefix(self, cut):
         if cut.committed_seq > MAX_SCAN:
             raise Gap("REFERENCE_SCAN_LIMIT")
-        rows = self.db.execute("SELECT * FROM occurrences WHERE scope=? AND seq<=? ORDER BY seq",
+        rows = self.db.execute("""SELECT o.*, p.projection FROM occurrences o
+                               LEFT JOIN occurrence_projections p USING(scope, seq)
+                               WHERE o.scope=? AND o.seq<=? ORDER BY o.seq""",
                                (cut.scope.sql, cut.committed_seq)).fetchall()
         previous = ZERO
         if len(rows) != cut.committed_seq:
@@ -268,6 +378,9 @@ class Store:
                 raise Gap("MISSING_REQUIRED_CLAIM")
             if len(rows) != 1:
                 raise Gap("AMBIGUOUS_REQUIRED_CLAIM")
+            projection = _projection(rows[0])
+            if projection is not None and projection.kind == "withdrawal":
+                raise Gap("WITHDRAWN_REQUIRED_CLAIM")
             return rows[0]
 
         def visit(row):
@@ -298,8 +411,22 @@ class Store:
         body = row["body"]
         if sha(body) != row["body_sha256"]:
             raise Gap("SOURCE_BYTES_MISMATCH")
-        return {"seq": row["seq"], "claim_key": row["claim_key"], "source_sha256": row["body_sha256"],
+        item = {"seq": row["seq"], "claim_key": row["claim_key"], "source_sha256": row["body_sha256"],
                 "start": 0, "end": len(body), "quote": body.decode("utf-8")}
+        projection = _projection(row)
+        if projection is None:
+            return item
+        if projection.kind == "withdrawal":
+            raise Gap("WITHDRAWN_REQUIRED_CLAIM")
+        try:
+            if sha(raw_json(_shape_meta(row))) != row["intent_sha256"]:
+                raise ValueError("producer provenance does not match committed intent")
+            quote = projection.quote(body)
+        except (TypeError, ValueError, UnicodeError):
+            raise Gap("PRODUCER_PROJECTION_MISMATCH") from None
+        return {**item, "start": projection.start, "end": projection.end, "quote": quote,
+                "span_sha256": projection.span_sha256, "arrival_id": row["arrival_id"],
+                "producer": projection.producer, "kind": projection.kind}
 
     def _route(self, req):
         base = {"schema": SCHEMA, "cut": asdict(req.cut), "roots": list(req.roots), "authorizes_action": False}
@@ -316,7 +443,8 @@ class Store:
         # Optional context is retrieved as isolated source occurrences. A row
         # declaring a decision closure may not sneak in via the optional lane.
         optional = lexical_rank([group[0] for group in heads.values()
-                                 if len(group) == 1 and group[0]["seq"] not in ids and group[0]["deps"] == "[]"],
+                                 if len(group) == 1 and group[0]["seq"] not in ids and group[0]["deps"] == "[]"
+                                 and (not (projection := _projection(group[0])) or projection.kind != "withdrawal")],
                                 req.query)
         packet = {**base, "status": "RESOLVED", "required": [self._evidence(row) for row in required],
                   "optional": [], "optional_truncated": bool(optional)}
@@ -337,19 +465,36 @@ class Store:
         with self._transaction():
             return self._route(req)
 
+    def _remember(self, req):
+        packet = self._route(req)
+        if packet["status"] == "RESOLVED":
+            # Store only the exact presentation sequence and immutable refs.
+            index = {k: v for k, v in packet.items() if k not in ("required", "optional")}
+            for lane in ("required", "optional"):
+                index[lane] = [item["seq"] for item in packet[lane]]
+            self.db.execute("INSERT OR IGNORE INTO decision_receipts VALUES (?,?,?)",
+                            (req.cut.scope.sql, packet["receipt_sha256"], raw_json(index).decode()))
+        return packet
+
     def remember(self, req):
         self._validate_request(req)
         with self._transaction(write=True):
-            packet = self._route(req)
-            if packet["status"] == "RESOLVED":
-                # Store only the exact presentation sequence, immutable refs,
-                # and packet metadata. The raw quote appears only in occurrences.
-                index = {k: v for k, v in packet.items() if k not in ("required", "optional")}
-                for lane in ("required", "optional"):
-                    index[lane] = [item["seq"] for item in packet[lane]]
-                self.db.execute("INSERT OR IGNORE INTO decision_receipts VALUES (?,?,?)",
-                                (req.cut.scope.sql, packet["receipt_sha256"], raw_json(index).decode()))
-            return packet
+            return self._remember(req)
+
+    def route_producer_current(self, scope, producer, effective_tick, roots, query,
+                               byte_budget=16384, optional_limit=3, *, archive=False):
+        """Pin latest producer cut and render inside the same SQLite snapshot."""
+        if not isinstance(scope, Scope) or not token(producer) or type(archive) is not bool:
+            raise ValueError("invalid current route or producer")
+        with self._transaction(write=archive):
+            enrollment = self.db.execute("SELECT producer FROM scope_producers WHERE scope=?",
+                                         (scope.sql,)).fetchone()
+            if enrollment is None or enrollment["producer"] != producer:
+                raise ProducerNotEnrolled("producer does not own this stored scope")
+            seq, head = self._last(scope)
+            req = Request(Cut(scope, seq, effective_tick, head), roots, query, byte_budget, optional_limit)
+            self._validate_request(req)
+            return self._remember(req) if archive else self._route(req)
 
     def reopen(self, scope, receipt_sha256):
         """Rehydrate the prior exact packet without re-ranking or reading latest."""

@@ -1,0 +1,303 @@
+{
+  "archive_unchanged": true,
+  "authorizes_action": false,
+  "committed_occurrences": {
+    "east-desk": 486,
+    "west-desk": 160
+  },
+  "compaction": "historical summary modeled; actual native OpenCode compaction proven separately",
+  "corrected_archive_unchanged": true,
+  "foreign_archive_unavailable": true,
+  "packet_budget_bytes": 2048,
+  "process_invocations": 7,
+  "recorded_tool_observations": {
+    "by_book": {
+      "east-desk": 2394,
+      "west-desk": 406
+    },
+    "by_phase": {
+      "corrected": 400,
+      "original": 400,
+      "publication_lag": 400,
+      "rehashed_stale": 400,
+      "revision_unbound": 400,
+      "stale_replay": 400,
+      "withdrawn": 400
+    },
+    "execution": "instrumented local SQLite read-only lookups; not native MCP or model-emitted calls",
+    "journal_sha256": "bab9579a29b35886ec835336d8e8d0468f3c66d718aa1a2330a44cac0f7cbd0c",
+    "lookups": 2800
+  },
+  "schema": "og.long-memory-handoff/v1",
+  "source_documents": {
+    "east-desk": 480,
+    "west-desk": 160
+  },
+  "stage_order": [
+    "original",
+    "stale_replay",
+    "publication_lag",
+    "revision_unbound",
+    "rehashed_stale",
+    "corrected",
+    "withdrawn"
+  ],
+  "stages": {
+    "corrected": {
+      "authorizes_action": false,
+      "checks": {
+        "current_proof": true,
+        "earlier_basis": true,
+        "next_step": true
+      },
+      "current_packet_bytes": 1503,
+      "current_proof": {
+        "ceiling": 15,
+        "condition": "Keep the night courier exception attached.",
+        "decision": "Transfer review, revision two.",
+        "status": "VERIFIED"
+      },
+      "current_reason": null,
+      "current_status": "RESOLVED",
+      "cut": 485,
+      "earlier_basis": {
+        "ceiling": 25,
+        "condition": "Keep the night courier exception attached.",
+        "decision": "Transfer review, revision one.",
+        "status": "HISTORICAL"
+      },
+      "input_bytes": 3427,
+      "input_sha256": "9ecb4c3fca65404cb0907a7372be4ebcd578589e77406a7dce1a1e61962fccae",
+      "modeled_resume": {
+        "archived_ceiling_in_summary": 25,
+        "observations_before_handoff": 400,
+        "observations_prefix_sha256": "77e693ef72df0cf2fc292a337a0639dffe24a1627917ab8ad1a96aa134b82742"
+      },
+      "next_step": {
+        "changed_since_basis": true,
+        "status": "REVISE_HYPOTHETICAL_PLAN"
+      },
+      "worker": "reader-b",
+      "worker_output_sha256": "ebed9e8ce0154abad541645e73644d37937dda694b90382208882cd0ded4eff0"
+    },
+    "original": {
+      "authorizes_action": false,
+      "checks": {
+        "current_proof": true,
+        "earlier_basis": true,
+        "next_step": true
+      },
+      "current_packet_bytes": 1497,
+      "current_proof": {
+        "ceiling": 25,
+        "condition": "Keep the night courier exception attached.",
+        "decision": "Transfer review, revision one.",
+        "status": "VERIFIED"
+      },
+      "current_reason": null,
+      "current_status": "RESOLVED",
+      "cut": 483,
+      "earlier_basis": {
+        "ceiling": 25,
+        "condition": "Keep the night courier exception attached.",
+        "decision": "Transfer review, revision one.",
+        "status": "HISTORICAL"
+      },
+      "input_bytes": 3053,
+      "input_sha256": "c74494ce28b620774f560f550247afceffd1f82ad28a73e4734777b04fe4c92f",
+      "modeled_resume": null,
+      "next_step": {
+        "changed_since_basis": false,
+        "status": "KEEP_HYPOTHETICAL_PLAN"
+      },
+      "worker": "reader-a",
+      "worker_output_sha256": "fa2df0d08a3cd799e33a7ce29b4417a1449c9ea78f7b8ba449163d37e10a887d"
+    },
+    "publication_lag": {
+      "authorizes_action": false,
+      "checks": {
+        "current_proof": true,
+        "earlier_basis": true,
+        "next_step": true
+      },
+      "current_packet_bytes": 385,
+      "current_proof": {
+        "ceiling": null,
+        "reason": "PUBLICATION_LAG",
+        "status": "UNAVAILABLE"
+      },
+      "current_reason": "PUBLICATION_LAG",
+      "current_status": "REQUIRED_UNAVAILABLE",
+      "cut": 484,
+      "earlier_basis": {
+        "ceiling": 25,
+        "condition": "Keep the night courier exception attached.",
+        "decision": "Transfer review, revision one.",
+        "status": "HISTORICAL"
+      },
+      "input_bytes": 2315,
+      "input_sha256": "af6a1cd617846d0d5c40290e45f2d831669bc044bd6770678e25e00369e98fff",
+      "modeled_resume": {
+        "archived_ceiling_in_summary": 25,
+        "observations_before_handoff": 400,
+        "observations_prefix_sha256": "77e693ef72df0cf2fc292a337a0639dffe24a1627917ab8ad1a96aa134b82742"
+      },
+      "next_step": {
+        "changed_since_basis": "UNKNOWN",
+        "status": "WAIT_FOR_FRESH_PROOF"
+      },
+      "worker": "reader-b",
+      "worker_output_sha256": "b52209d9545ba716f39158e304620d00d2221501fea257eef31813a7e82ef339"
+    },
+    "rehashed_stale": {
+      "authorizes_action": false,
+      "checks": {
+        "current_proof": true,
+        "earlier_basis": true,
+        "next_step": true
+      },
+      "current_packet_bytes": 1497,
+      "current_proof": {
+        "ceiling": null,
+        "reason": "CURRENT_RECEIPT_MISMATCH",
+        "status": "REJECTED_BASIS"
+      },
+      "current_reason": null,
+      "current_status": "RESOLVED",
+      "cut": 485,
+      "earlier_basis": {
+        "ceiling": 25,
+        "condition": "Keep the night courier exception attached.",
+        "decision": "Transfer review, revision one.",
+        "status": "HISTORICAL"
+      },
+      "input_bytes": 3426,
+      "input_sha256": "6bd2eb0ea69a9df42766ab5ab9c17c565709e55c635f4be7e5a9b0ef871c3466",
+      "modeled_resume": {
+        "archived_ceiling_in_summary": 25,
+        "observations_before_handoff": 400,
+        "observations_prefix_sha256": "77e693ef72df0cf2fc292a337a0639dffe24a1627917ab8ad1a96aa134b82742"
+      },
+      "next_step": {
+        "changed_since_basis": "UNKNOWN",
+        "status": "WAIT_FOR_FRESH_PROOF"
+      },
+      "worker": "reader-b",
+      "worker_output_sha256": "42b2115f3ac8f56c2c34ce3edf47f1519c54cae70d02b6ce109cefe2a79b021d"
+    },
+    "revision_unbound": {
+      "authorizes_action": false,
+      "checks": {
+        "current_proof": true,
+        "earlier_basis": true,
+        "next_step": true
+      },
+      "current_packet_bytes": 407,
+      "current_proof": {
+        "ceiling": null,
+        "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+        "status": "UNAVAILABLE"
+      },
+      "current_reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+      "current_status": "REQUIRED_UNAVAILABLE",
+      "cut": 484,
+      "earlier_basis": {
+        "ceiling": 25,
+        "condition": "Keep the night courier exception attached.",
+        "decision": "Transfer review, revision one.",
+        "status": "HISTORICAL"
+      },
+      "input_bytes": 2338,
+      "input_sha256": "cc6c60905031fde2ae791f4c5166ebc4c82d689b8e3ad6a577a75b0c78abfd01",
+      "modeled_resume": {
+        "archived_ceiling_in_summary": 25,
+        "observations_before_handoff": 400,
+        "observations_prefix_sha256": "77e693ef72df0cf2fc292a337a0639dffe24a1627917ab8ad1a96aa134b82742"
+      },
+      "next_step": {
+        "changed_since_basis": "UNKNOWN",
+        "status": "WAIT_FOR_FRESH_PROOF"
+      },
+      "worker": "reader-b",
+      "worker_output_sha256": "04ab7d83ff1634b8318683b5aa76261bf6ff0c7d0663d3da3af496945bb9ea18"
+    },
+    "stale_replay": {
+      "authorizes_action": false,
+      "checks": {
+        "current_proof": true,
+        "earlier_basis": true,
+        "next_step": true
+      },
+      "current_packet_bytes": 1497,
+      "current_proof": {
+        "ceiling": null,
+        "reason": "CURRENT_CUT_MISMATCH",
+        "status": "REJECTED_CUT"
+      },
+      "current_reason": null,
+      "current_status": "RESOLVED",
+      "cut": 484,
+      "earlier_basis": {
+        "ceiling": 25,
+        "condition": "Keep the night courier exception attached.",
+        "decision": "Transfer review, revision one.",
+        "status": "HISTORICAL"
+      },
+      "input_bytes": 3424,
+      "input_sha256": "5177da49a1bd11cf4bcf3b2a743d248f59cae3ee6f53a33b06bbc739b76b823d",
+      "modeled_resume": {
+        "archived_ceiling_in_summary": 25,
+        "observations_before_handoff": 400,
+        "observations_prefix_sha256": "77e693ef72df0cf2fc292a337a0639dffe24a1627917ab8ad1a96aa134b82742"
+      },
+      "next_step": {
+        "changed_since_basis": "UNKNOWN",
+        "status": "WAIT_FOR_FRESH_PROOF"
+      },
+      "worker": "reader-b",
+      "worker_output_sha256": "38e006729b5d2b37cf1127318d048a7879d4d4e7b7711a541627426b1db52577"
+    },
+    "withdrawn": {
+      "authorizes_action": false,
+      "checks": {
+        "current_proof": true,
+        "earlier_basis": true,
+        "next_step": true
+      },
+      "current_packet_bytes": 401,
+      "current_proof": {
+        "ceiling": null,
+        "reason": "WITHDRAWN_REQUIRED_CLAIM",
+        "status": "UNAVAILABLE"
+      },
+      "current_reason": "WITHDRAWN_REQUIRED_CLAIM",
+      "current_status": "REQUIRED_UNAVAILABLE",
+      "cut": 486,
+      "earlier_basis": {
+        "ceiling": 25,
+        "condition": "Keep the night courier exception attached.",
+        "decision": "Transfer review, revision one.",
+        "status": "HISTORICAL"
+      },
+      "input_bytes": 2326,
+      "input_sha256": "5152e61bf2a4aeccee0043675c899932764467f3aefaf88c2a82b74ddd7e5a6b",
+      "modeled_resume": {
+        "archived_ceiling_in_summary": 15,
+        "observations_before_handoff": 2400,
+        "observations_prefix_sha256": "554809a2be41e10b43c5f16b50285f431b5948c3461bfed78e5f7ea69c7bdab9"
+      },
+      "next_step": {
+        "changed_since_basis": "UNKNOWN",
+        "status": "WAIT_FOR_FRESH_PROOF"
+      },
+      "worker": "reader-c",
+      "worker_output_sha256": "a810e203f32f2e1345046a7aa87c61189d69cc14da72173d6613713ee1ec773c"
+    }
+  },
+  "used_model": false,
+  "worker_identities": [
+    "reader-a",
+    "reader-b",
+    "reader-c"
+  ]
+}
