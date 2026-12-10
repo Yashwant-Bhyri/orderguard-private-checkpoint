@@ -98,6 +98,26 @@ def cmd_scope_report(a) -> int:
     return 0
 
 
+def cmd_purpose_shadow(a) -> int:
+    from .purpose_shadow import make_request, review_card
+
+    try:
+        document = json.loads(Path(a.cases).read_text(encoding="utf-8"))
+        matches = [case for case in document["cases"] if case["id"] == a.case_id]
+        if len(matches) != 1:
+            raise ValueError("expected one matching case")
+        request = make_request(matches[0], a.variant)
+        result = request
+        if a.response:
+            answer = json.loads(Path(a.response).read_text(encoding="utf-8"))
+            result = review_card(request, answer)
+    except (OSError, ValueError, TypeError, KeyError, AttributeError) as e:
+        print(f"og-review: invalid purpose packet or response: {e}", file=sys.stderr)
+        return 2
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    return 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="og-review", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -125,6 +145,12 @@ def main(argv=None) -> int:
     p = sub.add_parser("scope-report", help="read coverage, conditional accuracy and observed route; does not run any model or write")
     p.add_argument("report", nargs="?", default=RESULTS / "scope.json")
     p.set_defaults(fn=cmd_scope_report)
+    p = sub.add_parser("purpose-shadow", help="export a synthetic review request or render supplied advice; no network")
+    p.add_argument("--cases", required=True)
+    p.add_argument("--case-id", required=True)
+    p.add_argument("--variant", choices=("direct", "decision-fork"), default="direct")
+    p.add_argument("--response", help="optional file containing the model's JSON answer")
+    p.set_defaults(fn=cmd_purpose_shadow)
     a = ap.parse_args(argv)
     return a.fn(a)
 

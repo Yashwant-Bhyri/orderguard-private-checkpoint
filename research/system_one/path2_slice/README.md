@@ -1,0 +1,38 @@
+# System One: first advisory review slice
+
+An operator can compare possible readings of one fictional owner's purpose without granting authority, changing a mandate, or claiming an outcome. This is a local shadow entry point, not the native paper journey. See the [path brief](../../../worker-dispatch/PATH-2-SYSTEM-ONE.md) and founder PRD sections 2, 8 and 14.
+
+```sh
+export PYTHONPATH=python
+python -m orderguard_review purpose-shadow \
+  --cases research/system_one/path2_slice/dev_cases.json \
+  --case-id rehearsal-reference-01 --variant decision-fork
+python -m pytest -q python/tests/review/test_purpose_shadow.py
+```
+
+Supply the returned packet and instructions to an authorized reviewer. Run the same command with `--response answer.json` to render an advice card. No provider, trading, execution, or network is wired into this command. The evidence digest binds the emitted packet only; it is not proof of the source of the answer. Exact quotes do not prove entailment. The follow-up check checks written shape, not practical or semantic unity.
+
+## First synthetic diagnostic
+
+Two actual GPT-6.2 Astra passes via the available collaboration runtime, two cases per arm. No external paid model route. The exact admitted packet was the same across arms for each case. One agent saw both cases in each arm; latency, token budgets and rater repeatability were not controlled. A non-author GPT-6.2 Sol assessed the four semantic outputs with arm labels hidden, after schema-key spelling was hidden for semantic comparison only.
+
+| Case | Direct reviewer | Decision-fork reviewer | Non-author read |
+|---|---|---|---|
+| Ambiguous new emphasis | Asked which criterion should lead | Asked what should drive the conclusion if comparison and reserves disagree | Slight preference for a concrete conflict; direct answer attached evidence to claims better |
+| Explicit presentation-only change | Interpreted without interrupting | Interpreted without interrupting | Slight preference for the direct explanation; same disposition from both |
+
+Initial rendering accepted two responses. The other two used one unambiguous alias for the quote key. After one narrow adapter change, all four original responses rendered, with no alteration to source quotes or model text. No effect on gate, Memory, or paper writer. No semantic winner, native integration, independent held-out evidence, MVP or production claim. The examples are public development material, not a release grade. Retain both arms. Test an unseen root family before selecting a default.
+
+## Discovery map (35 hypotheses)
+
+| Area | Hypotheses and trade-offs |
+|---|---|
+| Framing (6) | A decision-changing question reduces interruption; role labels distinguish wishes from limits; counterevidence reduces one-sided readings; apparent novelty can be a schedule change; preferences can be non-identifiable without feasible alternatives; silence cannot settle intent. |
+| Context (8) | Precedents stabilize readings unless the key fact differs; a fresh-context twin exposes anchoring but can lose exceptions; two knowledge cuts protect historical interpretation; chronology and source changes can be separate views; copied notes can inflate corroboration; same evidence in a different order can move judgment; exact dependency bundles outperform lexical top-k when causes span dates; an unaffected sibling should remain unaffected. |
+| Methods (7) | A direct frontier reviewer is a strong baseline; decision-fork prompting may improve one question without another call; critique may repair citations but reinforce the first story; a small scout can route fewer cases but may miss rare ones; a task classifier can cheaply catch recurring structure but won't explain competing goals; an ensemble trades cost for disagreement evidence; a frontier residual-error study should precede specialist training. |
+| Evaluation (8) | Use evidence-only as control; hold out roots instead of paraphrases; blind arms and balance order; compare matched budgets; record operator choice before and after advice; separate abstention coverage from self-reported confidence; let human raters disagree rather than scoring exact wording; a quote-valid but unsupported claim should fail entailment. |
+| Product (6) | An advisory CLI establishes one honest entry point; typed scores may mislead if a question is what matters; a held-order interface can bias the reviewer toward holds; one quoted counterexample can outperform a long narrative; batch low-priority preference questions but not consequential ambiguity; preserve insufficient evidence rather than implying missing events did not occur. |
+
+Four serious bets: **evidence only** (wins if advice doesn't change an operator's next useful read); **direct reviewer** (drop if consequential misses persist at acceptable interruption); **decision fork** (drop if extra framing doesn't improve ambiguity resolution at the same burden); **fresh-context twin** (try only if long histories show anchoring; drop if it discards valid precedents or increases needless questions). First diagnostic exercises the middle two. Next compare all with an evidence-only control where a non-author grades the independent roots.
+
+Research that motivates, but does not validate, the tests: [QuestBench](https://arxiv.org/abs/2503.22674) and [CLAMBER](https://aclanthology.org/2024.acl-long.578/) for effective clarification; [Lost in the Middle](https://aclanthology.org/2024.tacl-1.9/) for evidence ordering; [Selective QA under Domain Shift](https://aclanthology.org/2020.acl-main.503/) for risk/coverage. See [the prior lab handoff](../../system_one_lab/lead/LONG_WORLD_HANDOFF.md) for why short results are diagnostics only.
