@@ -1,0 +1,172 @@
+{
+  "actual_mcp_reads": 14,
+  "authorizes_action": false,
+  "causal_marker_order": [
+    "a_correction_committed",
+    "a_pause_before_replace_entered",
+    "b_separate_typed_writer_committed",
+    "b_durable_publication_acknowledged_before_a_release",
+    "same_book_a_writer_lock_still_busy",
+    "b_corrected_mcp_read_while_a_still_lagging",
+    "a_model_book_override_rejected",
+    "a_publisher_killed_without_releasing_barrier",
+    "a_reader_and_publisher_restarted_before_replace",
+    "a_restart_released_and_acknowledged"
+  ],
+  "closed_book_a_recovery_unchanged_b_evidence": true,
+  "historical_and_current_archives_exact_and_book_confined": true,
+  "mcp_stage_order": [
+    "initial",
+    "a_paused_b_still_old",
+    "b_advanced_before_a_release",
+    "restart_a_still_lagging",
+    "published_a_stale_root",
+    "a_rebound_unpublished",
+    "a_current_b_unchanged"
+  ],
+  "observations": {
+    "a_current_b_unchanged": {
+      "east": {
+        "committed_seq": 36,
+        "excerpts": [
+          "Café dispatch: ceiling 15 loads.",
+          "Revised load review."
+        ],
+        "reason": null,
+        "status": "RESOLVED",
+        "wire_sha256": "78c296bdcd05643636c74c276a746304efd856b569dbf73189b71d27a1f6f92b"
+      },
+      "west": {
+        "committed_seq": 28,
+        "excerpts": [
+          "Café dispatch: ceiling 70 loads.",
+          "Revised load review."
+        ],
+        "reason": null,
+        "status": "RESOLVED",
+        "wire_sha256": "a6c8016af4138ed1123b446fb167841920ad3a89a3ca5331fc51fe025496910d"
+      }
+    },
+    "a_paused_b_still_old": {
+      "east": {
+        "excerpts": null,
+        "reason": null,
+        "status": "PUBLICATION_LAG",
+        "wire_sha256": "391b21535bad01be641aad566ebf52562c5e8396b2c9ed2d6cd6178afe2972c9"
+      },
+      "west": {
+        "committed_seq": 26,
+        "excerpts": [
+          "Café dispatch: ceiling 90 loads.",
+          "Initial load review."
+        ],
+        "reason": null,
+        "status": "RESOLVED",
+        "wire_sha256": "b20a34b3b8cfdda05e4bf69543554fb7f9f19d80a1f1c79eb0808b4d12a3bdfc"
+      }
+    },
+    "a_rebound_unpublished": {
+      "east": {
+        "excerpts": null,
+        "reason": null,
+        "status": "PUBLICATION_LAG",
+        "wire_sha256": "391b21535bad01be641aad566ebf52562c5e8396b2c9ed2d6cd6178afe2972c9"
+      },
+      "west": {
+        "committed_seq": 28,
+        "excerpts": [
+          "Café dispatch: ceiling 70 loads.",
+          "Revised load review."
+        ],
+        "reason": null,
+        "status": "RESOLVED",
+        "wire_sha256": "a6c8016af4138ed1123b446fb167841920ad3a89a3ca5331fc51fe025496910d"
+      }
+    },
+    "b_advanced_before_a_release": {
+      "east": {
+        "excerpts": null,
+        "reason": null,
+        "status": "PUBLICATION_LAG",
+        "wire_sha256": "391b21535bad01be641aad566ebf52562c5e8396b2c9ed2d6cd6178afe2972c9"
+      },
+      "west": {
+        "committed_seq": 28,
+        "excerpts": [
+          "Café dispatch: ceiling 70 loads.",
+          "Revised load review."
+        ],
+        "reason": null,
+        "status": "RESOLVED",
+        "wire_sha256": "a6c8016af4138ed1123b446fb167841920ad3a89a3ca5331fc51fe025496910d"
+      }
+    },
+    "initial": {
+      "east": {
+        "committed_seq": 34,
+        "excerpts": [
+          "Café dispatch: ceiling 25 loads.",
+          "Initial load review."
+        ],
+        "reason": null,
+        "status": "RESOLVED",
+        "wire_sha256": "7f247dea15f0a6529aa356d096acb8774015a270a9d6d130e9e8798aabf5f51a"
+      },
+      "west": {
+        "committed_seq": 26,
+        "excerpts": [
+          "Café dispatch: ceiling 90 loads.",
+          "Initial load review."
+        ],
+        "reason": null,
+        "status": "RESOLVED",
+        "wire_sha256": "b20a34b3b8cfdda05e4bf69543554fb7f9f19d80a1f1c79eb0808b4d12a3bdfc"
+      }
+    },
+    "published_a_stale_root": {
+      "east": {
+        "committed_seq": 35,
+        "excerpts": [],
+        "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+        "status": "REQUIRED_UNAVAILABLE",
+        "wire_sha256": "4acd60da9f44f84b58de2e3a412e98815a0ea67ba3a385f6ff1ee5a86e31384d"
+      },
+      "west": {
+        "committed_seq": 28,
+        "excerpts": [
+          "Café dispatch: ceiling 70 loads.",
+          "Revised load review."
+        ],
+        "reason": null,
+        "status": "RESOLVED",
+        "wire_sha256": "a6c8016af4138ed1123b446fb167841920ad3a89a3ca5331fc51fe025496910d"
+      }
+    },
+    "restart_a_still_lagging": {
+      "east": {
+        "excerpts": null,
+        "reason": null,
+        "status": "PUBLICATION_LAG",
+        "wire_sha256": "391b21535bad01be641aad566ebf52562c5e8396b2c9ed2d6cd6178afe2972c9"
+      },
+      "west": {
+        "committed_seq": 28,
+        "excerpts": [
+          "Café dispatch: ceiling 70 loads.",
+          "Revised load review."
+        ],
+        "reason": null,
+        "status": "RESOLVED",
+        "wire_sha256": "a6c8016af4138ed1123b446fb167841920ad3a89a3ca5331fc51fe025496910d"
+      }
+    }
+  },
+  "one_waiting_book_did_not_block_other_book_publication": true,
+  "publisher_invocations": 6,
+  "reader_processes": 4,
+  "rejected_mcp_book_override_calls": 1,
+  "schema": "og.memory-book-writer-isolation/v1",
+  "scoped_physical_writers": 2,
+  "synthetic_only": true,
+  "writer_file_writes_and_loopback_denied_for_readers": true
+}
