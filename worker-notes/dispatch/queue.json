@@ -306,12 +306,12 @@
       "attempt": "workspace/path-1-memory:historical-conflict-inspection:builder:f1775008f189a867a6c4dd9a35db945ab9b69286",
       "start_evidence": "Exact historical conflict component reservation committed, builder invoked and observed active.",
       "candidate": "97355a1f799a9976af36de93e694035d8c17dd59",
-      "evidence": "Clean five-file author candidate and targeted actual MCP tests handed off; broader regression and non-author review pending."
+      "evidence": "Exact clean five-file candidate: 211 tests and 40 subtests passed offline; two sparse generated HTTP doc examples failed identically on the unchanged base and are excluded."
     },
     {
       "id": "historical-conflict-inspection-review",
       "role": "architect",
-      "state": "active",
+      "state": "done",
       "needs": [
         "historical-conflict-inspection"
       ],
@@ -320,7 +320,8 @@
       "gate": "Independent real MCP case proves exact scoped eligible contender spans without operative result; missing/foreign/over-limit withhold all.",
       "pin": "97355a1f799a9976af36de93e694035d8c17dd59",
       "attempt": "workspace/path-1-memory:historical-conflict-inspection-review:architect:97355a1f799a9976af36de93e694035d8c17dd59",
-      "start_evidence": "Clean exact conflict candidate scheduled after committed reservation; independent architect observed active."
+      "start_evidence": "Clean exact conflict candidate scheduled after committed reservation; independent architect observed active.",
+      "evidence": "Non-author exact 97355a1f passed all 8 Memory stdio tests and 101 Memory tests / 40 subtests. Exact pair or neither, no authority or ranking, normal ambiguity unchanged."
     },
     {
       "id": "native-persisted-review-integration",
