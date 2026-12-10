@@ -153,7 +153,7 @@
     {
       "id": "local-sink-receipt-probe",
       "role": "builder",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "held-review-probe-review"
       ],
@@ -162,7 +162,8 @@
       ],
       "gate": "Actual local process commits exact bytes before ACK; restart and identical retry keep one receipt; mismatch and no proof remain unavailable.",
       "pin": "88fb5f5f3ae74830285bb579220ef4f80bf06d9f",
-      "attempt": "workspace/path-1-memory:local-sink-receipt-probe:builder:88fb5f5f3ae74830285bb579220ef4f80bf06d9f"
+      "attempt": "workspace/path-1-memory:local-sink-receipt-probe:builder:88fb5f5f3ae74830285bb579220ef4f80bf06d9f",
+      "start_evidence": "Orchestrator requested isolated local witness; exact Git reservation preceded invocation, and the implementation worker was observed active."
     },
     {
       "id": "local-sink-receipt-review",
