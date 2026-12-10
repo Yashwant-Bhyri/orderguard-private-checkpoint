@@ -860,7 +860,7 @@
     {
       "id": "memory-identical-prefix-visibility-timing-design",
       "role": "architect",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "memory-work-normalized-publication-review",
         "memory-work-normalized-receipt-audit"
@@ -868,7 +868,8 @@
       "writes": [],
       "gate": "Consider a distinct timing-only local synthetic experiment using identical independently verified immutable prefixes and actual byte work. Freeze eligibility, proof/fault gates and limits; no retune or rerun of equal-slot or previous policy comparison.",
       "pin": "e8218473e56adc021cb5c0e60ba8c84970d09b1d",
-      "attempt": "workspace/path-1-memory:memory-identical-prefix-visibility-timing-design:architect:e8218473e56adc021cb5c0e60ba8c84970d09b1d"
+      "attempt": "workspace/path-1-memory:memory-identical-prefix-visibility-timing-design:architect:e8218473e56adc021cb5c0e60ba8c84970d09b1d",
+      "start_evidence": "Verified Git reservation 24f54685aa992030398d64c56a451e64f722a4c6; invoked Research Architect and observed running."
     }
   ]
 }
