@@ -243,7 +243,7 @@
     {
       "id": "prepared-archive-local-sink-join-review",
       "role": "architect",
-      "state": "active",
+      "state": "done",
       "needs": [
         "prepared-archive-local-sink-join"
       ],
@@ -252,7 +252,8 @@
       "gate": "Exact subprocess/archive/SQLite bytes and independent local receipt verified; no external delivery claim.",
       "pin": "e54b7f0967ef3bc3fa21af538bb048ab0a43603e",
       "attempt": "workspace/path-1-memory:prepared-archive-local-sink-join-review:architect:e54b7f0967ef3bc3fa21af538bb048ab0a43603e",
-      "start_evidence": "Exact reviewed-base join candidate reserved, lead invoked, and research architect independently observed active."
+      "start_evidence": "Exact reviewed-base join candidate reserved, lead invoked, and research architect independently observed active.",
+      "evidence": "Non-author exact e54b7f09 and lead fresh repeat matched saved witness except checkout; old raw proof, no auto-handoff, one recovered local receipt."
     },
     {
       "id": "canonical-memory-intake-oracle",
