@@ -225,7 +225,7 @@
     {
       "id": "prepared-archive-local-sink-join",
       "role": "builder",
-      "state": "active",
+      "state": "done",
       "needs": [
         "prepared-brief-archive-separation-review",
         "local-sink-receipt-review"
@@ -236,18 +236,22 @@
       "gate": "Actual archive bytes and independently committed local sink receipt match; no automatic send or duplicate across correction/lost ACK.",
       "pin": "1c86675c308822c23ee8a35fdd473715fea39e43",
       "attempt": "workspace/path-1-memory:prepared-archive-local-sink-join:builder:1c86675c308822c23ee8a35fdd473715fea39e43",
-      "start_evidence": "Both reviewed blobs verified on exact combined feature base; Git reservation preceded invocation, and implementation worker was observed active."
+      "start_evidence": "Both reviewed blobs verified on exact combined feature base; Git reservation preceded invocation, and implementation worker was observed active.",
+      "candidate": "e54b7f0967ef3bc3fa21af538bb048ab0a43603e",
+      "evidence": "Orchestrator verified clean pinned three-file candidate and known base; author repeat passed; independent review pending."
     },
     {
       "id": "prepared-archive-local-sink-join-review",
       "role": "architect",
-      "state": "ready",
+      "state": "reserved",
       "needs": [
         "prepared-archive-local-sink-join"
       ],
       "review_of": "prepared-archive-local-sink-join",
       "writes": [],
-      "gate": "Exact subprocess/archive/SQLite bytes and independent local receipt verified; no external delivery claim."
+      "gate": "Exact subprocess/archive/SQLite bytes and independent local receipt verified; no external delivery claim.",
+      "pin": "e54b7f0967ef3bc3fa21af538bb048ab0a43603e",
+      "attempt": "workspace/path-1-memory:prepared-archive-local-sink-join-review:architect:e54b7f0967ef3bc3fa21af538bb048ab0a43603e"
     },
     {
       "id": "canonical-memory-intake-oracle",
