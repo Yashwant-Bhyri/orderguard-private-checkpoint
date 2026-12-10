@@ -678,7 +678,7 @@
     {
       "id": "memory-mixed-real-reader-calibration-review",
       "role": "challenger",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "memory-mixed-real-reader-calibration-probe"
       ],
@@ -686,7 +686,8 @@
       "writes": [],
       "gate": "Reproduce exact two-seed real scoped Memory load; independently reconcile due/commit/reply counts, lag/catch-up, separate scope, fault and complete proof oracle.",
       "pin": "42cbea990b091338d3914d276f543d48d268b149",
-      "attempt": "workspace/path-1-memory:memory-mixed-real-reader-calibration-review:challenger:42cbea990b091338d3914d276f543d48d268b149"
+      "attempt": "workspace/path-1-memory:memory-mixed-real-reader-calibration-review:challenger:42cbea990b091338d3914d276f543d48d268b149",
+      "start_evidence": "Verified reservation ae7d7150fe56024e6d5d7d7fda0a55a4f633a7b8; invoked Challenger and observed running."
     }
   ]
 }
