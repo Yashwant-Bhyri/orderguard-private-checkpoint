@@ -659,7 +659,7 @@
     {
       "id": "memory-mixed-real-reader-calibration-probe",
       "role": "builder",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "memory-mixed-real-reader-calibration-design"
       ],
@@ -670,7 +670,8 @@
       ],
       "gate": "Run preregistered bounded open-loop actual MCP/Memory writer benchmark, reconcile IDs and timings, prove held/caught-up publication plus independent scope. No prior reruns or default activation.",
       "pin": "d9b6e00d0415602baa6e41167b84cc59177b4d08",
-      "attempt": "workspace/path-1-memory:memory-mixed-real-reader-calibration-probe:builder:d9b6e00d0415602baa6e41167b84cc59177b4d08"
+      "attempt": "workspace/path-1-memory:memory-mixed-real-reader-calibration-probe:builder:d9b6e00d0415602baa6e41167b84cc59177b4d08",
+      "start_evidence": "Verified exact Git reservation 1d209765cfdf62f1b1997340e19449743c5e088d; invoked Builder and observed running."
     }
   ]
 }
