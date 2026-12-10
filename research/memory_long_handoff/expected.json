@@ -1,0 +1,123 @@
+{
+  "corrected": {
+    "current_proof": {
+      "ceiling": 15,
+      "condition": "Keep the night courier exception attached.",
+      "decision": "Transfer review, revision two.",
+      "status": "VERIFIED"
+    },
+    "earlier_basis": {
+      "ceiling": 25,
+      "condition": "Keep the night courier exception attached.",
+      "decision": "Transfer review, revision one.",
+      "status": "HISTORICAL"
+    },
+    "next_step": {
+      "changed_since_basis": true,
+      "status": "REVISE_HYPOTHETICAL_PLAN"
+    }
+  },
+  "original": {
+    "current_proof": {
+      "ceiling": 25,
+      "condition": "Keep the night courier exception attached.",
+      "decision": "Transfer review, revision one.",
+      "status": "VERIFIED"
+    },
+    "earlier_basis": {
+      "ceiling": 25,
+      "condition": "Keep the night courier exception attached.",
+      "decision": "Transfer review, revision one.",
+      "status": "HISTORICAL"
+    },
+    "next_step": {
+      "changed_since_basis": false,
+      "status": "KEEP_HYPOTHETICAL_PLAN"
+    }
+  },
+  "publication_lag": {
+    "current_proof": {
+      "ceiling": null,
+      "reason": "PUBLICATION_LAG",
+      "status": "UNAVAILABLE"
+    },
+    "earlier_basis": {
+      "ceiling": 25,
+      "condition": "Keep the night courier exception attached.",
+      "decision": "Transfer review, revision one.",
+      "status": "HISTORICAL"
+    },
+    "next_step": {
+      "changed_since_basis": "UNKNOWN",
+      "status": "WAIT_FOR_FRESH_PROOF"
+    }
+  },
+  "rehashed_stale": {
+    "current_proof": {
+      "ceiling": null,
+      "reason": "CURRENT_RECEIPT_MISMATCH",
+      "status": "REJECTED_BASIS"
+    },
+    "earlier_basis": {
+      "ceiling": 25,
+      "condition": "Keep the night courier exception attached.",
+      "decision": "Transfer review, revision one.",
+      "status": "HISTORICAL"
+    },
+    "next_step": {
+      "changed_since_basis": "UNKNOWN",
+      "status": "WAIT_FOR_FRESH_PROOF"
+    }
+  },
+  "revision_unbound": {
+    "current_proof": {
+      "ceiling": null,
+      "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+      "status": "UNAVAILABLE"
+    },
+    "earlier_basis": {
+      "ceiling": 25,
+      "condition": "Keep the night courier exception attached.",
+      "decision": "Transfer review, revision one.",
+      "status": "HISTORICAL"
+    },
+    "next_step": {
+      "changed_since_basis": "UNKNOWN",
+      "status": "WAIT_FOR_FRESH_PROOF"
+    }
+  },
+  "stale_replay": {
+    "current_proof": {
+      "ceiling": null,
+      "reason": "CURRENT_CUT_MISMATCH",
+      "status": "REJECTED_CUT"
+    },
+    "earlier_basis": {
+      "ceiling": 25,
+      "condition": "Keep the night courier exception attached.",
+      "decision": "Transfer review, revision one.",
+      "status": "HISTORICAL"
+    },
+    "next_step": {
+      "changed_since_basis": "UNKNOWN",
+      "status": "WAIT_FOR_FRESH_PROOF"
+    }
+  },
+  "withdrawn": {
+    "current_proof": {
+      "ceiling": null,
+      "reason": "WITHDRAWN_REQUIRED_CLAIM",
+      "status": "UNAVAILABLE"
+    },
+    "earlier_basis": {
+      "ceiling": 25,
+      "condition": "Keep the night courier exception attached.",
+      "decision": "Transfer review, revision one.",
+      "status": "HISTORICAL"
+    },
+    "next_step": {
+      "changed_since_basis": "UNKNOWN",
+      "status": "WAIT_FOR_FRESH_PROOF"
+    }
+  }
+}
