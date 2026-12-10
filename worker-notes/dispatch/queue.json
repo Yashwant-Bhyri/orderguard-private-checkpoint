@@ -645,7 +645,7 @@
     {
       "id": "memory-mixed-real-reader-calibration-design",
       "role": "architect",
-      "state": "active",
+      "state": "done",
       "needs": [
         "scoped-mcp-phase-batching-independent"
       ],
@@ -653,7 +653,24 @@
       "gate": "Predeclare small synthetic open-loop real writer/current MCP calibration with exact proof oracle, intentional publish lag, unaffected independent scope, receipt/backlog reconciliation and staged timing. Not 90k certification or product deployment.",
       "pin": "d9b6e00d0415602baa6e41167b84cc59177b4d08",
       "attempt": "workspace/path-1-memory:memory-mixed-real-reader-calibration-design:architect:d9b6e00d0415602baa6e41167b84cc59177b4d08",
-      "start_evidence": "Exact Git reservation fea3d42cb9f68715fec8e5b14722b00ec096c779; invoked Architect and observed running."
+      "start_evidence": "Exact Git reservation fea3d42cb9f68715fec8e5b14722b00ec096c779; invoked Architect and observed running.",
+      "evidence": "Architect froze the stock writer/reader usage, load, monotone event accounting and fault semantics in research/memory_architecture/w1_mixed_real_memory/DESIGN.md."
+    },
+    {
+      "id": "memory-mixed-real-reader-calibration-probe",
+      "role": "builder",
+      "state": "reserved",
+      "needs": [
+        "memory-mixed-real-reader-calibration-design"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_mixed_real_memory/probe.py",
+        "research/memory_architecture/w1_mixed_real_memory/README.md",
+        "research/memory_architecture/w1_mixed_real_memory/observed.json"
+      ],
+      "gate": "Run preregistered bounded open-loop actual MCP/Memory writer benchmark, reconcile IDs and timings, prove held/caught-up publication plus independent scope. No prior reruns or default activation.",
+      "pin": "d9b6e00d0415602baa6e41167b84cc59177b4d08",
+      "attempt": "workspace/path-1-memory:memory-mixed-real-reader-calibration-probe:builder:d9b6e00d0415602baa6e41167b84cc59177b4d08"
     }
   ]
 }
