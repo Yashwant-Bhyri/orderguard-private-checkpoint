@@ -185,7 +185,7 @@ class Wire:
                 self.buffer += chunk
 
 
-def mcp(repo, home, root, phase):
+def mcp(repo, home, root, phase, *, receiver_url=""):
     # Exactly one fresh stock Python MCP process, one read-only call, no native
     # receiver/advice/submit/approval/retry tools and no provider credentials.
     if not (repo/"python/orderguard_mcp/__main__.py").is_file():
@@ -197,8 +197,11 @@ def mcp(repo, home, root, phase):
          and offer["export_sha256"]==phase["export"]["sha256"], "PUBLICATION_PIN_MISMATCH")
     for field in ("writer","export"):
         load_ref(root,phase[field])
+    if receiver_url:
+        match = re.fullmatch(r"http://127[.]0[.]0[.]1:([1-9][0-9]{0,4})", receiver_url)
+        need(match is not None and int(match[1]) <= 65535, "UNRECOGNIZED_LOOPBACK_OBSERVER")
     config = {"PATH":os.environ.get("PATH",os.defpath),"HOME":str(home),"ORDERGUARD_HOME":str(home),
-              "PYTHONPATH":str(repo/"python"),"OG_LLM":"replay","ORDERGUARD_RECEIVER_URL":"",
+              "PYTHONPATH":str(repo/"python"),"OG_LLM":"replay","ORDERGUARD_RECEIVER_URL":receiver_url,
               ENV+"WRITER_DB":str(writer),ENV+"PUBLICATION":str(manifest),ENV+"SCOPE":phase["scope"],
               ENV+"WRITER_STREAM":phase["stream"]}
     with subprocess.Popen([sys.executable,"-B","-m","orderguard_mcp"],cwd=home,env=config,

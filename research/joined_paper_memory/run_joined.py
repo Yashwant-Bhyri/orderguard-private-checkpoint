@@ -1,8 +1,12 @@
 """Disposable paper-only integration experiment. No host account or live service."""
 import argparse
 from copy import deepcopy
+from contextlib import ExitStack, contextmanager
 from datetime import datetime, timedelta, timezone
 import re
+import queue
+import signal
+import threading
 import hashlib
 import json
 import os
@@ -19,6 +23,7 @@ MEMORY_PIN = "21d4a4b8c9bc19f294b75f60be10edc6df1f22d0"
 SANDBOX = "/usr/bin/sandbox-exec"
 LOOPBACK = '(version 1) (allow default) (deny network-outbound) (allow network-outbound (remote ip "localhost:*"))'
 LABELS = ("target", "foreign", "sibling")
+RECEIVER_INGRESS_SCHEMA = "og.joined-paper-ingress/v1"
 
 
 def need(condition, reason):
@@ -59,13 +64,65 @@ def save_json(path, value):
     return path, sha(raw)
 
 
-def run():
+@contextmanager
+def observed_stock(argv, env):
+    proc = subprocess.Popen(argv + ["--observe-ingress"], cwd=env["TMPDIR"], env=env,
+                            stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
+                            start_new_session=True)
+    def read_record():
+        records = queue.Queue(maxsize=1)
+        threading.Thread(target=lambda: records.put(proc.stdout.readline(1_048_577)), daemon=True).start()
+        try:
+            line = records.get(timeout=80)
+        except queue.Empty as exc:
+            raise RuntimeError("STOCK_OBSERVER_TIMEOUT") from exc
+        need(0 < len(line) <= 1_048_576 and line.endswith(b"\n"), "STOCK_OBSERVER_PROTOCOL")
+        return json.loads(line)
+    def finish():
+        proc.stdin.write(b"finish\n")
+        proc.stdin.flush()
+        report = read_record()
+        need(proc.wait(timeout=12) == 0 and proc.stdout.read(1) == b"", "STOCK_OBSERVER_NOT_CLOSED")
+        return report
+    try:
+        yield read_record(), finish
+    finally:
+        if proc.poll() is None:
+            # The disposable stock writer and any descendants belong to this session alone.
+            try:
+                os.killpg(proc.pid, signal.SIGTERM)
+                proc.wait(timeout=12)
+            except (subprocess.TimeoutExpired, ProcessLookupError):
+                if proc.poll() is None:
+                    try:
+                        os.killpg(proc.pid, signal.SIGKILL)
+                    except ProcessLookupError:
+                        pass
+                    proc.wait(timeout=8)
+        proc.stdin.close()
+        proc.stdout.close()
+
+
+def summarize_ingress(manifest, report):
+    setup, read = report["setup"], report["read"]
+    need(report["schema"] == "og.joined.paper-ingress-read/v1" and setup == manifest["ingress"]["setup"],
+         "MONITORED_SETUP_CHANGED")
+    need(setup["proposal_posts"] == setup["forwarded_proposal_posts"] == setup["native_held_responses"] == 3,
+         "PROPOSAL_OR_HOLD_COUNT_MISMATCH")
+    need(setup["by_book"] == {"target": 2, "foreign": 1}, "BOOK_INGRESS_COUNT_MISMATCH")
+    need(setup.get("post_requests", setup["http_requests"]) == 3, "UNEXPECTED_STOCK_SETUP_REQUEST")
+    return {"setup_proposal_posts": setup["by_book"], "setup_other_action_posts": 0,
+            "read_http_requests": read["http_requests"], "read_proposal_posts": read["proposal_posts"],
+            "read_other_action_posts": read["post_requests"] - read["proposal_posts"]}
+
+
+def run(*, observe_ingress=False):
     from network_boundary import verify_and_wrap
 
     need(sys.platform == "darwin" and Path(SANDBOX).is_file(), "Require the verified macOS sandbox.")
     node = shutil.which("node")
     need(node is not None, "Require existing Node and repository dependencies.")
-    with tempfile.TemporaryDirectory(prefix="og-joined-paper-") as tmp:
+    with tempfile.TemporaryDirectory(prefix="og-joined-paper-") as tmp, ExitStack() as monitors:
         tmp = Path(tmp).resolve()
         home = tmp / "home"
         home.mkdir()
@@ -74,11 +131,20 @@ def run():
                "PYTHONDONTWRITEBYTECODE": "1", "ORDERGUARD_DISABLE_LOCAL_ENV": "1",
                "OG_JOINED_FIXTURE_EXPIRY": (datetime.now(timezone.utc) + timedelta(minutes=15)).isoformat(timespec="milliseconds").replace("+00:00", "Z")}
         names = ("first", "second")
-        manifests = [
-            json.loads(child([SANDBOX, "-p", LOOPBACK, node, str(HERE / "stock_fixture.mjs"),
-                              "--out", str(tmp / name)], env=env, label=f"stock {name}"))
-            for name in names
-        ]
+        manifests, finishers = [], []
+        for name in names:
+            stock = [SANDBOX, "-p", LOOPBACK, node, str(HERE / "stock_fixture.mjs"), "--out", str(tmp / name)]
+            if observe_ingress:
+                manifest, finish = monitors.enter_context(observed_stock(stock, env))
+                manifests.append(manifest)
+                finishers.append(finish)
+            else:
+                manifests.append(json.loads(child(stock, env=env, label=f"stock {name}")))
+        if observe_ingress:
+            endpoints = [entry["ingress"]["url"] for entry in manifests]
+            need(len(set(endpoints)) == 2 and all(re.fullmatch(r"http://127[.]0[.]0[.]1:[1-9][0-9]{0,4}", e)
+                                                  for e in endpoints), "INVALID_MONITORED_ENDPOINTS")
+            env.update({"OG_JOINED_OBSERVER_FIRST": endpoints[0], "OG_JOINED_OBSERVER_SECOND": endpoints[1]})
         for manifest in manifests:
             need(manifest["schema"] == "og.joined.paper-stock-fixture/v1", "Unexpected stock manifest schema.")
             need(set(manifest["books"]) == set(LABELS), "Missing target or sibling control.")
@@ -138,6 +204,13 @@ def run():
                 "mcp_invocations_attempted": 0, "authorizes_action": False},
                  "A truly substituted capture did not fail before the MCP boundary.")
             rejected[title] = seen
+        ingress = None
+        if observe_ingress:
+            need(evidence["mcp_calls_configured_for_monitored_endpoints"] == {"first": 6, "second": 1},
+                 "MONITORED_MEMORY_ROUTE_NOT_EXERCISED")
+            observations = [summarize_ingress(entry, stop()) for entry, stop in zip(manifests, finishers)]
+            ingress = {"schema": RECEIVER_INGRESS_SCHEMA, "runs": observations,
+                       "observation": "independent_loopback_listener"}
         after_economics = snapshots("after")
         economics = [
             json.loads(child(oracle + ["compare", "--before", str(a), "--after", str(b)],
@@ -150,7 +223,7 @@ def run():
         return {"schema": "og.joined-paper-memory/v1", "paper_base": PAPER_PIN, "memory_base": MEMORY_PIN,
                 "closed_ledger_images_unchanged": len(set(ledgers.values())),
                 "network_control": boundary, "memory_evidence": evidence, "economics": economics,
-                "executable_refusals": rejected,
+                "executable_refusals": rejected, "receiver_ingress": ingress,
                 "claims": {"default_product_integration": False, "live_freshness": False,
                            "model_reasoning": False, "trading_authority": False}}
 

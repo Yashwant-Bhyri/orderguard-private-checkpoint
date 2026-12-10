@@ -6,6 +6,7 @@ The host must independently witness the stock reader, identity and ledger head.
 """
 
 import argparse
+import os
 from base64 import b64decode
 import binascii
 import json
@@ -134,7 +135,7 @@ def _transplant_observation(own_read, against_target, calls):
     }
 
 
-def run_journey(repo, capture, foreign_capture, calls, *, separate_capture=False, mcp=None):
+def run_journey(repo, capture, foreign_capture, calls, *, separate_capture=False, mcp=None, observer_urls=None):
     # Every stock-binding check happens before building any Memory fixture or
     # invoking MCP, so a mismatched origin response cannot acquire evidence.
     a_read = _stock_binding(capture, "A")
@@ -173,6 +174,7 @@ def run_journey(repo, capture, foreign_capture, calls, *, separate_capture=False
 
     mcp = gate.mcp if mcp is None else mcp
     observed = {}
+    observer_calls = {"first": 0, "second": 0}
     with tempfile.TemporaryDirectory(prefix="og-joined-memory-") as temp:
         root = Path(temp).resolve()
         observations = _config(root, a, b, sibling)
@@ -180,7 +182,12 @@ def run_journey(repo, capture, foreign_capture, calls, *, separate_capture=False
             home = root / ("home-" + name)
             home.mkdir()
             calls.append(name)
-            payload, receipt = mcp(repo, home, root, phase)
+            if observer_urls is None:
+                payload, receipt = mcp(repo, home, root, phase)
+            else:
+                endpoint = "second" if name == "foreign_same_order" else "first"
+                payload, receipt = mcp(repo, home, root, phase, receiver_url=observer_urls[endpoint])
+                observer_calls[endpoint] += 1
             proof = gate.proof_on_wire(root, phase, payload, want)
             if enrolled != requested:
                 gate.need(name == "foreign_same_order" and proof is not None, "FOREIGN_SCOPE_CONTROL_MISSING")
@@ -215,6 +222,7 @@ def run_journey(repo, capture, foreign_capture, calls, *, separate_capture=False
         "foreign_stock_binding_refusal": withheld["reason"], "sibling_kind": sibling_kind,
         "stock_transplant_control": transplant,
         "mcp_phase_count": len(calls), "observed": observed,
+        "mcp_calls_configured_for_monitored_endpoints": observer_calls,
         "memory_source_origin": "SYNTHETIC_HOST_ENROLLED_CONTEXT",
         "authorizes_action": False, "proves_current_hold_or_economics": False, "proves_model_receipt": False,
     }
@@ -241,7 +249,10 @@ def main():
         gate.need(isinstance(producer, str) and PIN.fullmatch(producer), "PRODUCER_COMMIT_PIN_REQUIRED")
         gate.need(all(item.get("producer_commit", producer) == producer for item in (capture, foreign)),
                   "PRODUCER_COMMIT_PIN_MISMATCH")
-        result = run_journey(args.repo.resolve(), capture, foreign, calls, separate_capture=separate_capture)
+        pair = {"first": os.environ.get("OG_JOINED_OBSERVER_FIRST"), "second": os.environ.get("OG_JOINED_OBSERVER_SECOND")}
+        gate.need(all(pair.values()) or not any(pair.values()), "TWO_MONITORED_ENDPOINTS_REQUIRED")
+        result = run_journey(args.repo.resolve(), capture, foreign, calls, separate_capture=separate_capture,
+                             observer_urls=pair if all(pair.values()) else None)
         result["producer_commit_from_host"] = producer
     except gate.Blocked as exc:
         result = {"status": "JOINED_MEMORY_BLOCKED", "reason": str(exc),

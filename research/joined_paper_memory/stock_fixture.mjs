@@ -8,6 +8,7 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node
 import { join, resolve } from "node:path";
 import { createInterface } from "node:readline";
 import { DatabaseSync } from "node:sqlite";
+import { startIngressMonitor } from "./stock_ingress.mjs";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 const repo = fileURLToPath(new URL("../../", import.meta.url));
@@ -86,7 +87,7 @@ function expectedIdentity(state, configuredScope, input, submitted, pub) {
     heldEvent: { seq: e.seq, hash: e.hash }, exactNativeHead: head };
 }
 
-export async function makeStockFixture(path) {
+export async function makeStockFixture(path, { ingress } = {}) {
   const out = resolve(path);
   mkdirSync(out, { mode: 0o700 }); // existence is an error; never use a caller's existing ledger
   const scratch = join(out, "disposable-runtime");
@@ -144,7 +145,7 @@ export async function makeStockFixture(path) {
       assert.ok(response.ok, "Stock paper entry failed.");
       return response.json();
     }
-    return { child, request, stop: () => stop(child) };
+    return { child, port, request, stop: () => stop(child) };
   }
   async function writeBook(name, inputs) {
     const ledger = join(out, name + ".sqlite"), bookId = "fictional-" + name;
@@ -156,7 +157,10 @@ export async function makeStockFixture(path) {
     const scopeFile = join(out, name + "-scope.json");
     terminal(scopeFile, scope);
     const submitted = [];
-    for (const input of inputs) submitted.push(await writer.request("/propose", input));
+    for (const input of inputs) {
+      // The observed mode does not send proposals by any other route.
+      submitted.push(ingress ? await ingress.submitSetup(name, writer.port, input) : await writer.request("/propose", input));
+    }
     const before = await writer.request("/snapshot");
     assert.equal(before.orders.length, inputs.length);
     await writer.stop();
@@ -214,15 +218,38 @@ export async function makeStockFixture(path) {
   }
 }
 
+async function waitForIngressFinish() {
+  const lines = createInterface({ input: process.stdin });
+  let timer;
+  try {
+    const signal = await Promise.race([
+      (async () => { for await (const line of lines) return line; return null; })(),
+      new Promise((resolve) => { timer = setTimeout(() => resolve(null), 180_000); }),
+    ]);
+    assert.equal(signal, "finish", "Missing ingress read-window completion.");
+  } finally { clearTimeout(timer); lines.close(); process.stdin.pause(); }
+}
+
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const args = process.argv.slice(2);
-  if (args.length !== 2 || args[0] !== "--out" || !args[1]) {
-    console.error("usage: stock_fixture.mjs --out NEW_DIRECTORY"); process.exitCode = 2;
+  const observe = args.length === 3 && args[2] === "--observe-ingress";
+  if ((!observe && args.length !== 2) || args[0] !== "--out" || !args[1]) {
+    console.error("usage: stock_fixture.mjs --out NEW_DIRECTORY [--observe-ingress]"); process.exitCode = 2;
   } else {
-    try { process.stdout.write(JSON.stringify(await makeStockFixture(args[1])) + "\n"); }
+    let ingress;
+    try {
+      if (observe) ingress = await startIngressMonitor();
+      const manifest = await makeStockFixture(args[1], { ingress });
+      if (ingress) manifest.ingress = ingress.beginRead();
+      process.stdout.write(JSON.stringify(manifest) + "\n");
+      if (ingress) {
+        await waitForIngressFinish();
+        process.stdout.write(JSON.stringify(ingress.receipt()) + "\n");
+      }
+    }
     catch (error) {
       console.error(error?.code === "EEXIST" ? "Output directory already exists." : "Stock fixture failed: " + (error?.name ?? "unknown"));
       process.exitCode = 1;
-    }
+    } finally { if (ingress) await ingress.close(); }
   }
 }
