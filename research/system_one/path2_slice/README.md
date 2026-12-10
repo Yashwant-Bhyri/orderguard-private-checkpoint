@@ -113,3 +113,16 @@ python research/system_one/path2_slice/owner_source_sandbox.py --source C --owne
 ```
 
 This sandbox is not an extension of O1. It holds a separate fictional paper observation fixed and varies only the owner source or its independently defined knowledge cut. The earlier matching note provides an exact source and quote; the sibling with the same words and the matching note not yet known are withheld. Advancing only the owner cut can admit the late source without rewriting the earlier view. The resulting packet is for comparing the same admitted evidence, not a signed or delivered instruction, a native join, or an advisory recommendation.
+
+### What to revisit after a late correction
+
+```sh
+D=research/system_one/path2_slice
+python "$D/correction_review_delta.py" --view archived
+python "$D/correction_review_delta.py" --view current
+python "$D/correction_review_delta.py" --view delta
+python "$D/correction_review_delta.py" --view delta --review sibling
+python "$D/correction_review_delta.py" --view delta --candidate future-effective
+```
+
+This separate offline fictional review compares knowledge cuts for the **same recorded effective review point**. The target depended on one exact pinned source revision: a verified retroactive correction names the source, old and new exact spans, and the affected review. A sibling's recorded source and scope are disjoint, so its archived and current views match for this frozen dependency. A missing, foreign, post-cut, future-effective, or unverifiable expected successor is unavailable at the requested point, not proof of no change. This never rewrites the archived review, reopens an actual case, or modifies native state.

@@ -387,12 +387,27 @@
     {
       "id": "public-dev-correction-review-delta",
       "owner": "native-review-worker-and-non-author",
-      "state": "queued",
+      "state": "done",
       "depends_on": [
         "public-dev-retrieval-choice-smoke",
         "native-shadow-advisory-dry-run"
       ],
-      "summary": "Create a tiny offline evidence-only review delta for a late correction and a disjoint sibling. Preserve archived bytes, show exact source versions/spans and why only the explicitly linked review needs recheck; unavailable or wrong-scope successor never rewrites either view. No Memory, writer, native authority or routing changes."
+      "summary": "Independently verified exact v1 and v2 quote spans at separate knowledge cuts for fixed effective review, linked scope-only recheck, and byte-identical archive/disjoint sibling. No applicable successor means unavailable, no global no-change assurance.",
+      "evidence": [
+        "research/system_one/path2_slice/correction_review_delta.py",
+        "research/system_one/path2_slice/correction_review_delta_fixture.json",
+        "python/tests/review/test_path2_correction_review_delta.py",
+        "Non-author independent actual CLI and 35 focused tests; lead 171 targeted. Re-pinned wrong predecessor, raw alteration and wrong scope/time/span stayed fail-closed."
+      ]
+    },
+    {
+      "id": "public-dev-correction-handoff-first-read",
+      "owner": "research-architect-and-fresh-non-author-reader",
+      "state": "queued",
+      "depends_on": [
+        "public-dev-correction-review-delta"
+      ],
+      "summary": "A fresh operator proxy sees actual read-only CLI outputs and command labels, no repo/rubric. Test whether they correctly locate affected review/version/cut, leave dependency-disjoint sibling alone without assuming later verification, and distinguish unavailable successor from unchanged. Repair only the observed presentation gap, keeping canonical evidence bytes unchanged."
     }
   ]
 }
