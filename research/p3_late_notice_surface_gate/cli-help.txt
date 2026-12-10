@@ -1,0 +1,74 @@
+
+$ python -B -m research.memory_operator.cli --help
+usage: cli.py [-h] {prepare,verify,health,mcp,publish} ...
+
+Synthetic host interface to local, scoped Memory preparation and operation.
+
+positional arguments:
+  {prepare,verify,health,mcp,publish}
+
+options:
+  -h, --help            show this help message and exit
+
+$ python -B -m research.memory_operator.cli mcp --help
+usage: cli.py mcp [-h] --layout LAYOUT --layout-sha256 LAYOUT_SHA256 --shard
+                  SHARD
+
+options:
+  -h, --help            show this help message and exit
+  --layout LAYOUT
+  --layout-sha256 LAYOUT_SHA256
+  --shard SHARD
+
+$ python -B -m research.memory_required_context.cli inbox --help
+usage: cli.py inbox [-h] --subscription SUBSCRIPTION --subscription-sha256
+                    SUBSCRIPTION_SHA256 --inbox INBOX
+
+options:
+  -h, --help            show this help message and exit
+  --subscription SUBSCRIPTION
+  --subscription-sha256 SUBSCRIPTION_SHA256
+  --inbox INBOX
+
+$ python -B -m research.memory_native_required_delivery.cli --help
+usage: cli.py [-h] {offer} ...
+
+Offer one enrolled pending invalidation to a local OpenCode session queue.
+
+positional arguments:
+  {offer}
+
+options:
+  -h, --help  show this help message and exit
+
+$ python -B -m research.memory_native_tool.server --help
+usage: server.py [-h] --db DB --enrollment ENROLLMENT --enrollment-sha256
+                 ENROLLMENT_SHA256 --publication PUBLICATION
+
+Opt-in synthetic Memory MCP process. One enrolled read; no stock changes.
+
+options:
+  -h, --help            show this help message and exit
+  --db DB
+  --enrollment ENROLLMENT
+  --enrollment-sha256 ENROLLMENT_SHA256
+  --publication PUBLICATION
+
+$ python -B research/joined_evidence_contract/operator_review/transcript.py --help
+usage: transcript.py [-h] --inputs INPUTS --role ROLE --scope SCOPE --valid-at
+                     VALID_AT --previous-cut PREVIOUS_CUT --later-cut
+                     LATER_CUT --through {prior,lag,corrected}
+
+Read-only operator transcript for #11's fixed, public fictional evidence
+enrollment.
+
+options:
+  -h, --help            show this help message and exit
+  --inputs INPUTS       host-selected directory with fixed #11 paper
+                        packet/source pairs
+  --role ROLE
+  --scope SCOPE
+  --valid-at VALID_AT
+  --previous-cut PREVIOUS_CUT
+  --later-cut LATER_CUT
+  --through {prior,lag,corrected}
