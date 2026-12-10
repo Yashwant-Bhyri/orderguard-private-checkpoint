@@ -252,7 +252,7 @@
     {
       "id": "canonical-memory-intake-oracle",
       "role": "scout",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "long-history-comparator"
       ],
@@ -261,7 +261,8 @@
       ],
       "gate": "Freeze fresh canonical intake cases and a raw-record reducer distinguishing effective, observed and committed clocks with negative controls.",
       "pin": "b770de10c1bb3f501a5a8cee15fdc0cb39024cef",
-      "attempt": "workspace/path-1-memory:canonical-memory-intake-oracle:scout:b770de10c1bb3f501a5a8cee15fdc0cb39024cef"
+      "attempt": "workspace/path-1-memory:canonical-memory-intake-oracle:scout:b770de10c1bb3f501a5a8cee15fdc0cb39024cef",
+      "start_evidence": "Exact reserved synthetic oracle work order was invoked and source-and-fixture worker was observed active."
     },
     {
       "id": "canonical-intake-oracle-review",
