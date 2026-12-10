@@ -403,11 +403,26 @@
     {
       "id": "public-dev-correction-handoff-first-read",
       "owner": "research-architect-and-fresh-non-author-reader",
-      "state": "queued",
+      "state": "done",
       "depends_on": [
         "public-dev-correction-review-delta"
       ],
-      "summary": "A fresh operator proxy sees actual read-only CLI outputs and command labels, no repo/rubric. Test whether they correctly locate affected review/version/cut, leave dependency-disjoint sibling alone without assuming later verification, and distinguish unavailable successor from unchanged. Repair only the observed presentation gap, keeping canonical evidence bytes unchanged."
+      "summary": "Fresh proxy read caught misleading sibling-current label; explicit archival-only status and requested vs verified cuts added only to sibling-current envelope. Fresh follow-ups correctly distinguished archive and no later check; command still sets expectation. Sealed packet remains unchanged.",
+      "evidence": [
+        "research/system_one/path2_slice/correction_review_delta.py",
+        "python/tests/review/test_path2_correction_review_delta.py",
+        "Non-author actual 36-output matrix: 30 unchanged bytes, six archive packets/digests identical, outer-only change. 11 focused and 171 lead targeted tests."
+      ]
+    },
+    {
+      "id": "public-dev-long-journey-evidence-coverage",
+      "owner": "research-architect+evidence-compiler-worker+non-author",
+      "state": "queued",
+      "depends_on": [
+        "public-dev-correction-handoff-first-read",
+        "scoped-owner-source-positive-control"
+      ],
+      "summary": "Assemble point-in-time review coverage from individually pinned source files over the existing 142/145-day fictional Mina root, with Leena as a disjoint control. One explicit charter-to-referenced source-to-clarification chain, exact file/span pointers, and one withheld required record must surface as evidence unavailable rather than a plausible partial packet. No native O1 binding, generic storage/graph, holdout or model. Stop after archived/current/withheld + sibling verified."
     }
   ]
 }

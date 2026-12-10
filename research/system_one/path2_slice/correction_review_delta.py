@@ -150,10 +150,19 @@ def view(fixture, selector, requested, candidate):
     archived = _observed(review, archived_cut, archived_excerpt)
     base = {"mode": MODE, "grants_authority": False, "new_effect": False}
 
-    # These recorded views never consult the candidate. In particular, the
-    # sibling isn't silently recut or described as verified current coverage.
-    if requested == "archived" or (selector == "sibling" and requested == "current"):
+    # These recorded views never consult the candidate. Keep the sibling's
+    # archived packet, but make the coverage boundary visible to current callers.
+    if requested == "archived":
         return {**base, **archived}
+    if selector == "sibling" and requested == "current":
+        return {
+            **base, **archived, "status": "archival_only", "view": "archival_only", "coverage": "later_cut_not_checked",
+            "requested_known_cut": fixture["current_known_cut"], "verified_archival_known_cut": archived_cut,
+            "scope_note": (
+                "Showing only the archived sibling review. It uses a different scope and source; "
+                "no later check was made for this sibling."
+            ),
+        }
     location = {
         "review_id": review["review_id"], "scope": review["scope"],
         "recorded_effective_at": review["recorded_effective_at"],

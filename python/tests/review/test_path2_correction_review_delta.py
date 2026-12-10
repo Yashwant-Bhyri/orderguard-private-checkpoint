@@ -128,8 +128,22 @@ def test_genuinely_disjoint_sibling_bytes_and_digest_do_not_change_after_target_
     assert delta["dependency_delta"]["previous"]["source_id"] != archived["packet"]["source_excerpt"]["source_id"]
     for candidate in ("correction", *NEGATIVES):
         current = _run("current", review="sibling", candidate=candidate)
-        assert current.stdout == original.stdout
-        assert _read(current)["packet_sha256"] == archived["packet_sha256"]
+        data = _read(current)
+        assert current.stdout != original.stdout
+        assert data == {
+            **archived, "status": "archival_only", "view": "archival_only", "coverage": "later_cut_not_checked",
+            "requested_known_cut": _fixture()["current_known_cut"],
+            "verified_archival_known_cut": archived["packet"]["known_as_of"],
+            "scope_note": (
+                "Showing only the archived sibling review. It uses a different scope and source; "
+                "no later check was made for this sibling."
+            ),
+        }
+        assert datetime.fromisoformat(data["requested_known_cut"]) > datetime.fromisoformat(
+            data["verified_archival_known_cut"])
+        assert data["packet"] == archived["packet"]
+        assert data["packet_sha256"] == archived["packet_sha256"]
+        assert "unchanged" not in data["scope_note"] and "dependency_delta" not in data
 
 
 def test_pinned_raw_bytes_fail_closed_on_disposable_tamper(tmp_path):
