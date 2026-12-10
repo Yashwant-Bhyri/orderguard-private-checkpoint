@@ -37,3 +37,35 @@ python -B "$d/accept.py" --repo "$repo"
 - For before/after at each native scope: carry tenant, book, ledger generation, review ID, native order ID, client order ID, canonical action digest, and exact held event sequence/hash; preserve raw native event payload bytes and committed head for independent verification. Supply positive expected held order/review, held reservation, and economic snapshot separately from observed output (two missing or empty snapshots are not success). The current provisional witness validates the illustrative native event/hash chain and exact positive hold/exposure state, not any actual emitted stock bytes.
 - Bind the independently enrolled Memory evidence key/source occurrence and offsets to that exact native identity. Supply prior, lag and corrected source/export frontier pins, plus an independently enrolled foreign scope with the same native review/order IDs and a sibling positive. Memory writer sequence is separate from the native event/head sequence and must not move native holds or economic state.
 - The observer only calls `read_current_memory_evidence`, never triage, submit, approve, release, retry, send, provider, or live receiver. Real native stock path/restart and exposure verification remain unrun; actual model receipt after compaction, ingress/lost-response behavior, and broader economics are separate tests.
+
+## Stock historical binding adapter (separate from native acceptance)
+
+`stock_binding.adapt_stock_read` parses the raw local stdout of the Path 3 stock
+`ledger-tool.mjs read-held-review` contract at producer pin `b6f4294750629c0559f81463fa4e2ce1e513e001`.
+The trusted observer supplies the exact stdout bytes (including LF), its capture
+digest and process status. Separately, the operator or independent observer
+supplies the expected identity: enrolled tenant/book/ledger/parent/mandate and
+source key digest, opaque review ID, order/client ID and action hash, held event
+sequence/hash, and exact independently witnessed native head sequence/hash.
+Never derive these expected fields from the same stdout being checked. A digest
+of arbitrary stdout alone does not establish the identity of the executing tool.
+
+The adapter emits only `STOCK_HISTORICAL_BINDING_MATCH` or a withheld result
+with no binding. It does not invoke a command, accept an arbitrary runner, or
+re-verify the Ed25519 signature from stdout (which omits the signed previous
+head). The trusted stock reader and independent native witness remain required.
+The binding retains all three extra stock enrollment fields (parent, mandate and
+source key); consumers must not fall back to book/order text or collapse these
+fields into a Memory writer frontier. Run the isolated shape and binding tests:
+
+```sh
+(cd research/memory_architecture/w1_native_held_review_acceptance && python -B -m unittest -v test_stock_binding.py)
+```
+
+A matching read supplies no current hold, reservation value, exposure, send
+count, or proof of an unchanged ledger across a Memory call. Still required:
+an independently observed closed stock fixture around actual fresh MCP reads,
+before/after native order/hold/economic state and physical no-write/no-send
+observations, the enrollment tying exact Memory evidence to the bound review,
+and the existing lag/foreign/sibling controls. The adapter does not attach any
+Memory proof or turn the surrounding `BLOCKED_REAL_HARNESS` gate into a pass.

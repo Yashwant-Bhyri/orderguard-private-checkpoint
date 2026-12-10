@@ -1,0 +1,102 @@
+{
+  "arms": {
+    "missing_correction": {
+      "cuts": {
+        "earlier": {
+          "quote_bytes": 18,
+          "spans": [
+            {
+              "id": "sensor-1",
+              "source_bytes": [
+                20,
+                23
+              ],
+              "utf8_sha256": "bdc5d8a48c23897906b09a9a3680bd2e9c8b3121edbda36f949800f0959c8d55"
+            },
+            {
+              "id": "brief-1",
+              "source_bytes": [
+                12,
+                27
+              ],
+              "utf8_sha256": "7934b3e10f50f0dc6d11745d4cda51d92802f1a791a0717e316a2e4b4c0c8fc5"
+            }
+          ],
+          "status": "EVIDENCE_RESOLVED"
+        },
+        "later": {
+          "quote_bytes": 0,
+          "spans": [],
+          "status": "MISSING_EVIDENCE"
+        }
+      },
+      "dto_utf8_sha256": "7fc61cca9707536c1bdb78cb78ad388d9cd97c3a7e6e6e008d30e62735db6237",
+      "first_after_compaction": {
+        "called_tool": "og_compare_memory_evidence",
+        "received_dto": false
+      },
+      "first_after_tool_and_first_on_restart_match": true,
+      "persisted_tool_calls": 1,
+      "role": "tool"
+    },
+    "resolved": {
+      "cuts": {
+        "earlier": {
+          "quote_bytes": 18,
+          "spans": [
+            {
+              "id": "sensor-1",
+              "source_bytes": [
+                20,
+                23
+              ],
+              "utf8_sha256": "bdc5d8a48c23897906b09a9a3680bd2e9c8b3121edbda36f949800f0959c8d55"
+            },
+            {
+              "id": "brief-1",
+              "source_bytes": [
+                12,
+                27
+              ],
+              "utf8_sha256": "7934b3e10f50f0dc6d11745d4cda51d92802f1a791a0717e316a2e4b4c0c8fc5"
+            }
+          ],
+          "status": "EVIDENCE_RESOLVED"
+        },
+        "later": {
+          "quote_bytes": 18,
+          "spans": [
+            {
+              "id": "sensor-2",
+              "source_bytes": [
+                30,
+                33
+              ],
+              "utf8_sha256": "83151157c10d85af7c84657c71c3e3603d955160f0526fce672481da83a2e090"
+            },
+            {
+              "id": "brief-2",
+              "source_bytes": [
+                18,
+                33
+              ],
+              "utf8_sha256": "039128ace78cea08aa8a655401ab58f328d164765b6c7729901b0e4b7f353cd8"
+            }
+          ],
+          "status": "EVIDENCE_RESOLVED"
+        }
+      },
+      "dto_utf8_sha256": "4ad149ccf93fb17f4de13025a6d8f22bd9527635d06ad08a62ed347036998727",
+      "first_after_compaction": {
+        "called_tool": "og_compare_memory_evidence",
+        "received_dto": false
+      },
+      "first_after_tool_and_first_on_restart_match": true,
+      "persisted_tool_calls": 1,
+      "role": "tool"
+    }
+  },
+  "network": "denied by kernel policy in native child process tree",
+  "provider": "local deterministic callback, no model inference",
+  "schema": "orderguard.compacted-host-mcp.v1"
+}
