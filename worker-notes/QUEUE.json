@@ -342,12 +342,26 @@
     {
       "id": "native-shadow-advisory-dry-run",
       "owner": "native-shadow-tool-worker",
-      "state": "queued",
+      "state": "done",
       "depends_on": [
         "public-dev-adjudication-dry-run",
         "native-shadow-source-preflight"
       ],
-      "summary": "Create a lane-local, opt-in paper-shadow review over the existing pinned read-only witness. Hold source scope and cut fixed; no advice when same-scope purpose evidence is absent. Independently check source immutability, wrong scope, unknown order and unavailable delivery. Do not touch Memory, authority, paper writer or default MCP routes."
+      "summary": "Independently verified opt-in local paper review through the actual native reader on the packaged synthetic fixture. Reports archived hold vs current local cancellation, unknown delivery and purpose, and a single relevant owner-source step. Wrong scope/missing order withhold facts without effects.",
+      "evidence": [
+        "research/system_one/path2_slice/native_paper_review.py",
+        "python/tests/review/test_path2_native_paper_review.py",
+        "Independent real Node call for all three statuses; exact source hashes/no sidecars unchanged and tampered scope replica rejected before launch. Non-author 13 focused tests; lead 128 targeted tests."
+      ]
+    },
+    {
+      "id": "scoped-owner-source-positive-control",
+      "owner": "purpose-evidence-worker",
+      "state": "queued",
+      "depends_on": [
+        "native-shadow-advisory-dry-run"
+      ],
+      "summary": "On a small separate fictional history, exercise one matching in-cut owner-source quote, an identical wrong-scope sibling and a matching late-source control. Keep source scope/cut independent of native paper sequence and preserve the existing O1 abstention. First prove admissibility; compare evidence-only vs advice only on identical admitted packets and report changed next steps separately. No custody, real sources, authority or paid route."
     }
   ]
 }

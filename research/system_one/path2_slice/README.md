@@ -89,3 +89,16 @@ python -m pytest -q python/tests/review/test_path2_trial_adjudication.py
 The [CLI schema](trial_adjudication.py) covers the frozen design and fabricated receipts. Keep the expected byte digests independently of the inputs; a digest copied from an untrusted file is not a validation source. Pins detect changed files, not forged provenance, bias, concurrent custody or semantic correctness. The private assignment is the metadata emitted by the previous command, not the reader parcels. Supply exactly two independent grades per observation and one frozen third-grade resolver only on disagreement. Do not use this CLI with participant, sealed or live data.
 
 A timeout is an observed, unacceptable attempt, not a substitute for a missing receipt. Keep any realized contact and grade the consequential miss and contact burden explicitly; do not infer those outcomes from the timeout. A failed card render stays in its assigned arm. Record the four paired next-step outcomes and report primary contacts, clear-primary needless contacts and diagnostic counts separately. A card-introduced consequential miss cannot be offset by harm removed in a different root. A known introduced miss on a diagnostic also vetoes the conservative dry-run check without changing primary counts. A non-eight-root report has no aggregate verdict. The tool produces arithmetic over fabricated inputs, not an effectiveness finding or a decision to release.
+
+### Native paper shadow: one read-only operator review
+
+Run with Python 3.11+ and Node 24 from the repository:
+
+```sh
+python research/system_one/path2_slice/native_paper_review.py
+python research/system_one/path2_slice/native_paper_review.py --book B
+python research/system_one/path2_slice/native_paper_review.py --request-id missing
+python -m pytest -q python/tests/review/test_path2_native_paper_review.py
+```
+
+The wrapper calls the existing native paper-shadow reader against a pinned, closed synthetic snapshot. The O1 reference separates an original $600 paper hold from a later local cancellation with $0 remaining reserved **for that order**. Neither proves delivery, the original response, venue cancellation, or owner intent. The program proposes one evidence step: find the scoped owner instruction before trying to infer purpose. The wrong book is withheld; a missing order in the supported book is unavailable. Neither shows original or current economics. There is no owner-purpose source bound to this fixture, model call, Memory join, authority, order action, external service or default-route integration.
