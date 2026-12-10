@@ -326,7 +326,7 @@
     {
       "id": "native-persisted-review-integration",
       "role": "scout",
-      "state": "blocked",
+      "state": "done",
       "needs": [
         "canonical-intake-oracle-review",
         "native-held-review-consumer-preflight-review",
@@ -344,7 +344,7 @@
       "pin": "ea804ac0ccd44b7a68d310d520cf8448b57b79a1",
       "attempt": "workspace/path-1-memory:native-persisted-review-integration:scout:ea804ac0ccd44b7a68d310d520cf8448b57b79a1",
       "start_evidence": "Reservation verified on draft #2 and Fixture Scout invocation observed running. Separate producer fixture coordination in Path 3 issue #4; no joined result.",
-      "reason": "JOINED RUN PENDING: reviewed PR #8 supplies pinned artifact and exact fixture command; approved macOS sandbox runner is not available to Path 1 Linux. No local native hold replay. Receiver sends are unobserved."
+      "evidence": "Bounded historical evidence: exact #8 independently reran on approved Mac, 25/no proof in lag/15, sibling stable, four native ledger images and held rows unchanged, wrong review/generation refused before MCP. Path 1 reconciled the evidence without duplicating. Not official/default acceptance."
     },
     {
       "id": "native-held-review-consumer-preflight",
@@ -422,6 +422,29 @@
       "attempt": "workspace/path-1-memory:joined-stock-pr8-contract-review:architect:4304f47507902267fa4277a655b8f184825c8a5e",
       "start_evidence": "Draft #2 reservation verified; actual Architect invocation observed active.",
       "evidence": "Architect read-only exact #8 accepted as bounded historical research artifact. Root directly verified both Linux-safe invocation guards, exact command exit 1 macOS prerequisite before fixture writer. No Path 1 native run. Artifact does not measure receiver send count or cash."
+    },
+    {
+      "id": "explicit-historical-mac-ingress-contract",
+      "role": "lead",
+      "state": "done",
+      "needs": [
+        "native-persisted-review-integration"
+      ],
+      "writes": [],
+      "pin": "de18ef9801e8ead7d375b08e2644faf5358f7037",
+      "gate": "Read-only review of explicit harness and directly observed configured receiver ingress, default remains blocked.",
+      "evidence": "Exact #10 lead/non-author Mac run: three setup proposals per fixture, zero arrivals at both configured receiver endpoints during reads, counted rejection control, unchanged closed ledgers. Path 1 separately passed all eight safe guard tests, default exit 3 in both entry points, explicit Linux prerequisite exit 3."
+    },
+    {
+      "id": "official-default-held-review-activation",
+      "role": "scout",
+      "state": "blocked",
+      "needs": [
+        "explicit-historical-mac-ingress-contract"
+      ],
+      "writes": [],
+      "gate": "Standing product/default changes are separate.",
+      "reason": "User directed keep the official/default checker blocked. No default rollout, persistent attachment or merge authorized."
     }
   ]
 }
