@@ -693,7 +693,7 @@
     {
       "id": "memory-mixed-publisher-freshness-comparison-design",
       "role": "architect",
-      "state": "active",
+      "state": "done",
       "needs": [
         "memory-mixed-real-reader-calibration-review"
       ],
@@ -701,7 +701,24 @@
       "gate": "Design equal-trace 500-ms cadence vs bounded commit-aware coalescing: exact proof availability, evidence admission, queue age/recovery, publication work, scoped control, qualified fault boundaries; no default.",
       "pin": "312cfadefd2bd299b71e797901e773c1106c0ec7",
       "attempt": "workspace/path-1-memory:memory-mixed-publisher-freshness-comparison-design:architect:312cfadefd2bd299b71e797901e773c1106c0ec7",
-      "start_evidence": "Exact Git reservation ceb4a86c3be0251a85642829378a05586917afce; invoked Architect and observed running."
+      "start_evidence": "Exact Git reservation ceb4a86c3be0251a85642829378a05586917afce; invoked Architect and observed running.",
+      "evidence": "Architect froze matched trace, exact-proof, publisher cost, availability and queue guards in research/memory_architecture/w1_memory_publish_policy/DESIGN.md."
+    },
+    {
+      "id": "memory-mixed-publisher-freshness-comparison-probe",
+      "role": "builder",
+      "state": "reserved",
+      "needs": [
+        "memory-mixed-publisher-freshness-comparison-design"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_memory_publish_policy/probe.py",
+        "research/memory_architecture/w1_memory_publish_policy/README.md",
+        "research/memory_architecture/w1_memory_publish_policy/observed.json"
+      ],
+      "gate": "Run exact frozen four-pair fixed cadence vs bounded commit-aware current evidence comparison on real stock Memory, equal attempt caps and independent review.",
+      "pin": "312cfadefd2bd299b71e797901e773c1106c0ec7",
+      "attempt": "workspace/path-1-memory:memory-mixed-publisher-freshness-comparison-probe:builder:312cfadefd2bd299b71e797901e773c1106c0ec7"
     }
   ]
 }
