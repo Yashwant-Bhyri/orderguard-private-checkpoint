@@ -1,0 +1,525 @@
+{
+  "actual_display_invocations": 14,
+  "all_observer_storage_bytes_and_identities_unchanged": true,
+  "atomic_observation": false,
+  "authorizes_action": false,
+  "fixture_independent": true,
+  "independent_stock_source_controls": [
+    "RESOLVED",
+    "PUBLICATION_LAG"
+  ],
+  "observer_ack_record_publish_retry_offer_write": false,
+  "same_scope_exact_c2_span_verified": true,
+  "schema": "og.memory-late-notice.independent-acceptance/v1",
+  "separate_stock_inventories": {
+    "after_fresh": {
+      "foreign_book": [
+        {
+          "delivery_state": "PENDING",
+          "id_alias": "FOREIGN-C1",
+          "seq": 2
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "id_alias": "FOREIGN-C2",
+          "seq": 3
+        }
+      ],
+      "selected_book": [
+        {
+          "delivery_state": "PENDING",
+          "id_alias": "C1",
+          "seq": 2
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "id_alias": "C2",
+          "seq": 3
+        }
+      ]
+    },
+    "after_lag": {
+      "foreign_book": [
+        {
+          "delivery_state": "PENDING",
+          "id_alias": "FOREIGN-C1",
+          "seq": 2
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "id_alias": "FOREIGN-C2",
+          "seq": 3
+        }
+      ],
+      "selected_book": [
+        {
+          "delivery_state": "PENDING",
+          "id_alias": "C1",
+          "seq": 2
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "id_alias": "C2",
+          "seq": 3
+        }
+      ]
+    },
+    "before": {
+      "foreign_book": [
+        {
+          "delivery_state": "PENDING",
+          "id_alias": "FOREIGN-C1",
+          "seq": 2
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "id_alias": "FOREIGN-C2",
+          "seq": 3
+        }
+      ],
+      "selected_book": [
+        {
+          "delivery_state": "PENDING",
+          "id_alias": "C1",
+          "seq": 2
+        },
+        {
+          "delivery_state": "ACKNOWLEDGED",
+          "id_alias": "C2",
+          "seq": 3
+        }
+      ]
+    }
+  },
+  "standalone_operator_output": {
+    "acknowledged_selected": {
+      "isolated_cli_trace": {
+        "fresh_reads": 1,
+        "inventory_reads": 1,
+        "sqlite_connections_read_only": 2
+      },
+      "operator_output_with_dynamic_ids_redacted": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "cut": {
+            "committed_seq": 3,
+            "effective_tick": 83,
+            "head_sha256": "5a6365a81bf68e756a584639b58bcdb42488ee4e792e76178abf4526e0d2feef",
+            "scope": {
+              "book": "casing-a",
+              "generation": "g7",
+              "tenant": "fictional-cabinet-bindery"
+            }
+          },
+          "receipt_sha256": "independently-verified-host-C2-receipt",
+          "span": {
+            "arrival_id": "drawer-reading-2",
+            "claim_key": "drawer-sort",
+            "end": 18,
+            "producer": "cabinet-keeper",
+            "quote": "14 drawers",
+            "seq": 3,
+            "source_sha256": "6655ebc5a72dc04116a0e05ad9678128dc2e8bde9dbe6eea604c0e3cb30fee05",
+            "span_sha256": "7e677fbfc0ad37a789aa027897df3672ce7c452b2cc11aec8357dac9032346f6",
+            "start": 8
+          },
+          "status": "verified for this read"
+        },
+        "notice": null,
+        "schema": "og.memory-late-notice.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "direct_cli_control": {
+      "isolated_cli_trace": null,
+      "operator_output_with_dynamic_ids_redacted": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "cut": {
+            "committed_seq": 3,
+            "effective_tick": 83,
+            "head_sha256": "5a6365a81bf68e756a584639b58bcdb42488ee4e792e76178abf4526e0d2feef",
+            "scope": {
+              "book": "casing-a",
+              "generation": "g7",
+              "tenant": "fictional-cabinet-bindery"
+            }
+          },
+          "receipt_sha256": "independently-verified-host-C2-receipt",
+          "span": {
+            "arrival_id": "drawer-reading-2",
+            "claim_key": "drawer-sort",
+            "end": 18,
+            "producer": "cabinet-keeper",
+            "quote": "14 drawers",
+            "seq": 3,
+            "source_sha256": "6655ebc5a72dc04116a0e05ad9678128dc2e8bde9dbe6eea604c0e3cb30fee05",
+            "span_sha256": "7e677fbfc0ad37a789aa027897df3672ce7c452b2cc11aec8357dac9032346f6",
+            "start": 8
+          },
+          "status": "verified for this read"
+        },
+        "notice": {
+          "authorizes_action": false,
+          "cut": {
+            "committed_seq": 2,
+            "effective_tick": 83,
+            "head_sha256": "8b57b2526575fdd80ca3f002927c009f0b6fdca86a38c8ae2f529594d61a1f61"
+          },
+          "historical_relative_to": {
+            "committed_seq": 3,
+            "head_sha256": "5a6365a81bf68e756a584639b58bcdb42488ee4e792e76178abf4526e0d2feef"
+          },
+          "id": "C1",
+          "label": "historical and pending"
+        },
+        "schema": "og.memory-late-notice.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "foreign_inbox": {
+      "isolated_cli_trace": {
+        "fresh_reads": 1,
+        "inventory_reads": 1,
+        "sqlite_connections_read_only": 2
+      },
+      "operator_output_with_dynamic_ids_redacted": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "cut": {
+            "committed_seq": 3,
+            "effective_tick": 83,
+            "head_sha256": "5a6365a81bf68e756a584639b58bcdb42488ee4e792e76178abf4526e0d2feef",
+            "scope": {
+              "book": "casing-a",
+              "generation": "g7",
+              "tenant": "fictional-cabinet-bindery"
+            }
+          },
+          "receipt_sha256": "independently-verified-host-C2-receipt",
+          "span": {
+            "arrival_id": "drawer-reading-2",
+            "claim_key": "drawer-sort",
+            "end": 18,
+            "producer": "cabinet-keeper",
+            "quote": "14 drawers",
+            "seq": 3,
+            "source_sha256": "6655ebc5a72dc04116a0e05ad9678128dc2e8bde9dbe6eea604c0e3cb30fee05",
+            "span_sha256": "7e677fbfc0ad37a789aa027897df3672ce7c452b2cc11aec8357dac9032346f6",
+            "start": 8
+          },
+          "status": "verified for this read"
+        },
+        "notice": null,
+        "schema": "og.memory-late-notice.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "foreign_layout": {
+      "isolated_cli_trace": {
+        "fresh_reads": 0,
+        "inventory_reads": 0,
+        "sqlite_connections_read_only": 0
+      },
+      "operator_output_with_dynamic_ids_redacted": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "status": "current evidence unavailable"
+        },
+        "notice": null,
+        "schema": "og.memory-late-notice.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "fresh_c2": {
+      "isolated_cli_trace": {
+        "fresh_reads": 1,
+        "inventory_reads": 1,
+        "sqlite_connections_read_only": 2
+      },
+      "operator_output_with_dynamic_ids_redacted": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "cut": {
+            "committed_seq": 3,
+            "effective_tick": 83,
+            "head_sha256": "5a6365a81bf68e756a584639b58bcdb42488ee4e792e76178abf4526e0d2feef",
+            "scope": {
+              "book": "casing-a",
+              "generation": "g7",
+              "tenant": "fictional-cabinet-bindery"
+            }
+          },
+          "receipt_sha256": "independently-verified-host-C2-receipt",
+          "span": {
+            "arrival_id": "drawer-reading-2",
+            "claim_key": "drawer-sort",
+            "end": 18,
+            "producer": "cabinet-keeper",
+            "quote": "14 drawers",
+            "seq": 3,
+            "source_sha256": "6655ebc5a72dc04116a0e05ad9678128dc2e8bde9dbe6eea604c0e3cb30fee05",
+            "span_sha256": "7e677fbfc0ad37a789aa027897df3672ce7c452b2cc11aec8357dac9032346f6",
+            "start": 8
+          },
+          "status": "verified for this read"
+        },
+        "notice": {
+          "authorizes_action": false,
+          "cut": {
+            "committed_seq": 2,
+            "effective_tick": 83,
+            "head_sha256": "8b57b2526575fdd80ca3f002927c009f0b6fdca86a38c8ae2f529594d61a1f61"
+          },
+          "historical_relative_to": {
+            "committed_seq": 3,
+            "head_sha256": "5a6365a81bf68e756a584639b58bcdb42488ee4e792e76178abf4526e0d2feef"
+          },
+          "id": "C1",
+          "label": "historical and pending"
+        },
+        "schema": "og.memory-late-notice.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "malformed_id": {
+      "isolated_cli_trace": {
+        "fresh_reads": 1,
+        "inventory_reads": 1,
+        "sqlite_connections_read_only": 2
+      },
+      "operator_output_with_dynamic_ids_redacted": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "cut": {
+            "committed_seq": 3,
+            "effective_tick": 83,
+            "head_sha256": "5a6365a81bf68e756a584639b58bcdb42488ee4e792e76178abf4526e0d2feef",
+            "scope": {
+              "book": "casing-a",
+              "generation": "g7",
+              "tenant": "fictional-cabinet-bindery"
+            }
+          },
+          "receipt_sha256": "independently-verified-host-C2-receipt",
+          "span": {
+            "arrival_id": "drawer-reading-2",
+            "claim_key": "drawer-sort",
+            "end": 18,
+            "producer": "cabinet-keeper",
+            "quote": "14 drawers",
+            "seq": 3,
+            "source_sha256": "6655ebc5a72dc04116a0e05ad9678128dc2e8bde9dbe6eea604c0e3cb30fee05",
+            "span_sha256": "7e677fbfc0ad37a789aa027897df3672ce7c452b2cc11aec8357dac9032346f6",
+            "start": 8
+          },
+          "status": "verified for this read"
+        },
+        "notice": null,
+        "schema": "og.memory-late-notice.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "missing_id": {
+      "isolated_cli_trace": {
+        "fresh_reads": 1,
+        "inventory_reads": 1,
+        "sqlite_connections_read_only": 2
+      },
+      "operator_output_with_dynamic_ids_redacted": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "cut": {
+            "committed_seq": 3,
+            "effective_tick": 83,
+            "head_sha256": "5a6365a81bf68e756a584639b58bcdb42488ee4e792e76178abf4526e0d2feef",
+            "scope": {
+              "book": "casing-a",
+              "generation": "g7",
+              "tenant": "fictional-cabinet-bindery"
+            }
+          },
+          "receipt_sha256": "independently-verified-host-C2-receipt",
+          "span": {
+            "arrival_id": "drawer-reading-2",
+            "claim_key": "drawer-sort",
+            "end": 18,
+            "producer": "cabinet-keeper",
+            "quote": "14 drawers",
+            "seq": 3,
+            "source_sha256": "6655ebc5a72dc04116a0e05ad9678128dc2e8bde9dbe6eea604c0e3cb30fee05",
+            "span_sha256": "7e677fbfc0ad37a789aa027897df3672ce7c452b2cc11aec8357dac9032346f6",
+            "start": 8
+          },
+          "status": "verified for this read"
+        },
+        "notice": null,
+        "schema": "og.memory-late-notice.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "publication_lag": {
+      "isolated_cli_trace": {
+        "fresh_reads": 1,
+        "inventory_reads": 1,
+        "sqlite_connections_read_only": 2
+      },
+      "operator_output_with_dynamic_ids_redacted": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "status": "current evidence unavailable"
+        },
+        "notice": {
+          "authorizes_action": false,
+          "cut": {
+            "committed_seq": 2,
+            "effective_tick": 83,
+            "head_sha256": "8b57b2526575fdd80ca3f002927c009f0b6fdca86a38c8ae2f529594d61a1f61"
+          },
+          "historical_relative_to": {
+            "committed_seq": 3,
+            "head_sha256": "5a6365a81bf68e756a584639b58bcdb42488ee4e792e76178abf4526e0d2feef"
+          },
+          "id": "C1",
+          "label": "historical and pending"
+        },
+        "schema": "og.memory-late-notice.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "real_foreign_id": {
+      "isolated_cli_trace": {
+        "fresh_reads": 1,
+        "inventory_reads": 1,
+        "sqlite_connections_read_only": 2
+      },
+      "operator_output_with_dynamic_ids_redacted": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "cut": {
+            "committed_seq": 3,
+            "effective_tick": 83,
+            "head_sha256": "5a6365a81bf68e756a584639b58bcdb42488ee4e792e76178abf4526e0d2feef",
+            "scope": {
+              "book": "casing-a",
+              "generation": "g7",
+              "tenant": "fictional-cabinet-bindery"
+            }
+          },
+          "receipt_sha256": "independently-verified-host-C2-receipt",
+          "span": {
+            "arrival_id": "drawer-reading-2",
+            "claim_key": "drawer-sort",
+            "end": 18,
+            "producer": "cabinet-keeper",
+            "quote": "14 drawers",
+            "seq": 3,
+            "source_sha256": "6655ebc5a72dc04116a0e05ad9678128dc2e8bde9dbe6eea604c0e3cb30fee05",
+            "span_sha256": "7e677fbfc0ad37a789aa027897df3672ce7c452b2cc11aec8357dac9032346f6",
+            "start": 8
+          },
+          "status": "verified for this read"
+        },
+        "notice": null,
+        "schema": "og.memory-late-notice.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "wrong_book": {
+      "isolated_cli_trace": {
+        "fresh_reads": 0,
+        "inventory_reads": 0,
+        "sqlite_connections_read_only": 0
+      },
+      "operator_output_with_dynamic_ids_redacted": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "status": "current evidence unavailable"
+        },
+        "notice": null,
+        "schema": "og.memory-late-notice.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "wrong_generation": {
+      "isolated_cli_trace": {
+        "fresh_reads": 0,
+        "inventory_reads": 0,
+        "sqlite_connections_read_only": 0
+      },
+      "operator_output_with_dynamic_ids_redacted": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "status": "current evidence unavailable"
+        },
+        "notice": null,
+        "schema": "og.memory-late-notice.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "wrong_generation_pinned": {
+      "isolated_cli_trace": {
+        "fresh_reads": 0,
+        "inventory_reads": 0,
+        "sqlite_connections_read_only": 0
+      },
+      "operator_output_with_dynamic_ids_redacted": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "status": "current evidence unavailable"
+        },
+        "notice": null,
+        "schema": "og.memory-late-notice.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "wrong_review": {
+      "isolated_cli_trace": {
+        "fresh_reads": 0,
+        "inventory_reads": 0,
+        "sqlite_connections_read_only": 0
+      },
+      "operator_output_with_dynamic_ids_redacted": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "status": "current evidence unavailable"
+        },
+        "notice": null,
+        "schema": "og.memory-late-notice.offline-view/v1",
+        "synthetic_offline": true
+      }
+    },
+    "wrong_tenant": {
+      "isolated_cli_trace": {
+        "fresh_reads": 0,
+        "inventory_reads": 0,
+        "sqlite_connections_read_only": 0
+      },
+      "operator_output_with_dynamic_ids_redacted": {
+        "atomic_observation": false,
+        "authorizes_action": false,
+        "current": {
+          "status": "current evidence unavailable"
+        },
+        "notice": null,
+        "schema": "og.memory-late-notice.offline-view/v1",
+        "synthetic_offline": true
+      }
+    }
+  },
+  "stock_inventory_invocations": 6,
+  "synthetic_offline": true
+}
