@@ -1,0 +1,635 @@
+{
+  "atomic_cross_store": false,
+  "audited_processes": 12,
+  "authorizes_action": false,
+  "candidate": "5c103571ada4e0893c30ee5255c64a8f503b0259",
+  "direct_source_witness": {
+    "exact_C3_archive_reopenable_only_as_history": true,
+    "published_C4_stock_withdrawal_verified": true,
+    "same_visible_C4_but_distinct_new_full_receipt": true,
+    "separate_valid_foreign_receipt_same_visible_values_and_sequence": true
+  },
+  "exact_stock_inventory_reads_outside_cli": 10,
+  "observer_writes_or_authority": false,
+  "pickup_processes": 13,
+  "result": "PASS",
+  "schema": "og.review-job-pickup.independent-acceptance/v1",
+  "separate_stock_inventory_final": {
+    "detached": {
+      "delivery_state": "PENDING",
+      "event_id": "exact-pending-C3",
+      "invalidated_frontier": {
+        "committed_seq": 6,
+        "head_sha256": "8aac7a7610e130941bcab93def5f697f8c97ec84a846e392b39706f638d5422e"
+      },
+      "observed_effective_tick": 163,
+      "reason": "REQUIRED_EVIDENCE_CHANGED",
+      "schema": "og.memory-required-context.event/v1"
+    },
+    "exact": {
+      "delivery_state": "PENDING",
+      "event_id": "exact-pending-C3",
+      "invalidated_frontier": {
+        "committed_seq": 6,
+        "head_sha256": "8aac7a7610e130941bcab93def5f697f8c97ec84a846e392b39706f638d5422e"
+      },
+      "observed_effective_tick": 163,
+      "reason": "REQUIRED_EVIDENCE_CHANGED",
+      "schema": "og.memory-required-context.event/v1"
+    },
+    "foreign": {
+      "delivery_state": "PENDING",
+      "event_id": "exact-pending-C3",
+      "invalidated_frontier": {
+        "committed_seq": 6,
+        "head_sha256": "0c76260425fe0f9a54ee4340bb761b17743001ce36b95ea82a52f2eeb3d114f9"
+      },
+      "observed_effective_tick": 163,
+      "reason": "REQUIRED_EVIDENCE_CHANGED",
+      "schema": "og.memory-required-context.event/v1"
+    },
+    "later": {
+      "delivery_state": "PENDING",
+      "event_id": "exact-pending-C3",
+      "invalidated_frontier": {
+        "committed_seq": 6,
+        "head_sha256": "8aac7a7610e130941bcab93def5f697f8c97ec84a846e392b39706f638d5422e"
+      },
+      "observed_effective_tick": 163,
+      "reason": "REQUIRED_EVIDENCE_CHANGED",
+      "schema": "og.memory-required-context.event/v1"
+    },
+    "withdrawn": {
+      "delivery_state": "PENDING",
+      "event_id": "exact-pending-C3",
+      "invalidated_frontier": {
+        "committed_seq": 6,
+        "head_sha256": "8aac7a7610e130941bcab93def5f697f8c97ec84a846e392b39706f638d5422e"
+      },
+      "observed_effective_tick": 163,
+      "reason": "REQUIRED_EVIDENCE_CHANGED",
+      "schema": "og.memory-required-context.event/v1"
+    }
+  },
+  "separate_stock_inventory_initial": {
+    "detached": {
+      "delivery_state": "PENDING",
+      "event_id": "exact-pending-C3",
+      "invalidated_frontier": {
+        "committed_seq": 6,
+        "head_sha256": "8aac7a7610e130941bcab93def5f697f8c97ec84a846e392b39706f638d5422e"
+      },
+      "observed_effective_tick": 163,
+      "reason": "REQUIRED_EVIDENCE_CHANGED",
+      "schema": "og.memory-required-context.event/v1"
+    },
+    "exact": {
+      "delivery_state": "PENDING",
+      "event_id": "exact-pending-C3",
+      "invalidated_frontier": {
+        "committed_seq": 6,
+        "head_sha256": "8aac7a7610e130941bcab93def5f697f8c97ec84a846e392b39706f638d5422e"
+      },
+      "observed_effective_tick": 163,
+      "reason": "REQUIRED_EVIDENCE_CHANGED",
+      "schema": "og.memory-required-context.event/v1"
+    },
+    "foreign": {
+      "delivery_state": "PENDING",
+      "event_id": "exact-pending-C3",
+      "invalidated_frontier": {
+        "committed_seq": 6,
+        "head_sha256": "0c76260425fe0f9a54ee4340bb761b17743001ce36b95ea82a52f2eeb3d114f9"
+      },
+      "observed_effective_tick": 163,
+      "reason": "REQUIRED_EVIDENCE_CHANGED",
+      "schema": "og.memory-required-context.event/v1"
+    },
+    "later": {
+      "delivery_state": "PENDING",
+      "event_id": "exact-pending-C3",
+      "invalidated_frontier": {
+        "committed_seq": 6,
+        "head_sha256": "8aac7a7610e130941bcab93def5f697f8c97ec84a846e392b39706f638d5422e"
+      },
+      "observed_effective_tick": 163,
+      "reason": "REQUIRED_EVIDENCE_CHANGED",
+      "schema": "og.memory-required-context.event/v1"
+    },
+    "withdrawn": {
+      "delivery_state": "PENDING",
+      "event_id": "exact-pending-C3",
+      "invalidated_frontier": {
+        "committed_seq": 6,
+        "head_sha256": "8aac7a7610e130941bcab93def5f697f8c97ec84a846e392b39706f638d5422e"
+      },
+      "observed_effective_tick": 163,
+      "reason": "REQUIRED_EVIDENCE_CHANGED",
+      "schema": "og.memory-required-context.event/v1"
+    }
+  },
+  "standalone_operator_cases": {
+    "missing_frontier_record": {
+      "actual_operator_output_alias_after_exact_match": {
+        "authorizes_action": false,
+        "job_id": "measure-composing-stick",
+        "job_status": "pending",
+        "message": "current evidence unavailable",
+        "notice_id": "exact-pending-C3",
+        "status": "CURRENT_EVIDENCE_UNAVAILABLE"
+      },
+      "audit": {
+        "all_ro": 4,
+        "completion_selects": 2,
+        "current_reads": 0,
+        "inbox_connections": 2,
+        "job_transactions": 2,
+        "notice_selects": 2,
+        "pending_selects": 2,
+        "scoped_job_connections": 2
+      },
+      "independent_controller": null,
+      "protected_bytes_and_identity_unchanged": true
+    },
+    "plain_exact_C3": {
+      "actual_operator_output_alias_after_exact_match": {
+        "authorizes_action": false,
+        "changed_source": {
+          "arrival_id": "lead-2",
+          "claim_key": "measured-letter-height",
+          "end": 23,
+          "kind": "revision",
+          "producer": "fictional-typekeeper",
+          "quote": "height 27 mm",
+          "seq": 5,
+          "source_sha256": "110c0cf93f217829f32d29e95e5d8b2cebff641f6202d5c4a815b5e3b3f16585",
+          "span_sha256": "3bc32e59f5b65167197647d2e630f3b9f8689d8c872c8ca22cc9cd67e9c06071",
+          "start": 11
+        },
+        "current_cut": {
+          "committed_seq": 6,
+          "effective_tick": 163,
+          "head_sha256": "8aac7a7610e130941bcab93def5f697f8c97ec84a846e392b39706f638d5422e",
+          "scope": {
+            "book": "type-bench",
+            "generation": "g6",
+            "tenant": "fictional-typesetter"
+          }
+        },
+        "current_proof": {
+          "authorizes_action": false,
+          "cut": {
+            "committed_seq": 6,
+            "effective_tick": 163,
+            "head_sha256": "8aac7a7610e130941bcab93def5f697f8c97ec84a846e392b39706f638d5422e",
+            "scope": {
+              "book": "type-bench",
+              "generation": "g6",
+              "tenant": "fictional-typesetter"
+            }
+          },
+          "optional": [],
+          "optional_truncated": false,
+          "receipt_sha256": "32ba55125738ea905bafcd5b5c64d64f95b58cbd2c7aafa337cb6531d11e911b",
+          "required": [
+            {
+              "arrival_id": "lead-2",
+              "claim_key": "measured-letter-height",
+              "end": 23,
+              "kind": "revision",
+              "producer": "fictional-typekeeper",
+              "quote": "height 27 mm",
+              "seq": 5,
+              "source_sha256": "110c0cf93f217829f32d29e95e5d8b2cebff641f6202d5c4a815b5e3b3f16585",
+              "span_sha256": "3bc32e59f5b65167197647d2e630f3b9f8689d8c872c8ca22cc9cd67e9c06071",
+              "start": 11
+            },
+            {
+              "arrival_id": "review-2",
+              "claim_key": "letter-height-review",
+              "end": 31,
+              "kind": "decision",
+              "producer": "fictional-typekeeper",
+              "quote": "set the narrower stick",
+              "seq": 6,
+              "source_sha256": "d57a9a26ade937ffdfd989afcc326f2577fa78441eeba2b0cbbe2a0368d35b06",
+              "span_sha256": "fa72152e5ef1e3d5287c3b6d8b6190d1b3bf8317d15aada1a7e07b57bcf884bd",
+              "start": 9
+            }
+          ],
+          "roots": [
+            "letter-height-review"
+          ],
+          "schema": "orderguard.decision-memory.route/v1",
+          "status": "RESOLVED"
+        },
+        "historical_completion": {
+          "receipt": {
+            "authorizes_action": false,
+            "cut": {
+              "committed_seq": 4,
+              "effective_tick": 163,
+              "head_sha256": "90d471f5aaa36341973607944ea56366bdceb47edec35cb1b392dd15aa57f18d",
+              "scope": {
+                "book": "type-bench",
+                "generation": "g6",
+                "tenant": "fictional-typesetter"
+              }
+            },
+            "optional": [],
+            "optional_truncated": false,
+            "receipt_sha256": "2dee22bfe73b1dd5b393e60b33ff2896a48f1b6c406f07325ab0072c0ab8ca77",
+            "required": [
+              {
+                "arrival_id": "lead-1",
+                "claim_key": "measured-letter-height",
+                "end": 23,
+                "kind": "revision",
+                "producer": "fictional-typekeeper",
+                "quote": "height 31 mm",
+                "seq": 3,
+                "source_sha256": "7d1c93efc76e427a51535e10dd9e01debf3caba81a272c6cb3b4499a0fa2172f",
+                "span_sha256": "324b017df4e06b0e5875150eff5f04cc7b67560879138f5d3da2a893561d6ea4",
+                "start": 11
+              },
+              {
+                "arrival_id": "review-1",
+                "claim_key": "letter-height-review",
+                "end": 30,
+                "kind": "decision",
+                "producer": "fictional-typekeeper",
+                "quote": "set the interim stick",
+                "seq": 4,
+                "source_sha256": "d5a969ffbdf0d681cb1dab403ea37d7c68a7c882c18f7a8f898cc47b46517c64",
+                "span_sha256": "c839cf1a3faaee9cbc85cac5f5a33125fc6a8c7b5f97d4073f163075d496fb63",
+                "start": 9
+              }
+            ],
+            "roots": [
+              "letter-height-review"
+            ],
+            "schema": "orderguard.decision-memory.route/v1",
+            "status": "RESOLVED"
+          },
+          "status": "historical"
+        },
+        "job_id": "measure-composing-stick",
+        "job_status": "pending",
+        "notice_id": "exact-pending-C3",
+        "status": "VERIFIED_PICKUP"
+      },
+      "audit": null,
+      "independent_controller": null,
+      "protected_bytes_and_identity_unchanged": true
+    },
+    "real_sibling_job_request": {
+      "actual_operator_output_alias_after_exact_match": {
+        "authorizes_action": false,
+        "status": "WITHHELD_UNVERIFIED"
+      },
+      "audit": {
+        "all_ro": 0,
+        "completion_selects": 0,
+        "current_reads": 0,
+        "inbox_connections": 0,
+        "job_transactions": 0,
+        "notice_selects": 0,
+        "pending_selects": 0,
+        "scoped_job_connections": 0
+      },
+      "independent_controller": null,
+      "protected_bytes_and_identity_unchanged": true
+    },
+    "same_words_new_attested_C4": {
+      "actual_operator_output_alias_after_exact_match": {
+        "authorizes_action": false,
+        "job_id": "measure-composing-stick",
+        "job_status": "pending",
+        "message": "current evidence unavailable",
+        "notice_id": "exact-pending-C3",
+        "status": "CURRENT_EVIDENCE_UNAVAILABLE"
+      },
+      "audit": {
+        "all_ro": 4,
+        "completion_selects": 2,
+        "current_reads": 0,
+        "inbox_connections": 2,
+        "job_transactions": 2,
+        "notice_selects": 2,
+        "pending_selects": 2,
+        "scoped_job_connections": 2
+      },
+      "independent_controller": null,
+      "protected_bytes_and_identity_unchanged": true
+    },
+    "staged_scoped_row_change_after_actual_C3": {
+      "actual_operator_output_alias_after_exact_match": {
+        "authorizes_action": false,
+        "status": "WITHHELD_UNVERIFIED"
+      },
+      "audit": {
+        "all_ro": 4,
+        "completion_selects": 2,
+        "current_reads": 1,
+        "inbox_connections": 1,
+        "job_transactions": 2,
+        "notice_selects": 1,
+        "pending_selects": 2,
+        "scoped_job_connections": 2
+      },
+      "independent_controller": {
+        "fixture_controller_changed_only_scoped_pending_receipt": true,
+        "old_case_scope_ready_before_controller": true,
+        "sibling_and_completion_rows_byte_exact": true
+      },
+      "protected_bytes_and_identity_unchanged": true
+    },
+    "unreadable_scoped_writer": {
+      "actual_operator_output_alias_after_exact_match": {
+        "authorizes_action": false,
+        "job_id": "measure-composing-stick",
+        "job_status": "pending",
+        "message": "current evidence unavailable",
+        "notice_id": "exact-pending-C3",
+        "status": "CURRENT_EVIDENCE_UNAVAILABLE"
+      },
+      "audit": {
+        "all_ro": 4,
+        "completion_selects": 2,
+        "current_reads": 0,
+        "inbox_connections": 2,
+        "job_transactions": 2,
+        "notice_selects": 2,
+        "pending_selects": 2,
+        "scoped_job_connections": 2
+      },
+      "independent_controller": null,
+      "protected_bytes_and_identity_unchanged": true
+    },
+    "untrusted_frontier_digest": {
+      "actual_operator_output_alias_after_exact_match": {
+        "authorizes_action": false,
+        "job_id": "measure-composing-stick",
+        "job_status": "pending",
+        "message": "current evidence unavailable",
+        "notice_id": "exact-pending-C3",
+        "status": "CURRENT_EVIDENCE_UNAVAILABLE"
+      },
+      "audit": {
+        "all_ro": 4,
+        "completion_selects": 2,
+        "current_reads": 0,
+        "inbox_connections": 2,
+        "job_transactions": 2,
+        "notice_selects": 2,
+        "pending_selects": 2,
+        "scoped_job_connections": 2
+      },
+      "independent_controller": null,
+      "protected_bytes_and_identity_unchanged": true
+    },
+    "verified_exact_C3": {
+      "actual_operator_output_alias_after_exact_match": {
+        "authorizes_action": false,
+        "changed_source": {
+          "arrival_id": "lead-2",
+          "claim_key": "measured-letter-height",
+          "end": 23,
+          "kind": "revision",
+          "producer": "fictional-typekeeper",
+          "quote": "height 27 mm",
+          "seq": 5,
+          "source_sha256": "110c0cf93f217829f32d29e95e5d8b2cebff641f6202d5c4a815b5e3b3f16585",
+          "span_sha256": "3bc32e59f5b65167197647d2e630f3b9f8689d8c872c8ca22cc9cd67e9c06071",
+          "start": 11
+        },
+        "current_cut": {
+          "committed_seq": 6,
+          "effective_tick": 163,
+          "head_sha256": "8aac7a7610e130941bcab93def5f697f8c97ec84a846e392b39706f638d5422e",
+          "scope": {
+            "book": "type-bench",
+            "generation": "g6",
+            "tenant": "fictional-typesetter"
+          }
+        },
+        "current_proof": {
+          "authorizes_action": false,
+          "cut": {
+            "committed_seq": 6,
+            "effective_tick": 163,
+            "head_sha256": "8aac7a7610e130941bcab93def5f697f8c97ec84a846e392b39706f638d5422e",
+            "scope": {
+              "book": "type-bench",
+              "generation": "g6",
+              "tenant": "fictional-typesetter"
+            }
+          },
+          "optional": [],
+          "optional_truncated": false,
+          "receipt_sha256": "32ba55125738ea905bafcd5b5c64d64f95b58cbd2c7aafa337cb6531d11e911b",
+          "required": [
+            {
+              "arrival_id": "lead-2",
+              "claim_key": "measured-letter-height",
+              "end": 23,
+              "kind": "revision",
+              "producer": "fictional-typekeeper",
+              "quote": "height 27 mm",
+              "seq": 5,
+              "source_sha256": "110c0cf93f217829f32d29e95e5d8b2cebff641f6202d5c4a815b5e3b3f16585",
+              "span_sha256": "3bc32e59f5b65167197647d2e630f3b9f8689d8c872c8ca22cc9cd67e9c06071",
+              "start": 11
+            },
+            {
+              "arrival_id": "review-2",
+              "claim_key": "letter-height-review",
+              "end": 31,
+              "kind": "decision",
+              "producer": "fictional-typekeeper",
+              "quote": "set the narrower stick",
+              "seq": 6,
+              "source_sha256": "d57a9a26ade937ffdfd989afcc326f2577fa78441eeba2b0cbbe2a0368d35b06",
+              "span_sha256": "fa72152e5ef1e3d5287c3b6d8b6190d1b3bf8317d15aada1a7e07b57bcf884bd",
+              "start": 9
+            }
+          ],
+          "roots": [
+            "letter-height-review"
+          ],
+          "schema": "orderguard.decision-memory.route/v1",
+          "status": "RESOLVED"
+        },
+        "historical_completion": {
+          "receipt": {
+            "authorizes_action": false,
+            "cut": {
+              "committed_seq": 4,
+              "effective_tick": 163,
+              "head_sha256": "90d471f5aaa36341973607944ea56366bdceb47edec35cb1b392dd15aa57f18d",
+              "scope": {
+                "book": "type-bench",
+                "generation": "g6",
+                "tenant": "fictional-typesetter"
+              }
+            },
+            "optional": [],
+            "optional_truncated": false,
+            "receipt_sha256": "2dee22bfe73b1dd5b393e60b33ff2896a48f1b6c406f07325ab0072c0ab8ca77",
+            "required": [
+              {
+                "arrival_id": "lead-1",
+                "claim_key": "measured-letter-height",
+                "end": 23,
+                "kind": "revision",
+                "producer": "fictional-typekeeper",
+                "quote": "height 31 mm",
+                "seq": 3,
+                "source_sha256": "7d1c93efc76e427a51535e10dd9e01debf3caba81a272c6cb3b4499a0fa2172f",
+                "span_sha256": "324b017df4e06b0e5875150eff5f04cc7b67560879138f5d3da2a893561d6ea4",
+                "start": 11
+              },
+              {
+                "arrival_id": "review-1",
+                "claim_key": "letter-height-review",
+                "end": 30,
+                "kind": "decision",
+                "producer": "fictional-typekeeper",
+                "quote": "set the interim stick",
+                "seq": 4,
+                "source_sha256": "d5a969ffbdf0d681cb1dab403ea37d7c68a7c882c18f7a8f898cc47b46517c64",
+                "span_sha256": "c839cf1a3faaee9cbc85cac5f5a33125fc6a8c7b5f97d4073f163075d496fb63",
+                "start": 9
+              }
+            ],
+            "roots": [
+              "letter-height-review"
+            ],
+            "schema": "orderguard.decision-memory.route/v1",
+            "status": "RESOLVED"
+          },
+          "status": "historical"
+        },
+        "job_id": "measure-composing-stick",
+        "job_status": "pending",
+        "notice_id": "exact-pending-C3",
+        "status": "VERIFIED_PICKUP"
+      },
+      "audit": {
+        "all_ro": 5,
+        "completion_selects": 2,
+        "current_reads": 1,
+        "inbox_connections": 2,
+        "job_transactions": 2,
+        "notice_selects": 2,
+        "pending_selects": 2,
+        "scoped_job_connections": 2
+      },
+      "independent_controller": null,
+      "protected_bytes_and_identity_unchanged": true
+    },
+    "withdrawn_source_attested_C4": {
+      "actual_operator_output_alias_after_exact_match": {
+        "authorizes_action": false,
+        "job_id": "measure-composing-stick",
+        "job_status": "pending",
+        "message": "current evidence unavailable",
+        "notice_id": "exact-pending-C3",
+        "status": "CURRENT_EVIDENCE_UNAVAILABLE"
+      },
+      "audit": {
+        "all_ro": 4,
+        "completion_selects": 2,
+        "current_reads": 0,
+        "inbox_connections": 2,
+        "job_transactions": 2,
+        "notice_selects": 2,
+        "pending_selects": 2,
+        "scoped_job_connections": 2
+      },
+      "independent_controller": null,
+      "protected_bytes_and_identity_unchanged": true
+    },
+    "withdrawn_source_stock_read_under_stale_C3": {
+      "actual_operator_output_alias_after_exact_match": {
+        "authorizes_action": false,
+        "job_id": "measure-composing-stick",
+        "job_status": "pending",
+        "message": "current evidence unavailable",
+        "notice_id": "exact-pending-C3",
+        "status": "CURRENT_EVIDENCE_UNAVAILABLE"
+      },
+      "audit": {
+        "all_ro": 5,
+        "completion_selects": 2,
+        "current_reads": 1,
+        "inbox_connections": 2,
+        "job_transactions": 2,
+        "notice_selects": 2,
+        "pending_selects": 2,
+        "scoped_job_connections": 2
+      },
+      "independent_controller": null,
+      "protected_bytes_and_identity_unchanged": true
+    },
+    "wrong_book": {
+      "actual_operator_output_alias_after_exact_match": {
+        "authorizes_action": false,
+        "status": "WITHHELD_UNVERIFIED"
+      },
+      "audit": {
+        "all_ro": 0,
+        "completion_selects": 0,
+        "current_reads": 0,
+        "inbox_connections": 0,
+        "job_transactions": 0,
+        "notice_selects": 0,
+        "pending_selects": 0,
+        "scoped_job_connections": 0
+      },
+      "independent_controller": null,
+      "protected_bytes_and_identity_unchanged": true
+    },
+    "wrong_full_receipt_at_exact_cut": {
+      "actual_operator_output_alias_after_exact_match": {
+        "authorizes_action": false,
+        "job_id": "measure-composing-stick",
+        "job_status": "pending",
+        "message": "current evidence unavailable",
+        "notice_id": "exact-pending-C3",
+        "status": "CURRENT_EVIDENCE_UNAVAILABLE"
+      },
+      "audit": {
+        "all_ro": 5,
+        "completion_selects": 2,
+        "current_reads": 1,
+        "inbox_connections": 2,
+        "job_transactions": 2,
+        "notice_selects": 2,
+        "pending_selects": 2,
+        "scoped_job_connections": 2
+      },
+      "independent_controller": null,
+      "protected_bytes_and_identity_unchanged": true
+    },
+    "wrong_registered_notice": {
+      "actual_operator_output_alias_after_exact_match": {
+        "authorizes_action": false,
+        "status": "WITHHELD_UNVERIFIED"
+      },
+      "audit": {
+        "all_ro": 1,
+        "completion_selects": 1,
+        "current_reads": 0,
+        "inbox_connections": 0,
+        "job_transactions": 1,
+        "notice_selects": 0,
+        "pending_selects": 1,
+        "scoped_job_connections": 1
+      },
+      "independent_controller": null,
+      "protected_bytes_and_identity_unchanged": true
+    }
+  },
+  "synthetic_offline": true
+}
