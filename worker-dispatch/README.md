@@ -2,7 +2,7 @@
 
 OrderGuard sits between an autonomous agent and the consequences of its actions. It should remember what was known, help a human understand what it means, and establish what actually happened without letting an interpretation become authority. The current assignment is to make that useful in one paper-only product journey, then learn where it needs to get stronger.
 
-Start with the [product capability charter](STREAM-CHARTER.md), [product map and handoff](CONTEXT.md), and [two-Astra fork-and-crew guide](FORK-AND-CREW.md). Fork upstream under the owner responsible for the path, start from your assigned branch, and read your path before touching code.
+Start with the [founder PRD export](../docs/prd/canonical/README.md), [product capability charter](STREAM-CHARTER.md), [product map and handoff](CONTEXT.md), and [two-Astra fork-and-crew guide](FORK-AND-CREW.md). Use the [scale/exit gates](SCALE-AND-EXIT-GATES.md), [Git resume protocol](RESUME-PROTOCOL.md), and [copyable launch prompt](LAUNCH-PROMPT.md). Fork upstream under the owner responsible for the path, start from your assigned branch, and read your path before touching code.
 
 | Path | Branch | Outcome you own |
 |---|---|---|

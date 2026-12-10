@@ -2,6 +2,8 @@
 
 The PRD itself is a Claude Doc: "OrderGuard PRD", https://claude.ai/artifact/PpMRb73hooGM95mvEu9gEA (begun 6 December 2026). It is the product's single source of truth and wins over every other document, `docs/ORDERGUARD.md` included.
 
+The [located December 6 Word export and browsable reading copy](canonical/README.md) are checked in alongside these working files. The hosted Claude Doc remains the source for any later revisions.
+
 This folder holds what it is built from:
 - `ledger/`: every idea, problem, finding, decision and open question since late October 2026, extracted slice by slice from the founder's messages, the October workspace, the repository's documents and research notes. Each entry has its fate and its source.
 - `ledger/00_commits.md`: every commit, in order.
