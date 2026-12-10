@@ -678,7 +678,7 @@
     {
       "id": "memory-mixed-real-reader-calibration-review",
       "role": "challenger",
-      "state": "active",
+      "state": "done",
       "needs": [
         "memory-mixed-real-reader-calibration-probe"
       ],
@@ -687,7 +687,18 @@
       "gate": "Reproduce exact two-seed real scoped Memory load; independently reconcile due/commit/reply counts, lag/catch-up, separate scope, fault and complete proof oracle.",
       "pin": "42cbea990b091338d3914d276f543d48d268b149",
       "attempt": "workspace/path-1-memory:memory-mixed-real-reader-calibration-review:challenger:42cbea990b091338d3914d276f543d48d268b149",
-      "start_evidence": "Verified reservation ae7d7150fe56024e6d5d7d7fda0a55a4f633a7b8; invoked Challenger and observed running."
+      "start_evidence": "Verified reservation ae7d7150fe56024e6d5d7d7fda0a55a4f633a7b8; invoked Challenger and observed running.",
+      "evidence": "Independent exact two-seed real run matched plans and pinned schema; reconciled 2280 offers, 1440 WAL commits, 840 MCP replies, compared availability and backlog. Exact decisions and receipt in REVIEW.md."
+    },
+    {
+      "id": "memory-mixed-publisher-freshness-comparison-design",
+      "role": "architect",
+      "state": "ready",
+      "needs": [
+        "memory-mixed-real-reader-calibration-review"
+      ],
+      "writes": [],
+      "gate": "Design equal-trace 500-ms cadence vs bounded commit-aware coalescing: exact proof availability, evidence admission, queue age/recovery, publication work, scoped control, qualified fault boundaries; no default."
     }
   ]
 }
