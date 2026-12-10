@@ -357,11 +357,26 @@
     {
       "id": "scoped-owner-source-positive-control",
       "owner": "purpose-evidence-worker",
-      "state": "queued",
+      "state": "done",
       "depends_on": [
         "native-shadow-advisory-dry-run"
       ],
-      "summary": "On a small separate fictional history, exercise one matching in-cut owner-source quote, an identical wrong-scope sibling and a matching late-source control. Keep source scope/cut independent of native paper sequence and preserve the existing O1 abstention. First prove admissibility; compare evidence-only vs advice only on identical admitted packets and report changed next steps separately. No custody, real sources, authority or paid route."
+      "summary": "Independently verified separate fictional owner-source binding. Matching note admits at the owner cutoff; wrong-book and late-at-early-cut output disclose no owner metadata. Later owner cut admits the same late note without changing early output or native O1. No advice or real source identity proven.",
+      "evidence": [
+        "research/system_one/path2_slice/owner_source_sandbox.py",
+        "research/system_one/path2_slice/owner_source_sandbox_fixture.json",
+        "python/tests/review/test_path2_owner_source_sandbox.py",
+        "Non-author reproduced the matrix, exact canonical hashes, and tamper/override/symlink rejection; 30 focused passed. Lead targeted umbrella: 139 passed."
+      ]
+    },
+    {
+      "id": "public-dev-retrieval-choice-smoke",
+      "owner": "astra-research-architect-and-non-author-reviewer",
+      "state": "queued",
+      "depends_on": [
+        "scoped-owner-source-positive-control"
+      ],
+      "summary": "Run a bounded public-development reviewer journey comparing evidence only with one grounded advisory question at the same admitted owner cut, only if a predeclared applicability uncertainty can change which record to seek. Separate unavailable-before and usable-after owner sources while paper disposition remains fixed. If advice does not change a supported next step, keep evidence only, document the error class, and do not expand joins. Not human efficacy."
     }
   ]
 }

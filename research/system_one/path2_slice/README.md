@@ -102,3 +102,14 @@ python -m pytest -q python/tests/review/test_path2_native_paper_review.py
 ```
 
 The wrapper calls the existing native paper-shadow reader against a pinned, closed synthetic snapshot. The O1 reference separates an original $600 paper hold from a later local cancellation with $0 remaining reserved **for that order**. Neither proves delivery, the original response, venue cancellation, or owner intent. The program proposes one evidence step: find the scoped owner instruction before trying to infer purpose. The wrong book is withheld; a missing order in the supported book is unavailable. Neither shows original or current economics. There is no owner-purpose source bound to this fixture, model call, Memory join, authority, order action, external service or default-route integration.
+
+### Separate fictional owner-source scope-and-time controls
+
+```sh
+python research/system_one/path2_slice/owner_source_sandbox.py
+python research/system_one/path2_slice/owner_source_sandbox.py --source B
+python research/system_one/path2_slice/owner_source_sandbox.py --source C
+python research/system_one/path2_slice/owner_source_sandbox.py --source C --owner-cut late
+```
+
+This sandbox is not an extension of O1. It holds a separate fictional paper observation fixed and varies only the owner source or its independently defined knowledge cut. The earlier matching note provides an exact source and quote; the sibling with the same words and the matching note not yet known are withheld. Advancing only the owner cut can admit the late source without rewriting the earlier view. The resulting packet is for comparing the same admitted evidence, not a signed or delivered instruction, a native join, or an advisory recommendation.
