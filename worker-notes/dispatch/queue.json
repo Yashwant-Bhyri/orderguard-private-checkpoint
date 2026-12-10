@@ -830,7 +830,7 @@
     {
       "id": "memory-work-normalized-publication-review",
       "role": "challenger",
-      "state": "active",
+      "state": "done",
       "needs": [
         "memory-work-normalized-publication-probe"
       ],
@@ -839,12 +839,13 @@
       "gate": "Independent exact full unscored fit on real stock MCP/WAL, proof/hold/catch-up and equality result, no measured start.",
       "pin": "f490a5bfb6cc4b70ba4dd5d1d48b75e4224e7dfe",
       "attempt": "workspace/path-1-memory:memory-work-normalized-publication-review:challenger:f490a5bfb6cc4b70ba4dd5d1d48b75e4224e7dfe",
-      "start_evidence": "Exact Git reservation 1b73c86097ce4cd6dd8ccd6ea09dbb4e25b27298 verified; invoked challenger and observed running."
+      "start_evidence": "Exact Git reservation 1b73c86097ce4cd6dd8ccd6ea09dbb4e25b27298 verified; invoked challenger and observed running.",
+      "evidence": "Independent exact full fit reproduced no-match after separately invalidated ENOSPC; 96 held reads per fit no proof, B/prehold logical bytes 5.918687% >5%, two proof floor misses. No measured arms."
     },
     {
       "id": "memory-work-normalized-receipt-audit",
       "role": "orchestrator",
-      "state": "active",
+      "state": "done",
       "needs": [
         "memory-work-normalized-publication-probe"
       ],
@@ -853,7 +854,19 @@
       "gate": "Audit author's saved receipt counts, slots and logical bytes, all hold reads and gaps, Git handoff next owner. Do not rerun runtime.",
       "pin": "f490a5bfb6cc4b70ba4dd5d1d48b75e4224e7dfe",
       "attempt": "workspace/path-1-memory:memory-work-normalized-receipt-audit:orchestrator:f490a5bfb6cc4b70ba4dd5d1d48b75e4224e7dfe",
-      "start_evidence": "Exact Git reservation 1b73c86097ce4cd6dd8ccd6ea09dbb4e25b27298 verified; invoked orchestrator and observed running."
+      "start_evidence": "Exact Git reservation 1b73c86097ce4cd6dd8ccd6ea09dbb4e25b27298 verified; invoked orchestrator and observed running.",
+      "evidence": "Orchestrator recomputed raw author's IDs/due/commit receipts, exact per-phase slots and symmetric logical bytes, catch-up, all withheld and next action."
+    },
+    {
+      "id": "memory-identical-prefix-visibility-timing-design",
+      "role": "architect",
+      "state": "ready",
+      "needs": [
+        "memory-work-normalized-publication-review",
+        "memory-work-normalized-receipt-audit"
+      ],
+      "writes": [],
+      "gate": "Consider a distinct timing-only local synthetic experiment using identical independently verified immutable prefixes and actual byte work. Freeze eligibility, proof/fault gates and limits; no retune or rerun of equal-slot or previous policy comparison."
     }
   ]
 }
