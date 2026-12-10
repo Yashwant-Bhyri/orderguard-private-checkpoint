@@ -503,7 +503,7 @@
     {
       "id": "dense-history-real-mcp-independent-review",
       "role": "challenger",
-      "state": "active",
+      "state": "done",
       "needs": [
         "dense-history-real-mcp-calibration"
       ],
@@ -512,7 +512,18 @@
       "gate": "Independently reproduce exact candidate actual MCP, stable input/output digests, dependency omission/missing proof controls, and timing scope; reject broader readiness claims.",
       "pin": "0bc4cc1da75b4a341c7f717d9a9708223ad97e3b",
       "attempt": "workspace/path-1-memory:dense-history-real-mcp-independent-review:challenger:0bc4cc1da75b4a341c7f717d9a9708223ad97e3b",
-      "start_evidence": "Candidate reserved at e40ef9403282dd97e0b5e1167871edf39f229c9b; lead invoked Challenger and observed active after Builder finished."
+      "start_evidence": "Candidate reserved at e40ef9403282dd97e0b5e1167871edf39f229c9b; lead invoked Challenger and observed active after Builder finished.",
+      "evidence": "Challenger independent exact candidate matched 21 MCP case digests, both export/frontier hashes, and historical omitted required basis negative. Stable hashes and limits in research/memory_architecture/w1_dense_history_mcp/REVIEW.md."
+    },
+    {
+      "id": "scoped-mcp-session-reuse-design",
+      "role": "architect",
+      "state": "ready",
+      "needs": [
+        "dense-history-real-mcp-independent-review"
+      ],
+      "writes": [],
+      "gate": "Propose exact synthetic launch-vs-reuse comparison; predeclare complete source-cut, publication advancement, stale/gap/cross-scope fail-closed parity, and first-start versus warm-read measurement. Read-only research; no default activation."
     }
   ]
 }
