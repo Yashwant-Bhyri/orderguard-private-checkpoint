@@ -809,7 +809,7 @@
     {
       "id": "memory-work-normalized-publication-probe",
       "role": "builder",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "memory-work-normalized-publication-design",
         "memory-work-normalized-quota-scout",
@@ -822,7 +822,8 @@
       ],
       "gate": "Run exact frozen shared publication slots, require matched actual completion and verification work; same traces/thresholds. Genuine fit then four measured pairs; no force-match.",
       "pin": "4c2424c9aa6cff437de129aeb440f2b92f64a8e5",
-      "attempt": "workspace/path-1-memory:memory-work-normalized-publication-probe:builder:4c2424c9aa6cff437de129aeb440f2b92f64a8e5"
+      "attempt": "workspace/path-1-memory:memory-work-normalized-publication-probe:builder:4c2424c9aa6cff437de129aeb440f2b92f64a8e5",
+      "start_evidence": "Exact Git reservation 0733ef14f9d85f08eb0d406fd90354ababaf8f4e verified; invoked Builder and observed running."
     }
   ]
 }
