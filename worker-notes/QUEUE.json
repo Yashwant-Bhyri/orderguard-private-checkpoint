@@ -529,6 +529,19 @@
       ]
     },
     {
+      "id": "path2-receiver-enrollment-withholding",
+      "owner": "path-2-lead-and-independent-reviewer",
+      "state": "done",
+      "depends_on": [
+        "path2-source-revision-reenrollment"
+      ],
+      "summary": "Test-only host-supplied receiver eligibility. One withdrawn required occurrence withholds the complete current packet before any source reads, without mutating source/revision/archive.",
+      "evidence": [
+        "research/system_one/path2_slice/occurrence_probe/test_receiver_withdrawal.py",
+        "worker-notes/RESUME.md#increment-19-receiver-withdrawal-without-a-source-change"
+      ]
+    },
+    {
       "id": "path2-joined-review-contract",
       "owner": "path-2-lead-and-authorized-maintainer",
       "state": "waiting",
