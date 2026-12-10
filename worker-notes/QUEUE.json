@@ -594,6 +594,19 @@
       ]
     },
     {
+      "id": "public-dev-two-turn-exact-opt-in",
+      "owner": "path-2-lead-and-independent-reviewer",
+      "state": "done",
+      "depends_on": [
+        "public-dev-one-response-stop-revise"
+      ],
+      "summary": "Wrong-scope first response stays unresolved without asking. Ten deny and two spent replay runs open zero sources; each exact fresh grant opens one named source (unknown or scoped verified); wording measured separately.",
+      "evidence": [
+        "research/system_one/path2_slice/two_turn_opt_in/RESULT.md",
+        "Frozen non-author acceptance commit f4c813981561fcb867fb00a8be0026e70044a012"
+      ]
+    },
+    {
       "id": "path2-joined-review-contract",
       "owner": "path-2-lead-and-authorized-maintainer",
       "state": "waiting",
