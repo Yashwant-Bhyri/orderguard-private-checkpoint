@@ -210,7 +210,7 @@
     {
       "id": "prepared-brief-archive-separation-review",
       "role": "challenger",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "prepared-brief-archive-source-separation-fix"
       ],
@@ -218,7 +218,8 @@
       "writes": [],
       "gate": "Independently verify archive separation and unchanged proof plus normal reopen path.",
       "pin": "a2e393a02942e1f0baf4e14c3a8b8c02dddc346d",
-      "attempt": "workspace/path-1-memory:prepared-brief-archive-separation-review:challenger:a2e393a02942e1f0baf4e14c3a8b8c02dddc346d"
+      "attempt": "workspace/path-1-memory:prepared-brief-archive-separation-review:challenger:a2e393a02942e1f0baf4e14c3a8b8c02dddc346d",
+      "start_evidence": "Git reservation recorded exact remediation; non-author reviewer observed active before publication."
     }
   ]
 }
