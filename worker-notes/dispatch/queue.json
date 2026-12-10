@@ -449,7 +449,7 @@
     {
       "id": "system-one-handoff-exact-span-review",
       "role": "scout",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "explicit-historical-mac-ingress-contract"
       ],
@@ -457,7 +457,7 @@
       "gate": "Independently reproduce exact UTF-8 spans at scope/effective/known cuts and no lag proof for PR #11, without deploying it.",
       "pin": "8921775afedf6ebd934f0a7a52c8f7eba87bbde1",
       "attempt": "workspace/path-1-memory:system-one-handoff-exact-span-review:scout:8921775afedf6ebd934f0a7a52c8f7eba87bbde1",
-      "start_evidence": "Verified exact #11 and Path 1 producer refs; reserved actual fixture-scout reproduction before invocation."
+      "start_evidence": "Verified exact Git reservation and observed Fixture Scout running the independent reproduction."
     }
   ]
 }
