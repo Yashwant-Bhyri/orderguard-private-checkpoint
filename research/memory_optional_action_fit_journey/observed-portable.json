@@ -1,0 +1,130 @@
+{
+  "authorizes_action": false,
+  "candidate_ids": [
+    "finished-wait-average",
+    "november-calendar-print",
+    "gallery-fan-work-order",
+    "caption-export-style-review",
+    "judging-only-survivors",
+    "divisions-badge-number",
+    "checked-arabic-sample",
+    "weekend-crew-map"
+  ],
+  "paired_scored_roles": [],
+  "paired_totals": {
+    "action_fit": null,
+    "rank_only": null
+  },
+  "portable_label_free_route_matched": true,
+  "portable_no_model_inference": true,
+  "positive_labels": 3,
+  "ref_cap": 3,
+  "reference_array_byte_cap": 185,
+  "schema": "og.memory-optional-action-fit.journey/v1",
+  "sends": 0,
+  "synthetic_only": true,
+  "tampered_receipt_controls_refused": 3,
+  "totals": {
+    "action_fit": null,
+    "rank_only": null
+  },
+  "touches_mandatory_lane": false,
+  "workers": {
+    "appointment-identity": {
+      "action_fit": {
+        "correct_abstention_on_known_no_fit": null,
+        "grade": null,
+        "model_verified": false,
+        "next_check_analogs_if_refs_read": [],
+        "ranked_ids": [],
+        "reason": "DISABLED",
+        "ref_bytes": 2,
+        "ref_ids": [],
+        "status": "LOCAL_UNAVAILABLE"
+      },
+      "rank_only": {
+        "correct_abstention_on_known_no_fit": null,
+        "grade": null,
+        "model_verified": false,
+        "next_check_analogs_if_refs_read": [],
+        "ranked_ids": [],
+        "reason": "DISABLED",
+        "ref_bytes": 2,
+        "ref_ids": [],
+        "status": "LOCAL_UNAVAILABLE"
+      }
+    },
+    "caption-proof": {
+      "action_fit": {
+        "correct_abstention_on_known_no_fit": null,
+        "grade": null,
+        "model_verified": false,
+        "next_check_analogs_if_refs_read": [],
+        "ranked_ids": [],
+        "reason": "DISABLED",
+        "ref_bytes": 2,
+        "ref_ids": [],
+        "status": "LOCAL_UNAVAILABLE"
+      },
+      "rank_only": {
+        "correct_abstention_on_known_no_fit": null,
+        "grade": null,
+        "model_verified": false,
+        "next_check_analogs_if_refs_read": [],
+        "ranked_ids": [],
+        "reason": "DISABLED",
+        "ref_bytes": 2,
+        "ref_ids": [],
+        "status": "LOCAL_UNAVAILABLE"
+      }
+    },
+    "gallery-quiet": {
+      "action_fit": {
+        "correct_abstention_on_known_no_fit": null,
+        "grade": null,
+        "model_verified": false,
+        "next_check_analogs_if_refs_read": [],
+        "ranked_ids": [],
+        "reason": "DISABLED",
+        "ref_bytes": 2,
+        "ref_ids": [],
+        "status": "LOCAL_UNAVAILABLE"
+      },
+      "rank_only": {
+        "correct_abstention_on_known_no_fit": null,
+        "grade": null,
+        "model_verified": false,
+        "next_check_analogs_if_refs_read": [],
+        "ranked_ids": [],
+        "reason": "DISABLED",
+        "ref_bytes": 2,
+        "ref_ids": [],
+        "status": "LOCAL_UNAVAILABLE"
+      }
+    },
+    "queue-cohort": {
+      "action_fit": {
+        "correct_abstention_on_known_no_fit": null,
+        "grade": null,
+        "model_verified": false,
+        "next_check_analogs_if_refs_read": [],
+        "ranked_ids": [],
+        "reason": "DISABLED",
+        "ref_bytes": 2,
+        "ref_ids": [],
+        "status": "LOCAL_UNAVAILABLE"
+      },
+      "rank_only": {
+        "correct_abstention_on_known_no_fit": null,
+        "grade": null,
+        "model_verified": false,
+        "next_check_analogs_if_refs_read": [],
+        "ranked_ids": [],
+        "reason": "DISABLED",
+        "ref_bytes": 2,
+        "ref_ids": [],
+        "status": "LOCAL_UNAVAILABLE"
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Pre-result action-fit comparison: four museum operations decisions
+
+Rankers get one exact shared authorized recent pool: eight in-scope current candidates, at most three refs, and 185 compact canonical UTF-8 reference-array bytes per role. The action-fit test is label-blind until the final grade. All facts are synthetic; no personal data, inference-time reference labels, mandatory lane calls, sends, or changes to existing defaults.
+
+- **Queue cohort:** the plant-judging analogy is useful because the same survivor-only denominator could favor check-in finishers and conceal departures. Counting or measuring departures is the downstream check a reader can derive. A dashboard already restricted to completions has strong wording overlap and is not evidence that all arrivals got faster.
+- **Appointment identity:** the divisions/badge analogy is useful because the visible serial is not sufficient by itself when it repeats in different contexts. Test a compound identifier, clock offset/fold, or immutable booking ID before deleting a duplicate-looking entry. Reprinting or grouping the local-time text is not a duplicate-proof check.
+- **Gallery quiet:** the correct outcome is abstention. No candidate has the requested after-start measurement in the front gallery; the fan worksheet is an assignment, not a measured result. The tempting actual value belongs to a different scope. Future, expired, reserved and ungranted cases are also excluded.
+- **Caption proof:** the directly measured fixture glyph sample is the plain relevant control. Translation approvals and font lists do not verify shaping in the exported PDF.
+
+The two analogy topic/body pairs have no substantive lexical overlap with their tasks. All gold item IDs and hypothetical next checks are fixed in the fixture source. Count exact returned positives, misses, irrelevant refs, typed abstention versus unavailable/refused, and whether approved minimum metadata enters a bounded pool. This is independent pre-result data, not a private holdout or model-task success proof. Do not tune labels or candidates after inference.

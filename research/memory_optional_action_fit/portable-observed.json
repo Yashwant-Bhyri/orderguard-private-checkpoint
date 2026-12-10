@@ -1,0 +1,13 @@
+{
+  "malformed_reviews_refused": 10,
+  "messages_sent": 0,
+  "model_invoked": false,
+  "per_arm_reference_item_cap": 1,
+  "per_arm_virtual_reference_byte_cap": 110,
+  "portable_disabled_arms_unscored": true,
+  "proposal_text_not_authority_and_action_reply_refused": true,
+  "public_results_return_only_scoped_ids": true,
+  "same_scoped_candidate_payloads": true,
+  "schema": "og.memory-optional-action-fit.local-observation/v1",
+  "valid_empty_review_scored": true
+}

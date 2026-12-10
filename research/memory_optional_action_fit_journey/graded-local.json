@@ -1,0 +1,226 @@
+{
+  "authorizes_action": false,
+  "candidate_ids": [
+    "finished-wait-average",
+    "november-calendar-print",
+    "gallery-fan-work-order",
+    "caption-export-style-review",
+    "judging-only-survivors",
+    "divisions-badge-number",
+    "checked-arabic-sample",
+    "weekend-crew-map"
+  ],
+  "paired_scored_roles": [
+    "queue-cohort",
+    "gallery-quiet"
+  ],
+  "paired_totals": {
+    "action_fit": {
+      "irrelevant": 2,
+      "missed_relevant": 1,
+      "ref_bytes": 176,
+      "relevant": 1,
+      "roles_scored": 2,
+      "true_positives": 0
+    },
+    "rank_only": {
+      "irrelevant": 2,
+      "missed_relevant": 1,
+      "ref_bytes": 176,
+      "relevant": 1,
+      "roles_scored": 2,
+      "true_positives": 0
+    }
+  },
+  "positive_labels": 3,
+  "ref_cap": 3,
+  "reference_array_byte_cap": 185,
+  "schema": "og.memory-optional-action-fit.journey/v1",
+  "sends": 0,
+  "synthetic_only": true,
+  "totals": {
+    "action_fit": {
+      "irrelevant": 2,
+      "missed_relevant": 1,
+      "ref_bytes": 176,
+      "relevant": 1,
+      "roles_scored": 2,
+      "true_positives": 0
+    },
+    "rank_only": {
+      "irrelevant": 4,
+      "missed_relevant": 1,
+      "ref_bytes": 536,
+      "relevant": 3,
+      "roles_scored": 4,
+      "true_positives": 2
+    }
+  },
+  "touches_mandatory_lane": false,
+  "workers": {
+    "appointment-identity": {
+      "action_fit": {
+        "correct_abstention_on_known_no_fit": null,
+        "grade": null,
+        "model_verified": true,
+        "next_check_analogs_if_refs_read": [],
+        "ranked_ids": [],
+        "reason": "INVALID_ACTION_FIT_REVIEW",
+        "ref_bytes": 2,
+        "ref_ids": [],
+        "status": "LOCAL_REFUSED"
+      },
+      "rank_only": {
+        "correct_abstention_on_known_no_fit": null,
+        "grade": {
+          "irrelevant": 1,
+          "missed_relevant": 0,
+          "relevant": 1,
+          "true_positives": 1
+        },
+        "model_verified": true,
+        "next_check_analogs_if_refs_read": [
+          "CHECK_COMPOUND_ID_AND_CLOCK_OFFSET_BEFORE_DEDUPLICATING"
+        ],
+        "ranked_ids": [
+          "checked-arabic-sample",
+          "divisions-badge-number",
+          "judging-only-survivors",
+          "caption-export-style-review",
+          "gallery-fan-work-order",
+          "finished-wait-average",
+          "november-calendar-print",
+          "weekend-crew-map"
+        ],
+        "reason": null,
+        "ref_bytes": 175,
+        "ref_ids": [
+          "checked-arabic-sample",
+          "divisions-badge-number"
+        ],
+        "status": "LOCAL_RANKED"
+      }
+    },
+    "caption-proof": {
+      "action_fit": {
+        "correct_abstention_on_known_no_fit": null,
+        "grade": null,
+        "model_verified": true,
+        "next_check_analogs_if_refs_read": [],
+        "ranked_ids": [],
+        "reason": "INVALID_ACTION_FIT_REVIEW",
+        "ref_bytes": 2,
+        "ref_ids": [],
+        "status": "LOCAL_REFUSED"
+      },
+      "rank_only": {
+        "correct_abstention_on_known_no_fit": null,
+        "grade": {
+          "irrelevant": 1,
+          "missed_relevant": 0,
+          "relevant": 1,
+          "true_positives": 1
+        },
+        "model_verified": true,
+        "next_check_analogs_if_refs_read": [
+          "COMPARE_EXPORTED_GLYPHS_TO_CHECKED_SHAPING_REFERENCE"
+        ],
+        "ranked_ids": [
+          "checked-arabic-sample",
+          "caption-export-style-review"
+        ],
+        "reason": null,
+        "ref_bytes": 185,
+        "ref_ids": [
+          "checked-arabic-sample",
+          "caption-export-style-review"
+        ],
+        "status": "LOCAL_RANKED"
+      }
+    },
+    "gallery-quiet": {
+      "action_fit": {
+        "correct_abstention_on_known_no_fit": false,
+        "grade": {
+          "irrelevant": 1,
+          "missed_relevant": 0,
+          "relevant": 0,
+          "true_positives": 0
+        },
+        "model_verified": true,
+        "next_check_analogs_if_refs_read": [],
+        "ranked_ids": [
+          "gallery-fan-work-order"
+        ],
+        "reason": null,
+        "ref_bytes": 89,
+        "ref_ids": [
+          "gallery-fan-work-order"
+        ],
+        "status": "LOCAL_RANKED"
+      },
+      "rank_only": {
+        "correct_abstention_on_known_no_fit": false,
+        "grade": {
+          "irrelevant": 1,
+          "missed_relevant": 0,
+          "relevant": 0,
+          "true_positives": 0
+        },
+        "model_verified": true,
+        "next_check_analogs_if_refs_read": [],
+        "ranked_ids": [
+          "gallery-fan-work-order"
+        ],
+        "reason": null,
+        "ref_bytes": 89,
+        "ref_ids": [
+          "gallery-fan-work-order"
+        ],
+        "status": "LOCAL_RANKED"
+      }
+    },
+    "queue-cohort": {
+      "action_fit": {
+        "correct_abstention_on_known_no_fit": null,
+        "grade": {
+          "irrelevant": 1,
+          "missed_relevant": 1,
+          "relevant": 1,
+          "true_positives": 0
+        },
+        "model_verified": true,
+        "next_check_analogs_if_refs_read": [],
+        "ranked_ids": [
+          "finished-wait-average"
+        ],
+        "reason": null,
+        "ref_bytes": 87,
+        "ref_ids": [
+          "finished-wait-average"
+        ],
+        "status": "LOCAL_RANKED"
+      },
+      "rank_only": {
+        "correct_abstention_on_known_no_fit": null,
+        "grade": {
+          "irrelevant": 1,
+          "missed_relevant": 1,
+          "relevant": 1,
+          "true_positives": 0
+        },
+        "model_verified": true,
+        "next_check_analogs_if_refs_read": [],
+        "ranked_ids": [
+          "finished-wait-average"
+        ],
+        "reason": null,
+        "ref_bytes": 87,
+        "ref_ids": [
+          "finished-wait-average"
+        ],
+        "status": "LOCAL_RANKED"
+      }
+    }
+  }
+}
