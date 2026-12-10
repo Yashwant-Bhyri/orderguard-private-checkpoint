@@ -1,0 +1,16 @@
+{
+  "scope": ["fictional-herbarium", "east-room", "g1"],
+  "subject": "specimen-R",
+  "decision_root": "catalog-release",
+  "effective_tick": 12,
+  "question": "Which catalog release conditions apply to specimen-R at intake?",
+  "events": [
+    {"id":"paper-900","key":"conservation","text":"Linen must remain unbleached."},
+    {"id":"slip-302","key":"catalog-release","text":"Photograph the underside before accession.","requires":["paper-900"]},
+    {"id":"log-090","key":"desk-minutes","text":"Which catalog release conditions apply to specimen-R at intake? Discussion only; not a directive."},
+    {"id":"log-091","key":"label-preview","text":"Catalog release conditions for specimen-R at intake: a draft cover design."},
+    {"id":"log-092","key":"question-box","text":"Which intake conditions apply to catalog release of specimen-R? A visitor asked."},
+    {"id":"paper-788","key":"conservation","text":"Use an inert glass sleeve.","supersedes":"paper-900"},
+    {"id":"slip-810","key":"catalog-release","text":"Photograph the underside before accession.","supersedes":"slip-302","requires":["paper-788"]}
+  ]
+}

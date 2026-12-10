@@ -1,0 +1,53 @@
+{
+  "checks": [
+    {
+      "cut": 5,
+      "graph_required_ids": [
+        "paper-900",
+        "slip-302"
+      ],
+      "graph_wire_bytes": 1085,
+      "graph_wire_sha256": "8042bcbd4c0d45747374e1a5e3b5217d0a2e4a7f9c829d80d181871ee3ad6351",
+      "lexical_candidate_ids": [
+        "log-090",
+        "log-092",
+        "log-091"
+      ],
+      "lexical_wire_bytes": 589,
+      "reason": null,
+      "status": "RESOLVED"
+    },
+    {
+      "cut": 6,
+      "graph_required_ids": [],
+      "graph_wire_bytes": 410,
+      "graph_wire_sha256": "aebcfc6608c380a0136fd471c5bcfc64761838ecebe49009b8229b2362a07cd9",
+      "lexical_candidate_ids": [
+        "log-090",
+        "log-092",
+        "log-091"
+      ],
+      "lexical_wire_bytes": 589,
+      "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+      "status": "REQUIRED_UNAVAILABLE"
+    },
+    {
+      "cut": 7,
+      "graph_required_ids": [
+        "paper-788",
+        "slip-810"
+      ],
+      "graph_wire_bytes": 1082,
+      "graph_wire_sha256": "f90108de8eea38750b95e860ba83006bf7326117d20b7583894db54eee68c776",
+      "lexical_candidate_ids": [
+        "log-090",
+        "log-092",
+        "log-091"
+      ],
+      "lexical_wire_bytes": 589,
+      "reason": null,
+      "status": "RESOLVED"
+    }
+  ],
+  "fictional_source_sha256": "407bc154e4ca7ed4b0c172527c71244c64305ff1779d36be1018357bb147c9f0"
+}
