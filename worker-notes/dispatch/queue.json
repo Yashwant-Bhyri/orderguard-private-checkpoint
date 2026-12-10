@@ -144,7 +144,7 @@
     {
       "id": "prepared-brief-archive-review",
       "role": "challenger",
-      "state": "active",
+      "state": "done",
       "needs": [
         "prepared-brief-archive"
       ],
@@ -153,12 +153,13 @@
       "gate": "Independent fresh subprocess proves exact bytes, scope, failure behavior, and no implied delivery.",
       "pin": "05fe67967542b7dd6627cf3c6685106bf1db5343",
       "attempt": "workspace/path-1-memory:prepared-brief-archive-review:challenger:05fe67967542b7dd6627cf3c6685106bf1db5343",
-      "start_evidence": "Committed exact candidate reservation before non-author invocation; reviewer independently observed active."
+      "start_evidence": "Committed exact candidate reservation before non-author invocation; reviewer independently observed active.",
+      "evidence": "Non-author acceptance blocked by archive/export source-separation regression. Do not publish this candidate; bounded remediation required."
     },
     {
       "id": "local-sink-receipt-probe",
       "role": "builder",
-      "state": "active",
+      "state": "done",
       "needs": [
         "held-review-probe-review"
       ],
@@ -168,18 +169,49 @@
       "gate": "Actual local process commits exact bytes before ACK; restart and identical retry keep one receipt; mismatch and no proof remain unavailable.",
       "pin": "88fb5f5f3ae74830285bb579220ef4f80bf06d9f",
       "attempt": "workspace/path-1-memory:local-sink-receipt-probe:builder:88fb5f5f3ae74830285bb579220ef4f80bf06d9f",
-      "start_evidence": "Orchestrator requested isolated local witness; exact Git reservation preceded invocation, and the implementation worker was observed active."
+      "start_evidence": "Orchestrator requested isolated local witness; exact Git reservation preceded invocation, and the implementation worker was observed active.",
+      "candidate": "d7f893d496594edbd9d009f16be6d8d6720c706d",
+      "evidence": "Orchestrator verified exact isolated candidate and bounds; author repeated local process receipt witness, non-author review pending."
     },
     {
       "id": "local-sink-receipt-review",
       "role": "architect",
-      "state": "ready",
+      "state": "reserved",
       "needs": [
         "local-sink-receipt-probe"
       ],
       "review_of": "local-sink-receipt-probe",
       "writes": [],
-      "gate": "Non-author verifies exact committed bytes, row count, real process interruption and not an owner delivery claim."
+      "gate": "Non-author verifies exact committed bytes, row count, real process interruption and not an owner delivery claim.",
+      "pin": "d7f893d496594edbd9d009f16be6d8d6720c706d",
+      "attempt": "workspace/path-1-memory:local-sink-receipt-review:architect:d7f893d496594edbd9d009f16be6d8d6720c706d"
+    },
+    {
+      "id": "prepared-brief-archive-source-separation-fix",
+      "role": "scout",
+      "state": "reserved",
+      "needs": [
+        "prepared-brief-archive-review"
+      ],
+      "writes": [
+        "python/orderguard_memory/briefing_archive.py",
+        "python/orderguard_memory/BRIEFING_ARCHIVE.md",
+        "python/tests/memory/test_briefing_archive.py"
+      ],
+      "gate": "Reject mixed/source-aliased archive enrollment without mutating writer or immutable exports, retain valid exact archive.",
+      "pin": "05fe67967542b7dd6627cf3c6685106bf1db5343",
+      "attempt": "workspace/path-1-memory:prepared-brief-archive-source-separation-fix:scout:05fe67967542b7dd6627cf3c6685106bf1db5343"
+    },
+    {
+      "id": "prepared-brief-archive-separation-review",
+      "role": "challenger",
+      "state": "ready",
+      "needs": [
+        "prepared-brief-archive-source-separation-fix"
+      ],
+      "review_of": "prepared-brief-archive-source-separation-fix",
+      "writes": [],
+      "gate": "Independently verify archive separation and unchanged proof plus normal reopen path."
     }
   ]
 }
