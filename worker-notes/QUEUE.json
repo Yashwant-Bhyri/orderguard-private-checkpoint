@@ -542,13 +542,26 @@
       ]
     },
     {
+      "id": "path2-enrollment-role-separation",
+      "owner": "path-2-lead-and-independent-reviewer",
+      "state": "done",
+      "depends_on": [
+        "path2-receiver-enrollment-withholding"
+      ],
+      "summary": "Five first-run synthetic cases pin the source and receiver records independently, reject role substitution, and refuse approval for a different subject or a current withdrawal.",
+      "evidence": [
+        "research/system_one/path2_slice/occurrence_probe/test_enrollment_roles.py",
+        "worker-notes/RESUME.md#increment-20-separate-source-and-receiver-records"
+      ]
+    },
+    {
       "id": "path2-joined-review-contract",
       "owner": "path-2-lead-and-authorized-maintainer",
       "state": "waiting",
       "depends_on": [
         "path2-maintainer-acceptance-handoff"
       ],
-      "summary": "Research #11 is accepted at its exact pin. Await an authorized native proposal with mandatory independently bound full sources, revision/occurrence coordinates, trusted issuer and pin provisioning, and approved scope plus explicit read-only joined/negative/no-change controls. Never enable defaults by this gate."
+      "summary": "Memory PR #2 confirmed no independent approver is established. Await explicitly designated accountable receiving-side approver and independently controlled host-current expected-record reference under approved read-only scope; then joined stale-active-vs-current-withheld, no-read/no-fallback/no-change controls. Exact #11 remains research-only; never enable defaults by this gate."
     }
   ]
 }
