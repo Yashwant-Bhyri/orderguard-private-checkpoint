@@ -1,0 +1,13 @@
+{
+  "window": {"first_day": 1, "last_day": 181, "effective_intervals": "half-open", "unit": "synthetic day", "scope": "local fictional archive"},
+  "revisions": [
+    {"book":"north", "key":"stored_count","rev":"n1","prev":null,"known":35,"from":24,"until":160,"text":"北 archive reports 8 cartons."},
+    {"book":"north", "key":"stored_count","rev":"n2","prev":"n1","known":105,"from":24,"until":160,"text":"北 archive corrects the count to 7 cartons."},
+    {"book":"north", "key":"stored_count","rev":"n3","prev":"n2","known":153,"from":24,"until":160,"text":"北 archive corrects the count to 6 cartons."},
+    {"book":"north", "key":"review","rev":"r1","prev":null,"known":40,"from":24,"until":160,"text":"Report records 8 cartons.","requires":["stored_count:n1"]},
+    {"book":"north", "key":"review","rev":"r2","prev":"r1","known":108,"from":24,"until":160,"text":"Report records 7 cartons.","requires":["stored_count:n2"]},
+    {"book":"north", "key":"review","rev":"r3","prev":"r2","known":170,"from":24,"until":160,"text":"Report records 6 cartons pending sign-off.","requires":["stored_count:n3","signoff:s1"]},
+    {"book":"north", "key":"signoff","rev":"s1","prev":null,"known":169,"from":24,"until":160,"text":null},
+    {"book":"south", "key":"stored_count","rev":"s2","prev":null,"known":33,"from":24,"until":null,"text":"South archive reports 18 cartons."}
+  ]
+}
