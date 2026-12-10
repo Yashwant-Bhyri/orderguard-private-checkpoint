@@ -337,7 +337,7 @@
     {
       "id": "native-held-review-consumer-preflight",
       "role": "scout",
-      "state": "active",
+      "state": "done",
       "needs": [
         "canonical-intake-oracle-review",
         "historical-conflict-inspection-review"
@@ -348,7 +348,23 @@
       "gate": "Prepare executable consumer acceptance assertions using the frozen intake oracle; no native result, placeholder cannot pass.",
       "pin": "b0d5218d1861f6013883b34781c632e165158b12",
       "attempt": "workspace/path-1-memory:native-held-review-consumer-preflight:scout:b0d5218d1861f6013883b34781c632e165158b12",
-      "start_evidence": "Exact predecessor reserved on feature, Scout invoked and observed running. This is acceptance preparation only."
+      "start_evidence": "Exact predecessor reserved on feature, Scout invoked and observed running. This is acceptance preparation only.",
+      "candidate": "2f02701b3dfb902b58809b492ef109f084c1a5e9",
+      "evidence": "Clean 4-file author handoff. 7 discrimination tests, 7 actual fresh MCP reads of synthetic inputs; official native mode exits 3 blocked. Independent review pending."
+    },
+    {
+      "id": "native-held-review-consumer-preflight-review",
+      "role": "challenger",
+      "state": "reserved",
+      "needs": [
+        "native-held-review-consumer-preflight"
+      ],
+      "review_of": "native-held-review-consumer-preflight",
+      "writes": [],
+      "gate": "Independently verify synthetic checker discrimination, fresh MCP observation and fail-closed official native mode; cannot certify native integration.",
+      "pin": "2f02701b3dfb902b58809b492ef109f084c1a5e9",
+      "attempt": "workspace/path-1-memory:native-held-review-consumer-preflight-review:challenger:2f02701b3dfb902b58809b492ef109f084c1a5e9",
+      "start_evidence": "Reserved exact clean non-author candidate with available Challenger before actual invocation."
     }
   ]
 }
