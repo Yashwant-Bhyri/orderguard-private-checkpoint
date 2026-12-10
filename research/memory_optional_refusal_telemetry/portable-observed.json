@@ -1,0 +1,18 @@
+{
+  "aggregate_only": true,
+  "invalid_envelopes_refused": 7,
+  "no_inference": true,
+  "parser_parity_checks": 92,
+  "schema": "og.memory-optional-refusal-telemetry.portable-observation/v1",
+  "scoped_attempt_counts": {
+    "OPERATIONAL_UNAVAILABLE": 1,
+    "REFUSED_COVERAGE": 2,
+    "REFUSED_NATIVE": 1,
+    "REFUSED_RANK": 2,
+    "REFUSED_SCHEMA": 2,
+    "REFUSED_VERSION": 1,
+    "VALID_EMPTY": 1,
+    "VALID_RANKED": 1
+  },
+  "sends": 0
+}

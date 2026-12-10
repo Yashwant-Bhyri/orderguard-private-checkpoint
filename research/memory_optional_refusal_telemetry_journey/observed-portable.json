@@ -1,0 +1,69 @@
+{
+  "all_fixed_class_cases_matched": true,
+  "cohort_receipts": [
+    {
+      "counts": {
+        "OPERATIONAL_UNAVAILABLE": 1,
+        "REFUSED_COVERAGE": 3,
+        "REFUSED_NATIVE": 1,
+        "REFUSED_RANK": 0,
+        "REFUSED_SCHEMA": 1,
+        "REFUSED_VERSION": 0,
+        "VALID_EMPTY": 2,
+        "VALID_RANKED": 2
+      },
+      "schema": "og.memory-optional-refusal-telemetry.result/v1",
+      "status": "REPORTED"
+    },
+    {
+      "counts": {
+        "OPERATIONAL_UNAVAILABLE": 0,
+        "REFUSED_COVERAGE": 0,
+        "REFUSED_NATIVE": 0,
+        "REFUSED_RANK": 4,
+        "REFUSED_SCHEMA": 4,
+        "REFUSED_VERSION": 2,
+        "VALID_EMPTY": 0,
+        "VALID_RANKED": 0
+      },
+      "schema": "og.memory-optional-refusal-telemetry.result/v1",
+      "status": "REPORTED"
+    }
+  ],
+  "diagnostic_only": true,
+  "distinct_response_byte_lengths": 15,
+  "inference_ran": false,
+  "legacy_parser_exact": {
+    "empty": 2,
+    "ranked": 2,
+    "refused": 14
+  },
+  "negative_envelopes_refused": [
+    "wrong-attempt-pin",
+    "too-many-attempts",
+    "duplicate-consumer-attempt",
+    "stale-input-binding",
+    "unenrolled-consumer",
+    "nonnull-native-state",
+    "null-on-reply",
+    "spoofed-state",
+    "extra-fields"
+  ],
+  "permutation_same_aggregate": true,
+  "portable_actual_cli_calls": 33,
+  "reply_cases": 18,
+  "schema": "og.memory-optional-refusal-telemetry.journey/v1",
+  "sends": 0,
+  "summed_cohort_counts": {
+    "OPERATIONAL_UNAVAILABLE": 1,
+    "REFUSED_COVERAGE": 3,
+    "REFUSED_NATIVE": 1,
+    "REFUSED_RANK": 4,
+    "REFUSED_SCHEMA": 5,
+    "REFUSED_VERSION": 2,
+    "VALID_EMPTY": 2,
+    "VALID_RANKED": 2
+  },
+  "synthetic_only": true,
+  "transport_cases": 2
+}
