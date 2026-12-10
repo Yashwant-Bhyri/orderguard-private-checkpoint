@@ -395,7 +395,7 @@
     {
       "id": "joined-stock-offline-consumer-prep-review",
       "role": "challenger",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "joined-stock-offline-consumer-prep"
       ],
@@ -404,7 +404,7 @@
       "gate": "Independently assess exact bounded offline component; no native pass.",
       "pin": "49eda32bc5d351d80999078425987678d62c56cb",
       "attempt": "workspace/path-1-memory:joined-stock-offline-consumer-prep-review:challenger:49eda32bc5d351d80999078425987678d62c56cb",
-      "start_evidence": "Non-author pinned offline prep review reserved before invocation; no authorization for live/network runner."
+      "start_evidence": "Verified reservation at draft #2, invoked Challenger, observed running. Native integration separate and blocked."
     }
   ]
 }
