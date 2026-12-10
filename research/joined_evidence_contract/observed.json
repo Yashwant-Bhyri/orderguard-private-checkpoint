@@ -1,0 +1,34 @@
+{
+  "authorizes_action": false,
+  "contradicted_packets_emitted_no_output": [
+    "wrong_knowledge_cut",
+    "same_cut_narrower_claim",
+    "truncated_declared_closure"
+  ],
+  "independent_real_source_authentication": false,
+  "memory_pin": "80679d7093396f7fce59cd3620a67a65b6cbbb63",
+  "phases": {
+    "corrected": {
+      "canonical_wire_bytes": 904,
+      "canonical_wire_sha256": "b9a1b5a17da3b97863d8ac42350148bdb9c1cba1816f2f434c14bc8c1bdce2ed",
+      "declared_spans": 2,
+      "status": "RESOLVED"
+    },
+    "lag": {
+      "canonical_wire_bytes": 268,
+      "canonical_wire_sha256": "32190a55c509c81f8f058a0751cbbd30b178943ecc527ce8b27d56d48838dd97",
+      "declared_spans": 0,
+      "status": "UNAVAILABLE"
+    },
+    "prior": {
+      "canonical_wire_bytes": 904,
+      "canonical_wire_sha256": "ecaccb1e128e31a535043c6229b1234e6d113aa4d55f55f03ab95691ab3dae38",
+      "declared_spans": 2,
+      "status": "RESOLVED"
+    }
+  },
+  "product_default_changed": false,
+  "proves_model_receipt": false,
+  "schema": "orderguard.joined-evidence-fixture/v1",
+  "system_one_base": "d833005f9c6023b04306499077a85bbc148d5200"
+}
