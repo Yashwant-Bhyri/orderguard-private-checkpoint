@@ -2,7 +2,8 @@
 
 Use this in the branch-local notes or a draft PR. Keep it short, reproducible, and written for the next worker rather than as a status performance.
 
-- **Path / owner / base SHA:**
+- **Path / lead / fork / branch / base SHA:**
+- **Crew and independent verifier:** who actually worked or reviewed, and which roles remain unfilled.
 - **User problem and what is now usable:**
 - **Angle explored and why this candidate won or lost:** link discovery notes and the best contrary result.
 - **Files and interfaces touched:** mention any overlap or proposed change other lanes need.
