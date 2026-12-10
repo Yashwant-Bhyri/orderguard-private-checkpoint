@@ -176,7 +176,7 @@
     {
       "id": "local-sink-receipt-review",
       "role": "architect",
-      "state": "active",
+      "state": "done",
       "needs": [
         "local-sink-receipt-probe"
       ],
@@ -185,7 +185,8 @@
       "gate": "Non-author verifies exact committed bytes, row count, real process interruption and not an owner delivery claim.",
       "pin": "d7f893d496594edbd9d009f16be6d8d6720c706d",
       "attempt": "workspace/path-1-memory:local-sink-receipt-review:architect:d7f893d496594edbd9d009f16be6d8d6720c706d",
-      "start_evidence": "Committed exact reservation before invocation; worker independently observed active."
+      "start_evidence": "Committed exact reservation before invocation; worker independently observed active.",
+      "evidence": "Independent exact d7f893d4 plus repeat on draft verified actual process kill, one committed row, exact bytes and identical retry. Not owner delivery."
     },
     {
       "id": "prepared-brief-archive-source-separation-fix",
