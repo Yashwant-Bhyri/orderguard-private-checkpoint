@@ -566,7 +566,7 @@
     {
       "id": "scoped-mcp-session-reuse-independent",
       "role": "challenger",
-      "state": "active",
+      "state": "done",
       "needs": [
         "scoped-mcp-session-reuse-probe"
       ],
@@ -575,12 +575,13 @@
       "gate": "Independent exact real-MCP execution and fidelity review of pinned report, freshness, scopes, history, restart and timing design.",
       "pin": "9b0a82df288c680b1f7220c40fa2ce6f32503472",
       "attempt": "workspace/path-1-memory:scoped-mcp-session-reuse-independent:challenger:9b0a82df288c680b1f7220c40fa2ce6f32503472",
-      "start_evidence": "Exact Git reservation 2bc8a9a233e4a6e9c23e1359ea8f8bf3fb239fcc; invoked challenger and observed running."
+      "start_evidence": "Exact Git reservation 2bc8a9a233e4a6e9c23e1359ea8f8bf3fb239fcc; invoked challenger and observed running.",
+      "evidence": "Full exact Challenger rerun, 12/12 measured wins at 84.3048% median, matching stable receipt, no correctness faults."
     },
     {
       "id": "scoped-mcp-session-reuse-evidence-audit",
       "role": "orchestrator",
-      "state": "active",
+      "state": "done",
       "needs": [
         "scoped-mcp-session-reuse-probe"
       ],
@@ -589,7 +590,19 @@
       "gate": "Independently audit saved timing arithmetic, phase/child counts and evidence scope; plan actionable decision without repeating runtime reviewer job.",
       "pin": "9b0a82df288c680b1f7220c40fa2ce6f32503472",
       "attempt": "workspace/path-1-memory:scoped-mcp-session-reuse-evidence-audit:orchestrator:9b0a82df288c680b1f7220c40fa2ce6f32503472",
-      "start_evidence": "Exact Git reservation 2bc8a9a233e4a6e9c23e1359ea8f8bf3fb239fcc; invoked orchestrator and observed running."
+      "start_evidence": "Exact Git reservation 2bc8a9a233e4a6e9c23e1359ea8f8bf3fb239fcc; invoked orchestrator and observed running.",
+      "evidence": "Independent Orchestrator row arithmetic verified author 12/12, 83.9971%, correct counts and predeclared lag/post-initial guard. First-RPC tail and phase-batching limits documented."
+    },
+    {
+      "id": "scoped-mcp-phase-batching-design",
+      "role": "architect",
+      "state": "ready",
+      "needs": [
+        "scoped-mcp-session-reuse-independent",
+        "scoped-mcp-session-reuse-evidence-audit"
+      ],
+      "writes": [],
+      "gate": "Predeclare phase-batched fresh versus capped same-scope retention, equal requests, first-call tail and resource limits, scope/phase teardown, stale/foreign evidence refusal; no default activation."
     }
   ]
 }
