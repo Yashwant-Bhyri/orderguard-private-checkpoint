@@ -121,6 +121,33 @@
       "attempt": "workspace/path-1-memory:operator-briefing-fix-review:challenger:66624e7724c19cd64b8909f7f93f9d77b3a8ff7a",
       "start_evidence": "Git-pinned reservation preceded the lead's invocation; the reviewer was independently observed active on this exact candidate.",
       "evidence": "Independent 7/7 on 66624e77 and fresh process valid/lag/malformed behavior; lead reran same suites against exact staged code."
+    },
+    {
+      "id": "prepared-brief-archive",
+      "role": "scout",
+      "state": "reserved",
+      "needs": [
+        "operator-briefing-fix-review"
+      ],
+      "writes": [
+        "python/orderguard_memory/briefing_archive.py",
+        "python/orderguard_memory/BRIEFING_ARCHIVE.md",
+        "python/tests/memory/test_briefing_archive.py"
+      ],
+      "gate": "Actual successful prepared briefing bytes reopen exactly after producer advances; wrong scope, missing receipt and conflict withhold bytes.",
+      "pin": "918e05cf460d940d49490ad59bf401a3da990c4a",
+      "attempt": "workspace/path-1-memory:prepared-brief-archive:scout:918e05cf460d940d49490ad59bf401a3da990c4a"
+    },
+    {
+      "id": "prepared-brief-archive-review",
+      "role": "challenger",
+      "state": "ready",
+      "needs": [
+        "prepared-brief-archive"
+      ],
+      "review_of": "prepared-brief-archive",
+      "writes": [],
+      "gate": "Independent fresh subprocess proves exact bytes, scope, failure behavior, and no implied delivery."
     }
   ]
 }
