@@ -270,13 +270,18 @@
     {
       "id": "public-dev-adjudication-dry-run",
       "owner": "adjudication-tool-worker",
-      "state": "queued",
+      "state": "done",
       "depends_on": [
         "independent-assignment-review",
         "reconcile-trial-protocols",
         "adjudication-accounting-design"
       ],
-      "summary": "Mechanically dry-run paired scoring on fabricated public operator outcomes, one primary cut per root: wins/losses/ties, timeouts, needless clear-case contacts and quarantine. Preserve separate siblings and adjudicator disagreements; make no semantic or human usefulness claim."
+      "summary": "Independently verified paired accounting on fabricated public-development receipts, including retained timeouts, clear-only contact burden, quarantine, role separation and diagnostic isolation. No semantic or human result.",
+      "evidence": [
+        "research/system_one/path2_slice/trial_adjudication.py",
+        "python/tests/review/test_path2_trial_adjudication.py",
+        "Non-author exercised an actual five-cut allocator receipt and an independent fabricated eight-primary plus diagnostic run; both witnessed gaps rejected after repair. Non-author focused suite 55 passed; lead six-file targeted suite 115 passed."
+      ]
     },
     {
       "id": "unseen-custody-setup",
@@ -319,6 +324,30 @@
         "worker-notes/RESUME.md",
         "worker-notes/QUEUE.json"
       ]
+    },
+    {
+      "id": "native-shadow-source-preflight",
+      "owner": "central-orchestrator-and-bud",
+      "state": "done",
+      "depends_on": [
+        "published-baseline"
+      ],
+      "summary": "Actual pinned synthetic paper shadow returns an original hold and separate current cancellation while withholding wrong-scope or unavailable orders. Paper and Memory demo fixtures are not causally linked.",
+      "evidence": [
+        "worker-notes/RESUME.md",
+        "research/memory_architecture/w1_native_v2_review_demo/README.md",
+        "receiver/bridge/paper-v2-shadow.mjs"
+      ]
+    },
+    {
+      "id": "native-shadow-advisory-dry-run",
+      "owner": "native-shadow-tool-worker",
+      "state": "queued",
+      "depends_on": [
+        "public-dev-adjudication-dry-run",
+        "native-shadow-source-preflight"
+      ],
+      "summary": "Create a lane-local, opt-in paper-shadow review over the existing pinned read-only witness. Hold source scope and cut fixed; no advice when same-scope purpose evidence is absent. Independently check source immutability, wrong scope, unknown order and unavailable delivery. Do not touch Memory, authority, paper writer or default MCP routes."
     }
   ]
 }
