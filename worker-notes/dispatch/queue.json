@@ -176,7 +176,7 @@
     {
       "id": "local-sink-receipt-review",
       "role": "architect",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "local-sink-receipt-probe"
       ],
@@ -184,12 +184,13 @@
       "writes": [],
       "gate": "Non-author verifies exact committed bytes, row count, real process interruption and not an owner delivery claim.",
       "pin": "d7f893d496594edbd9d009f16be6d8d6720c706d",
-      "attempt": "workspace/path-1-memory:local-sink-receipt-review:architect:d7f893d496594edbd9d009f16be6d8d6720c706d"
+      "attempt": "workspace/path-1-memory:local-sink-receipt-review:architect:d7f893d496594edbd9d009f16be6d8d6720c706d",
+      "start_evidence": "Committed exact reservation before invocation; worker independently observed active."
     },
     {
       "id": "prepared-brief-archive-source-separation-fix",
       "role": "scout",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "prepared-brief-archive-review"
       ],
@@ -200,7 +201,8 @@
       ],
       "gate": "Reject mixed/source-aliased archive enrollment without mutating writer or immutable exports, retain valid exact archive.",
       "pin": "05fe67967542b7dd6627cf3c6685106bf1db5343",
-      "attempt": "workspace/path-1-memory:prepared-brief-archive-source-separation-fix:scout:05fe67967542b7dd6627cf3c6685106bf1db5343"
+      "attempt": "workspace/path-1-memory:prepared-brief-archive-source-separation-fix:scout:05fe67967542b7dd6627cf3c6685106bf1db5343",
+      "start_evidence": "Committed exact reservation before invocation; worker independently observed active."
     },
     {
       "id": "prepared-brief-archive-separation-review",
