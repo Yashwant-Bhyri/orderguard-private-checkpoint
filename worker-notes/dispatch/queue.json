@@ -463,13 +463,25 @@
     {
       "id": "system-one-path2-maintainer-agreement",
       "role": "lead",
-      "state": "blocked",
+      "state": "done",
       "needs": [
         "system-one-handoff-exact-span-review"
       ],
       "writes": [],
-      "gate": "Both maintainers agree the bounded, externally enrolled full-source exact read-only research contract before adoption.",
-      "reason": "Path 2 lead has not posted exact-pin consumer acceptance in PR #11; Path 1 accepts the full-source research path only, not no-source mode, defaults, or a merge."
+      "gate": "Both maintainers agree on the exact pinned full-source read-only research fixture, without interface adoption.",
+      "candidate": "8921775afedf6ebd934f0a7a52c8f7eba87bbde1",
+      "evidence": "Path 1 actual MCP and Path 2 independent exact receiver agreed: exact 2/0/2 spans; research only. https://github.com/Yashwant-Bhyri/orderguard-private-checkpoint/pull/11#issuecomment-7586896933"
+    },
+    {
+      "id": "system-one-native-adoption",
+      "role": "lead",
+      "state": "blocked",
+      "needs": [
+        "system-one-path2-maintainer-agreement"
+      ],
+      "writes": [],
+      "gate": "Approve and independently verify a separate full-source native contract with expected revision/source/occurrence binding and trusted pin issuance.",
+      "reason": "Research verdict is not product approval. Memory lead owns a separate proposal if an approved native scope and independently provisioned issuer/request/pin are established."
     }
   ]
 }
