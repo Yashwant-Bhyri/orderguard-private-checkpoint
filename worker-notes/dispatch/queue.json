@@ -630,7 +630,7 @@
     {
       "id": "scoped-mcp-phase-batching-independent",
       "role": "challenger",
-      "state": "active",
+      "state": "done",
       "needs": [
         "scoped-mcp-phase-batching-probe"
       ],
@@ -639,7 +639,18 @@
       "gate": "Confirm exact 16-pair kept-fresh decision, receipt parity, first-after-expiry veto vs warm phase baseline without retuning.",
       "pin": "c618558797664c25a4252707183be5c1f2c6b62e",
       "attempt": "workspace/path-1-memory:scoped-mcp-phase-batching-independent:challenger:c618558797664c25a4252707183be5c1f2c6b62e",
-      "start_evidence": "Verified exact reservation ba2b1485ecf22467cc686ddc0d6e42300139e528; lead invoked Challenger and observed running."
+      "start_evidence": "Verified exact reservation ba2b1485ecf22467cc686ddc0d6e42300139e528; lead invoked Challenger and observed running.",
+      "evidence": "Independent 16 paired full run matched logical receipt; first-after-expiry p90 24.15→847.28 ms, guard veto reproduced; KEEP_FRESH_PER_PHASE. Exact candidate and independent fresh receipt in REVIEW.md."
+    },
+    {
+      "id": "memory-mixed-real-reader-calibration-design",
+      "role": "architect",
+      "state": "ready",
+      "needs": [
+        "scoped-mcp-phase-batching-independent"
+      ],
+      "writes": [],
+      "gate": "Predeclare small synthetic open-loop real writer/current MCP calibration with exact proof oracle, intentional publish lag, unaffected independent scope, receipt/backlog reconciliation and staged timing. Not 90k certification or product deployment."
     }
   ]
 }
