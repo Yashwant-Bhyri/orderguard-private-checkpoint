@@ -741,7 +741,7 @@
     {
       "id": "memory-publisher-full-duration-functional-fit",
       "role": "builder",
-      "state": "reserved",
+      "state": "done",
       "needs": [
         "memory-mixed-publisher-freshness-comparison-review"
       ],
@@ -750,7 +750,29 @@
       ],
       "gate": "One separately preregistered full-length unscored functional pair on unchanged exact arm code, preserve all gates; non-author audits.",
       "pin": "59b5c1389fcef7f95a613024bdb2d46a54eb4914",
-      "attempt": "workspace/path-1-memory:memory-publisher-full-duration-functional-fit:builder:59b5c1389fcef7f95a613024bdb2d46a54eb4914"
+      "attempt": "workspace/path-1-memory:memory-publisher-full-duration-functional-fit:builder:59b5c1389fcef7f95a613024bdb2d46a54eb4914",
+      "evidence": "Same frozen full-duration fit passed both modes, 1140 offers each; separate four-pair measured result in MEASURED-REVIEW.md."
+    },
+    {
+      "id": "memory-publication-four-pair-measured",
+      "role": "lead",
+      "state": "done",
+      "needs": [
+        "memory-publisher-full-duration-functional-fit"
+      ],
+      "writes": [],
+      "gate": "Predeclared four full equal-trace pairs, original proof and work guards, exact non-author run and arithmetic audit.",
+      "evidence": "Eight actual arms completed; KEEP_FIXED; compact receipt SHA-256 fbc2dfaccbc45da28796583277dbde715c59c962f75232975dcf0480116f4559; PR result and measured work order https://github.com/Yashwant-Bhyri/orderguard-private-checkpoint/pull/2#issuecomment-7594009658."
+    },
+    {
+      "id": "memory-work-normalized-publication-design",
+      "role": "architect",
+      "state": "ready",
+      "needs": [
+        "memory-publication-four-pair-measured"
+      ],
+      "writes": [],
+      "gate": "Only distinct next learned question: fix work at the same realized publication budget and compare alignment or introduce fresh-proof deadline-aware scheduling; no old comparison replay, no product/default change."
     }
   ]
 }
