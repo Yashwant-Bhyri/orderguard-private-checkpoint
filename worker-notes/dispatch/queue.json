@@ -1,0 +1,114 @@
+{
+  "lane": "workspace/path-1-memory",
+  "tasks": [
+    {
+      "id": "long-history-comparator",
+      "role": "builder",
+      "state": "done",
+      "needs": [],
+      "writes": [
+        "research/memory_architecture/w1_longer_history_selection"
+      ],
+      "gate": "Exact primary proof parity and measurements",
+      "evidence": "Observed report SHA-256 7215c2b1bd2aae776dc1b0f04a52e506c41008a845da7d69829390ab02774330; independent rerun and falsifier"
+    },
+    {
+      "id": "operator-briefing",
+      "role": "scout",
+      "state": "done",
+      "needs": [],
+      "writes": [
+        "python/orderguard_memory/evidence_briefing.py",
+        "python/orderguard_memory/EVIDENCE_BRIEFING.md",
+        "python/tests/memory/test_evidence_briefing.py"
+      ],
+      "gate": "Actual terminal fixture checks",
+      "evidence": "Author candidate cee9bb27fd6b204af7a00236c8c6a0927e9c4261; not yet independently accepted",
+      "candidate": "cee9bb27fd6b204af7a00236c8c6a0927e9c4261"
+    },
+    {
+      "id": "operator-briefing-review",
+      "role": "challenger",
+      "state": "done",
+      "needs": [
+        "operator-briefing"
+      ],
+      "review_of": "operator-briefing",
+      "writes": [],
+      "gate": "Independent real terminal run, lag without stale quote, exact recovered Unicode and flags",
+      "candidate": "cee9bb27fd6b204af7a00236c8c6a0927e9c4261",
+      "start_evidence": "Orchestrator confirmed author handoff; lead invoked and observed reviewer active.",
+      "evidence": "Independent terminal tests passed on cee9bb27; one narrow stderr escaping fix is required before publication."
+    },
+    {
+      "id": "held-review-acceptance-grid",
+      "role": "architect",
+      "state": "done",
+      "needs": [],
+      "writes": [],
+      "gate": "Freeze held/recovered/no-effect test",
+      "evidence": "The dispatch README records the acceptance gate and the read-only boundary"
+    },
+    {
+      "id": "held-review-evidence-probe",
+      "role": "builder",
+      "state": "active",
+      "needs": [
+        "held-review-acceptance-grid",
+        "long-history-comparator"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_held_review_evidence_binding"
+      ],
+      "gate": "One bound held-review evidence result using real local tools, explicit lag and stable economic state",
+      "base": "78b3c6e3c30d416de15eb76fd96b48c350fea7f3",
+      "start_evidence": "Orchestrator requested bounded probe; lead invoked and observed builder active."
+    },
+    {
+      "id": "held-review-probe-review",
+      "role": "architect",
+      "state": "ready",
+      "needs": [
+        "held-review-evidence-probe"
+      ],
+      "review_of": "held-review-evidence-probe",
+      "writes": [],
+      "gate": "Independent binding, lag and zero-economic-effect verification"
+    },
+    {
+      "id": "native-compaction",
+      "role": "scout",
+      "state": "blocked",
+      "needs": [],
+      "writes": [],
+      "gate": "Fresh genuine compaction and model-boundary capture",
+      "reason": "Suitable isolated local runtime is not available"
+    },
+    {
+      "id": "operator-briefing-terminal-fix",
+      "role": "scout",
+      "state": "active",
+      "needs": [
+        "operator-briefing-review"
+      ],
+      "writes": [
+        "python/orderguard_memory/evidence_briefing.py",
+        "python/tests/memory/test_evidence_briefing.py"
+      ],
+      "gate": "Controlled invalid argv produces fixed terminal-safe stderr; functional suite remains passing.",
+      "base": "cee9bb27fd6b204af7a00236c8c6a0927e9c4261",
+      "start_evidence": "Independent review flagged malformed-argument stderr; dispatch planned only the fix, lead invoked and verified original writer active."
+    },
+    {
+      "id": "operator-briefing-fix-review",
+      "role": "challenger",
+      "state": "ready",
+      "needs": [
+        "operator-briefing-terminal-fix"
+      ],
+      "writes": [],
+      "review_of": "operator-briefing-terminal-fix",
+      "gate": "Independently confirm new exact SHA rejects raw controls in malformed input."
+    }
+  ]
+}
