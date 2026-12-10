@@ -860,7 +860,7 @@
     {
       "id": "memory-identical-prefix-visibility-timing-design",
       "role": "architect",
-      "state": "active",
+      "state": "done",
       "needs": [
         "memory-work-normalized-publication-review",
         "memory-work-normalized-receipt-audit"
@@ -869,7 +869,23 @@
       "gate": "Consider a distinct timing-only local synthetic experiment using identical independently verified immutable prefixes and actual byte work. Freeze eligibility, proof/fault gates and limits; no retune or rerun of equal-slot or previous policy comparison.",
       "pin": "e8218473e56adc021cb5c0e60ba8c84970d09b1d",
       "attempt": "workspace/path-1-memory:memory-identical-prefix-visibility-timing-design:architect:e8218473e56adc021cb5c0e60ba8c84970d09b1d",
-      "start_evidence": "Verified Git reservation 24f54685aa992030398d64c56a451e64f722a4c6; invoked Research Architect and observed running."
+      "start_evidence": "Verified Git reservation 24f54685aa992030398d64c56a451e64f722a4c6; invoked Research Architect and observed running.",
+      "evidence": "Research Architect preregistered stable discriminating window, superseded safety control, equal exact artifacts/work and stop conditions in research/memory_architecture/w1_identical_prefix_visibility/DESIGN.md. Memory lead verified handoff."
+    },
+    {
+      "id": "memory-identical-prefix-visibility-implementation",
+      "role": "builder",
+      "state": "blocked",
+      "needs": [
+        "memory-identical-prefix-visibility-timing-design"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_identical_prefix_visibility/probe.py",
+        "research/memory_architecture/w1_identical_prefix_visibility/README.md",
+        "research/memory_architecture/w1_identical_prefix_visibility/observed.json"
+      ],
+      "gate": "Implement preregistered four synthetic paired windows with actual stock paths only after approval to move beyond design; then independent Challenger verifies.",
+      "reason": "Current user request is design-only. No implementation or measurement dispatched."
     }
   ]
 }
