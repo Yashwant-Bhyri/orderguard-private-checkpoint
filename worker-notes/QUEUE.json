@@ -478,11 +478,16 @@
     {
       "id": "path2-maintainer-acceptance-handoff",
       "owner": "path-2-lead-and-independent-reviewer",
-      "state": "queued",
+      "state": "done",
       "depends_on": [
         "public-dev-verified-evidence-intake"
       ],
-      "summary": "Prepare a single reproducible PR #3 handoff for a future explicitly approved read-only native contract: local controls, exact request selector/scope/clocks, required source coverage and cap, independent wrong-link/no-effect proof and named maintainer re-entry condition. No outreach, external PR assumptions, branch/default change or further synthetic reruns if already concrete."
+      "summary": "Prepare a single reproducible PR #3 handoff for a future explicitly approved read-only native contract: local controls, exact request selector/scope/clocks, required source coverage and cap, independent wrong-link/no-effect proof and named maintainer re-entry condition. No outreach, external PR assumptions, branch/default change or further synthetic reruns if already concrete.",
+      "evidence": [
+        "worker-notes/MEMORY_MAINTAINER_ACCEPTANCE.md",
+        "Non-author ran the literal Bash recipe on the identical tracked tree, recomputed both documented digests, confirmed unchanged 4127/1361-byte receipts and same-cap wrong-route rejection with exit 2 and zero stdout.",
+        "Orchestrator verified remote draft and found no authorized successor without maintainer contract or independent custody."
+      ]
     },
     {
       "id": "path2-joined-review-contract",
