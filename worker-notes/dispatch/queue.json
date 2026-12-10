@@ -566,7 +566,7 @@
     {
       "id": "scoped-mcp-session-reuse-independent",
       "role": "challenger",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "scoped-mcp-session-reuse-probe"
       ],
@@ -574,12 +574,13 @@
       "writes": [],
       "gate": "Independent exact real-MCP execution and fidelity review of pinned report, freshness, scopes, history, restart and timing design.",
       "pin": "9b0a82df288c680b1f7220c40fa2ce6f32503472",
-      "attempt": "workspace/path-1-memory:scoped-mcp-session-reuse-independent:challenger:9b0a82df288c680b1f7220c40fa2ce6f32503472"
+      "attempt": "workspace/path-1-memory:scoped-mcp-session-reuse-independent:challenger:9b0a82df288c680b1f7220c40fa2ce6f32503472",
+      "start_evidence": "Exact Git reservation 2bc8a9a233e4a6e9c23e1359ea8f8bf3fb239fcc; invoked challenger and observed running."
     },
     {
       "id": "scoped-mcp-session-reuse-evidence-audit",
       "role": "orchestrator",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "scoped-mcp-session-reuse-probe"
       ],
@@ -587,7 +588,8 @@
       "writes": [],
       "gate": "Independently audit saved timing arithmetic, phase/child counts and evidence scope; plan actionable decision without repeating runtime reviewer job.",
       "pin": "9b0a82df288c680b1f7220c40fa2ce6f32503472",
-      "attempt": "workspace/path-1-memory:scoped-mcp-session-reuse-evidence-audit:orchestrator:9b0a82df288c680b1f7220c40fa2ce6f32503472"
+      "attempt": "workspace/path-1-memory:scoped-mcp-session-reuse-evidence-audit:orchestrator:9b0a82df288c680b1f7220c40fa2ce6f32503472",
+      "start_evidence": "Exact Git reservation 2bc8a9a233e4a6e9c23e1359ea8f8bf3fb239fcc; invoked orchestrator and observed running."
     }
   ]
 }
