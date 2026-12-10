@@ -69,7 +69,7 @@
     {
       "id": "held-review-probe-review",
       "role": "architect",
-      "state": "active",
+      "state": "done",
       "needs": [
         "held-review-evidence-probe"
       ],
@@ -78,7 +78,8 @@
       "gate": "Independent binding, lag and zero-economic-effect verification",
       "pin": "66a8e8c4690b4b29e2d1dd5145b5b5d30d35d507",
       "attempt": "workspace/path-1-memory:held-review-probe-review:architect:66a8e8c4690b4b29e2d1dd5145b5b5d30d35d507",
-      "start_evidence": "Pinned Git reservation preceded invocation; architect observed running with exact candidate review."
+      "start_evidence": "Pinned Git reservation preceded invocation; architect observed running with exact candidate review.",
+      "evidence": "Independent exact candidate 66a8e8c4 passed real stdio, scoped exact bytes, lag, look-alike, wrong identity and unchanged synthetic held state; native durable binding still absent."
     },
     {
       "id": "native-compaction",
