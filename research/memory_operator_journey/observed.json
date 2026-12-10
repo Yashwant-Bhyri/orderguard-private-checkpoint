@@ -1,0 +1,158 @@
+{
+  "actual_operator_mcp_calls": 10,
+  "actual_operator_mcp_processes": 4,
+  "authorizes_action": false,
+  "health": {
+    "aligned_but_decision_stale": {
+      "committed_seq": 15,
+      "diagnostic_stderr": false,
+      "exit": 0,
+      "published_seq": 15,
+      "status": "PUBLICATION_ALIGNED"
+    },
+    "configured_no_publication": {
+      "committed_seq": 14,
+      "diagnostic_stderr": false,
+      "exit": 3,
+      "published_seq": null,
+      "status": "PUBLICATION_UNAVAILABLE"
+    },
+    "initial_aligned": {
+      "committed_seq": 14,
+      "diagnostic_stderr": false,
+      "exit": 0,
+      "published_seq": 14,
+      "status": "PUBLICATION_ALIGNED"
+    },
+    "rebound_aligned": {
+      "committed_seq": 16,
+      "diagnostic_stderr": false,
+      "exit": 0,
+      "published_seq": 16,
+      "status": "PUBLICATION_ALIGNED"
+    },
+    "target_committed_not_published": {
+      "committed_seq": 15,
+      "diagnostic_stderr": false,
+      "exit": 3,
+      "published_seq": 14,
+      "status": "PUBLICATION_LAG"
+    }
+  },
+  "mcp_stage_order": [
+    "initial_started",
+    "lag_before_restart",
+    "lag_after_real_reader_restart",
+    "aligned_but_no_evidence",
+    "corrected_after_operator_repair"
+  ],
+  "observations": {
+    "aligned_but_no_evidence": {
+      "east": {
+        "committed_seq": 15,
+        "excerpts": [],
+        "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+        "status": "REQUIRED_UNAVAILABLE",
+        "wire_sha256": "a760487f9ec0b68c8c16ca0dc49763f5efcc36980674c720e9d49d0d0c25e0d5"
+      },
+      "west": {
+        "committed_seq": 10,
+        "excerpts": [
+          "Café dispatch: ceiling 90 loads.",
+          "Initial load review."
+        ],
+        "reason": null,
+        "status": "RESOLVED",
+        "wire_sha256": "6f0688cef59eb38c2a5693b23c9ac1a8344e9135d696341b330f4cf09ebfe877"
+      }
+    },
+    "corrected_after_operator_repair": {
+      "east": {
+        "committed_seq": 16,
+        "excerpts": [
+          "Café dispatch: ceiling 15 loads.",
+          "Revised load review."
+        ],
+        "reason": null,
+        "status": "RESOLVED",
+        "wire_sha256": "a94dd5315e6818dca78d78097551ba4eee7eaa4d1006747b4e9128da2717632a"
+      },
+      "west": {
+        "committed_seq": 10,
+        "excerpts": [
+          "Café dispatch: ceiling 90 loads.",
+          "Initial load review."
+        ],
+        "reason": null,
+        "status": "RESOLVED",
+        "wire_sha256": "6f0688cef59eb38c2a5693b23c9ac1a8344e9135d696341b330f4cf09ebfe877"
+      }
+    },
+    "initial_started": {
+      "east": {
+        "committed_seq": 14,
+        "excerpts": [
+          "Café dispatch: ceiling 25 loads.",
+          "Initial load review."
+        ],
+        "reason": null,
+        "status": "RESOLVED",
+        "wire_sha256": "ed25a6e05b4b6c632cce4df415caa3076543d6dcf9375f5e660969d3394b4ab4"
+      },
+      "west": {
+        "committed_seq": 10,
+        "excerpts": [
+          "Café dispatch: ceiling 90 loads.",
+          "Initial load review."
+        ],
+        "reason": null,
+        "status": "RESOLVED",
+        "wire_sha256": "6f0688cef59eb38c2a5693b23c9ac1a8344e9135d696341b330f4cf09ebfe877"
+      }
+    },
+    "lag_after_real_reader_restart": {
+      "east": {
+        "excerpts": null,
+        "reason": null,
+        "status": "PUBLICATION_LAG",
+        "wire_sha256": "391b21535bad01be641aad566ebf52562c5e8396b2c9ed2d6cd6178afe2972c9"
+      },
+      "west": {
+        "committed_seq": 10,
+        "excerpts": [
+          "Café dispatch: ceiling 90 loads.",
+          "Initial load review."
+        ],
+        "reason": null,
+        "status": "RESOLVED",
+        "wire_sha256": "6f0688cef59eb38c2a5693b23c9ac1a8344e9135d696341b330f4cf09ebfe877"
+      }
+    },
+    "lag_before_restart": {
+      "east": {
+        "excerpts": null,
+        "reason": null,
+        "status": "PUBLICATION_LAG",
+        "wire_sha256": "391b21535bad01be641aad566ebf52562c5e8396b2c9ed2d6cd6178afe2972c9"
+      },
+      "west": {
+        "committed_seq": 10,
+        "excerpts": [
+          "Café dispatch: ceiling 90 loads.",
+          "Initial load review."
+        ],
+        "reason": null,
+        "status": "RESOLVED",
+        "wire_sha256": "6f0688cef59eb38c2a5693b23c9ac1a8344e9135d696341b330f4cf09ebfe877"
+      }
+    }
+  },
+  "original_archive_exact_after_repair": true,
+  "prepare_reported_exact_pin_without_publication": true,
+  "schema": "og.memory-operator-journey/v1",
+  "synthetic_only": true,
+  "two_independent_books": true,
+  "unrelated_wire_bytes_unchanged": true,
+  "verify_status": "VERIFIED",
+  "wrong_layout_pin_refused_stdio_startup_exit": 2
+}

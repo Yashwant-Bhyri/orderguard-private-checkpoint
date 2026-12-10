@@ -1,0 +1,30 @@
+{
+  "created_only_missing_stable_lock_and_new_manifest": true,
+  "cut_pairs": [
+    [
+      2,
+      null
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      2
+    ]
+  ],
+  "implicit_publication": false,
+  "metadata_only": true,
+  "no_overwrite": true,
+  "prepared_existing_writer": true,
+  "publication_states": [
+    "PUBLICATION_UNAVAILABLE",
+    "PUBLICATION_ALIGNED",
+    "PUBLICATION_LAG"
+  ],
+  "schema": "og.memory-operator.dev-observation/v1",
+  "uninitialized_scope_stayed_untouched": true,
+  "unknown_mcp_route_no_stdout_fallback": true,
+  "wrong_pin_refused": true
+}
