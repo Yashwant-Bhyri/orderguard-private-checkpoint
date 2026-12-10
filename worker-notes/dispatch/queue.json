@@ -344,7 +344,7 @@
       "pin": "ea804ac0ccd44b7a68d310d520cf8448b57b79a1",
       "attempt": "workspace/path-1-memory:native-persisted-review-integration:scout:ea804ac0ccd44b7a68d310d520cf8448b57b79a1",
       "start_evidence": "Reservation verified on draft #2 and Fixture Scout invocation observed running. Separate producer fixture coordination in Path 3 issue #4; no joined result.",
-      "reason": "JOINED RUN PENDING: exact PR #8 supplies reproducible fixture; cloud Linux lacks the pinned macOS loopback-only runner. Cross-lane contract review pending; no stock hold replayed in Path 1."
+      "reason": "JOINED RUN PENDING: reviewed PR #8 supplies pinned artifact and exact fixture command; approved macOS sandbox runner is not available to Path 1 Linux. No local native hold replay. Receiver sends are unobserved."
     },
     {
       "id": "native-held-review-consumer-preflight",
@@ -412,7 +412,7 @@
     {
       "id": "joined-stock-pr8-contract-review",
       "role": "architect",
-      "state": "active",
+      "state": "done",
       "needs": [
         "joined-stock-offline-consumer-prep-review"
       ],
@@ -420,7 +420,8 @@
       "gate": "Non-author inspect the exact #8 joined fixture and evidence limits; do not run stock on an unapproved platform or change Path 1 default.",
       "pin": "4304f47507902267fa4277a655b8f184825c8a5e",
       "attempt": "workspace/path-1-memory:joined-stock-pr8-contract-review:architect:4304f47507902267fa4277a655b8f184825c8a5e",
-      "start_evidence": "Draft #2 reservation verified; actual Architect invocation observed active."
+      "start_evidence": "Draft #2 reservation verified; actual Architect invocation observed active.",
+      "evidence": "Architect read-only exact #8 accepted as bounded historical research artifact. Root directly verified both Linux-safe invocation guards, exact command exit 1 macOS prerequisite before fixture writer. No Path 1 native run. Artifact does not measure receiver send count or cash."
     }
   ]
 }
