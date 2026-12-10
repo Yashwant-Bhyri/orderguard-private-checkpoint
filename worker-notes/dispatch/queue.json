@@ -503,7 +503,7 @@
     {
       "id": "dense-history-real-mcp-independent-review",
       "role": "challenger",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "dense-history-real-mcp-calibration"
       ],
@@ -511,7 +511,8 @@
       "writes": [],
       "gate": "Independently reproduce exact candidate actual MCP, stable input/output digests, dependency omission/missing proof controls, and timing scope; reject broader readiness claims.",
       "pin": "0bc4cc1da75b4a341c7f717d9a9708223ad97e3b",
-      "attempt": "workspace/path-1-memory:dense-history-real-mcp-independent-review:challenger:0bc4cc1da75b4a341c7f717d9a9708223ad97e3b"
+      "attempt": "workspace/path-1-memory:dense-history-real-mcp-independent-review:challenger:0bc4cc1da75b4a341c7f717d9a9708223ad97e3b",
+      "start_evidence": "Candidate reserved at e40ef9403282dd97e0b5e1167871edf39f229c9b; lead invoked Challenger and observed active after Builder finished."
     }
   ]
 }
