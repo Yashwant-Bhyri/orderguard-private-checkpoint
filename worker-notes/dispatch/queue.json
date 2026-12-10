@@ -486,7 +486,7 @@
     {
       "id": "dense-history-real-mcp-calibration",
       "role": "builder",
-      "state": "active",
+      "state": "done",
       "needs": [
         "long-history-comparator"
       ],
@@ -496,7 +496,22 @@
       "gate": "At 181 days and a new 8,688-occurrence synthetic tier, exercise the actual pinned Memory MCP with unchanged independent proof expectations; separate writer verification, closure/publication, and MCP time. Non-author verifies before publication.",
       "pin": "b3c94bb763fbfa0b712cacf4e85b20b69730131f",
       "attempt": "workspace/path-1-memory:dense-history-real-mcp-calibration:builder:b3c94bb763fbfa0b712cacf4e85b20b69730131f",
-      "start_evidence": "Exact Git reservation 25ebeab92ad3f2fd876caf66068bf5b3967e397c verified; lead invoked Builder and observed running."
+      "start_evidence": "Exact Git reservation 25ebeab92ad3f2fd876caf66068bf5b3967e397c verified; lead invoked Builder and observed running.",
+      "candidate": "0bc4cc1da75b4a341c7f717d9a9708223ad97e3b",
+      "evidence": "Builder completed local author run at exact candidate, 42 primary/8 auxiliary measured, matched frozen oracle. Not yet independent; no product publication."
+    },
+    {
+      "id": "dense-history-real-mcp-independent-review",
+      "role": "challenger",
+      "state": "reserved",
+      "needs": [
+        "dense-history-real-mcp-calibration"
+      ],
+      "review_of": "dense-history-real-mcp-calibration",
+      "writes": [],
+      "gate": "Independently reproduce exact candidate actual MCP, stable input/output digests, dependency omission/missing proof controls, and timing scope; reject broader readiness claims.",
+      "pin": "0bc4cc1da75b4a341c7f717d9a9708223ad97e3b",
+      "attempt": "workspace/path-1-memory:dense-history-real-mcp-independent-review:challenger:0bc4cc1da75b4a341c7f717d9a9708223ad97e3b"
     }
   ]
 }
