@@ -311,7 +311,7 @@
     {
       "id": "historical-conflict-inspection-review",
       "role": "architect",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "historical-conflict-inspection"
       ],
@@ -319,7 +319,8 @@
       "writes": [],
       "gate": "Independent real MCP case proves exact scoped eligible contender spans without operative result; missing/foreign/over-limit withhold all.",
       "pin": "97355a1f799a9976af36de93e694035d8c17dd59",
-      "attempt": "workspace/path-1-memory:historical-conflict-inspection-review:architect:97355a1f799a9976af36de93e694035d8c17dd59"
+      "attempt": "workspace/path-1-memory:historical-conflict-inspection-review:architect:97355a1f799a9976af36de93e694035d8c17dd59",
+      "start_evidence": "Clean exact conflict candidate scheduled after committed reservation; independent architect observed active."
     },
     {
       "id": "native-persisted-review-integration",
