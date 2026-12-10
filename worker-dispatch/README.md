@@ -2,13 +2,13 @@
 
 OrderGuard sits between an autonomous agent and the consequences of its actions. It should remember what was known, help a human understand what it means, and establish what actually happened without letting an interpretation become authority. The current assignment is to make that useful in one paper-only product journey, then learn where it needs to get stronger.
 
-Start with the [product map and handoff](CONTEXT.md) and [fork-and-crew guide](FORK-AND-CREW.md). Fork upstream under the owner responsible for the path, start from your assigned branch, and read your path before touching code.
+Start with the [product capability charter](STREAM-CHARTER.md), [product map and handoff](CONTEXT.md), and [two-Astra fork-and-crew guide](FORK-AND-CREW.md). Fork upstream under the owner responsible for the path, start from your assigned branch, and read your path before touching code.
 
 | Path | Branch | Outcome you own |
 |---|---|---|
-| [1. Memory and evidence](PATH-1-MEMORY.md) | `workspace/path-1-memory` | Evidence a person or a model can use, trace, and revisit after a correction. |
-| [2. System One](PATH-2-SYSTEM-ONE.md) | `workspace/path-2-system-one` | A model that handles ambiguous intent and drift better, with honest evidence of when it helps. |
-| [3. Paper MVP](PATH-3-PAPER-MVP.md) | `workspace/path-3-paper-mvp` | One supported paper workflow that gives a truthful answer after a lost reply and restart. |
+| [1. Memory, evidence and context intelligence](PATH-1-MEMORY.md) | `workspace/path-1-memory` | A living, trustworthy record, with intelligence about finding and forming context. |
+| [2. System One and decision intelligence](PATH-2-SYSTEM-ONE.md) | `workspace/path-2-system-one` | Judgment about intent, relevance, drift, and what to do with uncertainty. |
+| [3. RMS, execution and product assembly](PATH-3-PAPER-MVP.md) | `workspace/path-3-paper-mvp` | The usable paper product, from scoped authority to action, recovery, and operator control. |
 
 ## How to work
 
@@ -27,4 +27,4 @@ In your first discovery round, map **at least 30 distinct angles; aim for 40**. 
 
 ## Where the three meet
 
-Use the same small fictional paper story (see [context](CONTEXT.md)), plus separate lane-specific experiments. Path 3 can begin with a sample packet; Path 2 can begin with a frozen Memory example; Path 1 need not wait for model choices. The lead reconciles interface proposals and owns the integrated verdict. One working journey is the milestone, not three unrelated demos. A blocked model run does not block a paper recovery prototype, and a successful paper prototype does not prove System One's judgment.
+Use the same small fictional paper story (see [context](CONTEXT.md)), plus separate lane-specific experiments. Path 3 can begin with a sample packet; Path 2 can begin with a frozen Memory example; Path 1 need not wait for model choices. The lead reconciles interface proposals and owns the integrated verdict. Use an early working journey to learn and integrate, not to narrow the product to that story. The milestone is the intended MVP capabilities working together, not three unrelated demos. A blocked model run does not block a paper recovery prototype, and a successful paper prototype does not prove System One's judgment.
