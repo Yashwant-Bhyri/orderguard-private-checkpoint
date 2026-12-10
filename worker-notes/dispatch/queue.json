@@ -449,7 +449,7 @@
     {
       "id": "system-one-handoff-exact-span-review",
       "role": "scout",
-      "state": "active",
+      "state": "done",
       "needs": [
         "explicit-historical-mac-ingress-contract"
       ],
@@ -457,7 +457,19 @@
       "gate": "Independently reproduce exact UTF-8 spans at scope/effective/known cuts and no lag proof for PR #11, without deploying it.",
       "pin": "8921775afedf6ebd934f0a7a52c8f7eba87bbde1",
       "attempt": "workspace/path-1-memory:system-one-handoff-exact-span-review:scout:8921775afedf6ebd934f0a7a52c8f7eba87bbde1",
-      "start_evidence": "Verified exact Git reservation and observed Fixture Scout running the independent reproduction."
+      "start_evidence": "Verified exact Git reservation and observed Fixture Scout running the independent reproduction.",
+      "evidence": "Independent Fixture Scout reproduced exact clean #11/#2 on Linux using the unchanged component entry points and verified seccomp. Prior effective 46/cut 3 exact two spans; lag cut 5 zero; corrected cut 5 exact two. Wire digests match screened artifact; 6 producer + 6 consumer cases passed. Mac combined runner not rerun."
+    },
+    {
+      "id": "system-one-path2-maintainer-agreement",
+      "role": "lead",
+      "state": "blocked",
+      "needs": [
+        "system-one-handoff-exact-span-review"
+      ],
+      "writes": [],
+      "gate": "Both maintainers agree the bounded, externally enrolled full-source exact read-only research contract before adoption.",
+      "reason": "Path 2 lead has not posted exact-pin consumer acceptance in PR #11; Path 1 accepts the full-source research path only, not no-source mode, defaults, or a merge."
     }
   ]
 }
