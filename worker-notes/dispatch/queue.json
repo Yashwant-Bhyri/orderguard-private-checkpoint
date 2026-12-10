@@ -125,7 +125,7 @@
     {
       "id": "prepared-brief-archive",
       "role": "scout",
-      "state": "active",
+      "state": "done",
       "needs": [
         "operator-briefing-fix-review"
       ],
@@ -137,18 +137,22 @@
       "gate": "Actual successful prepared briefing bytes reopen exactly after producer advances; wrong scope, missing receipt and conflict withhold bytes.",
       "pin": "918e05cf460d940d49490ad59bf401a3da990c4a",
       "attempt": "workspace/path-1-memory:prepared-brief-archive:scout:918e05cf460d940d49490ad59bf401a3da990c4a",
-      "start_evidence": "Committed pinned reservation; lead invoked the work order and observed source-and-fixture worker active."
+      "start_evidence": "Committed pinned reservation; lead invoked the work order and observed source-and-fixture worker active.",
+      "candidate": "05fe67967542b7dd6627cf3c6685106bf1db5343",
+      "evidence": "Orchestrator confirmed clean candidate and expected ownership; author passed 11, independent acceptance pending."
     },
     {
       "id": "prepared-brief-archive-review",
       "role": "challenger",
-      "state": "ready",
+      "state": "reserved",
       "needs": [
         "prepared-brief-archive"
       ],
       "review_of": "prepared-brief-archive",
       "writes": [],
-      "gate": "Independent fresh subprocess proves exact bytes, scope, failure behavior, and no implied delivery."
+      "gate": "Independent fresh subprocess proves exact bytes, scope, failure behavior, and no implied delivery.",
+      "pin": "05fe67967542b7dd6627cf3c6685106bf1db5343",
+      "attempt": "workspace/path-1-memory:prepared-brief-archive-review:challenger:05fe67967542b7dd6627cf3c6685106bf1db5343"
     },
     {
       "id": "local-sink-receipt-probe",
