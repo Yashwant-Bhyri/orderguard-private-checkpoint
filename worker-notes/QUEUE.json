@@ -503,6 +503,19 @@
       ]
     },
     {
+      "id": "path2-source-occurrence-discriminator",
+      "owner": "path-2-lead-and-independent-reviewer",
+      "state": "done",
+      "depends_on": [
+        "path2-exact-11-research-verdict"
+      ],
+      "summary": "Investigate a separate bounded read-only occurrence check without changing #11 or defaults; chose host-enrolled revision/source/byte range.",
+      "evidence": [
+        "worker-notes/SOURCE_OCCURRENCE_OPTIONS.md",
+        "research/system_one/path2_slice/occurrence_probe/test_occurrence.py"
+      ]
+    },
+    {
       "id": "path2-joined-review-contract",
       "owner": "path-2-lead-and-authorized-maintainer",
       "state": "waiting",
