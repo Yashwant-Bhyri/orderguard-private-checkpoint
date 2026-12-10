@@ -1,0 +1,346 @@
+{
+  "exact_inputs_sha256": {
+    "p3_review_job_state/state.py": "c992f15319231184b096b0136689f02eadd5b74f1f287ee7b09d4905a3555d7e",
+    "p3_review_job_state_journey/PREREGISTRATION.md": "9e2696cba88b6f9238903023fb47e671892a0cd3123f84000573932d51cfc1fb",
+    "p3_review_job_state_journey/audit.py": "3dc3808bec466b042181bf7dc5a3dbb9b736a8d68f51c216f424cbb7d49bac4f",
+    "p3_review_job_state_journey/observed.json": "5a2ac9e6159274d73a738cffc2e2777bf8a9002bccac45c52b7534ed148d063c",
+    "p3_review_job_state_journey/runner.py": "a10d1afa1d491e4effda06559326e297cb6a977e411224857917456a9c302b5a"
+  },
+  "previous_failure_result": "ACCEPTANCE_MISMATCH",
+  "repair_author_parent": "fae6494a6060739bab952502fe0b76da95670df9",
+  "repair_pin": "78c083c08f4aa940146adf1a1ccf8bbc2429e81b",
+  "replay": {
+    "actual_present_invocations": 6,
+    "actual_reviews_separate_job_reads": {
+      "c1_first": {
+        "actual_operator_result": {
+          "authorizes_action": false,
+          "new_jobs": 0,
+          "reopened": 0,
+          "status": "HISTORICAL_PENDING"
+        },
+        "audit": {
+          "disposable_job_write_connections": 0,
+          "sqlite_read_only": 3,
+          "stock_current_reads": 0,
+          "stock_inbox_inventory": 1
+        },
+        "expected_status": "HISTORICAL_PENDING",
+        "offered_alias": "C1",
+        "offered_frontier": {
+          "committed_seq": 5,
+          "head_sha256": "aa76c1e911a32c81557697cae2788357f28f0984d81e062e8787342bcba0e4c2"
+        },
+        "separate_job_readback": {
+          "completed": {
+            "hinge-alignment-task": {
+              "receipt_hash": "dbd7fd5de1c83e3f200289a6b7a16eb00b1aee89b653688a121f7832a9bc532e",
+              "scope_exact": true,
+              "seq": 6
+            },
+            "label-legibility-task": {
+              "receipt_hash": "08745f2243ee36a4cdf340564e1dc265f71540c2bcd4eead65b5b20cd3b4f107",
+              "scope_exact": true,
+              "seq": 6
+            }
+          },
+          "pending": {}
+        }
+      },
+      "c1_repeat": {
+        "actual_operator_result": {
+          "authorizes_action": false,
+          "new_jobs": 0,
+          "reopened": 0,
+          "status": "HISTORICAL_PENDING"
+        },
+        "audit": {
+          "disposable_job_write_connections": 0,
+          "sqlite_read_only": 3,
+          "stock_current_reads": 0,
+          "stock_inbox_inventory": 1
+        },
+        "expected_status": "HISTORICAL_PENDING",
+        "offered_alias": "C1",
+        "offered_frontier": {
+          "committed_seq": 5,
+          "head_sha256": "aa76c1e911a32c81557697cae2788357f28f0984d81e062e8787342bcba0e4c2"
+        },
+        "separate_job_readback": {
+          "completed": {
+            "hinge-alignment-task": {
+              "receipt_hash": "dbd7fd5de1c83e3f200289a6b7a16eb00b1aee89b653688a121f7832a9bc532e",
+              "scope_exact": true,
+              "seq": 6
+            },
+            "label-legibility-task": {
+              "receipt_hash": "08745f2243ee36a4cdf340564e1dc265f71540c2bcd4eead65b5b20cd3b4f107",
+              "scope_exact": true,
+              "seq": 6
+            }
+          },
+          "pending": {}
+        }
+      },
+      "c2_completed_exact": {
+        "actual_operator_result": {
+          "authorizes_action": false,
+          "new_jobs": 0,
+          "reopened": 0,
+          "status": "DUPLICATE_COMPLETED"
+        },
+        "audit": {
+          "disposable_job_write_connections": 0,
+          "sqlite_read_only": 2,
+          "stock_current_reads": 0,
+          "stock_inbox_inventory": 1
+        },
+        "expected_status": "DUPLICATE_COMPLETED",
+        "offered_alias": "C2",
+        "offered_frontier": {
+          "committed_seq": 6,
+          "head_sha256": "9343a6b6036fa00c4ff9088fd5e229ab3a2541ceef3a8bca91b48f30dce9275a"
+        },
+        "separate_job_readback": {
+          "completed": {
+            "hinge-alignment-task": {
+              "receipt_hash": "dbd7fd5de1c83e3f200289a6b7a16eb00b1aee89b653688a121f7832a9bc532e",
+              "scope_exact": true,
+              "seq": 6
+            },
+            "label-legibility-task": {
+              "receipt_hash": "08745f2243ee36a4cdf340564e1dc265f71540c2bcd4eead65b5b20cd3b4f107",
+              "scope_exact": true,
+              "seq": 6
+            }
+          },
+          "pending": {}
+        }
+      },
+      "c3_repeat": {
+        "actual_operator_result": {
+          "authorizes_action": false,
+          "new_jobs": 0,
+          "reopened": 0,
+          "status": "DUPLICATE_PENDING"
+        },
+        "audit": {
+          "disposable_job_write_connections": 0,
+          "sqlite_read_only": 3,
+          "stock_current_reads": 1,
+          "stock_inbox_inventory": 1
+        },
+        "expected_status": "DUPLICATE_PENDING",
+        "offered_alias": "C3",
+        "offered_frontier": {
+          "committed_seq": 8,
+          "head_sha256": "931ae7a15272bce90105db21e1cda968e944f978bb3729175d769808e5d51b75"
+        },
+        "separate_job_readback": {
+          "completed": {
+            "hinge-alignment-task": {
+              "receipt_hash": "dbd7fd5de1c83e3f200289a6b7a16eb00b1aee89b653688a121f7832a9bc532e",
+              "scope_exact": true,
+              "seq": 6
+            },
+            "label-legibility-task": {
+              "receipt_hash": "08745f2243ee36a4cdf340564e1dc265f71540c2bcd4eead65b5b20cd3b4f107",
+              "scope_exact": true,
+              "seq": 6
+            }
+          },
+          "pending": {
+            "hinge-alignment-task": {
+              "evidence_receipt_sha256": "150bfc42184d91b895413afde7f966c4ffacbc4540f1e253b816a10a39b2e821",
+              "notice_id": "C3",
+              "sequence": 8,
+              "writer_head": "931ae7a15272bce90105db21e1cda968e944f978bb3729175d769808e5d51b75"
+            }
+          }
+        }
+      },
+      "same_sequence_other_head": {
+        "actual_operator_result": {
+          "authorizes_action": false,
+          "new_jobs": 0,
+          "reopened": 0,
+          "status": "WITHHELD_UNVERIFIED"
+        },
+        "audit": {
+          "disposable_job_write_connections": 0,
+          "sqlite_read_only": 0,
+          "stock_current_reads": 0,
+          "stock_inbox_inventory": 0
+        },
+        "expected_status": "WITHHELD_UNVERIFIED",
+        "offered_alias": "B",
+        "offered_frontier": {
+          "committed_seq": 6,
+          "head_sha256": "907bc77a6ade2fb3a67e1a223ed78a6b411792cccfbdaee6020c0554a934884e"
+        },
+        "separate_job_readback": {
+          "completed": {
+            "hinge-alignment-task": {
+              "receipt_hash": "dbd7fd5de1c83e3f200289a6b7a16eb00b1aee89b653688a121f7832a9bc532e",
+              "scope_exact": true,
+              "seq": 6
+            },
+            "label-legibility-task": {
+              "receipt_hash": "08745f2243ee36a4cdf340564e1dc265f71540c2bcd4eead65b5b20cd3b4f107",
+              "scope_exact": true,
+              "seq": 6
+            }
+          },
+          "pending": {}
+        }
+      },
+      "verified_c3": {
+        "actual_operator_result": {
+          "authorizes_action": false,
+          "new_jobs": 0,
+          "reopened": 1,
+          "status": "REOPENED_PENDING"
+        },
+        "audit": {
+          "disposable_job_write_connections": 1,
+          "sqlite_read_only": 3,
+          "stock_current_reads": 1,
+          "stock_inbox_inventory": 1
+        },
+        "expected_status": "REOPENED_PENDING",
+        "offered_alias": "C3",
+        "offered_frontier": {
+          "committed_seq": 8,
+          "head_sha256": "931ae7a15272bce90105db21e1cda968e944f978bb3729175d769808e5d51b75"
+        },
+        "separate_job_readback": {
+          "completed": {
+            "hinge-alignment-task": {
+              "receipt_hash": "dbd7fd5de1c83e3f200289a6b7a16eb00b1aee89b653688a121f7832a9bc532e",
+              "scope_exact": true,
+              "seq": 6
+            },
+            "label-legibility-task": {
+              "receipt_hash": "08745f2243ee36a4cdf340564e1dc265f71540c2bcd4eead65b5b20cd3b4f107",
+              "scope_exact": true,
+              "seq": 6
+            }
+          },
+          "pending": {
+            "hinge-alignment-task": {
+              "evidence_receipt_sha256": "150bfc42184d91b895413afde7f966c4ffacbc4540f1e253b816a10a39b2e821",
+              "notice_id": "C3",
+              "sequence": 8,
+              "writer_head": "931ae7a15272bce90105db21e1cda968e944f978bb3729175d769808e5d51b75"
+            }
+          }
+        }
+      }
+    },
+    "atomic_cross_store_check": false,
+    "c1_independently_enrolled_pending_reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+    "c3_full_stock_prefix_contains_c2_head": true,
+    "immutable_non_job_storage_and_exact_inbox_unchanged": true,
+    "job_fixture_baseline": {
+      "jobs": {
+        "completed": {
+          "hinge-alignment-task": {
+            "receipt_hash": "dbd7fd5de1c83e3f200289a6b7a16eb00b1aee89b653688a121f7832a9bc532e",
+            "scope_exact": true,
+            "seq": 6
+          },
+          "label-legibility-task": {
+            "receipt_hash": "08745f2243ee36a4cdf340564e1dc265f71540c2bcd4eead65b5b20cd3b4f107",
+            "scope_exact": true,
+            "seq": 6
+          }
+        },
+        "pending": {}
+      },
+      "stock_inventories": {
+        "hinge-alignment": [
+          {
+            "delivery_state": "PENDING",
+            "event_id": "C1",
+            "invalidated_frontier": {
+              "committed_seq": 5,
+              "head_sha256": "aa76c1e911a32c81557697cae2788357f28f0984d81e062e8787342bcba0e4c2"
+            },
+            "observed_effective_tick": 131,
+            "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+            "schema": "og.memory-required-context.event/v1"
+          },
+          {
+            "delivery_state": "PENDING",
+            "event_id": "C2",
+            "invalidated_frontier": {
+              "committed_seq": 6,
+              "head_sha256": "9343a6b6036fa00c4ff9088fd5e229ab3a2541ceef3a8bca91b48f30dce9275a"
+            },
+            "observed_effective_tick": 131,
+            "reason": "REQUIRED_EVIDENCE_CHANGED",
+            "schema": "og.memory-required-context.event/v1"
+          },
+          {
+            "delivery_state": "PENDING",
+            "event_id": "C3",
+            "invalidated_frontier": {
+              "committed_seq": 8,
+              "head_sha256": "931ae7a15272bce90105db21e1cda968e944f978bb3729175d769808e5d51b75"
+            },
+            "observed_effective_tick": 131,
+            "reason": "REQUIRED_EVIDENCE_CHANGED",
+            "schema": "og.memory-required-context.event/v1"
+          }
+        ],
+        "label-legibility": []
+      }
+    },
+    "job_readbacks": 7,
+    "mismatched_cases": [],
+    "observer_ack_or_transport_invocations": 0,
+    "result": "PASS",
+    "schema": "og.review-job.independent-acceptance/v1",
+    "separate_stock_inventory_after": {
+      "hinge-alignment": [
+        {
+          "delivery_state": "PENDING",
+          "event_id": "C1",
+          "invalidated_frontier": {
+            "committed_seq": 5,
+            "head_sha256": "aa76c1e911a32c81557697cae2788357f28f0984d81e062e8787342bcba0e4c2"
+          },
+          "observed_effective_tick": 131,
+          "reason": "SUPERSEDED_REQUIRED_DEPENDENCY",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "PENDING",
+          "event_id": "C2",
+          "invalidated_frontier": {
+            "committed_seq": 6,
+            "head_sha256": "9343a6b6036fa00c4ff9088fd5e229ab3a2541ceef3a8bca91b48f30dce9275a"
+          },
+          "observed_effective_tick": 131,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        },
+        {
+          "delivery_state": "PENDING",
+          "event_id": "C3",
+          "invalidated_frontier": {
+            "committed_seq": 8,
+            "head_sha256": "931ae7a15272bce90105db21e1cda968e944f978bb3729175d769808e5d51b75"
+          },
+          "observed_effective_tick": 131,
+          "reason": "REQUIRED_EVIDENCE_CHANGED",
+          "schema": "og.memory-required-context.event/v1"
+        }
+      ],
+      "label-legibility": []
+    },
+    "stock_inventory": 4,
+    "synthetic_offline": true
+  },
+  "schema": "og.review-job.independent-repair-replay/v1"
+}
