@@ -434,11 +434,26 @@
     {
       "id": "public-dev-required-context-budget",
       "owner": "evidence-compiler-worker-and-non-author",
-      "state": "queued",
+      "state": "done",
       "depends_on": [
         "public-dev-long-journey-evidence-coverage"
       ],
-      "summary": "Fix canonical packet serialization and prove at exact bounded byte budgets that all declared required evidence fits or the packet is withheld. One truly optional source may be explicitly omitted but never a transitive prerequisite; one byte below required closure returns a blocker, no packet/digest/advice. No model tokens or efficacy claim."
+      "summary": "At 4127 canonical UTF-8 bytes, exact required later Mina packet; 4126 blocks with no packet. Optional verified P08 requires total 4601 and never replaces required proof. Original unbudgeted output byte-identical.",
+      "evidence": [
+        "research/system_one/path2_slice/long_coverage/compile_review.py",
+        "research/system_one/path2_slice/long_coverage/fixture/chapter-extra.txt",
+        "python/tests/review/test_path2_long_coverage.py",
+        "Non-author actual CLI/observed opens and canonical bytes of all four boundaries; 41 focused, lead 201 targeted."
+      ]
+    },
+    {
+      "id": "public-dev-capacity-recovery-handoff",
+      "owner": "evidence-compiler-worker-and-non-author",
+      "state": "queued",
+      "depends_on": [
+        "public-dev-required-context-budget"
+      ],
+      "summary": "After a broad Mina capacity block, offer an explicitly chosen separate question about proposed intake scorecard scope vs coordinator-reported application. Compile its own pinned required P04 and P06 with a separate digest. Keep the broad review unresolved and fail closed if the narrow source pair is incomplete or too large. No automatic fallback or owner-intent/execution inference."
     }
   ]
 }

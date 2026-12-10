@@ -138,3 +138,15 @@ python -m pytest -q python/tests/review/test_path2_long_coverage.py
 ```
 
 The [fixed source bundle](long_coverage/fixture/README.md) separates Mina's 142-/145-day knowledge cuts from the independent 143-day Leena control. Each run reads only the selected manifest and its declared chapters, then checks exact file and half-open UTF-8 span digests, scope, known times and declared prerequisites. The status means *complete for the pinned declared sources*, not that every relevant fact was recovered. If any required proof is unavailable, it emits no consumable evidence packet or packet digest instead of silently shrinking the context. This is offline public-development evidence, not owner authentication, a semantic verdict or a join to native O1.
+
+#### Exact capacity, without silently dropping required evidence
+
+```sh
+D=research/system_one/path2_slice/long_coverage
+python "$D/compile_review.py" --case case-027 --capacity-probe
+python "$D/compile_review.py" --case case-027 --budget-bytes 4126
+python "$D/compile_review.py" --case case-027 --budget-bytes 4127
+python "$D/compile_review.py" --case case-027 --budget-bytes 4601
+```
+
+Capacity counts compact sorted UTF-8 bytes of the exact consumer packet hashed by the compiler, not pretty output, its envelope, or model tokens. The seven required later-cut spans and their metadata need 4,127 bytes; 4,126 returns a capacity blocker without a packet or digest. At 4,127 the packet exactly matches the unbudgeted evidence, with an outer notice that optional content was omitted. The separately pinned same-scope inventory note makes 4,601 bytes; it fits exactly there, but not at 4,600. A missing required proof stays unavailable before sizing; an invalid surplus source cannot replace any required evidence. Neither the capacity probe nor a blocked budget returns a consumer packet. Normal unbudgeted output remains unchanged.

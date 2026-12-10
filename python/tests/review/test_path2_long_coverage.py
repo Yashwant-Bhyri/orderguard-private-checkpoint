@@ -183,3 +183,185 @@ def test_raw_manifest_pin_and_unbounded_cli_args_fail_without_output(tmp_path):
     assert failed.stderr == b"long-coverage: pinned synthetic case manifest unavailable\n"
     options = _run(EARLY, DIR, "--fixture", "private-marker")
     assert options.returncode == 2 and not options.stdout and b"private-marker" not in options.stderr
+
+
+def _canonical(packet):
+    return json.dumps(packet, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
+
+
+def test_capacity_probe_and_exact_boundaries_count_the_hashed_canonical_bytes():
+    original = _read(_run(LATE))
+    measured = _read(_run(LATE, DIR, "--capacity-probe"))
+    limit = measured["capacity"]
+    required = len(_canonical(original["packet"]))
+    full = limit["with_optional_packet_bytes"]
+    assert measured["status"] == "capacity_measured_for_declared_sources"
+    assert "packet" not in measured and "packet_sha256" not in measured
+    assert limit == {"unit": "canonical_utf8_packet_bytes", "required_packet_bytes": required,
+                     "with_optional_packet_bytes": full, "optional_status": "verified",
+                     "optional_reason": "optional_verified"}
+    assert required < full
+
+    short = _read(_run(LATE, DIR, "--budget-bytes", str(required - 1)))
+    assert short["status"] == "blocked_required_context_budget"
+    assert short["reason"] == "required_packet_exceeds_budget"
+    assert set(short) == {"mode", "new_effect", "grants_authority", "status", "reason", "locator", "capacity"}
+    assert short["capacity"] == {"unit": "canonical_utf8_packet_bytes", "budget_bytes": required - 1,
+                                "required_packet_bytes": required}
+    exact = _read(_run(LATE, DIR, "--budget-bytes", str(required)))
+    assert exact["capacity"]["optional_reason"] == "optional_omitted_required_only_budget"
+    assert exact["capacity"]["published_packet_bytes"] == required
+    assert {key: value for key, value in exact.items() if key != "capacity"} == original
+
+    almost_full = _read(_run(LATE, DIR, "--budget-bytes", str(full - 1)))
+    assert almost_full["capacity"]["optional_reason"] == "verified_optional_packet_exceeds_budget"
+    assert {key: value for key, value in almost_full.items() if key != "capacity"} == original
+
+    fits = _read(_run(LATE, DIR, "--budget-bytes", str(full)))
+    assert fits["capacity"]["optional_reason"] == "verified_optional_packet_fits"
+    assert fits["capacity"]["optional_status"] == "included"
+    assert fits["capacity"]["published_packet_bytes"] == full
+    packet = fits["packet"]
+    canonical = _canonical(packet)
+    assert len(canonical) == full and _sha(canonical) == fits["packet_sha256"]
+    assert full > len(canonical.decode("utf-8"))
+    assert full < len(_run(LATE, DIR, "--budget-bytes", str(full)).stdout)
+    assert packet["evidence"][:-1] == original["packet"]["evidence"]
+    extra = packet["evidence"][-1]
+    escaped_text = json.dumps(extra["text"], ensure_ascii=False).encode("utf-8")
+    assert bytes((92, 92)) in escaped_text and escaped_text in canonical  # Count the escaped backslash.
+    assert extra["id"] == "P08" and extra["requires"] == []
+    pointer = extra["source"]
+    contents = (DIR / "fixture" / pointer["path"]).read_bytes()
+    span = pointer["span"]
+    assert contents[span["start"]:span["end"]] == extra["text"].encode("utf-8")
+    assert _sha(contents) == pointer["sha256"] and _sha(extra["text"].encode()) == span["sha256"]
+
+
+def test_required_freezes_before_optional_and_exact_or_insufficient_budget_never_opens_it(monkeypatch):
+    baseline = C.compile_review(LATE)
+    exact = len(_canonical(baseline["packet"]))
+    opened = []
+    real = Path.open
+
+    def watched(path, *args, **kwargs):
+        opened.append(path.name)
+        return real(path, *args, **kwargs)
+
+    monkeypatch.setattr(Path, "open", watched)
+    required_reads = [f"{LATE}.json", "chapter-a.txt", "chapter-b.txt", "chapter-c.txt"]
+    for size in (None, exact - 1, exact):
+        C.compile_review(LATE, budget_bytes=size)
+        assert opened == required_reads
+        opened.clear()
+    C.compile_review(LATE, capacity_probe=True)
+    assert opened == required_reads + ["chapter-extra.txt"]
+
+
+@pytest.mark.parametrize("case", [EARLY, SIBLING])
+def test_non_target_cut_does_not_open_or_report_optional_chapter(monkeypatch, case):
+    visited = []
+    read = C._read_pinned
+
+    def watched(relative, expected):
+        visited.append(relative)
+        return read(relative, expected)
+
+    monkeypatch.setattr(C, "_read_pinned", watched)
+    output = C.compile_review(case, budget_bytes=C.MAX_BUDGET)
+    assert output["status"] == "complete_for_declared_sources"
+    assert output["capacity"]["optional_reason"] == "no_optional_source_for_cut"
+    assert "chapter-extra.txt" not in visited
+
+
+@pytest.mark.parametrize("damage", ["missing", "tampered"])
+def test_unverified_optional_keeps_identical_required_packet_with_truthful_receipt(tmp_path, damage):
+    directory = _stage(tmp_path)
+    baseline = _read(_run(LATE, directory))
+    optional = directory / "fixture/chapter-extra.txt"
+    if damage == "missing":
+        optional.unlink()
+    else:
+        optional.write_bytes(optional.read_bytes() + b"\n")
+    probe = _read(_run(LATE, directory, "--capacity-probe"))
+    assert probe["capacity"]["with_optional_packet_bytes"] is None
+    assert probe["capacity"]["optional_reason"] == "optional_source_unverified"
+    bounded = _read(_run(LATE, directory, "--budget-bytes", str(C.MAX_BUDGET)))
+    assert bounded["capacity"]["optional_reason"] == "optional_source_unverified"
+    assert {key: value for key, value in bounded.items() if key != "capacity"} == baseline
+    assert _run(LATE, directory).stdout == _run(LATE).stdout
+
+
+@pytest.mark.parametrize("kind", ["foreign", "post_cut"])
+def test_outside_cut_or_scope_optional_is_not_opened(monkeypatch, kind):
+    src = {**C.OPTIONAL_SOURCE}
+    if kind == "foreign":
+        src["scope"] = "leena-handoff-review"
+    else:
+        src["known_at"] = "2026-11-23T20:00:00.000001+08:00"
+    monkeypatch.setattr(C, "OPTIONAL_SOURCE", src)
+    visited = []
+    real = C._read_pinned
+
+    def watched(relative, expected):
+        visited.append(relative)
+        return real(relative, expected)
+
+    monkeypatch.setattr(C, "_read_pinned", watched)
+    result = C.compile_review(LATE, budget_bytes=C.MAX_BUDGET)
+    assert result["status"] == "complete_for_declared_sources"
+    assert result["capacity"]["optional_reason"] == "optional_outside_cut_or_scope"
+    assert "chapter-extra.txt" not in visited
+
+
+def test_new_required_row_is_never_dropped_as_optional_and_its_integrity_is_mandatory(tmp_path, monkeypatch):
+    directory = _stage(tmp_path) / "fixture"
+    path = directory / f"{LATE}.json"
+    doc = json.loads(path.read_bytes())
+    original = C.compile_review(LATE)
+    original_bytes = len(_canonical(original["packet"]))
+    doc["cut"]["required_ids"].append("P08")
+    doc["sources"].append(C.OPTIONAL_SOURCE)
+    path.write_text(json.dumps(doc))
+    monkeypatch.setattr(C, "FIXTURE", directory)
+    monkeypatch.setitem(C.PINS, LATE, _sha(path.read_bytes()))
+    short = C.compile_review(LATE, budget_bytes=original_bytes)
+    assert short["status"] == "blocked_required_context_budget" and "packet" not in short
+    assert short["capacity"]["required_packet_bytes"] > original_bytes
+    exact = C.compile_review(LATE, budget_bytes=short["capacity"]["required_packet_bytes"])
+    assert [r["id"] for r in exact["packet"]["evidence"]].count("P08") == 1
+
+    (directory / "chapter-extra.txt").unlink()
+    invalid = C.compile_review(LATE, budget_bytes=original_bytes)
+    assert invalid["status"] == "unavailable" and invalid["required_source_ids"] == ["P08"]
+    assert "packet" not in invalid and "packet_sha256" not in invalid and "capacity" not in invalid
+
+
+def test_unbound_required_to_optional_prerequisite_cannot_be_satisfied_by_optional_selector(tmp_path, monkeypatch):
+    directory = _stage(tmp_path) / "fixture"
+    path = directory / f"{LATE}.json"
+    doc = json.loads(path.read_bytes())
+    doc["sources"][-1]["spans"][0]["requires"].append("P08")
+    path.write_text(json.dumps(doc))
+    monkeypatch.setattr(C, "FIXTURE", directory)
+    monkeypatch.setitem(C.PINS, LATE, _sha(path.read_bytes()))
+    visited = []
+    read = C._read_pinned
+
+    def watched(relative, expected):
+        visited.append(relative)
+        return read(relative, expected)
+
+    monkeypatch.setattr(C, "_read_pinned", watched)
+    result = C.compile_review(LATE, budget_bytes=C.MAX_BUDGET)
+    assert result["status"] == "unavailable" and "capacity" not in result and "required_source_ids" not in result
+    assert visited == [f"{LATE}.json"]
+
+
+@pytest.mark.parametrize("arguments", [
+    ("--budget-bytes", "-1"), ("--budget-bytes", str(C.MAX_BUDGET + 1)),
+    ("--capacity-probe", "--budget-bytes", "10"),
+])
+def test_invalid_opt_in_arguments_fail_with_no_packet(arguments):
+    result = _run(LATE, DIR, *arguments)
+    assert result.returncode == 2 and not result.stdout

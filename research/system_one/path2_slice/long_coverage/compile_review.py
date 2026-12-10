@@ -4,7 +4,8 @@ One per-cut manifest pins only that cut's metadata. Preflight all scope, known
 times and earlier required dependencies before opening any source. A failure
 emits no partial evidence, file pointer or packet digest. Complete means only
 the enumerated fixture requirements, not completeness of a real source,
-effective-time authority, model judgment or coverage of another cut.
+effective-time authority, model judgment or coverage of another cut. Optional
+budgeting counts exact canonical UTF-8 packet bytes, not CLI display or tokens.
 """
 from __future__ import annotations
 
@@ -26,6 +27,21 @@ PINS = {
     "case-051": "8a78c86cef0707ec8adf64abc84618a7d5e50be5646857b4d96a629df3c6546c",
 }
 LIMIT = 64 * 1024
+MAX_BUDGET = 1024 * 1024
+CAPACITY_UNIT = "canonical_utf8_packet_bytes"
+OPTIONAL_CASE = "case-027"
+# Independent pin for one optional fictional inventory note. Existing per-cut
+# manifests are unchanged and no unbudgeted path consults this fixture.
+OPTIONAL_SOURCE = {
+    "path": "chapter-extra.txt",
+    "sha256": "c3ebdf8100dbc3bee796cb73da345587694ded4c39de39a232b343795c2ba58d",
+    "scope": "mina-incident-review",
+    "known_at": "2026-11-23T11:45:00Z",
+    "spans": [{
+        "id": "P08", "known_at": "2026-11-23T11:45:00Z", "start": 0, "end": 181,
+        "sha256": "c30006ade9a611be907bd48b24acf64941751c96c07bcc7c4a2be24d5cc88daa", "requires": [],
+    }],
+}
 SHA = re.compile(r"[a-f0-9]{64}")
 CASE_SCOPE = re.compile(r"[a-z][a-z0-9-]{0,95}")
 EVIDENCE_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]{0,31}")
@@ -201,7 +217,74 @@ def _evidence(cut, sources):
         })
     return evidence
 
-def compile_review(case):
+def _canonical_bytes(packet):
+    return json.dumps(packet, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
+
+
+def _publish_packet(common, packet, canonical):
+    return {**common, "status": "complete_for_declared_sources", "packet": packet, "packet_sha256": _hash(canonical)}
+
+
+def _with_optional(case, cut, packet):
+    if case != OPTIONAL_CASE:
+        return None, "no_optional_source_for_cut"
+    try:
+        source = OPTIONAL_SOURCE
+        ident = source["spans"][0]["id"]
+        # A newly required candidate must be reclassified in a newly pinned
+        # manifest. The required preflight rejects undeclared dependencies;
+        # this optional path never promotes them dynamically.
+        if ident in cut["required_ids"] or any(ident in row["requires"] for row in packet["evidence"]):
+            return None, "optional_is_already_required"
+        if source["scope"] != cut["scope"] or _time(source["known_at"]) > _time(cut["as_of"]):
+            return None, "optional_outside_cut_or_scope"
+        extra = _evidence({**cut, "required_ids": [ident]}, [source])
+        return {**packet, "evidence": [*packet["evidence"], *extra]}, "optional_verified"
+    except (OSError, ValueError, TypeError, KeyError, IndexError, RecursionError):
+        return None, "optional_source_unverified"
+
+
+def _apply_capacity(case, cut, locator, common, packet, canonical, budget_bytes, capacity_probe):
+    capacity = {"unit": CAPACITY_UNIT, "required_packet_bytes": len(canonical)}
+    if not capacity_probe:
+        capacity["budget_bytes"] = budget_bytes
+        if budget_bytes < len(canonical):
+            return {**common, "status": "blocked_required_context_budget", "reason": "required_packet_exceeds_budget",
+                    "locator": locator, "capacity": capacity}
+        if budget_bytes == len(canonical):
+            # There is no room to append any row. This is not a verification
+            # outcome for optional content; don't read the optional file.
+            return {
+                **_publish_packet(common, packet, canonical),
+                "capacity": {
+                    **capacity, "published_packet_bytes": len(canonical), "optional_status": "omitted",
+                    "optional_reason": ("optional_omitted_required_only_budget" if case == OPTIONAL_CASE
+                                        else "no_optional_source_for_cut"),
+                },
+            }
+
+    grown, optional_reason = _with_optional(case, cut, packet)
+    full_bytes = _canonical_bytes(grown) if grown is not None else None
+    if capacity_probe:
+        return {**common, "status": "capacity_measured_for_declared_sources", "locator": locator,
+                "capacity": {**capacity, "with_optional_packet_bytes": len(full_bytes) if full_bytes is not None else None,
+                             "optional_status": "verified" if full_bytes is not None else "omitted",
+                             "optional_reason": optional_reason}}
+    included = full_bytes is not None and len(full_bytes) <= budget_bytes
+    if included:
+        packet, canonical = grown, full_bytes
+        optional_reason = "verified_optional_packet_fits"
+    elif full_bytes is not None:
+        optional_reason = "verified_optional_packet_exceeds_budget"
+    return {
+        **_publish_packet(common, packet, canonical),
+        "capacity": {**capacity, "published_packet_bytes": len(canonical),
+                     "optional_status": "included" if included else "omitted", "optional_reason": optional_reason},
+    }
+
+
+def compile_review(case, *, budget_bytes=None, capacity_probe=False):
+    _need(budget_bytes is None or (type(budget_bytes) is int and 0 <= budget_bytes <= MAX_BUDGET and not capacity_probe))
     cut, sources = _manifest(case)
     locator = {"case_id": case, "scope": cut["scope"], "as_of": cut["as_of"]}
     common = {"mode": MODE, "grants_authority": False, "new_effect": False}
@@ -213,16 +296,23 @@ def compile_review(case):
     except (OSError, ValueError, TypeError, KeyError, RecursionError):
         return unavailable
     packet = {**locator, "as_of_clock": "knowledge_only", "question": cut["question"], "evidence": evidence}
-    canonical = json.dumps(packet, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
-    return {**common, "status": "complete_for_declared_sources", "packet": packet, "packet_sha256": _hash(canonical)}
+    canonical = _canonical_bytes(packet)
+    if budget_bytes is None and not capacity_probe:
+        return _publish_packet(common, packet, canonical)
+    return _apply_capacity(case, cut, locator, common, packet, canonical, budget_bytes, capacity_probe)
 
 
 def main(argv=None):
     parser = FixtureParser(description=__doc__.split("\n", 1)[0])
     parser.add_argument("--case", choices=tuple(PINS), required=True)
+    capacity = parser.add_mutually_exclusive_group()
+    capacity.add_argument("--capacity-probe", action="store_true", help="measure verified compact UTF-8 packet bytes")
+    capacity.add_argument("--budget-bytes", type=int, help="maximum compact UTF-8 packet bytes")
     args = parser.parse_args(argv)
+    if args.budget_bytes is not None and not 0 <= args.budget_bytes <= MAX_BUDGET:
+        parser.error("budget outside allowed fixture range")
     try:
-        result = compile_review(args.case)
+        result = compile_review(args.case, budget_bytes=args.budget_bytes, capacity_probe=args.capacity_probe)
         rendered = json.dumps(result, ensure_ascii=False, sort_keys=True, indent=2)
         rendered.encode("utf-8")
     except (OSError, ValueError, TypeError, KeyError, RecursionError):
