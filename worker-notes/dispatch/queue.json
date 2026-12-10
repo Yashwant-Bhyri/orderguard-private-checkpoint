@@ -149,6 +149,31 @@
       "review_of": "prepared-brief-archive",
       "writes": [],
       "gate": "Independent fresh subprocess proves exact bytes, scope, failure behavior, and no implied delivery."
+    },
+    {
+      "id": "local-sink-receipt-probe",
+      "role": "builder",
+      "state": "reserved",
+      "needs": [
+        "held-review-probe-review"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_local_sink_ack"
+      ],
+      "gate": "Actual local process commits exact bytes before ACK; restart and identical retry keep one receipt; mismatch and no proof remain unavailable.",
+      "pin": "88fb5f5f3ae74830285bb579220ef4f80bf06d9f",
+      "attempt": "workspace/path-1-memory:local-sink-receipt-probe:builder:88fb5f5f3ae74830285bb579220ef4f80bf06d9f"
+    },
+    {
+      "id": "local-sink-receipt-review",
+      "role": "architect",
+      "state": "ready",
+      "needs": [
+        "local-sink-receipt-probe"
+      ],
+      "review_of": "local-sink-receipt-probe",
+      "writes": [],
+      "gate": "Non-author verifies exact committed bytes, row count, real process interruption and not an owner delivery claim."
     }
   ]
 }
