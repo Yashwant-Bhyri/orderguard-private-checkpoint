@@ -518,12 +518,26 @@
     {
       "id": "scoped-mcp-session-reuse-design",
       "role": "architect",
-      "state": "ready",
+      "state": "reserved",
       "needs": [
         "dense-history-real-mcp-independent-review"
       ],
       "writes": [],
-      "gate": "Propose exact synthetic launch-vs-reuse comparison; predeclare complete source-cut, publication advancement, stale/gap/cross-scope fail-closed parity, and first-start versus warm-read measurement. Read-only research; no default activation."
+      "gate": "Propose exact synthetic launch-vs-reuse comparison; predeclare complete source-cut, publication advancement, stale/gap/cross-scope fail-closed parity, and first-start versus warm-read measurement. Read-only research; no default activation.",
+      "pin": "9d4952fb3ef4c14412fc1a3aaaa204dad0d612b6",
+      "attempt": "workspace/path-1-memory:scoped-mcp-session-reuse-design:architect:9d4952fb3ef4c14412fc1a3aaaa204dad0d612b6"
+    },
+    {
+      "id": "scoped-mcp-session-stock-seam",
+      "role": "scout",
+      "state": "reserved",
+      "needs": [
+        "dense-history-real-mcp-independent-review"
+      ],
+      "writes": [],
+      "gate": "Independently inspect the exact replay and source-publisher seams; identify what a retained, scope-bound actual MCP session can and cannot observe without restart.",
+      "pin": "9d4952fb3ef4c14412fc1a3aaaa204dad0d612b6",
+      "attempt": "workspace/path-1-memory:scoped-mcp-session-stock-seam:scout:9d4952fb3ef4c14412fc1a3aaaa204dad0d612b6"
     }
   ]
 }
