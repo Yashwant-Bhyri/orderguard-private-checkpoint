@@ -326,7 +326,7 @@
     {
       "id": "native-persisted-review-integration",
       "role": "scout",
-      "state": "active",
+      "state": "blocked",
       "needs": [
         "canonical-intake-oracle-review",
         "native-held-review-consumer-preflight-review"
@@ -341,7 +341,8 @@
       },
       "pin": "ea804ac0ccd44b7a68d310d520cf8448b57b79a1",
       "attempt": "workspace/path-1-memory:native-persisted-review-integration:scout:ea804ac0ccd44b7a68d310d520cf8448b57b79a1",
-      "start_evidence": "Reservation verified on draft #2 and Fixture Scout invocation observed running. Separate producer fixture coordination in Path 3 issue #4; no joined result."
+      "start_evidence": "Reservation verified on draft #2 and Fixture Scout invocation observed running. Separate producer fixture coordination in Path 3 issue #4; no joined result.",
+      "reason": "JOINED RUN PENDING: exact reviewed Path 3 local fixture/authorized runner is not retrievable; no native hold verified by Path 1. Offline consumer component was handed off for review."
     },
     {
       "id": "native-held-review-consumer-preflight",
@@ -375,6 +376,35 @@
       "attempt": "workspace/path-1-memory:native-held-review-consumer-preflight-review:challenger:2f02701b3dfb902b58809b492ef109f084c1a5e9",
       "start_evidence": "Exact reservation verified on PR head, Challenger invoked and then observed running.",
       "evidence": "Independent exact pin: 7 of 7 tests and seven actual fresh MCP children with synthetic inputs. Exact UTF-8 proofs, no lag or wrong-scope attachment, sibling unchanged. Native mode exits 3 for absent, empty and pinned synthetic input."
+    },
+    {
+      "id": "joined-stock-offline-consumer-prep",
+      "role": "scout",
+      "state": "done",
+      "needs": [
+        "native-held-review-consumer-preflight-review"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_native_held_review_joined"
+      ],
+      "gate": "Read-only prospective stock consumer and same-writer Memory correction, without claiming a native pass.",
+      "pin": "ea804ac0ccd44b7a68d310d520cf8448b57b79a1",
+      "candidate": "49eda32bc5d351d80999078425987678d62c56cb",
+      "evidence": "Exact four-file Scout handoff; recorded original invocation under native task before component result. Four author tests and six fresh synthetic Memory calls; closed-stock mode explicitly unrun."
+    },
+    {
+      "id": "joined-stock-offline-consumer-prep-review",
+      "role": "challenger",
+      "state": "reserved",
+      "needs": [
+        "joined-stock-offline-consumer-prep"
+      ],
+      "review_of": "joined-stock-offline-consumer-prep",
+      "writes": [],
+      "gate": "Independently assess exact bounded offline component; no native pass.",
+      "pin": "49eda32bc5d351d80999078425987678d62c56cb",
+      "attempt": "workspace/path-1-memory:joined-stock-offline-consumer-prep-review:challenger:49eda32bc5d351d80999078425987678d62c56cb",
+      "start_evidence": "Non-author pinned offline prep review reserved before invocation; no authorization for live/network runner."
     }
   ]
 }
