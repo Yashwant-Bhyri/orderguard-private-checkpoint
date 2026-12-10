@@ -726,7 +726,7 @@
     {
       "id": "memory-mixed-publisher-freshness-comparison-review",
       "role": "challenger",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "memory-mixed-publisher-freshness-comparison-probe"
       ],
@@ -734,7 +734,8 @@
       "writes": [],
       "gate": "Independent exact functional reproduction and audit of recovery gate versus timing/cadence limits; do not run measured pairs or change design after data.",
       "pin": "639ca6c2b1edce3d01d821595afffbf764a89ed1",
-      "attempt": "workspace/path-1-memory:memory-mixed-publisher-freshness-comparison-review:challenger:639ca6c2b1edce3d01d821595afffbf764a89ed1"
+      "attempt": "workspace/path-1-memory:memory-mixed-publisher-freshness-comparison-review:challenger:639ca6c2b1edce3d01d821595afffbf764a89ed1",
+      "start_evidence": "Exact Git reservation a37742397b68c0ef42cee7b7de37031e4b0a1393 verified; invoked Challenger and observed running."
     }
   ]
 }
