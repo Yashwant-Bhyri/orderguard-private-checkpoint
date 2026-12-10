@@ -726,7 +726,7 @@
     {
       "id": "memory-mixed-publisher-freshness-comparison-review",
       "role": "challenger",
-      "state": "active",
+      "state": "done",
       "needs": [
         "memory-mixed-publisher-freshness-comparison-probe"
       ],
@@ -735,7 +735,22 @@
       "gate": "Independent exact functional reproduction and audit of recovery gate versus timing/cadence limits; do not run measured pairs or change design after data.",
       "pin": "639ca6c2b1edce3d01d821595afffbf764a89ed1",
       "attempt": "workspace/path-1-memory:memory-mixed-publisher-freshness-comparison-review:challenger:639ca6c2b1edce3d01d821595afffbf764a89ed1",
-      "start_evidence": "Exact Git reservation a37742397b68c0ef42cee7b7de37031e4b0a1393 verified; invoked Challenger and observed running."
+      "start_evidence": "Exact Git reservation a37742397b68c0ef42cee7b7de37031e4b0a1393 verified; invoked Challenger and observed running.",
+      "evidence": "Independent short smoke reproduced incomplete; exact final controls passed, both missed recovery-read floor; no measured comparison."
+    },
+    {
+      "id": "memory-publisher-full-duration-functional-fit",
+      "role": "builder",
+      "state": "reserved",
+      "needs": [
+        "memory-mixed-publisher-freshness-comparison-review"
+      ],
+      "writes": [
+        "research/memory_architecture/w1_memory_publish_fit/OBSERVED.json"
+      ],
+      "gate": "One separately preregistered full-length unscored functional pair on unchanged exact arm code, preserve all gates; non-author audits.",
+      "pin": "59b5c1389fcef7f95a613024bdb2d46a54eb4914",
+      "attempt": "workspace/path-1-memory:memory-publisher-full-duration-functional-fit:builder:59b5c1389fcef7f95a613024bdb2d46a54eb4914"
     }
   ]
 }
