@@ -87,7 +87,7 @@
     {
       "id": "operator-briefing-terminal-fix",
       "role": "scout",
-      "state": "active",
+      "state": "done",
       "needs": [
         "operator-briefing-review"
       ],
@@ -97,18 +97,22 @@
       ],
       "gate": "Controlled invalid argv produces fixed terminal-safe stderr; functional suite remains passing.",
       "base": "cee9bb27fd6b204af7a00236c8c6a0927e9c4261",
-      "start_evidence": "Independent review flagged malformed-argument stderr; dispatch planned only the fix, lead invoked and verified original writer active."
+      "start_evidence": "Independent review flagged malformed-argument stderr; dispatch planned only the fix, lead invoked and verified original writer active.",
+      "candidate": "66624e7724c19cd64b8909f7f93f9d77b3a8ff7a",
+      "evidence": "Orchestrator verified pinned author remediation; 4 CLI and 3 regression tests reported, independent review pending."
     },
     {
       "id": "operator-briefing-fix-review",
       "role": "challenger",
-      "state": "ready",
+      "state": "reserved",
       "needs": [
         "operator-briefing-terminal-fix"
       ],
       "writes": [],
       "review_of": "operator-briefing-terminal-fix",
-      "gate": "Independently confirm new exact SHA rejects raw controls in malformed input."
+      "gate": "Independently confirm new exact SHA rejects raw controls in malformed input.",
+      "pin": "66624e7724c19cd64b8909f7f93f9d77b3a8ff7a",
+      "attempt": "workspace/path-1-memory:operator-briefing-fix-review:challenger:66624e7724c19cd64b8909f7f93f9d77b3a8ff7a"
     }
   ]
 }
