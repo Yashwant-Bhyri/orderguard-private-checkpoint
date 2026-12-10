@@ -596,7 +596,7 @@
     {
       "id": "scoped-mcp-phase-batching-design",
       "role": "architect",
-      "state": "reserved",
+      "state": "active",
       "needs": [
         "scoped-mcp-session-reuse-independent",
         "scoped-mcp-session-reuse-evidence-audit"
@@ -604,7 +604,8 @@
       "writes": [],
       "gate": "Predeclare phase-batched fresh versus capped same-scope retention, equal requests, first-call tail and resource limits, scope/phase teardown, stale/foreign evidence refusal; no default activation.",
       "pin": "1b4dac652a65702fbbe8c8deb0be805538a04744",
-      "attempt": "workspace/path-1-memory:scoped-mcp-phase-batching-design:architect:1b4dac652a65702fbbe8c8deb0be805538a04744"
+      "attempt": "workspace/path-1-memory:scoped-mcp-phase-batching-design:architect:1b4dac652a65702fbbe8c8deb0be805538a04744",
+      "start_evidence": "Git reservation 1ea28129638d6e7c3f6bd5fbbf10c4ddb237909d verified; lead invoked Research Architect and observed running."
     }
   ]
 }
