@@ -75,12 +75,19 @@ def run():
                               cwd=senders, env=setup_env, expected=0) for d in roots]
         marker = senders / "synthetic-marker.txt"
         marker.write_text("not a writer credential")
-        deny_sources = DENY + " (deny file-read* (subpath " + json.dumps(str(senders)) + "))"
+        deny_sources = DENY + " (deny file-read* (subpath " + json.dumps(str(senders)) + ")) (deny file-write*)"
         control = [node, "-e", "const fs=require('node:fs');try{fs.readFileSync(process.argv[1]);process.exit(0)}"
                    "catch(e){process.exit(e.code==='EPERM'||e.code==='EACCES'?19:20)}", str(marker)]
         need(invoke(control, cwd=stage, env=env, profile=DENY).returncode == 0
              and invoke(control, cwd=stage, env=env, profile=deny_sources).returncode == 19,
              "RECIPIENT_SOURCE_READ_ISOLATION_UNVERIFIED")
+        marker_target = stage / "disposable-write-control"
+        writes = [node, "-e", "const fs=require('node:fs');try{fs.writeFileSync(process.argv[1],'test');process.exit(0)}"
+                  "catch(e){process.exit(e.code==='EPERM'||e.code==='EACCES'?19:20)}", str(marker_target)]
+        need(invoke(writes, cwd=stage, env=env, profile=DENY).returncode == 0, "WRITE_CONTROL_UNVERIFIED")
+        marker_target.unlink()
+        need(invoke(writes, cwd=stage, env=env, profile=deny_sources).returncode == 19
+             and not marker_target.exists(), "RECIPIENT_WRITE_ISOLATION_UNVERIFIED")
         local_verifier = stage / "verify.mjs"
         local_verifier.write_bytes((HERE / "verify.mjs").read_bytes())
         local_verifier.chmod(0o400)
@@ -129,6 +136,7 @@ def run():
         need({p.name: digest(p.read_bytes()) for p in stage.iterdir()} == baseline, "RECIPIENT_FILES_CHANGED")
         return {"schema": "og.clean-paper-recipient-fixture/v1", "authentic_historical_occurrences": 2,
                 "refused": sorted(controls), "producer_tree_denied_to_recipient": True,
+                "recipient_write_denial_measured": True,
                 "recipient_files_unchanged": len(baseline), "writer_credentials_transferred": False,
                 "sqlite_images_transferred": False, "actual_external_custody_proven": False,
                 "live_currentness_proven": False, "authorizes_action": False}
