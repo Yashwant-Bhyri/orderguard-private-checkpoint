@@ -15,7 +15,8 @@ from .boundary import BoundaryFailure, WirePins, deliver_one
 from .presentation import public_launch_failure
 from .terminal import terminal_result
 
-PLAN_SCHEMA = "og.offline-operator.single-review-plan/v1"
+PLAN_SCHEMA = "og.offline-operator.single-review-plan/v2"
+WITNESS = "research.offline_operator_wire.lineage"
 PIN = re.compile("[0-9a-f]{64}")
 PACKAGE_FILES = {
     "research/p3_review_job_pickup/read.py": "b2b9575828be5bda692b0fc3f3aeeb848995126c9eb2d6e1cfc3b78e07b804f6",
@@ -47,13 +48,18 @@ def read_plan(path, expected):
     p = json.loads(raw)
     require(type(p) is dict and raw == wire(p) and p.keys() == {
         "schema", "root", "run_id", "pickup", "system_one", "recipient",
-        "frontier_sha256", "pointer_sha256", "pins",
+        "frontier_sha256", "pointer_sha256", "pins", "source",
     } and p["schema"] == PLAN_SCHEMA)
     require(type(p["run_id"]) is str and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.:/-]{0,127}", p["run_id"]))
     require(type(p["pins"]) is dict and p["pins"].keys() == {"pickup", "system_one", "display"})
     require(all(type(v) is str and PIN.fullmatch(v) for v in (
         p["frontier_sha256"], p["pointer_sha256"], *p["pins"].values(),
     )))
+    src = p["source"]
+    require(type(src) is dict and src.keys() == {"writer_seq", "writer_head", "effective_tick"})
+    require(type(src["writer_seq"]) is int and src["writer_seq"] > 0
+            and type(src["writer_head"]) is str and PIN.fullmatch(src["writer_head"])
+            and type(src["effective_tick"]) is int and src["effective_tick"] >= 0)
     return p
 
 
@@ -101,9 +107,11 @@ def run(plan_path, plan_sha):
 
     try:
         def get_pickup():
-            obs_raw, _ = helpers.stock(root, pp.parent, helpers.WIT, [pp])
+            obs_raw, _ = helpers.stock(root, pp.parent, WITNESS, [pp])
             obs = json.loads(obs_raw)
-            require(obs["pointer_sha256"] == p["pointer_sha256"]
+            require(obs["verified_prefix"] is True
+                    and all(obs[key] == value for key, value in p["source"].items())
+                    and obs["pointer_sha256"] == p["pointer_sha256"]
                     and obs["published_seq"] == pickup["pending"]["committed_seq"]
                     and obs["published_head"] == pickup["pending"]["head_sha256"])
             status = enrollment["status"]
@@ -113,7 +121,8 @@ def run(plan_path, plan_sha):
                         and obs["receipt_sha256"] == pickup["evidence_receipt_sha256"])
             else:
                 require(status == "CURRENT_EVIDENCE_UNAVAILABLE" and obs["status"] == "PUBLICATION_LAG"
-                        and obs["writer_seq"] > obs["published_seq"] and obs["packet_present"] is False)
+                        and obs["writer_seq"] > obs["published_seq"] and obs["packet_present"] is False
+                        and obs["receipt_sha256"] is None)
             stable()
             raw, _ = helpers.stock(root, pp.parent, helpers.UP, [
                 "--enrollment", pp, "--enrollment-sha256", p["pickup"][1],
