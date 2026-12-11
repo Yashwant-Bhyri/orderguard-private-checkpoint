@@ -1,0 +1,1 @@
+{"schema":"orderguard.mixed-pane-synthetic-receipt.v1","base":"81a393c1667a3b3a07d7616e77d2a82251c2953c","classification":"deterministic_synthetic_fixture_not_live","cutoff_ticks":200,"rows_at_199":{"lag":1,"verified":4},"rows_at_200":{"lag":0,"verified":0},"late_callbacks_unchanged":{"lag_to_verified":true,"verified_to_lag":true}}
