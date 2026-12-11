@@ -1,0 +1,306 @@
+{
+  "asset_literals_to_bind_separately": [
+    {
+      "line": 14,
+      "literal": "stub.mjs",
+      "path": "research/memory_architecture/native_compaction_next_request_v1/probe.py"
+    },
+    {
+      "line": 22,
+      "literal": "research/p3_review_job_pickup/read.py",
+      "path": "research/offline_operator_wire/runner.py"
+    },
+    {
+      "line": 23,
+      "literal": "research/system_one_pickup_receive/receive.py",
+      "path": "research/offline_operator_wire/runner.py"
+    },
+    {
+      "line": 24,
+      "literal": "research/system_one_recipient_opencode/run.py",
+      "path": "research/offline_operator_wire/runner.py"
+    },
+    {
+      "line": 25,
+      "literal": "research/system_one_recipient_opencode/scoped_run.py",
+      "path": "research/offline_operator_wire/runner.py"
+    },
+    {
+      "line": 26,
+      "literal": "research/system_one_whole_handoff/run.py",
+      "path": "research/offline_operator_wire/runner.py"
+    },
+    {
+      "line": 16,
+      "literal": "system_one_recipient_stdio/recipient.py",
+      "path": "research/system_one_recipient_opencode/run.py"
+    },
+    {
+      "line": 44,
+      "literal": "adapter.mjs",
+      "path": "research/system_one_recipient_opencode/run.py"
+    },
+    {
+      "line": 44,
+      "literal": "stub.mjs",
+      "path": "research/system_one_recipient_opencode/run.py"
+    },
+    {
+      "line": 51,
+      "literal": "tool.py",
+      "path": "research/system_one_recipient_opencode/run.py"
+    },
+    {
+      "line": 53,
+      "literal": "bridge.py",
+      "path": "research/system_one_recipient_opencode/run.py"
+    },
+    {
+      "line": 39,
+      "literal": "adapter.mjs",
+      "path": "research/system_one_recipient_opencode/scoped_run.py"
+    },
+    {
+      "line": 39,
+      "literal": "stub.mjs",
+      "path": "research/system_one_recipient_opencode/scoped_run.py"
+    },
+    {
+      "line": 46,
+      "literal": "tool.py",
+      "path": "research/system_one_recipient_opencode/scoped_run.py"
+    },
+    {
+      "line": 48,
+      "literal": "bridge.py",
+      "path": "research/system_one_recipient_opencode/scoped_run.py"
+    },
+    {
+      "line": 80,
+      "literal": ".py",
+      "path": "research/system_one_whole_handoff/run.py"
+    }
+  ],
+  "base": "5343b8db846a94c6bd4e025f0bb214b2d214f816",
+  "python_modules": [
+    {
+      "path": "research/decision_memory_routes/routes.py",
+      "sha256": "a44464364945616928931b4d771991a2f114bf823c3619bdc9eb7c5514d657eb"
+    },
+    {
+      "path": "research/memory_architecture/native_compaction_next_request_v1/probe.py",
+      "sha256": "0e126f19ca7acbf896ff52b3722f03a14b52d45bb6ce0c7e32a96ccf937573e7"
+    },
+    {
+      "path": "research/memory_book_shards/entrypoints.py",
+      "sha256": "a36dbb65ea180cd1dbdc87fd35f69cde3c8b30e035ed9dfd513b59e09a3e8198"
+    },
+    {
+      "path": "research/memory_book_shards/registry.py",
+      "sha256": "d755bd3a67fbb120cdff4c6146c08eff34e43496be278ff0606cf0eafdfec2bd"
+    },
+    {
+      "path": "research/memory_native_tool/server.py",
+      "sha256": "d6da24d29995a312e478e5405f9d447191d82f7c661cf9862c75ffc54df969a7"
+    },
+    {
+      "path": "research/memory_publication/publisher.py",
+      "sha256": "33811ad6225cf7da89110a6d5d5e9a33d082602d4ecc8cf80793096d8be0b0a9"
+    },
+    {
+      "path": "research/memory_required_context/inbox.py",
+      "sha256": "5fa9197a58394c860c8de07751ccf01407a9028a3108fa95116b798fc195fe89"
+    },
+    {
+      "path": "research/offline_operator_failure/failure.py",
+      "sha256": "6d68b327802ba8ea78ee1d56452e4fa86d373a9efe1261c559f5163ce833f2f5"
+    },
+    {
+      "path": "research/offline_operator_wire/boundary.py",
+      "sha256": "db042d1abbc16b0c8eb911b6e62dfef44c0f434ac43aeeafbaf73a147a5d6767"
+    },
+    {
+      "path": "research/offline_operator_wire/callback/bridge.py",
+      "sha256": "bf1740c576c9da1a6d99b1a174c63f12a859ce02f49f299f202b2f5865bd5964"
+    },
+    {
+      "path": "research/offline_operator_wire/callback/tool.py",
+      "sha256": "80379cb1d6bc0557dea19013acbceb27edbba03e2882c3ae59bf745de76a55c8"
+    },
+    {
+      "path": "research/offline_operator_wire/lineage.py",
+      "sha256": "9854fa8cebb94cc52ae0ef5a8849ce34a0079aee0f0fa4c63b913c34630c8fc1"
+    },
+    {
+      "path": "research/offline_operator_wire/presentation.py",
+      "sha256": "7965f261b00cc78fe231ef6aff892cb9524b62c6b044236319bc82037ef3c6a2"
+    },
+    {
+      "path": "research/offline_operator_wire/runner.py",
+      "sha256": "d156f704667626cf5a2c5fba58b05d217b7cebde8393bf1ff717b804b00f03dc"
+    },
+    {
+      "path": "research/offline_operator_wire/scratch.py",
+      "sha256": "7caffbca47b00435e0a56611d7febf22d6ec4ca4d7522e859c273297c5497972"
+    },
+    {
+      "path": "research/offline_operator_wire/terminal.py",
+      "sha256": "90b406427ae69b82648b5e1ed12ae54b8982b77d67e372afcf0a51b864e23424"
+    },
+    {
+      "path": "research/p3_review_job_pickup/read.py",
+      "sha256": "b2b9575828be5bda692b0fc3f3aeeb848995126c9eb2d6e1cfc3b78e07b804f6"
+    },
+    {
+      "path": "research/p3_review_job_state/state.py",
+      "sha256": "c992f15319231184b096b0136689f02eadd5b74f1f287ee7b09d4905a3555d7e"
+    },
+    {
+      "path": "research/system_one_pickup_receive/receive.py",
+      "sha256": "af1cb8ed6d892a6847a661372e77159d2bb094440fa0dd2a97b0e07931dced52"
+    },
+    {
+      "path": "research/system_one_recipient_opencode/run.py",
+      "sha256": "30b9343062971fe89542bad04357de75b3c97f630d009c8f546d8627e7392b97"
+    },
+    {
+      "path": "research/system_one_recipient_opencode/scoped_run.py",
+      "sha256": "21a1382235e94b9904d5df4481230264d3a6ab9bff9bf953fcdde08fda3318da"
+    },
+    {
+      "path": "research/system_one_recipient_stdio/recipient.py",
+      "sha256": "2abde600900ab9a57b6f93f1f5468a15826257d1851d2ff7008368de9eb753f7"
+    },
+    {
+      "path": "research/system_one_whole_handoff/run.py",
+      "sha256": "2535ba72cdc23d79176d055e9dd5b31bb051ac681496a1eed7bc16ce28fd4238"
+    },
+    {
+      "path": "research/system_one_whole_handoff/witness.py",
+      "sha256": "14961f123e74f117326d86d1b1f0940c23449303107d6b03e3912677df7d49c9"
+    }
+  ],
+  "review_edges": [
+    {
+      "call": "subprocess.Popen",
+      "line": 8,
+      "path": "research/memory_architecture/native_compaction_next_request_v1/probe.py"
+    },
+    {
+      "call": "shutil.copyfile",
+      "line": 14,
+      "path": "research/memory_architecture/native_compaction_next_request_v1/probe.py"
+    },
+    {
+      "call": "mcp_for(layout, a.shard).run",
+      "line": 55,
+      "path": "research/memory_book_shards/entrypoints.py"
+    },
+    {
+      "call": "server(a.db, bounds, a.publication).run",
+      "line": 212,
+      "path": "research/memory_native_tool/server.py"
+    },
+    {
+      "call": "subprocess.Popen",
+      "line": 25,
+      "path": "research/offline_operator_wire/callback/bridge.py"
+    },
+    {
+      "call": "mcp.run",
+      "line": 27,
+      "path": "research/offline_operator_wire/callback/tool.py"
+    },
+    {
+      "call": "sys.path.insert",
+      "line": 14,
+      "path": "research/system_one_recipient_opencode/run.py"
+    },
+    {
+      "call": "bare import resolved by checked-in path edit: probe",
+      "line": 15,
+      "path": "research/system_one_recipient_opencode/run.py"
+    },
+    {
+      "call": "shutil.copyfile",
+      "line": 44,
+      "path": "research/system_one_recipient_opencode/run.py"
+    },
+    {
+      "call": "host.run",
+      "line": 45,
+      "path": "research/system_one_recipient_opencode/run.py"
+    },
+    {
+      "call": "host.run",
+      "line": 61,
+      "path": "research/system_one_recipient_opencode/run.py"
+    },
+    {
+      "call": "shutil.copyfile",
+      "line": 39,
+      "path": "research/system_one_recipient_opencode/scoped_run.py"
+    },
+    {
+      "call": "host.run",
+      "line": 40,
+      "path": "research/system_one_recipient_opencode/scoped_run.py"
+    },
+    {
+      "call": "host.run",
+      "line": 56,
+      "path": "research/system_one_recipient_opencode/scoped_run.py"
+    },
+    {
+      "call": "subprocess.Popen",
+      "line": 56,
+      "path": "research/system_one_whole_handoff/run.py"
+    },
+    {
+      "call": "subprocess.Popen",
+      "line": 66,
+      "path": "research/system_one_whole_handoff/run.py"
+    },
+    {
+      "call": "transport.run",
+      "line": 129,
+      "path": "research/system_one_whole_handoff/run.py"
+    }
+  ],
+  "roots": [
+    "research/offline_operator_wire/runner.py",
+    "research/offline_operator_wire/callback/bridge.py",
+    "research/offline_operator_wire/callback/tool.py",
+    "research/offline_operator_wire/lineage.py",
+    "research/system_one_recipient_stdio/recipient.py"
+  ],
+  "schema": "og.static-python-source-inventory/v1",
+  "status": "STATIC_ONLY_NOT_CLOSURE",
+  "third_party_or_unresolved": [
+    {
+      "import": "mcp.server.fastmcp",
+      "line": 12,
+      "path": "research/memory_native_tool/server.py"
+    },
+    {
+      "import": "mcp.server.fastmcp.exceptions",
+      "line": 13,
+      "path": "research/memory_native_tool/server.py"
+    },
+    {
+      "import": "mcp.types",
+      "line": 14,
+      "path": "research/memory_native_tool/server.py"
+    },
+    {
+      "import": "mcp.server.fastmcp",
+      "line": 5,
+      "path": "research/offline_operator_wire/callback/tool.py"
+    },
+    {
+      "import": "mcp.types",
+      "line": 6,
+      "path": "research/offline_operator_wire/callback/tool.py"
+    }
+  ]
+}
