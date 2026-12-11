@@ -15,7 +15,7 @@ from .boundary import BoundaryFailure, WirePins, deliver_one
 from .presentation import public_launch_failure
 from .terminal import terminal_result
 
-PLAN_SCHEMA = "og.offline-operator.single-review-plan/v2"
+PLAN_SCHEMA = "og.offline-operator.single-review-plan/v3"
 WITNESS = "research.offline_operator_wire.lineage"
 PIN = re.compile("[0-9a-f]{64}")
 PACKAGE_FILES = {
@@ -48,12 +48,12 @@ def read_plan(path, expected):
     p = json.loads(raw)
     require(type(p) is dict and raw == wire(p) and p.keys() == {
         "schema", "root", "run_id", "pickup", "system_one", "recipient",
-        "frontier_sha256", "pointer_sha256", "pins", "source",
+        "frontier_sha256", "pointer_sha256", "pins", "source", "inventory_sha256",
     } and p["schema"] == PLAN_SCHEMA)
     require(type(p["run_id"]) is str and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.:/-]{0,127}", p["run_id"]))
     require(type(p["pins"]) is dict and p["pins"].keys() == {"pickup", "system_one", "display"})
     require(all(type(v) is str and PIN.fullmatch(v) for v in (
-        p["frontier_sha256"], p["pointer_sha256"], *p["pins"].values(),
+        p["frontier_sha256"], p["pointer_sha256"], p["inventory_sha256"], *p["pins"].values(),
     )))
     src = p["source"]
     require(type(src) is dict and src.keys() == {"writer_seq", "writer_head", "effective_tick"})
@@ -61,6 +61,14 @@ def read_plan(path, expected):
             and type(src["writer_head"]) is str and PIN.fullmatch(src["writer_head"])
             and type(src["effective_tick"]) is int and src["effective_tick"] >= 0)
     return p
+
+
+def sealed_inventory(root, expected_digest, inspect):
+    """Compare pre-child observed tree to the externally supplied plan pin."""
+    require(type(expected_digest) is str and PIN.fullmatch(expected_digest))
+    observed = inspect(root)
+    require(type(observed) is dict and bool(observed) and sha(wire(observed)) == expected_digest)
+    return observed
 
 
 def compose(pins, pickup, system_one, callback, enrollment, run_id, *, require_raw=False):
@@ -88,7 +96,7 @@ def run(plan_path, plan_sha):
     temps = {Path(tempfile.gettempdir()).resolve(), Path("/tmp").resolve()}
     require(any(root != base and root.is_relative_to(base) for base in temps))
     require(not root.is_symlink() and (root / "home").is_dir() and not (root / "home").is_symlink())
-    before = helpers.info(root)
+    before = sealed_inventory(root, p["inventory_sha256"], helpers.info)
     files = {name: helpers.item(root, p[name], 131072) for name in ("pickup", "system_one", "recipient")}
     pp, pick = files["pickup"]
     sp, s1 = files["system_one"]
@@ -107,6 +115,7 @@ def run(plan_path, plan_sha):
 
     try:
         def get_pickup():
+            stable()
             obs_raw, _ = helpers.stock(root, pp.parent, WITNESS, [pp])
             obs = json.loads(obs_raw)
             require(obs["verified_prefix"] is True
