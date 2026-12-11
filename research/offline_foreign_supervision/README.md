@@ -19,7 +19,7 @@ Both the offered frame and enrollment must be exactly canonical UTF-8 JSON with 
 | Bridge | Native host | Native |
 | Recipient | Bridge | Native |
 
-No extra actor is allowed in this model. A different actual scoped topology, hidden descendants, or incomplete coverage blocks eligibility; there is no automatic allowlist expansion. The observed tool-role callback must bind the exact MCP and bridge instances, one fresh call reference, same run, and the full offered bytes by length and digest before a recipient observation can be admitted. Separate logical custody events are not OS child roles.
+No extra actor is allowed in this model. A different actual scoped topology, hidden descendants, or incomplete coverage blocks eligibility; there is no automatic allowlist expansion. The observed tool-role callback must bind the exact MCP and bridge instances, one fresh call reference, same run, and the full offered bytes by length and digest before a recipient observation can be admitted. Separate logical custody events are not OS child roles. The authenticated adapter must supply every attempt attributable to the same active run and exact owned MCP/bridge pair, including malformed attempts. A malformed first applicable report or any different second applicable report irreversibly blocks that cohort. Identical observation replay adds no call; stale epochs, wrong run IDs and foreign actor pairs are ignored before counting. This model cannot attest completeness if the real adapter filters or misses attempts.
 
 The supervisor can freeze one refusal candidate only after an exact same-run recipient instance was reported reaped with exit **2**, full wire length/digest, exact target enrollment digest, zero accepted bytes, and raw bytes identical to the fixed no-LF generic refusal. A transcript, wrapper-only generic outcome, wrong stage, or exit code by itself cannot qualify. The separate coverage authority must match every applicable process instance (or independently prove a role never started after revocation), all reap evidence and the exact already-frozen offer; its fresh closure reference cannot also be a result or call. The seal asserts independently complete process/pipe observation and closed spawn boundaries. If proof is missing, it cannot be inferred from flags, logs, group absence or silence. This policy does not collect such evidence. Cancel first irrevocably drops the offer; only independently confirmed clean teardown permits a new authorized generation. A passed owner take returns only the fixed generic disposition, at most once; no scope, evidence, source or authority.
 
@@ -28,3 +28,9 @@ Ports and opaque references are assumed to come from their separate trusted cont
     node --test research/offline_foreign_supervision/test_foreign_barrier.mjs
 
 Only the ten new inert tests. Synthetic frame/enrollment vectors are constructed in memory; no stock tests, external fixture, launcher or native host is run.
+
+The narrow callback-cardinality review uses a separate set of seven inert tests:
+
+    node --test research/offline_foreign_supervision/test_attempt_delta.mjs
+
+It deliberately tests malformed applicable first reports (digest, length, call identity and a reaped bridge), irrelevant reports before and after an exact report, identical observation replay, a valid scoped refusal, and conflicting second reports before release. It does not run the earlier suite or any real observer/host.

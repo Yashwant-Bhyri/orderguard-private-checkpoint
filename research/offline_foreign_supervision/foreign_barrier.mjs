@@ -180,19 +180,22 @@ export function createForeignControlGate(trustedIssuer, entrySha256) {
       row.exit = exit;
       return true;
     },
-    // The configured tool-role callback handed these exact bytes to this bridge.
-    // This is injected evidence, never a host transcript/OS observation here.
+    // The authenticated adapter must report *all* attributable attempts,
+    // even invalid ones. This is injected evidence, not host observation.
     handoff(epoch, mcp, bridge, call, observedRun, inputSha, inputBytes) {
       const run = active(epoch);
       if (!run || compromised || observedRun !== run.expected.runId) return false;
+      const ownedMcp = run.seen.get(R.MCP), ownedBridge = run.seen.get(R.BRIDGE);
+      // Outside this run's exact actor pair, a report is not an attempt.
+      if (!ownedMcp || !ownedBridge || ownedMcp.instance !== mcp || ownedBridge.instance !== bridge) return false;
       if (run.handoff) {
-        if (run.handoff.call === call && run.handoff.mcp === mcp && run.handoff.bridge === bridge &&
-            inputSha === run.expected.frame && inputBytes === run.expected.bytes) return false;
+        if (run.handoff.call === call && inputSha === run.expected.frame &&
+            inputBytes === run.expected.bytes) return false; // duplicate observation, not another call
         return fault(run);
       }
-      if (run.closed || run.seen.get(R.MCP)?.instance !== mcp || !opaque(mcp) ||
-          run.seen.get(R.BRIDGE)?.instance !== bridge || !opaque(bridge) || run.seen.get(R.BRIDGE).reaped ||
-          !fresh(call) || inputSha !== run.expected.frame || inputBytes !== run.expected.bytes) return false;
+      // Once attributable, a malformed first report cannot be replaced.
+      if (run.closed || ownedBridge.reaped || !fresh(call) || inputSha !== run.expected.frame ||
+          inputBytes !== run.expected.bytes) return fault(run);
       mark(call, "call");
       run.handoff = { call, mcp, bridge };
       return true;
