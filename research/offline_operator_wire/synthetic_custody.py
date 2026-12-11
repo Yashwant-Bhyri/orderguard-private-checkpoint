@@ -61,10 +61,25 @@ def _read(f, n):
     return bytes(buf)
 
 
+def _strict_document(raw):
+    # Hooks run inside every nested object/array; decoded key equality also catches escapes.
+    def unique(pairs):
+        obj = {}
+        for key, value in pairs:
+            _need(key not in obj)
+            obj[key] = value
+        return obj
+
+    def not_json(_):
+        raise Withheld("unconfirmed")
+
+    return json.loads(raw, object_pairs_hook=unique, parse_constant=not_json)
+
+
 def _members(s, obs, end):
     for content, member in ((obs, s.observations), (end, s.teardown)):
         _need(len(content) == member.length and sha256(content).hexdigest() == member.sha256)
-    a, b = json.loads(obs), json.loads(end)
+    a, b = _strict_document(obs), _strict_document(end)
     _need(type(a) is dict and type(b) is dict)
     _need(a.get("schema") == "og.private-observations/v2" and a.get("state") == "observations_only"
           and a.get("teardown_receipt_sha256") == s.teardown.sha256)
