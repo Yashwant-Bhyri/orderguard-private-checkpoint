@@ -20,7 +20,7 @@ class Acceptance(unittest.TestCase):
     def setUpClass(cls):
         cls.scratch=tempfile.TemporaryDirectory(prefix="og-held-preflight-test-")
         cls.addClassCleanup(cls.scratch.cleanup)
-        cls.root=Path(cls.scratch.name)/"fixture"
+        cls.root=Path(cls.scratch.name).resolve()/"fixture"
         cls.manifest=authors.build(cls.root,HERE.parent/"w1_canonical_memory_intake")
         cls.raw=cls.manifest.read_bytes()
         cls.enrollment=gate.decode(cls.raw)
@@ -55,7 +55,7 @@ class Acceptance(unittest.TestCase):
         self.assertEqual((code,result["status"],result["reason"]),
                          (3,"BLOCKED_REAL_HARNESS","INDEPENDENT_ENROLLMENT_REQUIRED"))
 
-    def test_actual_fresh_mcp_positive_lag_scope_only_and_sibling(self):
+    def test_actual_fresh_mcp_positive_lag_scope_review_and_sibling(self):
         code,result=self.cli(self.manifest)
         self.assertEqual((code,result["status"]),(0,"PREFLIGHT_MATCH"),result)
         self.assertEqual(result["official_native_gate"],"BLOCKED_REAL_HARNESS")
@@ -68,6 +68,11 @@ class Acceptance(unittest.TestCase):
         self.assertEqual(fresh["attached_proof"]["quote"],"Parameter FICT-A01 = 15")
         self.assertEqual((foreign["reader_status"],foreign["consumer_status"],foreign["attached_proof"]),
                          ("EVIDENCE_RESOLVED","WITHHELD_WRONG_SCOPE",None))
+        other=values["same_scope_other_review"]
+        self.assertEqual((other["reader_status"],other["consumer_status"],other["attached_proof"]),
+                         ("EVIDENCE_RESOLVED","WITHHELD_WRONG_REVIEW",None))
+        self.assertEqual(other["known_frontier"],prior["known_frontier"])
+        self.assertEqual(other["wire_response_sha256"],prior["wire_response_sha256"])
         self.assertEqual(values["sibling_prior"]["attached_proof"],values["sibling_during_lag"]["attached_proof"])
         self.assertEqual(values["sibling_during_lag"]["attached_proof"],values["sibling_after"]["attached_proof"])
         self.assertIn("Independent sibling",values["sibling_after"]["attached_proof"]["quote"])
@@ -108,6 +113,27 @@ class Acceptance(unittest.TestCase):
                 envelope["native"]["target"]["after"]=authors.ref(self.root,changed)
                 self.check_failure(self.alternate("changed-enrollment-"+field,envelope),reason)
 
+    def test_other_review_control_cannot_change_memory_inputs_or_reuse_review(self):
+        envelope=deepcopy(self.enrollment)
+        envelope["phases"]["same_scope_other_review"]["query"]["valid_at"]+=1
+        self.check_failure(self.alternate("other-review-changed-query",envelope),
+                           "OTHER_REVIEW_CHANGED_MEMORY_INPUTS")
+        envelope=deepcopy(self.enrollment)
+        envelope["native"]["other_review"]=envelope["native"]["target"]
+        envelope["phases"]["same_scope_other_review"]=envelope["phases"]["prior"]
+        self.check_failure(self.alternate("other-review-reuses-target",envelope),
+                           "OTHER_REVIEW_CONTROL_MUST_DIFFER_ONLY_BY_REVIEW")
+        envelope=deepcopy(self.enrollment)
+        entry=envelope["native"]["other_review"]
+        row=gate.decode(gate.load_ref(self.root,entry["before"]))
+        row["exposure"]["filled_cents"]+=1
+        entry["expected_exposure"]=row["exposure"]
+        for stage in ("before","after"):
+            revised=self.alternate(f"other-review-exposure-{stage}",row)
+            entry[stage]=authors.ref(self.root,revised)
+        self.check_failure(self.alternate("other-review-changes-exposure",envelope),
+                           "OTHER_REVIEW_CONTROL_MUST_DIFFER_ONLY_BY_REVIEW")
+
     def test_exact_occurrence_even_if_duplicate_quote_has_same_digest(self):
         envelope=deepcopy(self.enrollment)
         proof=envelope["phases"]["prior"]["proof"]
@@ -116,6 +142,7 @@ class Acceptance(unittest.TestCase):
         earlier=raw.index(quote)
         self.assertLess(earlier,proof["start"])
         proof["start"],proof["end"]=earlier,earlier+len(quote)
+        envelope["phases"]["same_scope_other_review"]["proof"]=deepcopy(proof)
         self.check_failure(self.alternate("alternate-span",envelope),"MCP_EXACT_SOURCE_MISMATCH")
 
     def test_resolved_proof_while_publication_should_lag_is_rejected(self):

@@ -1,0 +1,81 @@
+{
+  "economic_action": false,
+  "native_mcp_calls": 5,
+  "real_model_used": false,
+  "recipient_receipts": 2,
+  "schema": "og.host.independently-scoped-fixture-recipient.v1",
+  "stages": {
+    "corrected": {
+      "fresh_status": "EVIDENCE_RESOLVED",
+      "new_native_read": true,
+      "recipient_disposition": "FIXTURE_RECIPIENT_ACK",
+      "recognized_recipient_count": 7,
+      "visible_writer_sequences": [
+        2,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "initial": {
+      "fresh_status": "EVIDENCE_RESOLVED",
+      "new_native_read": true,
+      "recipient_disposition": "FIXTURE_RECIPIENT_ACK",
+      "recognized_recipient_count": 8,
+      "visible_writer_sequences": [
+        2
+      ]
+    },
+    "retained_only": {
+      "fresh_status": null,
+      "new_native_read": false,
+      "recipient_disposition": "UNKNOWN",
+      "recognized_recipient_count": null,
+      "visible_writer_sequences": [
+        2
+      ]
+    },
+    "seed": {
+      "fresh_status": null,
+      "new_native_read": false,
+      "recipient_disposition": "UNKNOWN",
+      "recognized_recipient_count": null,
+      "visible_writer_sequences": []
+    },
+    "unpublished_correction": {
+      "fresh_status": "PUBLICATION_LAG",
+      "new_native_read": true,
+      "recipient_disposition": "UNKNOWN",
+      "recognized_recipient_count": null,
+      "visible_writer_sequences": [
+        2,
+        3
+      ]
+    },
+    "wrong_requested_effective_tick": {
+      "fresh_status": "EVIDENCE_RESOLVED",
+      "new_native_read": true,
+      "recipient_disposition": "UNKNOWN",
+      "recognized_recipient_count": null,
+      "visible_writer_sequences": [
+        2,
+        3,
+        3,
+        3
+      ]
+    },
+    "wrong_requested_scope": {
+      "fresh_status": "EVIDENCE_RESOLVED",
+      "new_native_read": true,
+      "recipient_disposition": "UNKNOWN",
+      "recognized_recipient_count": null,
+      "visible_writer_sequences": [
+        2,
+        3,
+        3
+      ]
+    }
+  },
+  "stock_host_processes": 7
+}
