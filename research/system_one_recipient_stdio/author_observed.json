@@ -1,0 +1,24 @@
+{
+  "generic_denials": [
+    "added-LF",
+    "wrong-invocation",
+    "same-wire-pin-wrong-job"
+  ],
+  "kernel_no_network_or_write": true,
+  "pickup_rerun": false,
+  "schema": "og.recipient.author-smoke/v1",
+  "verified": {
+    "current": {
+      "actual_received_bytes_equal_upstream_and_oracle": true,
+      "display_bytes": 1213,
+      "exit": 0,
+      "input_bytes": 3190
+    },
+    "unavailable": {
+      "actual_received_bytes_equal_upstream_and_oracle": true,
+      "display_bytes": 416,
+      "exit": 0,
+      "input_bytes": 410
+    }
+  }
+}
