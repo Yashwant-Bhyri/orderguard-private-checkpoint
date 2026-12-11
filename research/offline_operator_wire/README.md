@@ -30,3 +30,6 @@ without a child is not a child refusal.
 Inert authored boundary tests only:
 `python3 -B -m unittest research.offline_operator_wire.test_terminal research.offline_operator_wire.test_presentation`.
 No real transport, render surface, enrollment creation, or runtime cold-start coverage.
+
+The dedicated launcher's [explicit per-case scratch boundary](SCRATCH_SCOPE.md)
+was checked only with inert allocators and an entry stub.

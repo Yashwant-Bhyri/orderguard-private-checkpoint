@@ -14,7 +14,8 @@ from unittest.mock import patch
 from research.offline_operator_wire import runner
 result = json.loads(sys.argv[1])
 with patch.object(runner.sys, "platform", "darwin"), patch.object(runner.sys, "version_info", (3, 11)), patch.object(runner, "run", return_value=result) as stub:
-    args = ["--plan", "/must-never-open", "--plan-sha256", "0" * 64]
+    args = ["--plan", "/must-never-open", "--plan-sha256", "0" * 64,
+            "--scratch-base", "/must-not-allocate", "--scratch-dev", "1", "--scratch-ino", "1"]
     if sys.argv[2] != "preflight":
         args.insert(0, "--offline-synthetic")
     rc = runner.main(args)

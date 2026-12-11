@@ -7,12 +7,12 @@ from pathlib import Path
 import re
 import subprocess
 import sys
-import tempfile
 from unittest.mock import patch
 
 from research.offline_operator_failure.failure import Reason, Stage
 from .boundary import BoundaryFailure, WirePins, deliver_one
 from .presentation import public_launch_failure
+from .scratch import bind as bind_scratch, fixture_temp_parents, launcher_dir, scoped_call
 from .terminal import terminal_result
 
 PLAN_SCHEMA = "og.offline-operator.single-review-plan/v3"
@@ -22,6 +22,7 @@ PACKAGE_FILES = {
     "research/p3_review_job_pickup/read.py": "b2b9575828be5bda692b0fc3f3aeeb848995126c9eb2d6e1cfc3b78e07b804f6",
     "research/system_one_pickup_receive/receive.py": "af1cb8ed6d892a6847a661372e77159d2bb094440fa0dd2a97b0e07931dced52",
     "research/system_one_recipient_opencode/run.py": "30b9343062971fe89542bad04357de75b3c97f630d009c8f546d8627e7392b97",
+    "research/system_one_recipient_opencode/scoped_run.py": "21a1382235e94b9904d5df4481230264d3a6ab9bff9bf953fcdde08fda3318da",
     "research/system_one_whole_handoff/run.py": "2535ba72cdc23d79176d055e9dd5b31bb051ac681496a1eed7bc16ce28fd4238",
 }
 ROOT = Path(__file__).resolve().parents[2]
@@ -85,17 +86,18 @@ def compose(pins, pickup, system_one, callback, enrollment, run_id, *, require_r
     return {"kind": "evidence", **public}
 
 
-def run(plan_path, plan_sha):
+def run(plan_path, plan_sha, *, scratch_base, scratch_dev, scratch_ino):
     # All actual process work lives after the CLI gate and independent pin.
     p = read_plan(plan_path, plan_sha)
     require(sys.platform == "darwin" and sys.version_info >= (3, 11))
+    root = Path(p["root"]).resolve(strict=True)
+    approved_scratch = bind_scratch(scratch_base, scratch_dev, scratch_ino, (root, plan_path, ROOT))
+    require(any(root != base and root.is_relative_to(base) for base in fixture_temp_parents()))
+    require(not root.is_symlink() and (root / "home").is_dir() and not (root / "home").is_symlink())
     require(all(sha((ROOT / k).read_bytes()) == digest for k, digest in PACKAGE_FILES.items()))
+    from research.system_one_recipient_opencode import scoped_run as transport
     from research.system_one_whole_handoff import run as helpers
 
-    root = Path(p["root"]).resolve(strict=True)
-    temps = {Path(tempfile.gettempdir()).resolve(), Path("/tmp").resolve()}
-    require(any(root != base and root.is_relative_to(base) for base in temps))
-    require(not root.is_symlink() and (root / "home").is_dir() and not (root / "home").is_symlink())
     before = sealed_inventory(root, p["inventory_sha256"], helpers.info)
     files = {name: helpers.item(root, p[name], 131072) for name in ("pickup", "system_one", "recipient")}
     pp, pick = files["pickup"]
@@ -142,7 +144,7 @@ def run(plan_path, plan_sha):
             stable()
             return raw
 
-        with tempfile.TemporaryDirectory(prefix="og-single-review-") as private:
+        with launcher_dir(approved_scratch) as private:
             scratch = Path(private)
             def get_view(raw):
                 fp = scratch / "actual-pickup"
@@ -163,10 +165,10 @@ def run(plan_path, plan_sha):
                 # Reuse the pinned transport/containment; supply only the distinct
                 # single-review callback assets that retain the actual child bytes.
                 callback_assets = Path(__file__).resolve().parent / "callback"
-                with patch.object(helpers.transport.host, "run", helpers.host_with_denial(root)), \
-                        patch.object(helpers.transport, "HERE", callback_assets):
-                    receipt = helpers.transport.run(fp, p["pins"]["system_one"], rp,
-                                                    p["recipient"][1], p["run_id"], "deliver")
+                with patch.object(transport.host, "run", helpers.host_with_denial(root)), \
+                        patch.object(transport, "HERE", callback_assets):
+                    receipt = scoped_call(approved_scratch, transport.run, fp, p["pins"]["system_one"], rp,
+                                          p["recipient"][1], p["run_id"], "deliver")
                 stable()
                 return receipt
 
@@ -186,11 +188,15 @@ def main(argv=None):
         parser.add_argument("--offline-synthetic", action="store_true", required=True)
         parser.add_argument("--plan", required=True, type=Path)
         parser.add_argument("--plan-sha256", required=True)
+        parser.add_argument("--scratch-base", required=True, type=Path, help="trusted parent: exact physical case directory")
+        parser.add_argument("--scratch-dev", required=True, type=int, help="trusted parent: pinned st_dev")
+        parser.add_argument("--scratch-ino", required=True, type=int, help="trusted parent: pinned st_ino")
         args = parser.parse_args(argv)
         if sys.platform != "darwin" or sys.version_info < (3, 11):
             result = public_launch_failure(Stage.PREFLIGHT, Reason.UNSUPPORTED_HOST)
         else:
-            result = run(args.plan, args.plan_sha256)
+            result = run(args.plan, args.plan_sha256, scratch_base=args.scratch_base,
+                         scratch_dev=args.scratch_dev, scratch_ino=args.scratch_ino)
     except subprocess.TimeoutExpired:
         result = public_launch_failure(Stage.EXECUTION, Reason.TIMEOUT)
     except BoundaryFailure as error:
