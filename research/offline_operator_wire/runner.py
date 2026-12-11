@@ -198,7 +198,16 @@ def main(argv=None):
         result = public_launch_failure(Stage.EXECUTION, reason)
     except (OSError, ValueError, ImportError, RuntimeError, TypeError, KeyError, OverflowError, RecursionError):
         result = public_launch_failure(Stage.EXECUTION, None)
-    print(wire(result).decode())
+    frame = wire(result) + b"\n"
+    # The intake decodes one exact UTF-8 frame, regardless of the host locale.
+    # A partial/failed write must never be paired with a successful exit.
+    try:
+        out = sys.stdout.buffer
+        if out.write(frame) != len(frame):
+            return 2
+        out.flush()
+    except OSError:
+        return 2
     return 2 if result["kind"] == "launch_failure" else 0
 
 
