@@ -1,0 +1,107 @@
+{
+  "accepted_module_pins": {
+    "research.p3_review_job_pickup.read": "b2b9575828be5bda692b0fc3f3aeeb848995126c9eb2d6e1cfc3b78e07b804f6",
+    "research.system_one_pickup_receive.receive": "af1cb8ed6d892a6847a661372e77159d2bb094440fa0dd2a97b0e07931dced52"
+  },
+  "authorizes_action": false,
+  "base": "79a07a681b36dbf6c247b80d566162f93b15f1db",
+  "cases": {
+    "exact_C3": {
+      "pickup_exit": 0,
+      "pickup_frame_bytes": 3146,
+      "receiver": {
+        "exit": 0,
+        "read_only_spool_sha_matched_frame": true,
+        "receiver_stdin_final_offset": 3146,
+        "status": "VERIFIED_PICKUP",
+        "stdout_bytes": 3380
+      },
+      "removed_final_lf_receiver": {
+        "exit": 2,
+        "read_only_spool_sha_matched_frame": true,
+        "receiver_stdin_final_offset": 3145,
+        "status": "WITHHELD_UNVERIFIED",
+        "stdout_bytes": 58
+      },
+      "whole_frame_including_single_lf_matched_frozen_pin": true
+    },
+    "foreign_same_job_text": {
+      "pickup_exit": 0,
+      "pickup_frame_bytes": 3149,
+      "receiver": {
+        "exit": 0,
+        "read_only_spool_sha_matched_frame": true,
+        "receiver_stdin_final_offset": 3149,
+        "status": "VERIFIED_PICKUP",
+        "stdout_bytes": 3384
+      },
+      "whole_frame_including_single_lf_matched_frozen_pin": true,
+      "wrong_enrollment_receiver": {
+        "exit": 2,
+        "read_only_spool_sha_matched_frame": true,
+        "receiver_stdin_final_offset": 3149,
+        "status": "WITHHELD_UNVERIFIED",
+        "stdout_bytes": 58
+      }
+    },
+    "later_C4": {
+      "pickup_exit": 0,
+      "pickup_frame_bytes": 246,
+      "receiver": {
+        "exit": 0,
+        "read_only_spool_sha_matched_frame": true,
+        "receiver_stdin_final_offset": 246,
+        "status": "CURRENT_EVIDENCE_UNAVAILABLE",
+        "stdout_bytes": 432
+      },
+      "whole_frame_including_single_lf_matched_frozen_pin": true
+    },
+    "publication_lag_C4": {
+      "pickup_exit": 0,
+      "pickup_frame_bytes": 246,
+      "receiver": {
+        "exit": 0,
+        "read_only_spool_sha_matched_frame": true,
+        "receiver_stdin_final_offset": 246,
+        "status": "CURRENT_EVIDENCE_UNAVAILABLE",
+        "stdout_bytes": 432
+      },
+      "whole_frame_including_single_lf_matched_frozen_pin": true
+    }
+  },
+  "fixture_job_inbox_source_and_other_bytes_unchanged": true,
+  "fixture_specific_frame_pins": {
+    "exact_C3": {
+      "actual_pickup_stdout_sha256": "3a96411cdbf90779cac9ffb74c3a13e39d929932003d2ea169840aeeb0d82624",
+      "before_producer_expected_frame_sha256": "3a96411cdbf90779cac9ffb74c3a13e39d929932003d2ea169840aeeb0d82624",
+      "receiver_enrollment_sha256": "2163e14f8a660cbd1ec840c993da81977425dcc232fb0a9169e44ff8eaa2e8a6"
+    },
+    "foreign_same_job_text": {
+      "actual_pickup_stdout_sha256": "7936726c46bdb57c5db1cf8dae16ee6a7bf862bbd6914e31643c9accfafb2d5a",
+      "before_producer_expected_frame_sha256": "7936726c46bdb57c5db1cf8dae16ee6a7bf862bbd6914e31643c9accfafb2d5a",
+      "receiver_enrollment_sha256": "16e7a342cf219ffcd246217489dd8c373f22652befb4121cfc482f185f84a01e"
+    },
+    "later_C4": {
+      "actual_pickup_stdout_sha256": "3583f7470311b733059ea404382adceaa22ea9823ed0bacb80671fb7caaf3cb0",
+      "before_producer_expected_frame_sha256": "3583f7470311b733059ea404382adceaa22ea9823ed0bacb80671fb7caaf3cb0",
+      "receiver_enrollment_sha256": "fa565942b2f6aa0e108cef1dcd8625287cbaff5f8833696acfa51db2965a6852"
+    },
+    "publication_lag_C4": {
+      "actual_pickup_stdout_sha256": "fbd6a715cf8c882cac981a27a4919ab9d3f6809ef6d88a3282cbf77b2d1c9c64",
+      "before_producer_expected_frame_sha256": "fbd6a715cf8c882cac981a27a4919ab9d3f6809ef6d88a3282cbf77b2d1c9c64",
+      "receiver_enrollment_sha256": "a55572a126adca5ac2968647572d31f69f409d20f268da11016e9b91bff3d5fa"
+    }
+  },
+  "foreign_valid_own_enrollment_not_target": true,
+  "historical_and_current_receipts_recomputed_from_four_independent_full_originals": true,
+  "host_enrollment_and_wire_pins_frozen_before_all_measured_producers": true,
+  "later_same_visible_words_do_not_supply_pending_old_cut": true,
+  "measured_operating_boundary": "kernel denied network and file writes to both CLI modules",
+  "native_join": false,
+  "producer_processes": 4,
+  "receiver_processes": 6,
+  "schema": "og.system-one-pickup-framed-handoff.author-observation/v1",
+  "stock_read_witnessed_genuine_C4_lag_behind_retained_C3_pointer": true,
+  "synthetic_only": true,
+  "valid_frames_passed_without_normalizing_or_extracting_fields": true
+}
