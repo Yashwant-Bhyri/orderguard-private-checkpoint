@@ -1,0 +1,29 @@
+{
+  "healthy": {
+    "asset": "44a8951630f62fe0585e65321324281ba8dab02a9cd9c8d87bcb2ce8d610479f",
+    "tag": "7f2707ea27795b76da1a072880f2bdadcc1a31a0be61999db4cdd9fa5c037e36",
+    "plan": "b5b6387316b2a7f7eac3750701f475c52a56e9f99e7a9a7ea076f58c23e457b8",
+    "root": "/synthetic-no-access/ceramics/azure",
+    "run": "ceramics-azure",
+    "seq": 6,
+    "head": "fe7d852ff4e5a0b1cd842779a6ce0d42972cc69462a3c524cd97b926766f5a89",
+    "pointer": "5b3133a83dba1132b42647ae8323b64cafd0f6d715f59e868d01d3db06527a0a",
+    "frontier": "3eae901859210ec097b868c5bcb8e8d3bdd7e2a4a758b4ed0c745d7f80013207",
+    "quote_rows": [
+      { "end": 14, "quote": "flow 16 L/s", "start": 3 },
+      { "end": 25, "quote": "Check ceramic air gate", "start": 3 }
+    ]
+  },
+  "lag": {
+    "asset": "ee9020d95ad92fa90d4cdcb0fb55c2d2da44976b291d66203858123cd6a8f000",
+    "tag": "e6deae882cfe3d8bc2ecff1d3666cdd8a7ca89ff69825e7f5936f491de02925d",
+    "plan": "249cb8fc04c812731d64904472a8f4ac5ec4dfe3ba05fa291e0069a8c986844b",
+    "root": "/synthetic-no-access/ceramics/amber",
+    "run": "ceramics-amber",
+    "seq": 8,
+    "head": "c11ff6a0a6c5854bab38ad0cbc04286cf9f7508e66c9c7f1dde10e39c3d4364b",
+    "pointer": "bceed7062d2339a8b5eff9c61c432a041787985ba3da0704e5d1aaab1f618bec",
+    "frontier": "c2916f8efe12abe6bce43379ba512c30324794eab6a881884b9d84fba4982807",
+    "published_seq": 6
+  }
+}
