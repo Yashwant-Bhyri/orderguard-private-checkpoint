@@ -1,0 +1,109 @@
+{
+  "actual_composed_candidate_invocations": 1,
+  "arms": {
+    "complete": {
+      "callbacks": 2,
+      "checks": {
+        "actual_no_lf_S1_stdout_equals_native_callback_and_recipient_ingress": true,
+        "current_stock_proof_is_same_C3_with_exact_dual_ranges_and_separate_history_not_shown": true,
+        "one_process_for_each_measured_role_and_one_separate_stock_read": true,
+        "protected_inputs_unchanged_no_attempt_count_inferred": true,
+        "real_tool_callback_fresh_and_only_one_native_call": true,
+        "same_fresh_run_and_exact_scoped_pending_identity": true,
+        "same_original_pre_advance_C3_pointer": true,
+        "stock_witness_about_exact_case": true,
+        "visible_terminal_exact_oracle_and_correlated_child_stdout_exit": true,
+        "whole_pickup_lf_framed_stdout_equals_frozen_and_full_S1_stdin": true
+      },
+      "current_ranges": [
+        [
+          11,
+          15,
+          "12 L"
+        ],
+        [
+          9,
+          28,
+          "calibrate north tap"
+        ]
+      ],
+      "expected_pickup_actual_capture_sha256": "f5f523d4bcb41555d255934a71129ea9cede85a9ab91ba3c944a1f3ba2b64077",
+      "expected_system_one_actual_callback_ingress_sha256": "9ba59eec76c4069697e03bdf7b51fcbcb7cd5834a944b391dd6fa5d2933c599e",
+      "expected_terminal_actual_visible_sha256": "6c1d1b6af03c8f3a77f2cc7b1052152114e1445293969167f81c30dcc6f8072a",
+      "measured": {
+        "measured_opencode_processes": 1,
+        "measured_pickups": 1,
+        "measured_portable_recipients": 1,
+        "measured_system_one_receivers": 1,
+        "separate_stock_source_witness_reads": 1
+      },
+      "pickup_bytes": 3121,
+      "protected_inventory_entries": 48,
+      "status": "VERIFIED_PICKUP",
+      "stock_published_seq": 6,
+      "stock_status": "RESOLVED",
+      "stock_writer_seq": 6,
+      "system_one_bytes": 3355,
+      "terminal_bytes": 1284,
+      "verdict": "PASS"
+    },
+    "lag": {
+      "callbacks": 2,
+      "checks": {
+        "actual_no_lf_S1_stdout_equals_native_callback_and_recipient_ingress": true,
+        "genuine_advanced_unpublished_lag_pending_no_old_or_current_proof": true,
+        "one_process_for_each_measured_role_and_one_separate_stock_read": true,
+        "protected_inputs_unchanged_no_attempt_count_inferred": true,
+        "real_tool_callback_fresh_and_only_one_native_call": true,
+        "same_fresh_run_and_exact_scoped_pending_identity": true,
+        "same_original_pre_advance_C3_pointer": true,
+        "stock_witness_about_exact_case": true,
+        "visible_terminal_exact_oracle_and_correlated_child_stdout_exit": true,
+        "whole_pickup_lf_framed_stdout_equals_frozen_and_full_S1_stdin": true
+      },
+      "current_ranges": [],
+      "expected_pickup_actual_capture_sha256": "b29ffde0cb3d3f6ef60461c76e089214ddfec2b1657ca3617c3a725efed1dfcd",
+      "expected_system_one_actual_callback_ingress_sha256": "06e1a21c38ddda4f0ac0f228ccc8c54b31135bc22f467d4a23203bac3d8da36d",
+      "expected_terminal_actual_visible_sha256": "89082b6f75e93b3c2bf434f1b44d1059cfd3e8a1c57bc694822610730c1634d6",
+      "measured": {
+        "measured_opencode_processes": 1,
+        "measured_pickups": 1,
+        "measured_portable_recipients": 1,
+        "measured_system_one_receivers": 1,
+        "separate_stock_source_witness_reads": 1
+      },
+      "pickup_bytes": 244,
+      "protected_inventory_entries": 48,
+      "status": "CURRENT_EVIDENCE_UNAVAILABLE",
+      "stock_published_seq": 6,
+      "stock_status": "PUBLICATION_LAG",
+      "stock_writer_seq": 8,
+      "system_one_bytes": 425,
+      "terminal_bytes": 431,
+      "verdict": "PASS"
+    }
+  },
+  "base": "7289165c628251eac8df0df22ca018711d04c6ef",
+  "candidate": "0bf939d6a50643bb47d067b40e6280b96719783a",
+  "candidate_source_sha256": "2535ba72cdc23d79176d055e9dd5b31bb051ac681496a1eed7bc16ce28fd4238",
+  "denied_operation_attempt_counts": null,
+  "exit": 0,
+  "fixture_plan_sha256": "c64f7310160dff227e64bda3df59133119a6de5a523e03a787f205d728d22f34",
+  "fresh_setup_only_stock_witnesses": {
+    "complete": "RESOLVED",
+    "lag": "PUBLICATION_LAG"
+  },
+  "independent_fixture_census_entries": 48,
+  "independent_protected_fixture_bytes_and_metadata_unchanged": true,
+  "measured_stage_totals": {
+    "measured_opencode_processes": 2,
+    "measured_pickups": 2,
+    "measured_portable_recipients": 2,
+    "measured_system_one_receivers": 2,
+    "separate_stock_source_witness_reads": 2
+  },
+  "native_callback_total": 4,
+  "original_candidate_stdout_sha256": "c5d4af2ba81b4add3072ade82ab986b372b8758acc82dd43e035526d5bcec62d",
+  "stderr_bytes": 0,
+  "verdict": "PASS"
+}
