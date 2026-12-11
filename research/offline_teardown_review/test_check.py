@@ -88,5 +88,35 @@ class ClassificationTests(unittest.TestCase):
             classify(BINDING, GOOD, "timed-out")
 
 
+class PidDomainDeltaTests(unittest.TestCase):
+    def check_pair(self, want, first, second, **changes):
+        older = (CHILD, first)
+        newer = (REUSED_PID, second)
+        for final in ((older, newer), (newer, older)):
+            with self.subTest(final=final, changes=changes):
+                observed = replace(GOOD, launched=(CHILD, REUSED_PID), final=final,
+                                   **changes)
+                self.assertEqual(tuple(classify(BINDING, observed)), (want, False))
+
+    def test_conflicting_live_instances_are_unknown(self):
+        self.check_pair("UNKNOWN", State.PRESENT, State.PRESENT)
+        self.check_pair("UNKNOWN", State.PRESENT, State.PRESENT,
+                        scratch_state=State.PRESENT)
+
+    def test_gone_and_present_is_legitimate_pid_reuse(self):
+        self.check_pair("RESIDUE", State.GONE, State.PRESENT)
+
+    def test_both_gone_require_complete_exact_proof(self):
+        self.check_pair("CLEAN", State.GONE, State.GONE)
+        self.check_pair("UNKNOWN", State.GONE, State.GONE, coverage_complete=False)
+        self.check_pair("UNKNOWN", State.GONE, State.GONE, scratch_state=State.UNKNOWN)
+
+    def test_binding_and_no_launch_controls(self):
+        self.check_pair("UNKNOWN", State.GONE, State.PRESENT,
+                        invocation=replace(BINDING, run_id="other-run"))
+        self.check_pair("UNKNOWN", State.GONE, State.PRESENT, scratch_id="other-scratch")
+        self.check_pair("UNKNOWN", State.GONE, State.PRESENT, no_launch_verified=True)
+
+
 if __name__ == "__main__":
     unittest.main()

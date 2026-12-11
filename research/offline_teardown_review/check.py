@@ -99,7 +99,17 @@ def classify(expected: Invocation, observed: Observation) -> Result:
     elif not _token(observed.scratch_id) or observed.scratch_id != expected.scratch_id:
         return _UNKNOWN
 
-    if observed.scratch_state is State.PRESENT or State.PRESENT in final.values():
+    # Two start identities cannot both be live at the closed boundary
+    # for the same PID in this boot/PID domain. Check before any residue.
+    present_slots = set()
+    for process, state in final.items():
+        if state is State.PRESENT:
+            slot = (process.boot_id, process.pid)
+            if slot in present_slots:
+                return _UNKNOWN
+            present_slots.add(slot)
+
+    if observed.scratch_state is State.PRESENT or present_slots:
         return _RESIDUE
 
     if (observed.coverage_complete and (enrolled or observed.no_launch_verified)
