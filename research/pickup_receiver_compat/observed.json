@@ -1,0 +1,22 @@
+{
+  "extracted_inner_proof": {
+    "input_sha256": "0b650fc17d5e9c4562a750618899e133659c30553cf033be9e6f8e1859962db2",
+    "status": 2,
+    "stdout_bytes": 0
+  },
+  "native_control": {
+    "input_sha256": "1e2431310febc42a82ed2d7dd1f378431e34af837fa6fea480c56cf22f27f001",
+    "status": 0,
+    "stdout_bytes": 635
+  },
+  "pickup_capture_exact": {
+    "input_sha256": "c5d9a47469925eaab123e3453d9e113ae8cc07f49bddde8994e1ef7481c43590",
+    "status": 2,
+    "stdout_bytes": 0
+  },
+  "pickup_capture_unavailable": {
+    "input_sha256": "963b4c3e86fc0ab00c2a5ab8a6c4ba851cf0ffae2e413dd3c4ad23893b088322",
+    "status": 2,
+    "stdout_bytes": 0
+  }
+}
