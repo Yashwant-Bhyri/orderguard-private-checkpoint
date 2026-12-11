@@ -9,7 +9,7 @@ _LIMIT = 128 * 1024
 _SHA = re.compile("[0-9a-f]{64}")
 _ID = re.compile("[A-Za-z0-9_.:/-]{1,128}")
 _ROLES = ("lineage", "pickup", "system_one", "callback", "recipient")
-_CASES = {"healthy", "lag", "foreign"}
+_TOPOLOGY = {"healthy": _ROLES, "lag": _ROLES, "foreign": ("callback", "recipient")}
 
 
 class EvidenceUnavailable(ValueError):
@@ -30,7 +30,8 @@ class Capture:
 
     binding: Binding
     role: str
-    process_instance: str
+    event_id: str
+    actor_instance: str
     observed_exit: int
     stdout: bytes
 
@@ -52,26 +53,29 @@ def assemble(binding, captures, *, inventory_after, teardown_receipt_sha256):
 
     check(type(binding) is Binding
           and _matches(binding.run, _ID)
-          and type(binding.case) is str and binding.case in _CASES
+          and type(binding.case) is str and binding.case in _TOPOLOGY
           and _matches(binding.plan_sha256, _SHA)
           and _matches(binding.inventory_sha256, _SHA)
           and _matches(inventory_after, _SHA) and inventory_after == binding.inventory_sha256
           and _matches(teardown_receipt_sha256, _SHA))
-    check(type(captures) is tuple and len(captures) == len(_ROLES))
-    frames, process_ids = [], set()
-    for role, capture in zip(_ROLES, captures):
+    roles = _TOPOLOGY[binding.case]
+    check(type(captures) is tuple and len(captures) == len(roles))
+    frames, event_ids = [], set()
+    for role, capture in zip(roles, captures):
         check(type(capture) is Capture and capture.role == role
               and type(capture.binding) is Binding and capture.binding == binding
-              and _matches(capture.process_instance, _ID)
-              and capture.process_instance not in process_ids
+              and _matches(capture.actor_instance, _ID)
+              and _matches(capture.event_id, _ID) and capture.event_id not in event_ids
               and type(capture.observed_exit) is int and 0 <= capture.observed_exit <= 255
               and type(capture.stdout) is bytes and len(capture.stdout) <= _LIMIT)
-        process_ids.add(capture.process_instance)
-        frames.append({"role": role, "process_instance": capture.process_instance,
+        event_ids.add(capture.event_id)
+        frames.append({"role": role, "actor_instance": capture.actor_instance, "event_id": capture.event_id,
                        "exit": capture.observed_exit, "length": len(capture.stdout),
                        "sha256": sha256(capture.stdout).hexdigest(),
                        "private_stdout_b64": b64encode(capture.stdout).decode("ascii")})
-    return json.dumps({"schema": "og.private-observations/v1",
+    return json.dumps({"schema": "og.private-observations/v2",
+                       "state": "observations_only",
+                       "not_applicable": [role for role in _ROLES if role not in roles],
                        "run": binding.run, "case": binding.case,
                        "plan_sha256": binding.plan_sha256,
                        "inventory_from": binding.inventory_sha256, "inventory_after": inventory_after,

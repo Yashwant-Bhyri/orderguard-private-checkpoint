@@ -14,9 +14,14 @@ wired; an output from it is a collection of observations, not acceptance.
   identity (not PID alone), limits, and wait/EOF evidence. Role stdout is
   evidence, never trusted metadata. The parent verifies ingress/egress
   linkage, chronology and each expected disposition separately; this format
-  does not verify them. If two logical roles share one process or a role
-  cannot be observed directly, stop and revise this draft schema with review;
-  do not invent a second process identity.
+  does not verify them. A supervisor can report two distinct role events for
+  the same actor without inventing another process. The foreign transport
+  control takes only callback and recipient; other roles are not applicable
+  rather than empty observations. The manifest must bind this exact
+  topology independently. Unobserved or truncated stages cannot be filled
+  with dummy rows. This serializer always labels its bytes observations_only,
+  even when all role slots are structurally present. It does not yet serialize
+  interrupted captures as a separate format.
 - The parent checks protected inventory before and after and links an
   independently verifiable teardown record after closing spawning. Missing,
   unknown or residue teardown is not acceptable completion. A valid-looking
