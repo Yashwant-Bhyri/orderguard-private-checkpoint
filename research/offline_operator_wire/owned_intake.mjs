@@ -108,7 +108,8 @@ function collect(command, timeoutMs, abort) {
 
 // One owner instance per persistent operator intake; pass a function that
 // calls the existing intake.begin(). Only an explicit run requests a launch.
-// cancel()/dispose() revoke pending delivery and return the reaping barrier.
+// cancel()/dispose() clear the panel synchronously and revoke delivery.
+// Their barrier is true only if the panel reset and process cleanup succeeded.
 // Returned statuses diagnose plumbing only; "delivered" is not verification.
 export function createOwnedOperatorIntake({ launch, begin, timeoutMs = 60_000 }) {
   const command = grants.get(launch);
@@ -117,12 +118,16 @@ export function createOwnedOperatorIntake({ launch, begin, timeoutMs = 60_000 })
     throw new TypeError("Invalid owner intake configuration");
   }
   grants.delete(launch);
-  let tail = Promise.resolve(), active, disposed = false, cleanup = true;
+  let tail = Promise.resolve(), active, disposal, disposed = false, cleanup = true;
   function retire() {
-    const prior = active;
+    const prior = active, draining = tail;
     active = undefined;
     prior?.abort();
-    return tail.then(() => cleanup);
+    // The persistent intake clears immediately and replaces the old token.
+    // Drop the replacement closure: clearing is not an owned launch.
+    let cleared = false;
+    try { cleared = typeof begin() === "function"; } catch { /* Report a failed reset. */ }
+    return draining.then(() => cleared && cleanup);
   }
   return Object.freeze({
     run() {
@@ -154,10 +159,15 @@ export function createOwnedOperatorIntake({ launch, begin, timeoutMs = 60_000 })
       tail = attempt;
       return attempt;
     },
-    cancel: retire,
+    cancel() {
+      return disposed ? disposal : retire();
+    },
     dispose() {
-      disposed = true;
-      return retire();
+      if (!disposed) {
+        disposed = true;
+        disposal = retire();
+      }
+      return disposal;
     },
   });
 }
