@@ -26,6 +26,29 @@ PINNED_BARE = {
 EXEC_PRIMITIVES = {"exec", "eval", "__import__", "import_module", "run_module", "run_path",
                    "spec_from_file_location", "SourceFileLoader", "Popen", "run", "copyfile"}
 MODULE_TOKEN = re.compile(r"research(?:\.[A-Za-z0-9_]+)+")
+REFERENCE_VERSION = (3, 12, 12, "final", 0)
+RUNTIME_REQUIRED = "static inventory requires final CPython 3.12.12"
+STDLIB_SOURCE = "sys.stdlib_module_names"
+
+
+class UnsupportedInterpreter(ValueError):
+    pass
+
+
+def classification_input(runtime):
+    version = tuple(runtime.version_info)
+    implementation = runtime.implementation.name
+    if implementation != "cpython" or version != REFERENCE_VERSION:
+        raise UnsupportedInterpreter(RUNTIME_REQUIRED)
+    names = getattr(runtime, "stdlib_module_names", None)
+    if type(names) is not frozenset or not names or not all(
+            type(n) is str and n.isascii() and n.isidentifier() for n in names):
+        raise UnsupportedInterpreter(RUNTIME_REQUIRED + " with a valid " + STDLIB_SOURCE)
+    ordered = sorted(names)
+    canonical = json.dumps(ordered, ensure_ascii=True, separators=(",", ":")).encode("ascii")
+    return ({"implementation": implementation, "version": ".".join(map(str, version[:3]))},
+            {"source": STDLIB_SOURCE, "module_names": ordered,
+             "module_names_sha256": hashlib.sha256(canonical).hexdigest()}, names)
 
 
 def git(*args):
@@ -35,6 +58,7 @@ def git(*args):
 def graph(ref, read=git):
     if not re.fullmatch("[a-f0-9]{40}", ref):
         raise ValueError("exact Git pin required")
+    interpreter, classification, stdlib_names = classification_input(sys)
     names = set(read("ls-tree", "-rz", "--name-only", ref, "--", "research", "python").decode().split("\0"))
     directories = {str(parent) for path in names if path for parent in PurePosixPath(path).parents}
     pending = deque(ROOTS)
@@ -56,7 +80,7 @@ def graph(ref, read=git):
             pending.extend(candidates)
         else:
             top = qualified.split(".")[0]
-            if not literal and top not in sys.stdlib_module_names and stem not in directories:
+            if not literal and top not in stdlib_names and stem not in directories:
                 external.add((path, line, qualified))
 
     while pending:
@@ -105,14 +129,23 @@ def graph(ref, read=git):
     def rows(source, name):
         return [{"path": path, "line": line, name: value} for path, line, value in sorted(source)]
 
-    return {"schema": "og.static-python-source-inventory/v1", "base": ref, "roots": list(ROOTS),
+    return {"schema": "og.static-python-source-inventory/v2", "base": ref, "roots": list(ROOTS),
+            "interpreter": interpreter, "stdlib_classification": classification,
             "status": "STATIC_ONLY_NOT_CLOSURE", "python_modules": sorted(scanned.values(), key=lambda x:x["path"]),
             "third_party_or_unresolved": rows(external, "import"), "review_edges": rows(boundary, "call"),
             "asset_literals_to_bind_separately": rows(assets, "literal")}
 
 
-if __name__ == "__main__":
+def main(argv=None):
     parser = argparse.ArgumentParser()
     parser.add_argument("--base", required=True)
-    args = parser.parse_args()
-    print(json.dumps(graph(args.base), indent=2, sort_keys=True))
+    args = parser.parse_args(argv)
+    try:
+        result = graph(args.base)
+    except UnsupportedInterpreter as exc:
+        parser.error(str(exc))
+    print(json.dumps(result, indent=2, sort_keys=True))
+
+
+if __name__ == "__main__":
+    main()
