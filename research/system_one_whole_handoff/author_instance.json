@@ -1,0 +1,132 @@
+{
+  "arms": {
+    "complete": {
+      "job_id": "align-complete-station",
+      "native": {
+        "callback_body_bytes": 3226,
+        "callback_body_sha256": "b1346f9612b455729c947cdfe3c57df4cab566bfd4365cbb2a28223c84da595f",
+        "callback_seen_tool_call_ids": [
+          "683b2d1b13567c9ae33652c6af6c0ee9"
+        ],
+        "native_call_ids": [
+          "683b2d1b13567c9ae33652c6af6c0ee9"
+        ],
+        "native_output_sha256": "b1346f9612b455729c947cdfe3c57df4cab566bfd4365cbb2a28223c84da595f",
+        "pid": 98409,
+        "ticket": "683b2d1b13567c9ae33652c6af6c0ee9"
+      },
+      "notice_id": "d5c7047f4c64e6fbc98f227d760798b21b032ef1bb3b964e5528ae0b52e4fc04",
+      "pickup": {
+        "ends_in_lf": true,
+        "pid": 98406,
+        "stdout_bytes": 3012,
+        "stdout_sha256": "734dfd4184dd0af48ef76d047b6c5f5bc6634ad79622b97254fe9fc35fa96cbf"
+      },
+      "recipient": {
+        "accepted_ingress_equal": true,
+        "exit": 0,
+        "ingress": {
+          "bytes_read": 3226,
+          "input_sha256": "b1346f9612b455729c947cdfe3c57df4cab566bfd4365cbb2a28223c84da595f",
+          "run_id": "9f6bb546ac26ede7878730a046d7e826"
+        },
+        "job_status": "pending",
+        "pid": 98421,
+        "quotes": [
+          "28 sheets",
+          "label trial packs"
+        ],
+        "status": "VERIFIED_PICKUP",
+        "stdout_sha256": "e9a3cef73ab3dbae635885722e1313f6e66528ba3362307823fc4eed6e74ef64"
+      },
+      "review": "pack-review",
+      "run_id": "9f6bb546ac26ede7878730a046d7e826",
+      "scope": {
+        "book": "complete-station",
+        "generation": "g9",
+        "tenant": "fictional-packing"
+      },
+      "stock": {
+        "packet_present": true,
+        "pointer_sha256": "f19506c2cfb528860ddf888d00cc4f3d15b1c6e42b930ec21472be8b66b06ea7",
+        "published_head": "52981fe32273e9a37822dd6ecc5c8b33b49ccd68ffbaa579e81b4dd73706129a",
+        "published_seq": 6,
+        "receipt_sha256": "c00e6ec9cab9cc6df14470a3077b8160c996ed030be2f65203a5a79c8ef198f5",
+        "status": "RESOLVED",
+        "writer_head": "52981fe32273e9a37822dd6ecc5c8b33b49ccd68ffbaa579e81b4dd73706129a",
+        "writer_seq": 6
+      },
+      "system_one": {
+        "ends_in_lf": false,
+        "pid": 98407,
+        "stdin_exact_match": true,
+        "stdin_offset_after_read": 3012,
+        "stdout_bytes": 3226,
+        "stdout_sha256": "b1346f9612b455729c947cdfe3c57df4cab566bfd4365cbb2a28223c84da595f"
+      }
+    },
+    "lag": {
+      "job_id": "align-lag-station",
+      "native": {
+        "callback_body_bytes": 401,
+        "callback_body_sha256": "cfa5b87293855ec44b2be0f7ff498dbb85f7e2e4f7220d9f1e3207275555c7c1",
+        "callback_seen_tool_call_ids": [
+          "d345d25a4fa2470aacb4ea060cd3a64c"
+        ],
+        "native_call_ids": [
+          "d345d25a4fa2470aacb4ea060cd3a64c"
+        ],
+        "native_output_sha256": "cfa5b87293855ec44b2be0f7ff498dbb85f7e2e4f7220d9f1e3207275555c7c1",
+        "pid": 98427,
+        "ticket": "d345d25a4fa2470aacb4ea060cd3a64c"
+      },
+      "notice_id": "ea2c86cb946c1931833622023c362292942bbd6766343a17edd0c77ac52aa855",
+      "pickup": {
+        "ends_in_lf": true,
+        "pid": 98424,
+        "stdout_bytes": 240,
+        "stdout_sha256": "01b44ee0b32720847daa995f6399add4b783f696b5c0a8e95484508059b56944"
+      },
+      "recipient": {
+        "accepted_ingress_equal": true,
+        "exit": 0,
+        "ingress": {
+          "bytes_read": 401,
+          "input_sha256": "cfa5b87293855ec44b2be0f7ff498dbb85f7e2e4f7220d9f1e3207275555c7c1",
+          "run_id": "ba63c2955d56f34931b0ad3a2aa6d6f3"
+        },
+        "job_status": "pending",
+        "pid": 98431,
+        "quotes": [],
+        "status": "CURRENT_EVIDENCE_UNAVAILABLE",
+        "stdout_sha256": "6f9088ea05690a7c250362432c8eb70deb2d3a5eb40e40c460c726af18af7c8e"
+      },
+      "review": "pack-review",
+      "run_id": "ba63c2955d56f34931b0ad3a2aa6d6f3",
+      "scope": {
+        "book": "lag-station",
+        "generation": "g9",
+        "tenant": "fictional-packing"
+      },
+      "stock": {
+        "packet_present": false,
+        "pointer_sha256": "64edf340c5b9f8ccf626c90fc0d6bf1f62e1d95ceb0b506072c9f3be42ca3d77",
+        "published_head": "171c30a0709c262f72fe8a25215a78475d3b6cd874587609ae83ef9201b948d5",
+        "published_seq": 6,
+        "receipt_sha256": null,
+        "status": "PUBLICATION_LAG",
+        "writer_head": "cbf5b8473add94f2ebc010df428d93f0f225a88c04c84e922715acbcb0cffe73",
+        "writer_seq": 8
+      },
+      "system_one": {
+        "ends_in_lf": false,
+        "pid": 98425,
+        "stdin_exact_match": true,
+        "stdin_offset_after_read": 240,
+        "stdout_bytes": 401,
+        "stdout_sha256": "cfa5b87293855ec44b2be0f7ff498dbb85f7e2e4f7220d9f1e3207275555c7c1"
+      }
+    }
+  },
+  "schema": "og.whole-handoff.author-instance/v1"
+}

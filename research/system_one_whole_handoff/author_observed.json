@@ -1,0 +1,62 @@
+{
+  "arms": {
+    "complete": {
+      "current_quotes": [
+        "28 sheets",
+        "label trial packs"
+      ],
+      "denied_operation_attempt_counts": null,
+      "displayed_current_cut": 6,
+      "fallback_counter": null,
+      "fixture_entries": 50,
+      "inventory_unchanged": true,
+      "job_status": "pending",
+      "native_callback_bytes": 3226,
+      "native_callbacks": 2,
+      "native_calls": 1,
+      "pickup_frame_bytes": 3012,
+      "published_seq": 6,
+      "recipient_ingress_bytes": 3226,
+      "stage_counts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "stock_status": "RESOLVED",
+      "system_one_consumed_bytes": 3012,
+      "system_one_view_bytes": 3226,
+      "visible_status": "VERIFIED_PICKUP",
+      "writer_seq": 6
+    },
+    "lag": {
+      "current_quotes": [],
+      "denied_operation_attempt_counts": null,
+      "displayed_current_cut": null,
+      "fallback_counter": null,
+      "fixture_entries": 50,
+      "inventory_unchanged": true,
+      "job_status": "pending",
+      "native_callback_bytes": 401,
+      "native_callbacks": 2,
+      "native_calls": 1,
+      "pickup_frame_bytes": 240,
+      "published_seq": 6,
+      "recipient_ingress_bytes": 401,
+      "stage_counts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "stock_status": "PUBLICATION_LAG",
+      "system_one_consumed_bytes": 240,
+      "system_one_view_bytes": 401,
+      "visible_status": "CURRENT_EVIDENCE_UNAVAILABLE",
+      "writer_seq": 8
+    }
+  },
+  "authorizes_action": false,
+  "real_model": false,
+  "schema": "og.whole-handoff.author-receipt/v1"
+}
