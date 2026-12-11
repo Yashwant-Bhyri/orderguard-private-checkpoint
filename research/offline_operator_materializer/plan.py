@@ -18,6 +18,7 @@ RUN = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.:/-]{0,127}")
 SHA = re.compile(r"[0-9a-f]{64}")
 ZERO = "0" * 64
 C1, C2, C3, C4 = 2, 4, 6, 8
+ADMITTED_TICK = 507
 MAX_JSON = 131072
 MAX_CENSUS = 512
 ROLE_NAMES = {"pickup", "system_one", "recipient", "layout", "frontier", "pointer", "memory_enrollment", "subscription"}
@@ -113,6 +114,13 @@ def relative(s):
     return PurePosixPath(s)
 
 
+def pickup_relative(s):
+    p = relative(s)
+    # Mirror stock pickup's enrolled_path depth, not an outer census limit.
+    need(len(p.parts) <= 6)
+    return p
+
+
 def scope(value):
     exact(value, "tenant book generation")
     need(all(token(v) for v in value.values()))
@@ -179,8 +187,8 @@ def identity(rows, path):
 def bind_paths(roles, paths, raw, rows, producer_home, p, source):
     sc, shard, owner = p["scope"], p["shard"], raw["memory_enrollment"]["producer"]
     for field, role in (("layout_path", "layout"), ("subscription_path", "subscription"), ("frontier_path", "frontier")):
-        need(producer_home / relative(p[field]) == paths[role])
-    job, inbox = (producer_home / relative(p[field]) for field in ("jobs_path", "inbox_path"))
+        need(producer_home / pickup_relative(p[field]) == paths[role])
+    job, inbox = (producer_home / pickup_relative(p[field]) for field in ("jobs_path", "inbox_path"))
     layout = exact(raw["layout"], "schema root_identity shards")
     need(layout["schema"] == "og.memory-book-shards.layout/v1"
          and wire(layout["root_identity"]) == wire(identity(rows, paths["layout"].parent))
@@ -202,6 +210,9 @@ def bind_paths(roles, paths, raw, rows, producer_home, p, source):
     for fn, name in ((writer, "writer"), (job, "jobs"), (inbox, "inbox")):
         need(fn.is_relative_to(producer_home))
         path_digest(rows, fn, expected[name])
+    # Mirror the fixed mode bits from stock inbox checks. The real owner/euid
+    # comparison belongs to the host; this function only sees census bytes.
+    need(not (rows[inbox][2] & 0o077) and not (rows[inbox.parent][2] & 0o022))
     need(len(set(paths.values()) | {writer, job, inbox, lock}) == len(paths) + 4)
 
 
@@ -340,7 +351,7 @@ def one(case, lag):
               "subscription_sha256 inbox_path jobs_path jobs_binding_sha256 frontier_path effective_tick notice_id "
               "pending completion completed_receipt_sha256 evidence_receipt_sha256")
     sc, tick = scope(p["scope"]), p["effective_tick"]
-    need(p["schema"] == "og.review-job-pickup.enrollment/v1" and uint(tick)
+    need(p["schema"] == "og.review-job-pickup.enrollment/v1" and type(tick) is int and tick == ADMITTED_TICK
          and all(token(p[k]) for k in ("job_id", "review", "dependency"))
          and type(p["shard"]) is str and bool(SHARD.fullmatch(p["shard"])) and p["review"] != p["dependency"]
          and p["layout_sha256"] == roles["layout"].blob.sha256

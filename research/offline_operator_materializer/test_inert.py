@@ -22,13 +22,12 @@ def freeze(obj, *, line=False):
     return Sealed(b, h(b))
 
 
-def case(label, lag, *, base_inode=None):
+def case(label, lag, *, base_inode=None, tick=507):
     """An explicit false host, declared observations and UTF-8 source oracles."""
     sc = {"tenant": "inert-workshop", "book": label, "generation": "r1"}
     root = "/inert-do-not-open/case-" + label
     loc = "/inert-do-not-open/custody/" + label + ".plan"
     run_id, review, leaf_key, who = "inert-run-" + label, "spacing-check", "depth", "lab-curator"
-    tick = 507
     start = base_inode if base_inode is not None else (400 if lag else 100)
     files = {"writer": h(("invented-writer-" + label).encode()), "jobs": h(("invented-job-" + label).encode()),
              "inbox": h(("invented-inbox-" + label).encode())}
