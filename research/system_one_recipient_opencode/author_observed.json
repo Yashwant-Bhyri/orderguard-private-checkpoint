@@ -1,0 +1,62 @@
+{
+  "ambiguous": {
+    "callbacks": 2,
+    "child_exit": null,
+    "child_started": false,
+    "input_bytes": 6292,
+    "native_calls": 1,
+    "retained_visible": 0,
+    "same_accepted_ingress": null,
+    "visible_status": "WITHHELD_UNVERIFIED"
+  },
+  "missing": {
+    "callbacks": 2,
+    "child_exit": null,
+    "child_started": false,
+    "input_bytes": 16,
+    "native_calls": 1,
+    "retained_visible": 0,
+    "same_accepted_ingress": null,
+    "visible_status": "WITHHELD_UNVERIFIED"
+  },
+  "retained": {
+    "callbacks": 3,
+    "child_exit": null,
+    "child_started": false,
+    "input_bytes": null,
+    "native_calls": 1,
+    "retained_visible": 1,
+    "same_accepted_ingress": null,
+    "visible_status": "WITHHELD_UNVERIFIED"
+  },
+  "unavailable": {
+    "callbacks": 2,
+    "child_exit": 0,
+    "child_started": true,
+    "input_bytes": 402,
+    "native_calls": 1,
+    "retained_visible": 0,
+    "same_accepted_ingress": true,
+    "visible_status": "CURRENT_EVIDENCE_UNAVAILABLE"
+  },
+  "verified": {
+    "callbacks": 2,
+    "child_exit": 0,
+    "child_started": true,
+    "input_bytes": 3145,
+    "native_calls": 1,
+    "retained_visible": 0,
+    "same_accepted_ingress": true,
+    "visible_status": "VERIFIED_PICKUP"
+  },
+  "wrong-call": {
+    "callbacks": 2,
+    "child_exit": null,
+    "child_started": false,
+    "input_bytes": null,
+    "native_calls": 1,
+    "retained_visible": 0,
+    "same_accepted_ingress": null,
+    "visible_status": "WITHHELD_UNVERIFIED"
+  }
+}
