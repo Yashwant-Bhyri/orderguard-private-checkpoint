@@ -1,6 +1,11 @@
 {
   "components": [
     {
+      "path": "research/offline_foreign_supervision/foreign_barrier.mjs",
+      "sha256": "b2becf9346512d099659b284af708b4b35b434ca96569d06a179d9aa519dcbc4",
+      "source": "f065c09caa34d9d9b3a01b982f13bc36c103a460"
+    },
+    {
       "path": "research/offline_operator_materializer/plan.py",
       "sha256": "fe221f94fa32237193bab18f255a5263db504c9923562b098895f8043b6fa541",
       "source": "8e62e01a831e4d56c4c358a51773b4d0082a88f6"
@@ -29,6 +34,11 @@
       "path": "research/offline_operator_wire/owned_intake.mjs",
       "sha256": "27cc7baa06172e117ba8a8044656089d796760e0af201d88cc149cfcb09d0b28",
       "source": "6fd65d000eaa7c6ba13f5713841540ddd12a7c3b"
+    },
+    {
+      "path": "research/offline_operator_wire/public_publish.mjs",
+      "sha256": "d6dfea925ed68653a93b9e34eecd6d9aec7a2023f19ad86e45e5fccbc1178faa",
+      "source": "645fab7cf140a1cd6a20382de7f3ae9af4c97ece"
     },
     {
       "path": "research/offline_operator_wire/review_evidence.py",
