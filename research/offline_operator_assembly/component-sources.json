@@ -1,0 +1,71 @@
+{
+  "components": [
+    {
+      "path": "research/offline_operator_package_tree/bootstrap.py",
+      "sha256": "d212f8736682a78d71d86b97f9e563b36d588cc136fbcd0b6c9d8259a25befaa",
+      "source": "74be38b27a880d9da99736fc2959a08771f15087"
+    },
+    {
+      "path": "research/offline_operator_package_tree/verify.py",
+      "sha256": "237519fe8ff48f38d2b30d96a3a894f721a4a9cb4b653fbe3583f72cc20d5273",
+      "source": "7f2fc2b06bf97642ec653b3629842812813e1f7c"
+    },
+    {
+      "path": "research/offline_operator_wire/COLD_START_DECISION.md",
+      "sha256": "cdc7dc7ab3c6b6066968fadc0664229f0cec943db5f4086d623d68d9d5f0f22a",
+      "source": "9d0f275b1661c37db7725d2d49c5b25ca7499d59"
+    },
+    {
+      "path": "research/offline_operator_wire/browser_intake.mjs",
+      "sha256": "448d118dd373aa51d7983c2f31d1942864d9fc22e32cb80d257df412aa881556",
+      "source": "8db48a191ddae0cd71224f02e057bde0d3c80da5"
+    },
+    {
+      "path": "research/offline_operator_wire/owned_intake.mjs",
+      "sha256": "27cc7baa06172e117ba8a8044656089d796760e0af201d88cc149cfcb09d0b28",
+      "source": "6fd65d000eaa7c6ba13f5713841540ddd12a7c3b"
+    },
+    {
+      "path": "research/offline_operator_wire/review_evidence.py",
+      "sha256": "995c097eab717aedaeebd79a26b458a14c43486a0d9f17fbe9905856f273b979",
+      "source": "1d6e8541e90d5445bf9e3efcfcc3c12b55ef8038"
+    },
+    {
+      "path": "research/offline_operator_wire/reviewer_ack.py",
+      "sha256": "8ae74541fbd3b2510e68deeb81dfd7d1778dc4c5177f544a2204df7f78eff5ae",
+      "source": "d065874163a71c4ad429c7961a52e5667002fa13"
+    },
+    {
+      "path": "research/offline_operator_wire/runner.py",
+      "sha256": "d156f704667626cf5a2c5fba58b05d217b7cebde8393bf1ff717b804b00f03dc",
+      "source": "15dbad49a31a1818f0dd50270926aa598c106f3f"
+    },
+    {
+      "path": "research/offline_operator_wire/scratch.py",
+      "sha256": "7caffbca47b00435e0a56611d7febf22d6ec4ca4d7522e859c273297c5497972",
+      "source": "15dbad49a31a1818f0dd50270926aa598c106f3f"
+    },
+    {
+      "path": "research/offline_operator_wire/synthetic_custody.py",
+      "sha256": "c5e043e6e96deb61a0ed0893963b794b0f49578160278b5a090b69ef4adcf7eb",
+      "source": "4fd165b0fa6bc7a86dae7b090145bac55ea08c89"
+    },
+    {
+      "path": "research/offline_process_supervision/barrier.mjs",
+      "sha256": "9236747c3eb0a37ce4e5c5dea467344bd4a8e59c55018eeedf4f402d4f7f6fdb",
+      "source": "bcf25e3e7039d9a25588611ea3184aba97c9554c"
+    },
+    {
+      "path": "research/offline_teardown_review/check.py",
+      "sha256": "c373537701ada6766b987b281641aa80f30535df2ba2c5f8610abf25ea142919",
+      "source": "d85b99ef5f3e3aa025f930c0caa536d3e8897da1"
+    },
+    {
+      "path": "research/system_one_recipient_opencode/scoped_run.py",
+      "sha256": "21a1382235e94b9904d5df4481230264d3a6ab9bff9bf953fcdde08fda3318da",
+      "source": "15dbad49a31a1818f0dd50270926aa598c106f3f"
+    }
+  ],
+  "schema": "og.reviewed-component-map/v1",
+  "scope": "source-parity-only"
+}
