@@ -42,3 +42,19 @@ The configured per-case scratch base and every nested temp directory must be
 bound to approved case roots. Runtime capture, cutoff, private persistence,
 real teardown, host identity, preparation, and execution approvals are all
 outstanding. Current tests exercise only in-memory synthetic records.
+
+## Private delivery acknowledgement prototype
+
+The already-authenticated supervisor selects the reviewer and starts exactly
+one bounded offer over the exact private receipt bytes. The reviewer verifies
+length and SHA-256 on the received private bytes *before* acknowledging. The
+supervisor then matches exact run, challenge, digest, byte length and directly
+authenticated peer. The in-memory one-use guard is
+`reviewer_ack.ReceiptAcknowledgement`; closing or expiry refuses later ACKs.
+No bytes, challenge or per-run private state goes into browser payloads, CLI
+output or Git. The supervisor must persist any separately approved delivery
+fact if restart recovery is required; this class itself supplies none.
+
+The prototype does not implement a channel, peer authentication, data sink,
+reviewer identity provisioning, durable retention, acceptance or host
+authorization. Do not use it with an identity copied from the offered receipt.
