@@ -1,0 +1,346 @@
+{
+  "actual_native_callback_observations": 19,
+  "actual_native_procs": 10,
+  "actual_native_tool_calls": 9,
+  "actual_outer_launches": 9,
+  "actual_recipient_children": 4,
+  "author_candidate": "00493f5773a625eaa45c8f36e25d17fe6f41948c",
+  "cases": {
+    "ambiguous": {
+      "independent_host_inputs_and_metadata_unchanged": true,
+      "process_exit": 0,
+      "stages": [
+        {
+          "actual_recipient_child": false,
+          "actual_recipient_exit": null,
+          "callback_bytes": 6816,
+          "checks": {
+            "actual_visible_display_equals_independent_oracle": true,
+            "ambiguous_not_treated_as_one_complete_current": true,
+            "callback_marks_real_tool_role": true,
+            "expected_callback_fresh_tool_id": true,
+            "expected_child_boundary": true,
+            "independent_fresh_expected_native_id": true,
+            "two_callbacks_accept_or_new_control_one_after_restart": true
+          },
+          "native_callbacks": 2,
+          "native_calls": 1,
+          "phase": "ambiguous",
+          "visible_status": "WITHHELD_UNVERIFIED"
+        }
+      ],
+      "status_checks": {
+        "kernel_network_policy_test_seen": true,
+        "phase_count_order": true,
+        "shape": true
+      },
+      "stderr_bytes": 0,
+      "verdict": "PASS"
+    },
+    "complete": {
+      "independent_host_inputs_and_metadata_unchanged": true,
+      "process_exit": 0,
+      "stages": [
+        {
+          "actual_current_ranges": [
+            [
+              11,
+              16,
+              "7,5 g"
+            ],
+            [
+              9,
+              27,
+              "vérifier le poids"
+            ]
+          ],
+          "actual_recipient_child": true,
+          "actual_recipient_exit": 0,
+          "callback_bytes": 3407,
+          "checks": {
+            "actual_callback_hash_and_length_equal_fixed_frame": true,
+            "actual_native_output_equals_fixed_frame_digest": true,
+            "actual_visible_display_equals_independent_oracle": true,
+            "callback_marks_real_tool_role": true,
+            "child_same_run_full_ingress_exit_and_stdout": true,
+            "expected_callback_fresh_tool_id": true,
+            "expected_child_boundary": true,
+            "independent_fresh_expected_native_id": true,
+            "two_callbacks_accept_or_new_control_one_after_restart": true
+          },
+          "native_callbacks": 2,
+          "native_calls": 1,
+          "phase": "deliver",
+          "visible_status": "VERIFIED_PICKUP"
+        }
+      ],
+      "status_checks": {
+        "kernel_network_policy_test_seen": true,
+        "phase_count_order": true,
+        "shape": true
+      },
+      "stderr_bytes": 0,
+      "verdict": "PASS"
+    },
+    "explicit_unavailable": {
+      "independent_host_inputs_and_metadata_unchanged": true,
+      "process_exit": 0,
+      "stages": [
+        {
+          "actual_recipient_child": true,
+          "actual_recipient_exit": 0,
+          "callback_bytes": 425,
+          "checks": {
+            "actual_callback_hash_and_length_equal_fixed_frame": true,
+            "actual_native_output_equals_fixed_frame_digest": true,
+            "actual_visible_display_equals_independent_oracle": true,
+            "callback_marks_real_tool_role": true,
+            "child_same_run_full_ingress_exit_and_stdout": true,
+            "expected_callback_fresh_tool_id": true,
+            "expected_child_boundary": true,
+            "independent_fresh_expected_native_id": true,
+            "two_callbacks_accept_or_new_control_one_after_restart": true
+          },
+          "explicit_pending_unavailable_no_history_or_proof": true,
+          "native_callbacks": 2,
+          "native_calls": 1,
+          "phase": "deliver",
+          "visible_status": "CURRENT_EVIDENCE_UNAVAILABLE"
+        }
+      ],
+      "status_checks": {
+        "kernel_network_policy_test_seen": true,
+        "phase_count_order": true,
+        "shape": true
+      },
+      "stderr_bytes": 0,
+      "verdict": "PASS"
+    },
+    "foreign_against_target": {
+      "independent_host_inputs_and_metadata_unchanged": true,
+      "process_exit": 0,
+      "stages": [
+        {
+          "actual_recipient_child": false,
+          "actual_recipient_exit": null,
+          "callback_bytes": 3377,
+          "checks": {
+            "actual_callback_hash_and_length_equal_fixed_frame": true,
+            "actual_native_output_equals_fixed_frame_digest": true,
+            "actual_visible_display_equals_independent_oracle": true,
+            "callback_marks_real_tool_role": true,
+            "expected_callback_fresh_tool_id": true,
+            "expected_child_boundary": true,
+            "independent_fresh_expected_native_id": true,
+            "two_callbacks_accept_or_new_control_one_after_restart": true
+          },
+          "native_callbacks": 2,
+          "native_calls": 1,
+          "phase": "deliver",
+          "visible_status": "WITHHELD_UNVERIFIED"
+        }
+      ],
+      "status_checks": {
+        "kernel_network_policy_test_seen": true,
+        "phase_count_order": true,
+        "shape": true
+      },
+      "stderr_bytes": 0,
+      "verdict": "PASS"
+    },
+    "foreign_bytes_pinned_against_target": {
+      "independent_host_inputs_and_metadata_unchanged": true,
+      "process_exit": 0,
+      "stages": [
+        {
+          "actual_recipient_child": true,
+          "actual_recipient_exit": 2,
+          "callback_bytes": 3377,
+          "checks": {
+            "actual_callback_hash_and_length_equal_fixed_frame": true,
+            "actual_native_output_equals_fixed_frame_digest": true,
+            "actual_visible_display_equals_independent_oracle": true,
+            "callback_marks_real_tool_role": true,
+            "child_same_run_full_ingress_exit_and_stdout": true,
+            "expected_callback_fresh_tool_id": true,
+            "expected_child_boundary": true,
+            "independent_fresh_expected_native_id": true,
+            "two_callbacks_accept_or_new_control_one_after_restart": true
+          },
+          "native_callbacks": 2,
+          "native_calls": 1,
+          "phase": "deliver",
+          "visible_status": "WITHHELD_UNVERIFIED"
+        }
+      ],
+      "status_checks": {
+        "kernel_network_policy_test_seen": true,
+        "phase_count_order": true,
+        "shape": true
+      },
+      "stderr_bytes": 0,
+      "verdict": "PASS"
+    },
+    "foreign_own": {
+      "independent_host_inputs_and_metadata_unchanged": true,
+      "process_exit": 0,
+      "stages": [
+        {
+          "actual_current_ranges": [
+            [
+              11,
+              16,
+              "7,5 g"
+            ],
+            [
+              9,
+              27,
+              "vérifier le poids"
+            ]
+          ],
+          "actual_recipient_child": true,
+          "actual_recipient_exit": 0,
+          "callback_bytes": 3377,
+          "checks": {
+            "actual_callback_hash_and_length_equal_fixed_frame": true,
+            "actual_native_output_equals_fixed_frame_digest": true,
+            "actual_visible_display_equals_independent_oracle": true,
+            "callback_marks_real_tool_role": true,
+            "child_same_run_full_ingress_exit_and_stdout": true,
+            "expected_callback_fresh_tool_id": true,
+            "expected_child_boundary": true,
+            "independent_fresh_expected_native_id": true,
+            "two_callbacks_accept_or_new_control_one_after_restart": true
+          },
+          "native_callbacks": 2,
+          "native_calls": 1,
+          "phase": "deliver",
+          "visible_status": "VERIFIED_PICKUP"
+        }
+      ],
+      "status_checks": {
+        "kernel_network_policy_test_seen": true,
+        "phase_count_order": true,
+        "shape": true
+      },
+      "stderr_bytes": 0,
+      "verdict": "PASS"
+    },
+    "missing": {
+      "independent_host_inputs_and_metadata_unchanged": true,
+      "process_exit": 0,
+      "stages": [
+        {
+          "actual_recipient_child": false,
+          "actual_recipient_exit": null,
+          "callback_bytes": 16,
+          "checks": {
+            "actual_visible_display_equals_independent_oracle": true,
+            "callback_marks_real_tool_role": true,
+            "expected_callback_fresh_tool_id": true,
+            "expected_child_boundary": true,
+            "independent_fresh_expected_native_id": true,
+            "runtime_saw_no_enrolled_view_not_unavailable": true,
+            "two_callbacks_accept_or_new_control_one_after_restart": true
+          },
+          "native_callbacks": 2,
+          "native_calls": 1,
+          "phase": "missing",
+          "visible_status": "WITHHELD_UNVERIFIED"
+        }
+      ],
+      "status_checks": {
+        "kernel_network_policy_test_seen": true,
+        "phase_count_order": true,
+        "shape": true
+      },
+      "stderr_bytes": 0,
+      "verdict": "PASS"
+    },
+    "retained": {
+      "independent_host_inputs_and_metadata_unchanged": true,
+      "process_exit": 0,
+      "stages": [
+        {
+          "actual_recipient_child": false,
+          "actual_recipient_exit": null,
+          "callback_bytes": 3407,
+          "checks": {
+            "actual_callback_hash_and_length_equal_fixed_frame": true,
+            "actual_native_output_equals_fixed_frame_digest": true,
+            "actual_visible_display_equals_independent_oracle": true,
+            "callback_marks_real_tool_role": true,
+            "expected_callback_fresh_tool_id": true,
+            "expected_child_boundary": true,
+            "independent_fresh_expected_native_id": true,
+            "two_callbacks_accept_or_new_control_one_after_restart": true
+          },
+          "native_callbacks": 2,
+          "native_calls": 1,
+          "phase": "seed",
+          "visible_status": "WITHHELD_UNVERIFIED"
+        },
+        {
+          "actual_recipient_child": false,
+          "actual_recipient_exit": null,
+          "callback_bytes": null,
+          "checks": {
+            "actual_visible_display_equals_independent_oracle": true,
+            "callback_marks_real_tool_role": true,
+            "expected_child_boundary": true,
+            "old_native_id_seen_but_no_new_call": true,
+            "two_callbacks_accept_or_new_control_one_after_restart": true
+          },
+          "native_callbacks": 1,
+          "native_calls": 0,
+          "phase": "retained",
+          "visible_status": "WITHHELD_UNVERIFIED"
+        }
+      ],
+      "status_checks": {
+        "kernel_network_policy_test_seen": true,
+        "phase_count_order": true,
+        "real_new_process_for_retained": true,
+        "shape": true
+      },
+      "stderr_bytes": 0,
+      "verdict": "PASS"
+    },
+    "wrong-call": {
+      "independent_host_inputs_and_metadata_unchanged": true,
+      "process_exit": 0,
+      "stages": [
+        {
+          "actual_recipient_child": false,
+          "actual_recipient_exit": null,
+          "callback_bytes": null,
+          "checks": {
+            "actual_native_output_equals_fixed_frame_digest": true,
+            "actual_visible_display_equals_independent_oracle": true,
+            "callback_marks_real_tool_role": true,
+            "expected_callback_fresh_tool_id": true,
+            "expected_child_boundary": true,
+            "independent_fresh_expected_native_id": true,
+            "two_callbacks_accept_or_new_control_one_after_restart": true
+          },
+          "native_callbacks": 2,
+          "native_calls": 1,
+          "phase": "wrong-call",
+          "visible_status": "WITHHELD_UNVERIFIED"
+        }
+      ],
+      "status_checks": {
+        "kernel_network_policy_test_seen": true,
+        "phase_count_order": true,
+        "shape": true
+      },
+      "stderr_bytes": 0,
+      "verdict": "PASS"
+    }
+  },
+  "frozen_fixture_sha256": "5d7a8a28b47f59b62ae2ec5f481cb67c5b7bc0d4302ee86604b66e5dcb5cb80d",
+  "independent_fixture_entries_checked_per_invocation": 19,
+  "network_and_file_write_boundary": "kernel no network; kernel runtime write exception confined to disposable scratch",
+  "no_direct_zero_attempt_access_trace_claimed": true,
+  "verdict": "PASS"
+}
