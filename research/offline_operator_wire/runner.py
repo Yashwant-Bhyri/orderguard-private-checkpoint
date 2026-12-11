@@ -57,14 +57,14 @@ def read_plan(path, expected):
     return p
 
 
-def compose(pins, pickup, system_one, callback, enrollment, run_id):
+def compose(pins, pickup, system_one, callback, enrollment, run_id, *, require_raw=False):
     """Drive one selected job; testable with inert stages, no wrapper fallback."""
     public = None
 
     def receive(frame):
         nonlocal public
         actual = callback(frame)
-        body, public = terminal_result(frame, run_id, enrollment, actual)
+        body, public = terminal_result(frame, run_id, enrollment, actual, require_raw=require_raw)
         return body
 
     deliver_one(pins, pickup, system_one, receive)
@@ -142,13 +142,17 @@ def run(plan_path, plan_sha):
             def get_callback(raw):
                 fp = scratch / "actual-system-one"
                 fp.write_bytes(raw)
-                with patch.object(helpers.transport.host, "run", helpers.host_with_denial(root)):
+                # Reuse the pinned transport/containment; supply only the distinct
+                # single-review callback assets that retain the actual child bytes.
+                callback_assets = Path(__file__).resolve().parent / "callback"
+                with patch.object(helpers.transport.host, "run", helpers.host_with_denial(root)), \
+                        patch.object(helpers.transport, "HERE", callback_assets):
                     receipt = helpers.transport.run(fp, p["pins"]["system_one"], rp,
                                                     p["recipient"][1], p["run_id"], "deliver")
                 stable()
                 return receipt
 
-            return compose(WirePins(**p["pins"]), get_pickup, get_view, get_callback, enrollment, p["run_id"])
+            return compose(WirePins(**p["pins"]), get_pickup, get_view, get_callback, enrollment, p["run_id"], require_raw=True)
     finally:
         stable()
 

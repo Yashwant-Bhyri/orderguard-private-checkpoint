@@ -1,4 +1,5 @@
 """Trust the single fresh child's exit, not a synthesized wrapper display."""
+import base64
 import hashlib
 import json
 import unicodedata
@@ -32,7 +33,7 @@ def _quote_ok(text):
     )
 
 
-def terminal_result(frame, run_id, enrollment, transport):
+def terminal_result(frame, run_id, enrollment, transport, *, require_raw=False):
     """Return (child bytes proven by recorded digest, public card).
 
     Call only with the actual receipt from the launcher-controlled transport
@@ -40,12 +41,12 @@ def terminal_result(frame, run_id, enrollment, transport):
     This checks binding, not authenticity of an offered dict.
     """
     try:
-        return _terminal(frame, run_id, enrollment, transport)
+        return _terminal(frame, run_id, enrollment, transport, require_raw)
     except (TypeError, ValueError, KeyError, UnicodeError, RecursionError, OverflowError):
         raise BoundaryFailure("TERMINAL_RESULT_UNVERIFIED") from None
 
 
-def _terminal(frame, run_id, enrollment, transport):
+def _terminal(frame, run_id, enrollment, transport, require_raw):
     _need(type(frame) is bytes and 0 < len(frame) <= MAX_FRAME and not frame.endswith(b"\n"))
     _need(type(run_id) is str and bool(run_id)
           and enrollment["run_id"] == transport["run_id"] == run_id)
@@ -70,10 +71,19 @@ def _terminal(frame, run_id, enrollment, transport):
     _need(type(display) is dict and stage["display"] == display)
     raw = json.dumps(display, sort_keys=True, ensure_ascii=False, separators=(",", ":"),
                      allow_nan=False).encode()
+    if require_raw:
+        encoded = child["raw_stdout_b64"]
+        _need(type(encoded) is str and len(encoded) <= 4 * ((MAX_FRAME + 2) // 3)
+              and child["ticket"] == ticket and _uint(child["pid"]) and child["pid"] > 0
+              and _uint(child["stdout_bytes"]) and _uint(child["accepted_ingress_bytes"]))
+        captured = base64.b64decode(encoded, validate=True)
+        _need(captured == raw and len(captured) == child["stdout_bytes"])
+        raw = captured
     _need(0 < len(raw) <= MAX_FRAME and child["stdout_sha256"] == _sha(raw))
     code = child["exit"]
     _need(type(code) is int)
     if code == 2 and display == REFUSAL and display["authorizes_action"] is False:
+        _need(not require_raw or child["accepted_ingress_bytes"] == 0)
         return raw, {"headline": "Evidence withheld."}
     _need(code == 0 and child["accepted_ingress_equal"] is True
           and enrollment["wire_sha256"] == _sha(frame)
@@ -82,6 +92,7 @@ def _terminal(frame, run_id, enrollment, transport):
           and display["authorizes_action"] is False
           and all(display[key] == enrollment[key] for key in IDENTITY)
           and display["status"] == enrollment["status"])
+    _need(not require_raw or child["accepted_ingress_bytes"] == len(frame))
     if display["status"] == "CURRENT_EVIDENCE_UNAVAILABLE":
         _need(display.keys() == BASE | {"message"} and display["message"] == "current evidence unavailable")
         return raw, {"headline": "Pending · current evidence unavailable."}
