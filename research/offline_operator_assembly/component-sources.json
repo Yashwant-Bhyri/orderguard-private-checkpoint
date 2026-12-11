@@ -1,6 +1,11 @@
 {
   "components": [
     {
+      "path": "research/offline_operator_materializer/plan.py",
+      "sha256": "fe221f94fa32237193bab18f255a5263db504c9923562b098895f8043b6fa541",
+      "source": "8e62e01a831e4d56c4c358a51773b4d0082a88f6"
+    },
+    {
       "path": "research/offline_operator_package_tree/bootstrap.py",
       "sha256": "d212f8736682a78d71d86b97f9e563b36d588cc136fbcd0b6c9d8259a25befaa",
       "source": "74be38b27a880d9da99736fc2959a08771f15087"
