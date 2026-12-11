@@ -53,3 +53,22 @@ export function replaceOperatorCard(container, result) {
   }
   container.replaceChildren(text("p", "No validated result."));
 }
+
+// Connect asynchronous results only through this per-container controller.
+// Token identities are local, not a public run ID or source of authority.
+export function createOperatorSurface(container) {
+  let active;
+  return Object.freeze({
+    begin() {
+      active = Symbol();
+      container.replaceChildren();
+      return active;
+    },
+    complete(token, result) {
+      if (active === undefined || token !== active) return false;
+      active = undefined;
+      replaceOperatorCard(container, result);
+      return true;
+    },
+  });
+}

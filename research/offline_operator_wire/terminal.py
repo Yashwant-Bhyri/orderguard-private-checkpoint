@@ -10,6 +10,7 @@ REFUSAL = {"authorizes_action": False, "status": "WITHHELD_UNVERIFIED"}
 BASE = set("schema scope review job_id notice_id job_status status evidence_only authorizes_action".split())
 IDENTITY = ("scope", "review", "job_id", "notice_id")
 MAX_FRAME = 65536
+MAX_CLIENT_INTEGER = 2**53 - 1
 
 
 def _need(ok):
@@ -100,7 +101,8 @@ def _terminal(frame, run_id, enrollment, transport, require_raw):
           and display["current_cut"] == enrollment["current_cut"] and display["required"] == enrollment["required"])
     cut, rows = display["current_cut"], display["required"]
     seq, tick = cut["committed_seq"], cut["effective_tick"]
-    _need(_uint(seq) and seq > 0 and _uint(tick) and type(rows) is list and len(rows) == 2)
+    _need(_uint(seq) and 0 < seq <= MAX_CLIENT_INTEGER
+          and _uint(tick) and tick <= MAX_CLIENT_INTEGER and type(rows) is list and len(rows) == 2)
     spans = []
     for row in rows:
         start, end, quote = row["start"], row["end"], row["quote"]
