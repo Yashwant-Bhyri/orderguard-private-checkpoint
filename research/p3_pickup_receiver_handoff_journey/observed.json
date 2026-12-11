@@ -1,0 +1,146 @@
+{
+  "actual_pickup_source_sha256": "b2b9575828be5bda692b0fc3f3aeeb848995126c9eb2d6e1cfc3b78e07b804f6",
+  "actual_receiver_source_sha256": "af1cb8ed6d892a6847a661372e77159d2bb094440fa0dd2a97b0e07931dced52",
+  "author_journey_commit": "db81593444e5899df9fa69e80ed6c51115a0c319",
+  "author_journey_not_executed": true,
+  "author_journey_source_sha256": "bf4e35c16cf9f729590229719c0f386b017ce994bda8693567b514b0bb4be527",
+  "base": "79a07a681b36dbf6c247b80d566162f93b15f1db",
+  "census_entries_unchanged_each_stage": 73,
+  "pickup": {
+    "exact": {
+      "actual_exact_full_frame_and_final_lf": true,
+      "exit": 0,
+      "fixture_unchanged": true,
+      "stderr_bytes": 0,
+      "stdout_bytes": 3019,
+      "stock_source_witness": "RESOLVED"
+    },
+    "lag": {
+      "actual_exact_full_frame_and_final_lf": true,
+      "exit": 0,
+      "fixture_unchanged": true,
+      "stderr_bytes": 0,
+      "stdout_bytes": 240,
+      "stock_source_witness": "PUBLICATION_LAG"
+    },
+    "later": {
+      "actual_exact_full_frame_and_final_lf": true,
+      "exit": 0,
+      "fixture_unchanged": true,
+      "stderr_bytes": 0,
+      "stdout_bytes": 240,
+      "stock_source_witness": "PUBLISHED_LATER_EQUAL_WORDS"
+    },
+    "peer": {
+      "actual_exact_full_frame_and_final_lf": true,
+      "exit": 0,
+      "fixture_unchanged": true,
+      "stderr_bytes": 0,
+      "stdout_bytes": 3019,
+      "stock_source_witness": "RESOLVED"
+    }
+  },
+  "pickup_isolated_from_receiver_and_other_fixture_state": true,
+  "pickup_process_count": 4,
+  "pins_frozen_before_first_measured_child": true,
+  "receiver": {
+    "exact": {
+      "changed_source_is_exact_current_leaf": true,
+      "current_required_ranges": [
+        [
+          11,
+          16,
+          "24 mm"
+        ],
+        [
+          9,
+          27,
+          "align shelf braces"
+        ]
+      ],
+      "evidence_only_no_action": true,
+      "exact_expected_view": true,
+      "exit": 0,
+      "fixture_unchanged": true,
+      "historical_completion_separate": true,
+      "historical_leaf_quote": "32 mm",
+      "received_exact_producer_frame": true,
+      "status": "VERIFIED_PICKUP",
+      "stderr_bytes": 0,
+      "stdin_bytes": 3019,
+      "stdout_bytes": 3232
+    },
+    "lag": {
+      "exact_expected_view": true,
+      "exit": 0,
+      "fixture_unchanged": true,
+      "pending_no_history_or_evidence": true,
+      "received_exact_producer_frame": true,
+      "status": "CURRENT_EVIDENCE_UNAVAILABLE",
+      "stderr_bytes": 0,
+      "stdin_bytes": 240,
+      "stdout_bytes": 405
+    },
+    "later": {
+      "exact_expected_view": true,
+      "exit": 0,
+      "fixture_unchanged": true,
+      "pending_no_history_or_evidence": true,
+      "received_exact_producer_frame": true,
+      "status": "CURRENT_EVIDENCE_UNAVAILABLE",
+      "stderr_bytes": 0,
+      "stdin_bytes": 240,
+      "stdout_bytes": 405
+    },
+    "peer_offered_to_target": {
+      "exact_expected_view": true,
+      "exit": 2,
+      "fixture_unchanged": true,
+      "received_exact_producer_frame": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdin_bytes": 3019,
+      "stdout_bytes": 58
+    },
+    "peer_own": {
+      "changed_source_is_exact_current_leaf": true,
+      "current_required_ranges": [
+        [
+          11,
+          16,
+          "24 mm"
+        ],
+        [
+          9,
+          27,
+          "align shelf braces"
+        ]
+      ],
+      "evidence_only_no_action": true,
+      "exact_expected_view": true,
+      "exit": 0,
+      "fixture_unchanged": true,
+      "historical_completion_separate": true,
+      "historical_leaf_quote": "32 mm",
+      "received_exact_producer_frame": true,
+      "status": "VERIFIED_PICKUP",
+      "stderr_bytes": 0,
+      "stdin_bytes": 3019,
+      "stdout_bytes": 3232
+    },
+    "peer_wire_pin_matches_but_target_scope_retained": {
+      "exact_expected_view": true,
+      "exit": 2,
+      "fixture_unchanged": true,
+      "received_exact_producer_frame": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdin_bytes": 3019,
+      "stdout_bytes": 58
+    }
+  },
+  "receiver_denied_producer_state_reads": true,
+  "receiver_process_count": 6,
+  "stage_boundary": "all measured stages kernel no writes/network; only earlier independent synthetic setup writes",
+  "verdict": "PASS"
+}

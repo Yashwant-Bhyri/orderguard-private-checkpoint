@@ -1,0 +1,173 @@
+{
+  "actual_pickup_source_sha256": "b2b9575828be5bda692b0fc3f3aeeb848995126c9eb2d6e1cfc3b78e07b804f6",
+  "actual_receiver_source_sha256": "af1cb8ed6d892a6847a661372e77159d2bb094440fa0dd2a97b0e07931dced52",
+  "author_journey_commit": "db81593444e5899df9fa69e80ed6c51115a0c319",
+  "author_journey_not_executed": true,
+  "author_journey_source_sha256": "bf4e35c16cf9f729590229719c0f386b017ce994bda8693567b514b0bb4be527",
+  "base": "79a07a681b36dbf6c247b80d566162f93b15f1db",
+  "census_entries_unchanged_each_stage": 73,
+  "pickup": {
+    "exact": {
+      "actual_exact_full_frame_and_final_lf": true,
+      "exit": 0,
+      "fixture_unchanged": true,
+      "stderr_bytes": 0,
+      "stdout_bytes": 3019,
+      "stock_source_witness": "RESOLVED"
+    },
+    "lag": {
+      "actual_exact_full_frame_and_final_lf": true,
+      "exit": 0,
+      "fixture_unchanged": true,
+      "stderr_bytes": 0,
+      "stdout_bytes": 240,
+      "stock_source_witness": "PUBLICATION_LAG"
+    },
+    "later": {
+      "actual_exact_full_frame_and_final_lf": true,
+      "exit": 0,
+      "fixture_unchanged": true,
+      "stderr_bytes": 0,
+      "stdout_bytes": 240,
+      "stock_source_witness": "PUBLISHED_LATER_EQUAL_WORDS"
+    },
+    "peer": {
+      "actual_exact_full_frame_and_final_lf": true,
+      "exit": 0,
+      "fixture_unchanged": true,
+      "stderr_bytes": 0,
+      "stdout_bytes": 3019,
+      "stock_source_witness": "RESOLVED"
+    }
+  },
+  "pickup_isolated_from_receiver_and_other_fixture_state": true,
+  "pickup_process_count": 4,
+  "pins_frozen_before_first_measured_child": true,
+  "receiver": {
+    "exact": {
+      "changed_source_is_exact_current_leaf": true,
+      "current_required_ranges": [
+        [
+          11,
+          16,
+          "24 mm"
+        ],
+        [
+          9,
+          27,
+          "align shelf braces"
+        ]
+      ],
+      "evidence_only_no_action": true,
+      "exact_expected_view": true,
+      "exit": 0,
+      "fixture_unchanged": true,
+      "historical_completion_separate": true,
+      "historical_leaf_quote": "32 mm",
+      "received_exact_producer_frame": true,
+      "status": "VERIFIED_PICKUP",
+      "stderr_bytes": 0,
+      "stdin_bytes": 3019,
+      "stdout_bytes": 3232
+    },
+    "lag": {
+      "exact_expected_view": true,
+      "exit": 0,
+      "fixture_unchanged": true,
+      "pending_no_history_or_evidence": true,
+      "received_exact_producer_frame": true,
+      "status": "CURRENT_EVIDENCE_UNAVAILABLE",
+      "stderr_bytes": 0,
+      "stdin_bytes": 240,
+      "stdout_bytes": 405
+    },
+    "later": {
+      "exact_expected_view": true,
+      "exit": 0,
+      "fixture_unchanged": true,
+      "pending_no_history_or_evidence": true,
+      "received_exact_producer_frame": true,
+      "status": "CURRENT_EVIDENCE_UNAVAILABLE",
+      "stderr_bytes": 0,
+      "stdin_bytes": 240,
+      "stdout_bytes": 405
+    },
+    "peer_offered_to_target": {
+      "exact_expected_view": true,
+      "exit": 2,
+      "fixture_unchanged": true,
+      "received_exact_producer_frame": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdin_bytes": 3019,
+      "stdout_bytes": 58
+    },
+    "peer_own": {
+      "changed_source_is_exact_current_leaf": true,
+      "current_required_ranges": [
+        [
+          11,
+          16,
+          "24 mm"
+        ],
+        [
+          9,
+          27,
+          "align shelf braces"
+        ]
+      ],
+      "evidence_only_no_action": true,
+      "exact_expected_view": true,
+      "exit": 0,
+      "fixture_unchanged": true,
+      "historical_completion_separate": true,
+      "historical_leaf_quote": "32 mm",
+      "received_exact_producer_frame": true,
+      "status": "VERIFIED_PICKUP",
+      "stderr_bytes": 0,
+      "stdin_bytes": 3019,
+      "stdout_bytes": 3232
+    },
+    "peer_wire_pin_matches_but_target_scope_retained": {
+      "exact_expected_view": true,
+      "exit": 2,
+      "fixture_unchanged": true,
+      "received_exact_producer_frame": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdin_bytes": 3019,
+      "stdout_bytes": 58
+    }
+  },
+  "receiver_denied_producer_state_reads": true,
+  "receiver_process_count": 6,
+  "stage_boundary": "all measured stages kernel no writes/network; only earlier independent synthetic setup writes",
+  "this_run_exact_frame_pins": {
+    "exact": {
+      "actual_unmodified_stdout_sha256": "44f65b7d17bf310f7cdc28b636a6fc55127155845ec938b6babc30b5665e9224",
+      "expected_frame_sha256": "44f65b7d17bf310f7cdc28b636a6fc55127155845ec938b6babc30b5665e9224",
+      "expected_receiver_enrollment_sha256": "51ca15100e68096dfb6f4a0bf11a036c73f7f2a881dabee75ffa320a2af2384b"
+    },
+    "lag": {
+      "actual_unmodified_stdout_sha256": "f94d8f4509568a77e0bdd8305c6005db3107dfe0c7f3830c6c6ebee227151223",
+      "expected_frame_sha256": "f94d8f4509568a77e0bdd8305c6005db3107dfe0c7f3830c6c6ebee227151223",
+      "expected_receiver_enrollment_sha256": "520a25960f3ada00fccc4c4cc2874b34fa884b2a8aab20a05655063ed7bb1970"
+    },
+    "later": {
+      "actual_unmodified_stdout_sha256": "f21088fe34f019a0dcd4e7cb7d470e9a7dae3e67157bb0214d027349519b7173",
+      "expected_frame_sha256": "f21088fe34f019a0dcd4e7cb7d470e9a7dae3e67157bb0214d027349519b7173",
+      "expected_receiver_enrollment_sha256": "7012c862cf4e92007f7081c7aa03efa5e1b87f3e45b7bcd1870664809345c85a"
+    },
+    "peer": {
+      "actual_unmodified_stdout_sha256": "ee9ec724fbc3064087545be7315bd4cff991354a9efe9f97d803f79dcdcb6194",
+      "expected_frame_sha256": "ee9ec724fbc3064087545be7315bd4cff991354a9efe9f97d803f79dcdcb6194",
+      "expected_receiver_enrollment_sha256": "08da09be2fe6885cc54ca2c33cabf81ed3b3f3cf9009c4ec5187ee3ef100bc57"
+    }
+  },
+  "this_run_semantic_foreign_probe": {
+    "expected_foreign_stdin_sha256": "ee9ec724fbc3064087545be7315bd4cff991354a9efe9f97d803f79dcdcb6194",
+    "host_enrollment_sha256": "8037712a6cf3eb1a853ebe2f9a1a40589d1eb3b4ec841a337c720323be9f444c",
+    "target_job_notice_scope_and_cut_held_fixed": true
+  },
+  "verdict": "PASS"
+}
