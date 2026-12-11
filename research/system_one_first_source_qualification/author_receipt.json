@@ -1,0 +1,117 @@
+[
+  {
+    "attempts": 1,
+    "case": "ink",
+    "exit": 0,
+    "opens": 1,
+    "stdout": "{\"excerpt\":\"cue: cobalt.\",\"range\":[17,29],\"revision\":4,\"source\":\"I9\",\"status\":\"verified\"}\n",
+    "trace": [
+      [
+        "I9.txt",
+        true
+      ]
+    ]
+  },
+  {
+    "attempts": 1,
+    "case": "projection",
+    "exit": 0,
+    "opens": 1,
+    "stdout": "{\"excerpt\":\"cue: amber.\",\"range\":[17,28],\"revision\":4,\"source\":\"P6\",\"status\":\"verified\"}\n",
+    "trace": [
+      [
+        "P6.txt",
+        true
+      ]
+    ]
+  },
+  {
+    "attempts": 1,
+    "case": "ink-reversed",
+    "exit": 0,
+    "opens": 1,
+    "stdout": "{\"excerpt\":\"cue: cobalt.\",\"range\":[17,29],\"revision\":4,\"source\":\"I9\",\"status\":\"verified\"}\n",
+    "trace": [
+      [
+        "I9.txt",
+        true
+      ]
+    ]
+  },
+  {
+    "attempts": 1,
+    "case": "projection-reversed",
+    "exit": 0,
+    "opens": 1,
+    "stdout": "{\"excerpt\":\"cue: amber.\",\"range\":[17,28],\"revision\":4,\"source\":\"P6\",\"status\":\"verified\"}\n",
+    "trace": [
+      [
+        "P6.txt",
+        true
+      ]
+    ]
+  },
+  {
+    "attempts": 0,
+    "case": "unbound",
+    "exit": 0,
+    "opens": 0,
+    "stdout": "{\"reason\":\"scope_unbound\",\"status\":\"withheld\"}\n",
+    "trace": []
+  },
+  {
+    "attempts": 0,
+    "case": "ambiguous",
+    "exit": 0,
+    "opens": 0,
+    "stdout": "{\"reason\":\"scope_unbound\",\"status\":\"withheld\"}\n",
+    "trace": []
+  },
+  {
+    "attempts": 1,
+    "case": "absent",
+    "exit": 0,
+    "opens": 0,
+    "stdout": "{\"reason\":\"selected_source_unavailable\",\"status\":\"unavailable\"}\n",
+    "trace": [
+      [
+        "P6.txt",
+        false
+      ]
+    ]
+  },
+  {
+    "attempts": 1,
+    "case": "missing-field",
+    "exit": 0,
+    "opens": 1,
+    "stdout": "{\"reason\":\"required_evidence_missing\",\"status\":\"withheld\"}\n",
+    "trace": [
+      [
+        "P6.txt",
+        true
+      ]
+    ]
+  },
+  {
+    "attempts": 1,
+    "case": "wrong-original",
+    "exit": 0,
+    "opens": 1,
+    "stdout": "{\"reason\":\"source_integrity_unverified\",\"status\":\"withheld\"}\n",
+    "trace": [
+      [
+        "P6.txt",
+        true
+      ]
+    ]
+  },
+  {
+    "attempts": 0,
+    "case": "seeded-choice",
+    "exit": 0,
+    "opens": 0,
+    "stdout": "{\"reason\":\"invalid_input\",\"status\":\"withheld\"}\n",
+    "trace": []
+  }
+]
