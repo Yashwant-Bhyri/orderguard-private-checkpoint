@@ -1,0 +1,13 @@
+# Independent offline receiving replay
+
+Exact reviewed receiver: `af8a5e5495cfa061e72c06fae7573749a8442146` (single parent `408fcb2c6c2fb2162563419f825fc95d732b21f9`), source SHA-256 `af1cb8ed6d892a6847a661372e77159d2bb094440fa0dd2a97b0e07931dced52`. See [preregistration](PREREGISTRATION.md) and [independent frozen pins](gold.json). New fictional conservatory drawer captures and enrollments, no author fixture/suite, no replay of upstream pickup or legacy reader. No model call or host service.
+
+From a macOS checkout with the exact candidate receiver available at its normal repo path and these review files:
+
+    python -B -m research.system_one_pickup_receive_journey.runner
+
+The runner checks actual candidate source bytes before execution and matches each known raw stdin, full host enrollment, independent supplied enrollment pin, expected exit and raw stdout against pre-run gold. Each real process executes the CLI in a kernel sandbox with network and filesystem writes disabled, an empty synthetic HOME, and no inherited credentials. The independent before/after fixture census compares location, bytes, inode, mode, owner/group, modification time, and link count, not access times. The receipt is [observed.json](observed.json), SHA-256 `d4cc6d0a350e8a672ba88c0ad881a148e1ff7d308970aabb6ff81c1644224a39`.
+
+**PASS: 25 actual fresh receiving processes.** Four verified presentations, one pending-unavailable presentation, and 20 fixed refusals without diagnostics/identity/content. Verified current evidence reports the exact two UTF-8 ranges, and its changed source is the admitted current leaf; historical C2 is typed/separate. The verified equal-words case preserves the wording while source occurrence and full-source SHA change, unlike an unapproved head. Unavailable exposes no current cut/receipt/excerpt/value or history/fallback. Structurally complete same-word foreign scope/job, shifted byte ranges, wrong same-word full original, unstable frame, rehash/tamper and optional-as-required probes refuse. A separately enrolled sibling succeeds as its own positive control. All 28 inventory entries were unchanged across every call and all stderr was empty.
+
+The consumer verifies the exact independently supplied local host pins, not how they were acquired. The unavailable wire itself has no evidence/cut or scope to authenticate: its pending identity and complete bytes bind to the host enrollment, which supplies its displayed scope and review labels. Neither this view nor its pin confers authority or independently certifies freshness. This bounded fiction does not prove native integration, source/writer truth, custody, action, delivery or any default eligibility.

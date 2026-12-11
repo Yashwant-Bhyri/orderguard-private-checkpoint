@@ -1,0 +1,177 @@
+{
+  "complete_repeated_fresh_process": {
+    "enrollment_sha256": "92bbe73daf5a4811be0a30109023ebdf22c410c45cdb74aa10c23a426c82a592",
+    "exit": 0,
+    "host_pin": "92bbe73daf5a4811be0a30109023ebdf22c410c45cdb74aa10c23a426c82a592",
+    "stdin_sha256": "b4220a430e0aafd9c33e02f84e1f7a2af121ec7203c3a065331384fabc999610",
+    "stdout_sha256": "9718cbd90e41a95b8e1d57c06ba7eb5aa50496cf706b261225d52438cad15751"
+  },
+  "complete_single_lf": {
+    "enrollment_sha256": "92bbe73daf5a4811be0a30109023ebdf22c410c45cdb74aa10c23a426c82a592",
+    "exit": 0,
+    "host_pin": "92bbe73daf5a4811be0a30109023ebdf22c410c45cdb74aa10c23a426c82a592",
+    "stdin_sha256": "b4220a430e0aafd9c33e02f84e1f7a2af121ec7203c3a065331384fabc999610",
+    "stdout_sha256": "9718cbd90e41a95b8e1d57c06ba7eb5aa50496cf706b261225d52438cad15751"
+  },
+  "eligible_same_word_different_occurrence": {
+    "enrollment_sha256": "f6b9bf86c139ce25313ae25a829a5a3d898a6c02556d2cef6bcd42ec6b1fc094",
+    "exit": 0,
+    "host_pin": "f6b9bf86c139ce25313ae25a829a5a3d898a6c02556d2cef6bcd42ec6b1fc094",
+    "stdin_sha256": "9b1eb74e690dc493b514bc246c3886bcc3ae6115965f7f1e57b1e46cf5f277c7",
+    "stdout_sha256": "2cc0f28a933e7bf49440b9a7c2b3c118d08232da53b452db965b703299755c75"
+  },
+  "independent_target_rejects_exact_sibling_wire": {
+    "enrollment_sha256": "aa84f19effa8997af8ab940e1180a61bc0dcc7be908fdc170342257312b8a9e2",
+    "exit": 2,
+    "host_pin": "aa84f19effa8997af8ab940e1180a61bc0dcc7be908fdc170342257312b8a9e2",
+    "stdin_sha256": "4f6177871e5f91cf275c2149a109aa9f969a58585e1dae5836a4152a9bd7863f",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "offered_rehash_cannot_replace_trusted_wire_pin": {
+    "enrollment_sha256": "92bbe73daf5a4811be0a30109023ebdf22c410c45cdb74aa10c23a426c82a592",
+    "exit": 2,
+    "host_pin": "92bbe73daf5a4811be0a30109023ebdf22c410c45cdb74aa10c23a426c82a592",
+    "stdin_sha256": "1d659691885f9e59b75c151be00145efc0515aa68de832da618ebcb73bf42fa3",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "pinned_current_changed_source_replaced_by_history": {
+    "enrollment_sha256": "72c3cea11d78752a391af09269e1301fa598944f0e88ac37b7ad6744550db3d5",
+    "exit": 2,
+    "host_pin": "72c3cea11d78752a391af09269e1301fa598944f0e88ac37b7ad6744550db3d5",
+    "stdin_sha256": "a9c4df2ce86ed34e85f1c6fac8f74f39fa55d0771c3d637628761ec8ea990447",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "pinned_duplicate_json_key": {
+    "enrollment_sha256": "603fa727639edf52659e88631a8a6505ded28595023de34e12db7513d043b75c",
+    "exit": 2,
+    "host_pin": "603fa727639edf52659e88631a8a6505ded28595023de34e12db7513d043b75c",
+    "stdin_sha256": "ed3e5a4561cd210883c7037f6b4a07e44f109561db91b07733576124a682d4e0",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "pinned_same_words_unapproved_head": {
+    "enrollment_sha256": "b09ec58827baf59cec138e984420fa122fb32e76391b1ddbc2bca427a061f8a0",
+    "exit": 2,
+    "host_pin": "b09ec58827baf59cec138e984420fa122fb32e76391b1ddbc2bca427a061f8a0",
+    "stdin_sha256": "3827dc25bf2802e57acb53e57330b0a2dc5718a228dcc204356fb4befacdb543",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "pinned_trailing_object": {
+    "enrollment_sha256": "a7bd0e03b9418cf6b7c4554fd76e95fc2b012e0091caa4af60a084a02e52c2d7",
+    "exit": 2,
+    "host_pin": "a7bd0e03b9418cf6b7c4554fd76e95fc2b012e0091caa4af60a084a02e52c2d7",
+    "stdin_sha256": "cc3a5ac53d0c43c52646fe4d37d90207d011d54ff41a62f0dc8b56907393163f",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "pinned_two_lfs_noncanonical_frame": {
+    "enrollment_sha256": "9c9fef620e0f659d0382d8f23e6223304e636b78e31a0c3b08164dd0c1ab4024",
+    "exit": 2,
+    "host_pin": "9c9fef620e0f659d0382d8f23e6223304e636b78e31a0c3b08164dd0c1ab4024",
+    "stdin_sha256": "0b3c5b02bf567cc7cde2b5adf48a264c956923ec10d627a8619ce3ae7fcef33a",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "pinned_unavailable_with_fallback_excerpts": {
+    "enrollment_sha256": "dc53dd54928eed64cd245439495467a988373575af847ad6603845b911acbc4b",
+    "exit": 2,
+    "host_pin": "dc53dd54928eed64cd245439495467a988373575af847ad6603845b911acbc4b",
+    "stdin_sha256": "6441b26d8661901fb8c00e5cdf417038a4366c546898ddb254178a37a259772c",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "pinned_wrong_authorizes_action": {
+    "enrollment_sha256": "29e721a8ef411561b65f50f654e68e4fd8b8521968705455d7f165d47e13cd55",
+    "exit": 2,
+    "host_pin": "29e721a8ef411561b65f50f654e68e4fd8b8521968705455d7f165d47e13cd55",
+    "stdin_sha256": "b45a829280ee8c4330847d35f3f91b9b1aa4ac9092622c3db03a64fc6930b074",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "pinned_wrong_job_id": {
+    "enrollment_sha256": "41527a6e06266b972f07a2e74adc9ac4c3008672d6447bcfefde2d307bf2578f",
+    "exit": 2,
+    "host_pin": "41527a6e06266b972f07a2e74adc9ac4c3008672d6447bcfefde2d307bf2578f",
+    "stdin_sha256": "d44c715cd841dd6425d60c7a2c553d880d94f0a38f5a94455f21ee9aa8da8f00",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "pinned_wrong_job_status": {
+    "enrollment_sha256": "e762f16a567ca34256b0003fbdd7fe56fd6c90130aab515eb9238458effd3bda",
+    "exit": 2,
+    "host_pin": "e762f16a567ca34256b0003fbdd7fe56fd6c90130aab515eb9238458effd3bda",
+    "stdin_sha256": "ab7009e1ea27ebb0d85bda28df1c4921152a154a79036dd4a1253194918f2c27",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "pinned_wrong_notice_id": {
+    "enrollment_sha256": "f5cc80de15fd020f0b7bd212dce9fcf3ffc4bd8f34aa7adba2fe27668d74a6bc",
+    "exit": 2,
+    "host_pin": "f5cc80de15fd020f0b7bd212dce9fcf3ffc4bd8f34aa7adba2fe27668d74a6bc",
+    "stdin_sha256": "a113fa2d8d46d4a97eab289d4d87a39be4e2879ca73ad7d8fcdc6d479285b301",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "pinned_wrong_review_root": {
+    "enrollment_sha256": "9eb092d5e3b6ac97b22128569ca292ea1d6db2773518631da08a584a6bc9fc96",
+    "exit": 2,
+    "host_pin": "9eb092d5e3b6ac97b22128569ca292ea1d6db2773518631da08a584a6bc9fc96",
+    "stdin_sha256": "a8e021e2053b6d8349e430946745f444ef98348c14adff853a456ad6b73e5163",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "rehash_cannot_make_shifted_utf8_span_valid": {
+    "enrollment_sha256": "44a99e06ce62ff3302ad4f261bb5edfe343a1d7df1b91ff6cd4ff1575fa289b9",
+    "exit": 2,
+    "host_pin": "44a99e06ce62ff3302ad4f261bb5edfe343a1d7df1b91ff6cd4ff1575fa289b9",
+    "stdin_sha256": "1d659691885f9e59b75c151be00145efc0515aa68de832da618ebcb73bf42fa3",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "rehash_missing_required_leaf_with_optional_lookalike": {
+    "enrollment_sha256": "3e4ec711452a1c1ca07f95bcf720a451f3263e35c492279393b8ddd2392c68b5",
+    "exit": 2,
+    "host_pin": "3e4ec711452a1c1ca07f95bcf720a451f3263e35c492279393b8ddd2392c68b5",
+    "stdin_sha256": "bdb01ccfefe4765e200d4c6c77baaad17c3177375f4d24853252ac6ee17b920f",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "right_wire_wrong_complete_original_same_substring": {
+    "enrollment_sha256": "fa0b7988a79d382c7b451fb265865c1d34bc73479aff10b5f4c18b2344373f36",
+    "exit": 2,
+    "host_pin": "fa0b7988a79d382c7b451fb265865c1d34bc73479aff10b5f4c18b2344373f36",
+    "stdin_sha256": "b4220a430e0aafd9c33e02f84e1f7a2af121ec7203c3a065331384fabc999610",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "right_wire_wrong_receipt_binding": {
+    "enrollment_sha256": "81a5dcdef1eba5fdcbac69ab3015ad245a539f75880d0eb3093cc740831cc403",
+    "exit": 2,
+    "host_pin": "81a5dcdef1eba5fdcbac69ab3015ad245a539f75880d0eb3093cc740831cc403",
+    "stdin_sha256": "b4220a430e0aafd9c33e02f84e1f7a2af121ec7203c3a065331384fabc999610",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "scope_substitution_with_target_job_and_notice": {
+    "enrollment_sha256": "2f2db7cf64edbc33e75e29f82edc14c6b2c965fa940da1a588e1a1664d68b207",
+    "exit": 2,
+    "host_pin": "2f2db7cf64edbc33e75e29f82edc14c6b2c965fa940da1a588e1a1664d68b207",
+    "stdin_sha256": "282c423b57594f97666e1ff3ae771db1b9a8b5969d796a51dfc20e535d0b178e",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "sealed_input_plus_single_lf_not_unframed": {
+    "enrollment_sha256": "92bbe73daf5a4811be0a30109023ebdf22c410c45cdb74aa10c23a426c82a592",
+    "exit": 2,
+    "host_pin": "92bbe73daf5a4811be0a30109023ebdf22c410c45cdb74aa10c23a426c82a592",
+    "stdin_sha256": "dcd5ce4e8af62ced40c5f54b2ce4066eb6a9a7769cd6e7500aa66d28283e42f7",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  },
+  "sibling_own_enrollment": {
+    "enrollment_sha256": "570fb89a33e1fa1aad289783f6e94bb6ee54ce04a3f37e8ef4d922deb8bcfd83",
+    "exit": 0,
+    "host_pin": "570fb89a33e1fa1aad289783f6e94bb6ee54ce04a3f37e8ef4d922deb8bcfd83",
+    "stdin_sha256": "4f6177871e5f91cf275c2149a109aa9f969a58585e1dae5836a4152a9bd7863f",
+    "stdout_sha256": "0d188ac6fb1266a64821f40a31e2d53e38218e99f586ed22a31b50892440a264"
+  },
+  "unavailable_pending_no_fallback": {
+    "enrollment_sha256": "55438183cc7ae0437a719a69d67e7af264d0c87269540af0116a277aef971164",
+    "exit": 0,
+    "host_pin": "55438183cc7ae0437a719a69d67e7af264d0c87269540af0116a277aef971164",
+    "stdin_sha256": "bbbf0c27c77d14e4ec0e64dbb5c72cfcf378d879eac9e8319dcd63d6c5ea694a",
+    "stdout_sha256": "d3388d4e4473e1329e692b46fd90020688360628b6e55d444b313b728cf72da1"
+  },
+  "wrong_enrollment_pin": {
+    "enrollment_sha256": "92bbe73daf5a4811be0a30109023ebdf22c410c45cdb74aa10c23a426c82a592",
+    "exit": 2,
+    "host_pin": "455314660dc0a594f3a6a9f9382ac50b370d8a36d882eba3915dcf83299697c2",
+    "stdin_sha256": "b4220a430e0aafd9c33e02f84e1f7a2af121ec7203c3a065331384fabc999610",
+    "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+  }
+}

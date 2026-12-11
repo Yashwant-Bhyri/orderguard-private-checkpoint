@@ -1,0 +1,303 @@
+{
+  "actual_fresh_receiver_processes": 25,
+  "boundary": "synthetic offline stdin and independently supplied exact host pins; no pickup process",
+  "candidate_sha": "af8a5e5495cfa061e72c06fae7573749a8442146",
+  "cases": {
+    "complete_repeated_fresh_process": {
+      "changed_source_exact_current_leaf": true,
+      "current_source_byte_ranges": [
+        [
+          12,
+          17,
+          "19 mm"
+        ],
+        [
+          9,
+          29,
+          "arrange 7 seed trays"
+        ]
+      ],
+      "evidence_only_no_authority": true,
+      "exact_expected_exit_and_bytes": true,
+      "exit": 0,
+      "files_metadata_and_bytes_unchanged": true,
+      "historical_source_visible_only_in_typed_section": true,
+      "status": "VERIFIED_PICKUP",
+      "stderr_bytes": 0,
+      "stdout_bytes": 3224,
+      "stdout_sha256": "9718cbd90e41a95b8e1d57c06ba7eb5aa50496cf706b261225d52438cad15751"
+    },
+    "complete_single_lf": {
+      "changed_source_exact_current_leaf": true,
+      "current_source_byte_ranges": [
+        [
+          12,
+          17,
+          "19 mm"
+        ],
+        [
+          9,
+          29,
+          "arrange 7 seed trays"
+        ]
+      ],
+      "evidence_only_no_authority": true,
+      "exact_expected_exit_and_bytes": true,
+      "exit": 0,
+      "files_metadata_and_bytes_unchanged": true,
+      "historical_source_visible_only_in_typed_section": true,
+      "status": "VERIFIED_PICKUP",
+      "stderr_bytes": 0,
+      "stdout_bytes": 3224,
+      "stdout_sha256": "9718cbd90e41a95b8e1d57c06ba7eb5aa50496cf706b261225d52438cad15751"
+    },
+    "eligible_same_word_different_occurrence": {
+      "changed_source_exact_current_leaf": true,
+      "current_source_byte_ranges": [
+        [
+          12,
+          17,
+          "19 mm"
+        ],
+        [
+          9,
+          29,
+          "arrange 7 seed trays"
+        ]
+      ],
+      "evidence_only_no_authority": true,
+      "exact_expected_exit_and_bytes": true,
+      "exit": 0,
+      "files_metadata_and_bytes_unchanged": true,
+      "historical_source_visible_only_in_typed_section": true,
+      "status": "VERIFIED_PICKUP",
+      "stderr_bytes": 0,
+      "stdout_bytes": 3239,
+      "stdout_sha256": "2cc0f28a933e7bf49440b9a7c2b3c118d08232da53b452db965b703299755c75"
+    },
+    "independent_target_rejects_exact_sibling_wire": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "offered_rehash_cannot_replace_trusted_wire_pin": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "pinned_current_changed_source_replaced_by_history": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "pinned_duplicate_json_key": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "pinned_same_words_unapproved_head": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "pinned_trailing_object": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "pinned_two_lfs_noncanonical_frame": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "pinned_unavailable_with_fallback_excerpts": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "pinned_wrong_authorizes_action": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "pinned_wrong_job_id": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "pinned_wrong_job_status": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "pinned_wrong_notice_id": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "pinned_wrong_review_root": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "rehash_cannot_make_shifted_utf8_span_valid": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "rehash_missing_required_leaf_with_optional_lookalike": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "right_wire_wrong_complete_original_same_substring": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "right_wire_wrong_receipt_binding": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "scope_substitution_with_target_job_and_notice": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "sealed_input_plus_single_lf_not_unframed": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    },
+    "sibling_own_enrollment": {
+      "changed_source_exact_current_leaf": true,
+      "current_source_byte_ranges": [
+        [
+          12,
+          17,
+          "19 mm"
+        ],
+        [
+          9,
+          29,
+          "arrange 7 seed trays"
+        ]
+      ],
+      "evidence_only_no_authority": true,
+      "exact_expected_exit_and_bytes": true,
+      "exit": 0,
+      "files_metadata_and_bytes_unchanged": true,
+      "historical_source_visible_only_in_typed_section": true,
+      "status": "VERIFIED_PICKUP",
+      "stderr_bytes": 0,
+      "stdout_bytes": 3224,
+      "stdout_sha256": "0d188ac6fb1266a64821f40a31e2d53e38218e99f586ed22a31b50892440a264"
+    },
+    "unavailable_pending_no_fallback": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 0,
+      "files_metadata_and_bytes_unchanged": true,
+      "pending_without_proof_or_history": true,
+      "status": "CURRENT_EVIDENCE_UNAVAILABLE",
+      "stderr_bytes": 0,
+      "stdout_bytes": 398,
+      "stdout_sha256": "d3388d4e4473e1329e692b46fd90020688360628b6e55d444b313b728cf72da1"
+    },
+    "wrong_enrollment_pin": {
+      "exact_expected_exit_and_bytes": true,
+      "exit": 2,
+      "files_metadata_and_bytes_unchanged": true,
+      "status": "WITHHELD_UNVERIFIED",
+      "stderr_bytes": 0,
+      "stdout_bytes": 58,
+      "stdout_sha256": "7a9b586a2705e6c86177a6f20d227675de26cb7615c9403eb20541028c881a3d"
+    }
+  },
+  "fixture_file_inventory_entries": 28,
+  "frozen_independent_gold_sha256": "6fa4edc48e3fefeab6bde2ec011cc3c1f30ee81bbeb4c5071d0a49bfd86bd4ae",
+  "observed_by_disposition": {
+    "CURRENT_EVIDENCE_UNAVAILABLE": 1,
+    "VERIFIED_PICKUP": 4,
+    "WITHHELD_UNVERIFIED": 20
+  },
+  "observer": "macOS kernel deny network and file write; independent fixture census before/after each",
+  "receiver_source_sha256": "af1cb8ed6d892a6847a661372e77159d2bb094440fa0dd2a97b0e07931dced52",
+  "verdict": "PASS"
+}
