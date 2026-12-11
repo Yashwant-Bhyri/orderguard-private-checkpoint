@@ -1,0 +1,33 @@
+{
+  "authorizes_action": false,
+  "fixture_writes_by_receiver": false,
+  "frozen_author_pins": [
+    {
+      "enrollment_sha256": "f8e58ecf5036cd4c34c5f0f287a2cda0435d263ae368f49d19135ea042a46b90",
+      "wire_sha256": "ff11215667cdff5f7252b2fe626f89b62f358c5e3ef8d849130b8430c5a950d7"
+    },
+    {
+      "enrollment_sha256": "46afce04a4305eccb44ff7f42a917573ccaa67da356b0aac0f75b439126cc8d0",
+      "wire_sha256": "2f6892cc6d736e4d824308028261dadf0ebd4b6b1e7920050c6d6f9cb9702545"
+    }
+  ],
+  "generic_refusals": [
+    "wrong_job",
+    "wrong_notice",
+    "action_authority",
+    "unavailable_history_rejected",
+    "old_as_current",
+    "double_lf",
+    "partial_proof",
+    "foreign_proof",
+    "rehash_not_exact_wire",
+    "full_source_mismatch"
+  ],
+  "native_integration": false,
+  "real_cli_cases": 13,
+  "same_visible_words_at_independently_enrolled_exact_cut_valid": true,
+  "schema": "og.system-one-pickup-receive.author-observation/v1",
+  "synthetic_only": true,
+  "unavailable_kept_pending_without_history_or_current": true,
+  "verified_and_unavailable_frozen_stock_lf": true
+}
