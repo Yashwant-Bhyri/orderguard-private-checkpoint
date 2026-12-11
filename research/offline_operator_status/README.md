@@ -21,3 +21,27 @@ No DOM, browser, host, stock/native exchange, file state, custody, timing, lifec
     node --test research/offline_operator_status/test_nonverified.mjs
 
 The nine tests independently build exact public and child byte vectors, exercise each output and guard, and run no existing suites or runtime.
+
+### Exact-observation repair
+
+Frames are compared through intrinsic typed-array backing, length and offset
+against a fixed ordinary ArrayBuffer. Shared or resizable backing, detached
+or non-byte views, and extra or truncated bytes are not complete readback.
+Ordinary bounded subviews from an existing fixed buffer remain valid.
+
+A valid attributed lag observation pins its complete fact tuple. A valid child
+terminal observation pins the exact recipient, receipt, exit, accepted-byte
+count and fixed raw refusal. A repeated attributed observation is harmless
+only when the facts (and, for the child, exact raw bytes) match; a contrary
+attributed observation invalidates an untaken view. Stale generations and
+unrelated references cannot substitute for or poison an established fact.
+An otherwise valid competing child claim before the first terminal receipt
+still cannot override the independently known cohort child. This requires
+authenticated, attributable terminal observations from trusted adapters; it
+is not an actual observer or runtime proof.
+
+    node --test research/offline_operator_status/test_exact_observations.mjs
+
+Only six new benign vectors: ordinary exact-offset/extra/truncated byte views,
+exact repeats, scoped replay and contradictory synthetic facts. No older
+suite, UI, native observer or host was run.

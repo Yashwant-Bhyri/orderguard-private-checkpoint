@@ -21,8 +21,38 @@ const frames = [
 const childRefusal = encode('{"authorizes_action":false,"status":"WITHHELD_UNVERIFIED"}');
 const opaque = value => value !== null && typeof value === "object";
 const epoch = () => Object.freeze(Object.create(null));
-const fixed = (raw, expected) => ArrayBuffer.isView(raw) && raw instanceof Uint8Array &&
-  raw.byteLength === expected.length && expected.every((byte, i) => raw[i] === byte);
+// Use the internal view and backing-buffer slots, not report-supplied
+// length properties or an ambiguous memory view. Only a fixed ordinary
+// ArrayBuffer can be read synchronously as one bounded byte observation.
+const getter = (proto, name) => Object.getOwnPropertyDescriptor(proto, name)?.get;
+const typed = Object.getPrototypeOf(Uint8Array.prototype);
+const viewTag = getter(typed, Symbol.toStringTag);
+const viewLength = getter(typed, "byteLength");
+const viewOffset = getter(typed, "byteOffset");
+const viewBuffer = getter(typed, "buffer");
+const bufferLength = getter(ArrayBuffer.prototype, "byteLength");
+const resizable = getter(ArrayBuffer.prototype, "resizable");
+const isView = ArrayBuffer.isView;
+const apply = Reflect.apply;
+const slot = (accessor, value) => apply(accessor, value, []);
+function fixed(raw, expected) {
+  if (!isView(raw)) return false;
+  try {
+    if (slot(viewTag, raw) !== "Uint8Array") return false;
+    const size = slot(viewLength, raw);
+    if (size !== expected.length) return false;
+    const backing = slot(viewBuffer, raw);
+    const capacity = slot(bufferLength, backing); // Rejects shared buffers.
+    const offset = slot(viewOffset, raw);
+    if ((resizable && slot(resizable, backing)) || offset > capacity - size) return false;
+    const observed = new Uint8Array(backing, offset, size); // Rejects detached backing.
+    for (let i = 0; i < size; i += 1) if (observed[i] !== expected[i]) return false;
+    return true;
+  } catch {
+    return false;
+  }
+}
+const sameTuple = (a, b) => a.length === b.length && a.every((value, i) => Object.is(value, b[i]));
 const seq = value => Number.isSafeInteger(value) && value > 0;
 
 export function createNonverifiedPresentation() {
@@ -59,7 +89,7 @@ export function createNonverifiedPresentation() {
       const generation = epoch();
       claim(generation, "generation");
       live = { generation, lane, wrapper, revoked: false, invalid: false, delivered: false, frame: null,
-        stockSeal: null, foreignSeal: null, lagProof: null, child: null, refusalReceipt: null };
+        stockSeal: null, foreignSeal: null, lagProof: null, lagFact: null, child: null, refusalReceipt: null, childFact: null };
       return generation;
     },
     revoke(generation) {
@@ -106,9 +136,14 @@ export function createNonverifiedPresentation() {
     // Independent lineage/pointer checks happen upstream of this port.
     verified(generation, witness, status, publicationSeq, writerSeq, verifiedPrefix, unchangedPointer, packetPresent) {
       const run = current(generation);
-      return Boolean(run && run.lane === LANE.STOCK && opaque(witness) && status === "PUBLICATION_LAG" &&
-        seq(publicationSeq) && seq(writerSeq) && writerSeq > publicationSeq && verifiedPrefix === true &&
-        unchangedPointer === true && packetPresent === false && once(run, "lagProof", witness));
+      if (!run || run.lane !== LANE.STOCK || !opaque(witness)) return false;
+      const fact = [status, publicationSeq, writerSeq, verifiedPrefix, unchangedPointer, packetPresent];
+      if (run.lagProof === witness) return sameTuple(run.lagFact, fact) ? false : reject(run);
+      if (!fresh(witness) || status !== "PUBLICATION_LAG" || !seq(publicationSeq) || !seq(writerSeq) ||
+          writerSeq <= publicationSeq || verifiedPrefix !== true || unchangedPointer !== true ||
+          packetPresent !== false || !once(run, "lagProof", witness)) return false;
+      run.lagFact = Object.freeze(fact);
+      return true;
     },
   });
 
@@ -118,9 +153,20 @@ export function createNonverifiedPresentation() {
     refused(generation, child, receipt, exit, raw, acceptedIngressBytes) {
       const run = current(generation);
       if (!run || run.lane !== LANE.FOREIGN || !opaque(child) || !opaque(receipt) || child === receipt ||
-          exit !== 2 || acceptedIngressBytes !== 0 || !fixed(raw, childRefusal) ||
-          (!fresh(receipt) && run.refusalReceipt !== receipt) || !ownChild(run, child)) return false;
-      return once(run, "refusalReceipt", receipt);
+          (!fresh(receipt) && run.refusalReceipt !== receipt)) return false;
+      const fact = [child, receipt, exit, acceptedIngressBytes];
+      if (run.childFact) {
+        if (run.child !== child) return false;
+        return sameTuple(run.childFact, fact) && fixed(raw, childRefusal) ? false : reject(run);
+      }
+      if (exit !== 2 || !Object.is(acceptedIngressBytes, 0) || !fixed(raw, childRefusal)) {
+        return run.child === child ? reject(run) : false;
+      }
+      if (!ownChild(run, child) || !once(run, "refusalReceipt", receipt)) return false;
+      // Only the exact private fixed bytes qualify. Replay also compares
+      // actual bytes, not the caller's buffer identity or metadata.
+      run.childFact = Object.freeze(fact);
+      return true;
     },
   });
   const foreignCoverage = Object.freeze({
