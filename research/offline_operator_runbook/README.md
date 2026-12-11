@@ -19,7 +19,7 @@ The approved launcher must bind a fresh callback, actual child output and observ
 
 | Validated public result | What the operator does |
 | --- | --- |
-| **Pending · verified current evidence.** | Read only the displayed commit sequence, effective tick and two exact quoted byte ranges, main then supporting. The review remains pending; the result cannot authorize action. |
+| **Pending · verified current evidence.** | Read only the displayed commit sequence, effective tick and two exact quotes: source or revision first, reviewed decision second. Each quote has its own UTF-8 byte range `[start,end)`, with the end excluded. The review remains pending; the result cannot authorize action. |
 | **Pending · current evidence unavailable.** | Leave the review pending. No current cut, quotes, values, or fallback. Do not infer publication lag from that message alone. |
 | **Evidence withheld.** | Stop. No inference about job existence, scope, or why it was withheld. Do not look up a different job or use history. |
 
