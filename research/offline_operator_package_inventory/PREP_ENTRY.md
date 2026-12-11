@@ -10,10 +10,13 @@ been supplied. The source nomination is not approval or a host dependency seal.
 The caller models two distinct channels:
 
 - An independently authenticated approval pin and the exact, bounded, canonical
-  manifest bytes (`og.offline-operator.inert-prep-facts/v1`). They name PREP,
-  the nominated entry and bootstrap, mock interpreter/stdlib/SQLite DELETE
-  identities, installed/mock module identities and selected origins, ordered
-  search roots, asset allowlist, and injected-only operation with **no children**.
+  manifest bytes (`og.offline-operator.inert-prep-facts/v2`). They name PREP,
+  the exact nominated entry and bootstrap source origins/digests, mock host
+  profile and interpreter/stdlib/SQLite DELETE identities, installed/mock
+  module identities and selected origins, ordered role-typed search roots,
+  asset allowlist, and injected-only operation with **no children**. The
+  independent approval also carries separately labeled expected healthy and
+  lag byte digests, pinned before fake setup.
 - A separately injected observation double returning the *actual* fact bytes
   for comparison. For this increment all values are invented; `inert:/` labels
   cannot name real paths. Do not generate the allowed pin from this observation.
@@ -31,8 +34,8 @@ real callback. A successful model check authenticates neither a host nor
 dependency/package bytes; the missing physical entry, dependency closure,
 approvals and independent source/custody observation remain separate.
 
-Run only the new inert tests:
+Run only the new inert delta tests:
 
 ```sh
-python3 -B -m unittest -v research.offline_operator_package_inventory.test_prep_entry
+python3 -B -m unittest -v research.offline_operator_package_inventory.test_prep_entry_delta
 ```

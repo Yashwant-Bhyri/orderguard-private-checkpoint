@@ -13,27 +13,34 @@ def facts():
         return {
             "distribution": distribution, "installed_sha256": pin * 64,
             "selected": [{"module": module, "loader": "inert_loader",
-                          "origin": "inert:/vendor/" + module, "sha256": pin * 64}],
+                          "origin": "inert:/vendor/" + module, "search_root": "inert:/vendor",
+                          "sha256": pin * 64}],
         }
 
     return {
         "schema": SCHEMA, "stage": "PREP",
-        "nomination": {"entry_path": ENTRY, "entry_sha256": "1" * 64,
-                       "bootstrap_path": BOOTSTRAP, "bootstrap_sha256": "2" * 64},
+        "nomination": {"entry_path": ENTRY, "entry_origin": "inert:/source/" + ENTRY,
+                       "entry_sha256": "1" * 64, "bootstrap_path": BOOTSTRAP,
+                       "bootstrap_origin": "inert:/source/" + BOOTSTRAP,
+                       "bootstrap_sha256": "2" * 64},
+        "host_profile": {"identity": "mock_offline_host", "architecture": "inert_arch",
+                         "policy_sha256": "f" * 64},
         "interpreter": {"origin": "inert:/python/interpreter", "sha256": "3" * 64,
                         "abi": "inert_abi", "stdlib_sha256": "4" * 64,
                         "sqlite": {"origin": "inert:/python/sqlite", "sha256": "5" * 64,
                                    "journal_mode": "DELETE"}},
         "dependencies": [package("mock_mcp", "mock_mcp.server", "6"),
                          package("mock_transitive", "mock_dep", "7")],
-        "search_roots": [{"origin": "inert:/python", "sha256": "4" * 64},
-                         {"origin": "inert:/source", "sha256": "8" * 64},
-                         {"origin": "inert:/vendor", "sha256": "9" * 64}],
+        "search_roots": [{"origin": "inert:/python", "role": "runtime", "sha256": "4" * 64},
+                         {"origin": "inert:/source", "role": "source", "sha256": "8" * 64},
+                         {"origin": "inert:/vendor", "role": "dependency", "sha256": "9" * 64}],
         "assets": [{"origin": "inert:/observation/layout", "mode": "READ", "sha256": "a" * 64},
                    {"origin": "inert:/output/plan-healthy", "mode": "CREATE", "sha256": None},
                    {"origin": "inert:/output/plan-lag", "mode": "CREATE", "sha256": None}],
         "command": {"entry": ENTRY, "operation": "prepare_fake_healthy_lag",
                     "dispatch": "injected_only", "children": []},
+        "expected_plans": {"healthy_sha256": sha(b"not a live plan: healthy"),
+                           "lag_sha256": sha(b"not a live plan: lag")},
     }
 
 
@@ -103,7 +110,7 @@ class InertPrepEntry(unittest.TestCase):
                      self.admitted["dependencies"] + [{
                          "distribution": "new_dist", "installed_sha256": "b" * 64,
                          "selected": [{"module": "extra", "loader": "inert_loader",
-                                       "origin": "inert:/vendor/extra", "sha256": "b" * 64}],
+                                       "origin": "inert:/vendor/extra", "search_root": "inert:/vendor", "sha256": "b" * 64}],
                      }]):
             other = {**self.admitted, "dependencies": deps}
             with self.assertRaises(Refused):
