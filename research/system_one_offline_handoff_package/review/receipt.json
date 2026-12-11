@@ -1,0 +1,58 @@
+{
+  "author_commit": "3f8116660ca5d3458359e32435813c6950256c93",
+  "author_sole_parent": "b5d13b3a52f78b4233ff9dbf0c206af14af7f06f",
+  "bounds": {
+    "closed_runtime_replay": false,
+    "deny_account_home_reads": true,
+    "deny_filesystem_writes_except_dev_null": true,
+    "deny_network": true,
+    "exec_allowlist": "python and git only",
+    "historical_denied_attempts_measurement": "unmeasured",
+    "historical_denied_operation_attempt_counts": null
+  },
+  "cases": {
+    "exact": {
+      "exit": 0,
+      "input_bytes": 4615,
+      "input_sha256": "51038edf52fce84bcc64dce939981309c8c50ee0831041cf496668df6511565a",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"commits_checked\": 7, \"composed_receipt_sha256\": \"51038edf52fce84bcc64dce939981309c8c50ee0831041cf496668df6511565a\", \"git_blobs_checked\": 19, \"host_binary_checked\": false, \"reported_counts\": {\"callback\": {\"callback_observations\": 19, \"frozen_frame_arms\": 9, \"native_processes\": 10, \"recipient_children\": 4, \"tool_calls\": 9}, \"composed\": {\"actual_arms\": 2, \"actual_launcher_invocations\": 1, \"callbacks_per_arm\": 2}, \"denied_operation_attempt_counts\": null, \"portable\": {\"recipient_processes\": 11, \"upstream_processes\": 3}}, \"runtime_executed\": false, \"status\": \"FROZEN_RECEIPTS_VERIFIED\"}\n",
+      "stdout_bytes": 589,
+      "stdout_sha256": "141864e99bbb75ac5384bec95267e1c1cf9015d28a5215fcea33eb3a0f63051d"
+    },
+    "one-byte": {
+      "exit": 2,
+      "input_bytes": 4615,
+      "input_sha256": "cf34285054beaab57aad970d34af09792c9db98efc081a063738455bb80f3b51",
+      "new_byte_hex": "09",
+      "offset_zero_based": 2,
+      "old_byte_hex": "20",
+      "same_parsed_json": true,
+      "stderr": "handoff package withheld: COMPOSED_RECEIPT_BYTES_CHANGED\n",
+      "stderr_bytes": 57,
+      "stderr_sha256": "00e5ec1d4f4bb6724c1313079b8ae1188ca25a4b7e1f6ccf662fd336b85e152a",
+      "stdout": "",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "checkout": {
+    "clean_after": true,
+    "clean_before": true,
+    "detached": true,
+    "object_store_alternates": false,
+    "remotes": 0
+  },
+  "pins": {
+    "frozen_expectations_sha256": "6c0828d5f42f41f3e6e1f1a368d5596a7421b7330c2398c988d53deeef91ff78",
+    "verifier_input_sha256": "770213d8d080d47005e36577abd9c6aa5547324edad4846b89390a6be4a88df2",
+    "verifier_source_sha256": "6fed62813db1b4c3e6566321896bd06943484693adb5541e85c0ca7f92474541"
+  },
+  "review_lease_utc": "2026-12-11T08:25:44Z",
+  "route_issue_comment": 7614474674,
+  "schema": "og.system-one-offline-handoff-package-independent-review/v1",
+  "scope": "packaging and frozen receipt bytes only",
+  "status": "PASS"
+}

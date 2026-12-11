@@ -1,0 +1,188 @@
+{
+  "commits": {
+    "callback_author": {
+      "id": "00493f5773a625eaa45c8f36e25d17fe6f41948c",
+      "parents": [
+        "ea8aabe14b8aff16261e735df0bcaa81842b4a85"
+      ]
+    },
+    "callback_review": {
+      "id": "7289165c628251eac8df0df22ca018711d04c6ef",
+      "parents": [
+        "00493f5773a625eaa45c8f36e25d17fe6f41948c"
+      ]
+    },
+    "composed_author": {
+      "id": "0bf939d6a50643bb47d067b40e6280b96719783a",
+      "parents": [
+        "7289165c628251eac8df0df22ca018711d04c6ef"
+      ]
+    },
+    "composed_review_package_base": {
+      "id": "b5d13b3a52f78b4233ff9dbf0c206af14af7f06f",
+      "parents": [
+        "0bf939d6a50643bb47d067b40e6280b96719783a"
+      ]
+    },
+    "pickup_and_receiver_review": {
+      "id": "9b0976c5e62ba2e9e998c902cf4cc2f759fff5f8",
+      "parents": [
+        "db81593444e5899df9fa69e80ed6c51115a0c319"
+      ]
+    },
+    "portable_author": {
+      "id": "e55e0e53075e1a4cc5615ad0a6abacf585fdcabe",
+      "parents": [
+        "9b0976c5e62ba2e9e998c902cf4cc2f759fff5f8"
+      ]
+    },
+    "portable_review": {
+      "id": "ea8aabe14b8aff16261e735df0bcaa81842b4a85",
+      "parents": [
+        "e55e0e53075e1a4cc5615ad0a6abacf585fdcabe"
+      ]
+    }
+  },
+  "host_binary": {
+    "path": "/opt/homebrew/bin/opencode",
+    "sha256": "4f5979c2dadb06fbff1335335afaaea274e58f92e79aa43cf2ed98618d555422",
+    "verified_by_package": false,
+    "version": "1.18.18"
+  },
+  "objects": {
+    "callback_adapter": {
+      "commit_role": "callback_author",
+      "git_blob": "87d5f6dedbbec71e39597590b41e668e1dfda147",
+      "path": "research/system_one_recipient_opencode/adapter.mjs",
+      "sha256": "2e6011fb3e70198a42f1ef0e48f5f5908f5555c5e231f8ffaa34ad42a2c8c892"
+    },
+    "callback_bridge": {
+      "commit_role": "callback_author",
+      "git_blob": "feffff360063e3729d833e32084c3c36247a8986",
+      "path": "research/system_one_recipient_opencode/bridge.py",
+      "sha256": "7692ce0cee1a5a55d4d37f95d04306e43339ed75df7c3f9ea2eacdbdc68cc524"
+    },
+    "callback_gold": {
+      "commit_role": "callback_review",
+      "git_blob": "4bf6c7c703a2c1f3964df01d232a4d9a7e69f49a",
+      "path": "research/opencode_recipient_callback_journey/gold.json",
+      "sha256": "5d7a8a28b47f59b62ae2ec5f481cb67c5b7bc0d4302ee86604b66e5dcb5cb80d"
+    },
+    "callback_host_scaffold": {
+      "commit_role": "callback_author",
+      "git_blob": "501cf59b90fff7b1c8bb9f2891e48f777bef534f",
+      "path": "research/memory_architecture/native_compaction_next_request_v1/probe.py",
+      "sha256": "0e126f19ca7acbf896ff52b3722f03a14b52d45bb6ce0c7e32a96ccf937573e7"
+    },
+    "callback_launcher": {
+      "commit_role": "callback_author",
+      "git_blob": "85cac8ee9ab710bef1008eee8e8d4666b6d8f7e7",
+      "path": "research/system_one_recipient_opencode/run.py",
+      "sha256": "30b9343062971fe89542bad04357de75b3c97f630d009c8f546d8627e7392b97"
+    },
+    "callback_receipt": {
+      "commit_role": "callback_review",
+      "git_blob": "243a49a1331e9588075f6840d0fae8029dcc911c",
+      "path": "research/opencode_recipient_callback_journey/observed.json",
+      "sha256": "3543042cba212fdbefcd923fe2f27565b5b809c07a6763a0f0b430c6f1e4d120"
+    },
+    "callback_tool": {
+      "commit_role": "callback_author",
+      "git_blob": "10103a38674ebfd9f5fa3e12c3e605978ba55c40",
+      "path": "research/system_one_recipient_opencode/tool.py",
+      "sha256": "80379cb1d6bc0557dea19013acbceb27edbba03e2882c3ae59bf745de76a55c8"
+    },
+    "composed_independent_fixture": {
+      "commit_role": "composed_review_package_base",
+      "git_blob": "a178a5bc17772482e85bcebb8cda718d3d9fe778",
+      "path": "research/p4_continuous_delivery_independent/fixture.py",
+      "sha256": "f5a831ca949798c6849265af84fb9675d1b71baf7e6d9365971c6ff602475fb2"
+    },
+    "composed_independent_runner": {
+      "commit_role": "composed_review_package_base",
+      "git_blob": "31b6dcf27ea1d5dc3dadfa5c787055101be2bb88",
+      "path": "research/p4_continuous_delivery_independent/runner.py",
+      "sha256": "0976e84ad239682db1f078dc87befb3e03893a0350adf8f489b7f6a5e2738f78"
+    },
+    "composed_launcher": {
+      "commit_role": "composed_author",
+      "git_blob": "fcdbae5b8e15cf7c06a9d4cfc0f5d0681bea6419",
+      "path": "research/system_one_whole_handoff/run.py",
+      "sha256": "2535ba72cdc23d79176d055e9dd5b31bb051ac681496a1eed7bc16ce28fd4238"
+    },
+    "composed_receipt": {
+      "commit_role": "composed_review_package_base",
+      "git_blob": "3af7dff63c772a4d945b1cc5f3815cb5e4021882",
+      "path": "research/p4_continuous_delivery_independent/observed.json",
+      "sha256": "51038edf52fce84bcc64dce939981309c8c50ee0831041cf496668df6511565a"
+    },
+    "composed_stock_witness": {
+      "commit_role": "composed_author",
+      "git_blob": "0bdbeef95798ce13cfeccc5a6bc3d11ff436910c",
+      "path": "research/system_one_whole_handoff/witness.py",
+      "sha256": "14961f123e74f117326d86d1b1f0940c23449303107d6b03e3912677df7d49c9"
+    },
+    "pickup_source": {
+      "commit_role": "composed_author",
+      "git_blob": "ecc65bc252bfa03bb6f76161d5df04a11cd76cb7",
+      "path": "research/p3_review_job_pickup/read.py",
+      "sha256": "b2b9575828be5bda692b0fc3f3aeeb848995126c9eb2d6e1cfc3b78e07b804f6"
+    },
+    "portable_gold": {
+      "commit_role": "portable_review",
+      "git_blob": "e2152b6d9938b7a4ace068ba6b7e8401ad11dce1",
+      "path": "research/system_one_recipient_stdio_journey/gold.json",
+      "sha256": "46dc1600e8645ec89ff9437e1055a11e25900b7a12bce80266f0d34c779278f8"
+    },
+    "portable_receipt": {
+      "commit_role": "portable_review",
+      "git_blob": "b322d9030c1ed43d90968be0ffd30fd9616ec579",
+      "path": "research/system_one_recipient_stdio_journey/observed.json",
+      "sha256": "56547b8187ff33b5b2e867faa0bceb48fa1bd2947ef9d2dd48652b43bbfe7e34"
+    },
+    "portable_recipient": {
+      "commit_role": "portable_author",
+      "git_blob": "b8ea8fc85c17aa1622c99f90d204b49186d14d4a",
+      "path": "research/system_one_recipient_stdio/recipient.py",
+      "sha256": "2abde600900ab9a57b6f93f1f5468a15826257d1851d2ff7008368de9eb753f7"
+    },
+    "stock_native_source": {
+      "commit_role": "composed_author",
+      "git_blob": "6f90bb19a5e63e6655556a69acac0b5323b9a9f4",
+      "path": "research/memory_native_tool/server.py",
+      "sha256": "d6da24d29995a312e478e5405f9d447191d82f7c661cf9862c75ffc54df969a7"
+    },
+    "stock_shard_entrypoint": {
+      "commit_role": "composed_author",
+      "git_blob": "2d775389dbdafabf88097c5c93182758c585539f",
+      "path": "research/memory_book_shards/entrypoints.py",
+      "sha256": "a36dbb65ea180cd1dbdc87fd35f69cde3c8b30e035ed9dfd513b59e09a3e8198"
+    },
+    "system_one_receiver": {
+      "commit_role": "composed_author",
+      "git_blob": "19a1102d3d824664ad9608e11e8cffcd59554614",
+      "path": "research/system_one_pickup_receive/receive.py",
+      "sha256": "af1cb8ed6d892a6847a661372e77159d2bb094440fa0dd2a97b0e07931dced52"
+    }
+  },
+  "reported_counts": {
+    "callback": {
+      "callback_observations": 19,
+      "frozen_frame_arms": 9,
+      "native_processes": 10,
+      "recipient_children": 4,
+      "tool_calls": 9
+    },
+    "composed": {
+      "actual_arms": 2,
+      "actual_launcher_invocations": 1,
+      "callbacks_per_arm": 2
+    },
+    "denied_operation_attempt_counts": null,
+    "portable": {
+      "recipient_processes": 11,
+      "upstream_processes": 3
+    }
+  },
+  "schema": "og.system-one-offline-handoff-package/v1"
+}
