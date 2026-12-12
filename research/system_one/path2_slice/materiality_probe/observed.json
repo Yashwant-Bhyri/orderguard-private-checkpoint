@@ -1,0 +1,42 @@
+{
+  "model": "qwen3:4b",
+  "pin": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "settings": {
+    "temperature": 0,
+    "seed": 51,
+    "num_predict": 64,
+    "num_ctx": 2048,
+    "num_thread": 2
+  },
+  "schema_sha256": "f4f25c047c2de6f70a856889964163bbb651c26379af6bb27eea72f078438c0a",
+  "rows": [
+    {
+      "id": "N18",
+      "source": "stock_cli",
+      "view_sha256": "4b9982e5dcd6136d4b8441adf08e3f0cf7c56989cc93b5a21af0613428da5257",
+      "messages_sha256": "6aa658b25e5b4a9f73784f6a2293aa4084f55ef4ef519b44d1f6bf2385013706",
+      "answer": "revised"
+    },
+    {
+      "id": "N34",
+      "source": "new_development_variant",
+      "view_sha256": "0d04cff0f4cd0ac3e652077a1243653e89493d9a5a37cc01a096fe02e8c7261a",
+      "messages_sha256": "50f3eb96970ed042f783918358289ea640d935a101b0a95102c0e42f37c98098",
+      "answer": "revised"
+    },
+    {
+      "id": "N53",
+      "source": "new_development_variant",
+      "view_sha256": "0c8bddbf9126f9d87a7ec0d85d8e1a16b7945f2ed2010e888b6a8116915570e8",
+      "messages_sha256": "4e134e48b4c7983cf86a502c8a4fe88715e2e53feef29f7e0c65cbd9ee3e1b20",
+      "answer": "revised"
+    },
+    {
+      "id": "N86",
+      "source": "stock_cli",
+      "view_sha256": "4758163a7822adca55249b379878dd34fc1f7a000e4e2f7f95fa7eb20db92431",
+      "messages_sha256": null,
+      "answer": "unavailable"
+    }
+  ]
+}

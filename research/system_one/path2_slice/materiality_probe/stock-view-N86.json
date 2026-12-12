@@ -1,0 +1,20 @@
+{
+  "archived": {
+    "available": true,
+    "known_as_of": "2026-06-04T14:00:00Z",
+    "packet_sha256": "9135ea804405af9274750322c2973e243f967ee0e617c33faf5c9b5933b5090e"
+  },
+  "grants_authority": false,
+  "mode": "public_development_correction_evidence_only",
+  "new_effect": false,
+  "reason": "no_verified_applicable_successor",
+  "recorded_effective_at": "2026-06-04T09:00:00Z",
+  "requested_known_cut": "2026-06-10T12:00:00Z",
+  "review_id": "fictional-handoff-review",
+  "scope": {
+    "book": "handoff-a",
+    "mandate_id": "exercise-a",
+    "tenant": "delta-fiction"
+  },
+  "status": "unavailable"
+}
