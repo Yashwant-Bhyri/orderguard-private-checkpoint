@@ -1,0 +1,306 @@
+{
+    "checked_out_head": "b3c94bb763fbfa0b712cacf4e85b20b69730131f",
+    "committed_writer_rows": 9191,
+    "days": 181,
+    "fixture_sha256": {
+        "catalogs": "035d1296c355b8b932d3ab79163ffdc75ec73b23890f86e426f08cea2ff39731",
+        "expected": "ad46897ac46605302d58c046fd5a39acd3574a122b6843b8323c7df971324ad5",
+        "occurrences": "aed7422ba7fe759724b5a61e43a62eed3e8f49a5978cbd650c609a5baa166c70"
+    },
+    "limits": "Single-host, warm side index, one measured sample per arm/scope; no cold, burst, concurrent or service-scale tests. Timing includes local stdio startup/teardown; scan materializes all rows. MCP evidence only; no model, provider, economics or production throughput claim.",
+    "negative_control": {
+        "autonomous_product_index_authentication_proven": false,
+        "case": "old_unrelated_scope",
+        "status": "ORACLE_REJECTED_MISSING_INDEX_DECLARATION",
+        "timed_trial": false
+    },
+    "occurrences_per_day": 48,
+    "offline_controls": {
+        "backend": "inherited_linux_seccomp",
+        "checked_in_parent_and_fresh_exec": {
+            "blocked": {
+                "socket:AF_INET": true,
+                "socket:AF_INET6": true,
+                "socket:AF_NETLINK": true,
+                "socketpair:AF_INET": true,
+                "socketpair:AF_INET6": true,
+                "socketpair:AF_NETLINK": true
+            },
+            "starts_without_inherited_socket_descriptors": true,
+            "unix_ipc": true
+        },
+        "extra_filters_installed": 1,
+        "io_uring_setup_filtered": true,
+        "provider_environment": "allowlisted_process_environment_no_receiver"
+    },
+    "product_bounds": {
+        "bundle_max_bytes": 32768,
+        "catalog_revision_cap": 128,
+        "claim_cap": 24,
+        "direct_dependencies_cap": 12,
+        "document_max_bytes": 131072,
+        "export_max_bytes": 4194304,
+        "span_max_bytes": 4096
+    },
+    "product_trees": {
+        "python/orderguard_mcp": "0f7df14ee517232a53db5fd460a7dcaa369bf9cb",
+        "python/orderguard_memory": "0fb8d6fa068abd771497ca566f3c2e95a3cd9434"
+    },
+    "published_base": "b3c94bb763fbfa0b712cacf4e85b20b69730131f",
+    "raw_occurrences": 8688,
+    "reviewed_logic_sha256": {
+        "research/memory_architecture/w1_longer_history_selection/fixture/make_fixture.py": "1ae7e3c55a5bb8a5d70e0298f2b80deaa91b137cc510fe4ba3cc72c3e213baab",
+        "research/memory_architecture/w1_longer_history_selection/fixture/oracle_plan.json": "21de8babbafde232f8304db621d5c2ef9f8ac73a0e866ac41e0a80b62259b93e",
+        "research/memory_architecture/w1_longer_history_selection/observed.json": "7215c2b1bd2aae776dc1b0f04a52e506c41008a845da7d69829390ab02774330",
+        "research/memory_architecture/w1_longer_history_selection/runner.py": "b1ae9037b3e0b9e5d8afa1d8ad021ce866f9e53b021c7536444d6d1d7a838580"
+    },
+    "runtime": {
+        "architecture": "x86_64",
+        "mcp": "1.29.0",
+        "platform": "Linux",
+        "pydantic": "2.13.4",
+        "python": "3.12.16",
+        "reported_cpu_count": 9,
+        "sqlite": "3.53.1"
+    },
+    "sample": {
+        "auxiliary_archive_reason_checks_each_phase": 8,
+        "measured_repeats_per_scope_arm": 1,
+        "negative_control_separate": true,
+        "order": {
+            "measured": [
+                "indexed",
+                "scan"
+            ],
+            "warmup": [
+                "scan",
+                "indexed"
+            ]
+        },
+        "primary_queries_measured": 42,
+        "primary_queries_warmup": 42,
+        "warmups_per_scope_arm": 1
+    },
+    "schema": "og.path1.dense-history-mcp-calibration/v1",
+    "scopes": {
+        "north": {
+            "catalog_revisions_available": 74,
+            "committed_writer_rows": 4618,
+            "during_trial": {
+                "indexed": {
+                    "end_to_end_ms": 861.433749,
+                    "export_bytes": 110592,
+                    "export_ms": 2.557414,
+                    "primary_mcp_calls_ms": {
+                        "compare_memory_evidence": [
+                            8.645491,
+                            3.457472,
+                            4.851378,
+                            3.194684,
+                            2.86718,
+                            2.849854,
+                            3.546582,
+                            3.281226,
+                            3.092633,
+                            3.278957,
+                            3.06307,
+                            3.242605,
+                            3.946904
+                        ],
+                        "read_current_memory_evidence": [
+                            3.506935,
+                            2.748676,
+                            3.348992,
+                            3.427838
+                        ]
+                    },
+                    "selected_revisions": 11,
+                    "selected_source_documents": 10,
+                    "selection_ms": 0.306943,
+                    "source_rows_inspected_or_sought": 22,
+                    "stdio_startup_ms": 652.559756,
+                    "verified_ms": 26.195521
+                },
+                "scan": {
+                    "end_to_end_ms": 820.926022,
+                    "export_bytes": 110592,
+                    "export_ms": 2.262308,
+                    "primary_mcp_calls_ms": {
+                        "compare_memory_evidence": [
+                            7.879425,
+                            3.380217,
+                            3.50446,
+                            3.277576,
+                            3.327069,
+                            3.339948,
+                            3.014018,
+                            4.491778,
+                            3.183827,
+                            3.48366,
+                            4.763889,
+                            3.738526,
+                            3.398935
+                        ],
+                        "read_current_memory_evidence": [
+                            3.868438,
+                            3.094446,
+                            3.379306,
+                            3.533884
+                        ]
+                    },
+                    "selected_revisions": 11,
+                    "selected_source_documents": 10,
+                    "selection_ms": 3.972,
+                    "source_rows_inspected_or_sought": 4618,
+                    "stdio_startup_ms": 584.004379,
+                    "verified_ms": 23.3487
+                }
+            },
+            "outputs": {
+                "catalog_sha256": "03da25b45808846b566f37a772e45d816c13917795360850a25a6c7686dd73a0",
+                "full_mcp_payload_sha256": "18469ca25d0d99300db24db9eb743f31d83deb369a73ee05a88b59c70174b62e",
+                "payload_sha256_by_case": {
+                    "edge_at_effective_end": "f60b3e2ffbeb44a9a759aae3a9a67689c22998dd1375da6099f19efbe3cf1fca",
+                    "edge_before_effective_start": "f60b3e2ffbeb44a9a759aae3a9a67689c22998dd1375da6099f19efbe3cf1fca",
+                    "edge_before_first_correction": "5283ce1b23d78d2d574b6e62f62377cec7f7c6c5b41c5e0c6f12b89101ef2714",
+                    "edge_first_correction_rebuilt": "84f390eadbc823b279d94b60261455729c41d9fac407e7aa0786460005593ac6",
+                    "edge_first_correction_stale_review": "491d4de8b8542361b8436e8bc7d2d11084ecd730bfd35850ab2103e789760b6b",
+                    "edge_second_correction_rebuilt": "754243cc9d60dc626fc8dc2802eff7d53d2110c0e49eea42d4666fbfd6c91585",
+                    "edge_second_correction_stale_review": "ea7035d774e0d99a7fe005d8b3f0566f6ef432a0bcda4d78c18f91e46743cc10",
+                    "new_eligible_distraction_north": "f4a1ccc18a2c839a621238f6377b7792bf85105e47a72f07cd671754a8851a29",
+                    "new_last_original_bytes_before_reattest": "17508a09d80753291f275bc7d9cfa7001aa708e285c4722fb4ac2c04f4857536",
+                    "new_missing_remains_explicit": "bf2d2ba6b35d655208413a982d771a9100b7029623730df91e7a19caafba4613",
+                    "new_missing_signed_source": "660c5fe51652ef9b3ac59e2ab1d18762b47653ddb17cd7e21f63de420a56608c",
+                    "new_past_export_frontier": "35612c25d9c675ecf545cd7c2f96365c7af978f2829f955edb81a841967e81b9",
+                    "new_reattest_invalidates_old_dependency": "9487201b94293606c89a347112b8da5d9c4e2beeada2a9d4e417a9f550bb674b",
+                    "new_same_value_new_occurrence": "e52d67f2e45f07d3786b31d68da6200cb8895a5e0df32d373dd64debfee74f94",
+                    "old_before_review": "74b1f6d41c9215c8e6866b184762bbf54b0b81d7090ca75d39bf01a59134b89f",
+                    "old_first_effective_day": "bcef55bf9715aee1dce9b297a6195e93a6b1d042e820f97a8c982f927b352d36",
+                    "old_review_complete": "1a9db9ad3630fdab59b40ad8681c0dde8fcc467b29e458136ee2702e96203889"
+                },
+                "snapshot_sha256": "69bb7584749cf952a35a8ec7ca8350e8583c17c5095a57c69b16f147a1c9c064",
+                "status_by_case": {
+                    "edge_at_effective_end": "OUTSIDE_VALIDITY",
+                    "edge_before_effective_start": "OUTSIDE_VALIDITY",
+                    "edge_before_first_correction": "EVIDENCE_RESOLVED",
+                    "edge_first_correction_rebuilt": "EVIDENCE_RESOLVED",
+                    "edge_first_correction_stale_review": "SUPERSEDED",
+                    "edge_second_correction_rebuilt": "EVIDENCE_RESOLVED",
+                    "edge_second_correction_stale_review": "SUPERSEDED",
+                    "new_eligible_distraction_north": "EVIDENCE_RESOLVED",
+                    "new_last_original_bytes_before_reattest": "EVIDENCE_RESOLVED",
+                    "new_missing_remains_explicit": "MISSING_EVIDENCE",
+                    "new_missing_signed_source": "MISSING_EVIDENCE",
+                    "new_past_export_frontier": "COVERAGE_GAP",
+                    "new_reattest_invalidates_old_dependency": "SUPERSEDED",
+                    "new_same_value_new_occurrence": "EVIDENCE_RESOLVED",
+                    "old_before_review": "NOT_YET_KNOWN",
+                    "old_first_effective_day": "EVIDENCE_RESOLVED",
+                    "old_review_complete": "EVIDENCE_RESOLVED"
+                }
+            },
+            "raw_occurrences": 4362,
+            "row_kind_counts": {
+                "fixture-day-seal-v1": 181,
+                "fixture-revision-declaration-v1": 74,
+                "memory-background-v1": 4289,
+                "memory-evidence-source-v1": 73,
+                "memory-writer-enrollment-v1": 1
+            },
+            "scope": "fictional/warehouse-history/north",
+            "setup": {
+                "index_allocated_bytes": 12288,
+                "index_build_ms": 0.570351,
+                "ingest_ms": 394.150119,
+                "setup_verify_ms": 23.350042
+            },
+            "verified_frontier": 4618,
+            "verified_source_head": "e37fa4a90223727d74690467be5fb55567581e306069d4e67bdfe769fefa830e",
+            "writer_file_bytes": 2932736
+        },
+        "south": {
+            "catalog_revisions_available": 65,
+            "committed_writer_rows": 4573,
+            "during_trial": {
+                "indexed": {
+                    "end_to_end_ms": 832.281475,
+                    "export_bytes": 94208,
+                    "export_ms": 1.914645,
+                    "primary_mcp_calls_ms": {
+                        "compare_memory_evidence": [
+                            9.283658
+                        ],
+                        "read_current_memory_evidence": [
+                            4.860732,
+                            3.358966,
+                            3.254912
+                        ]
+                    },
+                    "selected_revisions": 2,
+                    "selected_source_documents": 2,
+                    "selection_ms": 0.485166,
+                    "source_rows_inspected_or_sought": 4,
+                    "stdio_startup_ms": 648.200875,
+                    "verified_ms": 25.776432
+                },
+                "scan": {
+                    "end_to_end_ms": 801.805208,
+                    "export_bytes": 94208,
+                    "export_ms": 2.900118,
+                    "primary_mcp_calls_ms": {
+                        "compare_memory_evidence": [
+                            8.650272
+                        ],
+                        "read_current_memory_evidence": [
+                            4.769261,
+                            4.577798,
+                            3.861263
+                        ]
+                    },
+                    "selected_revisions": 2,
+                    "selected_source_documents": 2,
+                    "selection_ms": 4.997977,
+                    "source_rows_inspected_or_sought": 4573,
+                    "stdio_startup_ms": 607.440413,
+                    "verified_ms": 30.040165
+                }
+            },
+            "outputs": {
+                "catalog_sha256": "5ed775d10f8533548b3766012baecf053ed92c8ee1eb8a498ecd91565b9d5288",
+                "full_mcp_payload_sha256": "279c471dd61479ea3b398bc8ea58745fd5baaf7c4e52ec6e47d2ecbb2e257cef",
+                "payload_sha256_by_case": {
+                    "new_eligible_distraction_south": "17a69d8221d299a83d4b639fc11ededee310143561d6de4147e1abcc59723b6f",
+                    "new_foreign_scope_claim": "2b6cc31c074246489f7e7d7e7e98c60338e927e99282370f21d2622fad7a796d",
+                    "new_unrelated_scope": "3e736cd87bc1b6c565d4099cf64afe0c3f0686aa37d47e832ff844d253f59fd6",
+                    "old_unrelated_scope": "7c9f0eaf0e954f3e76208f0c610c0bd692627b35cdd3cf9dc63a5e23a5b6ef33"
+                },
+                "snapshot_sha256": "5bac67e9c0781fbcf81bc4108e18bd67b80710df584b2e3132fa12c1f6b894f2",
+                "status_by_case": {
+                    "new_eligible_distraction_south": "EVIDENCE_RESOLVED",
+                    "new_foreign_scope_claim": "MISSING_EVIDENCE",
+                    "new_unrelated_scope": "EVIDENCE_RESOLVED",
+                    "old_unrelated_scope": "EVIDENCE_RESOLVED"
+                }
+            },
+            "raw_occurrences": 4326,
+            "row_kind_counts": {
+                "fixture-day-seal-v1": 181,
+                "fixture-revision-declaration-v1": 65,
+                "memory-background-v1": 4261,
+                "memory-evidence-source-v1": 65,
+                "memory-writer-enrollment-v1": 1
+            },
+            "scope": "fictional/warehouse-history/south",
+            "setup": {
+                "index_allocated_bytes": 12288,
+                "index_build_ms": 0.742926,
+                "ingest_ms": 422.417747,
+                "setup_verify_ms": 23.771289
+            },
+            "verified_frontier": 4573,
+            "verified_source_head": "5c1be4c353207250c4177cd0d803df071cd456e8ec18bf845e4fdbb944dfdcec",
+            "writer_file_bytes": 2850816
+        }
+    },
+    "status": "PASS"
+}

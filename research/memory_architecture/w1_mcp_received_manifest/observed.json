@@ -1,0 +1,241 @@
+{
+  "arms": {
+    "baseline": {
+      "catalog_sha256": "fd2854f5c7d6588186fdf6b2c6a2e1aea947db6964cf0ec55cf2ab8e34c70ff9",
+      "cuts": {
+        "earlier": {
+          "direct_reference_spans": 2,
+          "direct_reference_status": "EVIDENCE_RESOLVED",
+          "known_cut": 14,
+          "received_quote_bytes": 18,
+          "received_spans": [
+            {
+              "key": "probe",
+              "payload_path": [
+                "earlier",
+                "proofs",
+                0,
+                "quote"
+              ],
+              "received_quote": {
+                "bytes": 3,
+                "sha256": "bdc5d8a48c23897906b09a9a3680bd2e9c8b3121edbda36f949800f0959c8d55"
+              },
+              "received_quote_base64": "OTAw",
+              "revision": "v1",
+              "source_bytes_half_open": [
+                20,
+                23
+              ],
+              "source_id": "sensor-1",
+              "source_sha256": "ca68c9b42cf7c49cfdf96938c5d8bbc9d671f875b93010cdc48e7f68441f8c2b"
+            },
+            {
+              "key": "brief",
+              "payload_path": [
+                "earlier",
+                "proofs",
+                1,
+                "quote"
+              ],
+              "received_quote": {
+                "bytes": 15,
+                "sha256": "7934b3e10f50f0dc6d11745d4cda51d92802f1a791a0717e316a2e4b4c0c8fc5"
+              },
+              "received_quote_base64": "55So5qC45a6a6K+75pWw",
+              "revision": "b1",
+              "source_bytes_half_open": [
+                12,
+                27
+              ],
+              "source_id": "brief-1",
+              "source_sha256": "be5265b3ba3e57b332a859bd7f03b989f61764fb001c9597677253d41a9d306c"
+            }
+          ],
+          "status": "EVIDENCE_RESOLVED"
+        },
+        "later": {
+          "direct_reference_spans": 2,
+          "direct_reference_status": "EVIDENCE_RESOLVED",
+          "known_cut": 20,
+          "received_quote_bytes": 18,
+          "received_spans": [
+            {
+              "key": "probe",
+              "payload_path": [
+                "later",
+                "proofs",
+                0,
+                "quote"
+              ],
+              "received_quote": {
+                "bytes": 3,
+                "sha256": "83151157c10d85af7c84657c71c3e3603d955160f0526fce672481da83a2e090"
+              },
+              "received_quote_base64": "NDUw",
+              "revision": "v2",
+              "source_bytes_half_open": [
+                30,
+                33
+              ],
+              "source_id": "sensor-2",
+              "source_sha256": "4f23d7690e5cb743fc6bf5382484a9a3726ab586bba6795a43c79a66cf7777b7"
+            },
+            {
+              "key": "brief",
+              "payload_path": [
+                "later",
+                "proofs",
+                1,
+                "quote"
+              ],
+              "received_quote": {
+                "bytes": 15,
+                "sha256": "039128ace78cea08aa8a655401ab58f328d164765b6c7729901b0e4b7f353cd8"
+              },
+              "received_quote_base64": "55So5pu05q2j6K+75pWw",
+              "revision": "b2",
+              "source_bytes_half_open": [
+                18,
+                33
+              ],
+              "source_id": "brief-2",
+              "source_sha256": "108b1d82de7cc496369ae1e6ad4764a3b217452a247fc152579698c018d33ea5"
+            }
+          ],
+          "status": "EVIDENCE_RESOLVED"
+        }
+      },
+      "declared_later_dependency_order": [
+        [
+          "probe",
+          "v2"
+        ],
+        [
+          "brief",
+          "b2"
+        ]
+      ],
+      "decoded_mcp_text_utf8": {
+        "bytes": 4245,
+        "sha256": "86bc615610907eee6dce115e1d421b76b81e5dda6e451e881345269f0485f84c"
+      },
+      "jsonrpc_response_bytes_excluding_newline": {
+        "bytes": 8015,
+        "sha256": "3a37356c96e9e5581f2b3c810d8d557521769d62e6fb8fe5588427ff94f49b24"
+      },
+      "scoped_source_rows_retained": 5,
+      "snapshot": {
+        "bytes": 94208,
+        "sha256": "2387d5e0ed71eab63be01a10d96dae5c85415125d906b4abc6b7f15b37a64dc8"
+      },
+      "tool_status": "CHANGED"
+    },
+    "missing_later": {
+      "catalog_sha256": "fd2854f5c7d6588186fdf6b2c6a2e1aea947db6964cf0ec55cf2ab8e34c70ff9",
+      "cuts": {
+        "earlier": {
+          "direct_reference_spans": 2,
+          "direct_reference_status": "EVIDENCE_RESOLVED",
+          "known_cut": 14,
+          "received_quote_bytes": 18,
+          "received_spans": [
+            {
+              "key": "probe",
+              "payload_path": [
+                "earlier",
+                "proofs",
+                0,
+                "quote"
+              ],
+              "received_quote": {
+                "bytes": 3,
+                "sha256": "bdc5d8a48c23897906b09a9a3680bd2e9c8b3121edbda36f949800f0959c8d55"
+              },
+              "received_quote_base64": "OTAw",
+              "revision": "v1",
+              "source_bytes_half_open": [
+                20,
+                23
+              ],
+              "source_id": "sensor-1",
+              "source_sha256": "ca68c9b42cf7c49cfdf96938c5d8bbc9d671f875b93010cdc48e7f68441f8c2b"
+            },
+            {
+              "key": "brief",
+              "payload_path": [
+                "earlier",
+                "proofs",
+                1,
+                "quote"
+              ],
+              "received_quote": {
+                "bytes": 15,
+                "sha256": "7934b3e10f50f0dc6d11745d4cda51d92802f1a791a0717e316a2e4b4c0c8fc5"
+              },
+              "received_quote_base64": "55So5qC45a6a6K+75pWw",
+              "revision": "b1",
+              "source_bytes_half_open": [
+                12,
+                27
+              ],
+              "source_id": "brief-1",
+              "source_sha256": "be5265b3ba3e57b332a859bd7f03b989f61764fb001c9597677253d41a9d306c"
+            }
+          ],
+          "status": "EVIDENCE_RESOLVED"
+        },
+        "later": {
+          "direct_reference_spans": 0,
+          "direct_reference_status": "MISSING_EVIDENCE",
+          "known_cut": 20,
+          "received_quote_bytes": 0,
+          "received_spans": [],
+          "status": "MISSING_EVIDENCE",
+          "unresolved_key": "probe"
+        }
+      },
+      "declared_later_dependency_order": [
+        [
+          "probe",
+          "v2"
+        ],
+        [
+          "brief",
+          "b2"
+        ]
+      ],
+      "decoded_mcp_text_utf8": {
+        "bytes": 2663,
+        "sha256": "7d450cf595a98128a8fd62831c5c491122b9cf8f178523b8fb2abfc1eb3a473e"
+      },
+      "jsonrpc_response_bytes_excluding_newline": {
+        "bytes": 5135,
+        "sha256": "c16348fbdfdcab2fdade2f04304086c5af7a6cbfe09af7ec91b20bf10437fe86"
+      },
+      "scoped_source_rows_retained": 4,
+      "snapshot": {
+        "bytes": 94208,
+        "sha256": "eadb96d2e9a081a5f65d70b4e1a4db4f8a3d2f09c462ababbd3711a04e0338de"
+      },
+      "tool_status": "COMPARISON_UNAVAILABLE"
+    }
+  },
+  "boundary": "actual stdin/stdout MCP JSON-RPC subprocess; decoded MCP tool data only",
+  "historical_quote_span_manifest_unchanged": true,
+  "limits": [
+    "Direct reference retrieval is separate from the subprocess and is not an internal trace.",
+    "Source offsets identify the stored occurrence, not the JSON response offset.",
+    "No runtime compaction, subsequent request, model/provider or semantic verdict observed."
+  ],
+  "query": {
+    "claim_key": "brief",
+    "earlier_known_cut": 14,
+    "later_known_cut": 20,
+    "valid_at": 50
+  },
+  "schema": "orderguard.memory.synthetic-mcp-receipt/v1",
+  "scope": "fictional/tenant-A/book-A",
+  "scope_is_fixture_enrollment_not_issuer_authentication": true,
+  "tool": "compare_memory_evidence"
+}

@@ -1,0 +1,360 @@
+{
+  "catalog_sha256": "8eb318bbd4af1c8a52b7158b229fe8826eb3010eab82caf338c7d980af07e093",
+  "export_sha256": "b6e23ee033a7d5098cfeb1d9bd30d187b2142ec6ea4fd5a6eeb0cc1881aa3e22",
+  "held_native_readback": {
+    "native_head_expected": {
+      "hash": "9e99563454ba3b6b1a8f96f57580241f2445df48bba5a547e0301d384eb8d500",
+      "seq": 2
+    },
+    "projected": false,
+    "reason": "no_completed_local_effect_at_pinned_cut",
+    "status": "unknown"
+  },
+  "host_arrivals": {
+    "approved": 103,
+    "held": 101,
+    "original": 107
+  },
+  "limits": "Offline signed fictional L8 verifier -> detached projected records -> existing MCP; canonical signed native body bytes, not the surrounding physical event JSON, live receiver/currentness, runtime compaction, or action authority.",
+  "observed_mcp": {
+    "approval_unchanged_by_distinct_original": {
+      "earlier": {
+        "known_cut": 103,
+        "native_signed_body_bytes": [
+          0,
+          857
+        ],
+        "native_signed_body_span_sha256": "af954565ba5bdef50ecd2d1bc89d09be44571c7ffa821e6b821f73fd6144905a",
+        "projected_claim": {
+          "authorizes_action": false,
+          "claim_key": "l8-original/og_2d3f08020b9d0386",
+          "memory_arrival_seq": 103,
+          "native_occurrence": {
+            "executed": {
+              "notionalUsdCents": 60000,
+              "priceUsdPerUnit": "10",
+              "unit": "instrument_units",
+              "units": 60
+            },
+            "id": "28c6acdeab282895dc509f4513129713",
+            "publisher_public_key_spki_sha256": "169112d787a96d92acc2cad9646f2b2c756b49718504780bccea58dfc49dd40b",
+            "revision": 1,
+            "signature_verified": true,
+            "signed_body_sha256": "af954565ba5bdef50ecd2d1bc89d09be44571c7ffa821e6b821f73fd6144905a",
+            "source_event_hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256",
+            "source_event_seq": 3,
+            "source_event_type": "approved",
+            "source_reported_at_ms": 1896264000000
+          },
+          "native_scope": {
+            "bookId": "paper-book",
+            "ledgerId": "1df121f076fc362f144dfdad2500e1d2",
+            "mandateId": "849c53d10430723a",
+            "parentId": "849c53d10430723a",
+            "sourceKeySha256": "169112d787a96d92acc2cad9646f2b2c756b49718504780bccea58dfc49dd40b",
+            "tenantId": "isolated-tenant"
+          },
+          "native_source_cut": {
+            "native_head": {
+              "hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256",
+              "seq": 3
+            },
+            "order_creation_hash": "9e99563454ba3b6b1a8f96f57580241f2445df48bba5a547e0301d384eb8d500",
+            "order_creation_seq": 2,
+            "physical_sha256": "01dc9ce87c7c992adb3d2a293dc81348177ff210450f5bd334fabc45f7607a0a"
+          },
+          "original_order": {
+            "actionHash": "c60a1a855cd74a2f86cbac3ed9fb1a157ecf8463bccdf9ab6ae5dfc890808cce",
+            "clientId": "paper-sim-approval",
+            "id": "og_2d3f08020b9d0386",
+            "side": "buy",
+            "symbol": "SYN"
+          },
+          "paper_only": true,
+          "schema": "og.memory.l8-local-original-projection/1",
+          "source_provenance": {
+            "accepted_readback_dto_sha256": "cb990acaf06246e105c6d07e838016bedbeaaea9b63d801e7d00e7e4e1c354ac",
+            "basis": "trusted_local_verifier_returned_signed_original",
+            "fixture_enrollment_sha256": "e8f73de7fcec8c0bbde9464c5201b29d6ffd3785d2b8db1f84470c8438b9ad96"
+          },
+          "unsupported": [
+            "execution_correction",
+            "venue_ack",
+            "settlement",
+            "reserved_capacity_change"
+          ]
+        },
+        "projected_record_bytes": [
+          0,
+          1861
+        ],
+        "projected_record_sha256": "3d8eb7580a685fcb70ff714b334e04438a5c099257e4fedba5866bc34f226517",
+        "proofs": 2,
+        "status": "EVIDENCE_RESOLVED"
+      },
+      "later": {
+        "known_cut": 107,
+        "native_signed_body_bytes": [
+          0,
+          857
+        ],
+        "native_signed_body_span_sha256": "af954565ba5bdef50ecd2d1bc89d09be44571c7ffa821e6b821f73fd6144905a",
+        "projected_claim": {
+          "authorizes_action": false,
+          "claim_key": "l8-original/og_2d3f08020b9d0386",
+          "memory_arrival_seq": 103,
+          "native_occurrence": {
+            "executed": {
+              "notionalUsdCents": 60000,
+              "priceUsdPerUnit": "10",
+              "unit": "instrument_units",
+              "units": 60
+            },
+            "id": "28c6acdeab282895dc509f4513129713",
+            "publisher_public_key_spki_sha256": "169112d787a96d92acc2cad9646f2b2c756b49718504780bccea58dfc49dd40b",
+            "revision": 1,
+            "signature_verified": true,
+            "signed_body_sha256": "af954565ba5bdef50ecd2d1bc89d09be44571c7ffa821e6b821f73fd6144905a",
+            "source_event_hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256",
+            "source_event_seq": 3,
+            "source_event_type": "approved",
+            "source_reported_at_ms": 1896264000000
+          },
+          "native_scope": {
+            "bookId": "paper-book",
+            "ledgerId": "1df121f076fc362f144dfdad2500e1d2",
+            "mandateId": "849c53d10430723a",
+            "parentId": "849c53d10430723a",
+            "sourceKeySha256": "169112d787a96d92acc2cad9646f2b2c756b49718504780bccea58dfc49dd40b",
+            "tenantId": "isolated-tenant"
+          },
+          "native_source_cut": {
+            "native_head": {
+              "hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256",
+              "seq": 3
+            },
+            "order_creation_hash": "9e99563454ba3b6b1a8f96f57580241f2445df48bba5a547e0301d384eb8d500",
+            "order_creation_seq": 2,
+            "physical_sha256": "01dc9ce87c7c992adb3d2a293dc81348177ff210450f5bd334fabc45f7607a0a"
+          },
+          "original_order": {
+            "actionHash": "c60a1a855cd74a2f86cbac3ed9fb1a157ecf8463bccdf9ab6ae5dfc890808cce",
+            "clientId": "paper-sim-approval",
+            "id": "og_2d3f08020b9d0386",
+            "side": "buy",
+            "symbol": "SYN"
+          },
+          "paper_only": true,
+          "schema": "og.memory.l8-local-original-projection/1",
+          "source_provenance": {
+            "accepted_readback_dto_sha256": "cb990acaf06246e105c6d07e838016bedbeaaea9b63d801e7d00e7e4e1c354ac",
+            "basis": "trusted_local_verifier_returned_signed_original",
+            "fixture_enrollment_sha256": "e8f73de7fcec8c0bbde9464c5201b29d6ffd3785d2b8db1f84470c8438b9ad96"
+          },
+          "unsupported": [
+            "execution_correction",
+            "venue_ack",
+            "settlement",
+            "reserved_capacity_change"
+          ]
+        },
+        "projected_record_bytes": [
+          0,
+          1861
+        ],
+        "projected_record_sha256": "3d8eb7580a685fcb70ff714b334e04438a5c099257e4fedba5866bc34f226517",
+        "proofs": 2,
+        "status": "EVIDENCE_RESOLVED"
+      }
+    },
+    "approved_at_arrival": {
+      "earlier": {
+        "known_cut": 101,
+        "proofs": 0,
+        "status": "NOT_YET_KNOWN"
+      },
+      "later": {
+        "known_cut": 103,
+        "native_signed_body_bytes": [
+          0,
+          857
+        ],
+        "native_signed_body_span_sha256": "af954565ba5bdef50ecd2d1bc89d09be44571c7ffa821e6b821f73fd6144905a",
+        "projected_claim": {
+          "authorizes_action": false,
+          "claim_key": "l8-original/og_2d3f08020b9d0386",
+          "memory_arrival_seq": 103,
+          "native_occurrence": {
+            "executed": {
+              "notionalUsdCents": 60000,
+              "priceUsdPerUnit": "10",
+              "unit": "instrument_units",
+              "units": 60
+            },
+            "id": "28c6acdeab282895dc509f4513129713",
+            "publisher_public_key_spki_sha256": "169112d787a96d92acc2cad9646f2b2c756b49718504780bccea58dfc49dd40b",
+            "revision": 1,
+            "signature_verified": true,
+            "signed_body_sha256": "af954565ba5bdef50ecd2d1bc89d09be44571c7ffa821e6b821f73fd6144905a",
+            "source_event_hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256",
+            "source_event_seq": 3,
+            "source_event_type": "approved",
+            "source_reported_at_ms": 1896264000000
+          },
+          "native_scope": {
+            "bookId": "paper-book",
+            "ledgerId": "1df121f076fc362f144dfdad2500e1d2",
+            "mandateId": "849c53d10430723a",
+            "parentId": "849c53d10430723a",
+            "sourceKeySha256": "169112d787a96d92acc2cad9646f2b2c756b49718504780bccea58dfc49dd40b",
+            "tenantId": "isolated-tenant"
+          },
+          "native_source_cut": {
+            "native_head": {
+              "hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256",
+              "seq": 3
+            },
+            "order_creation_hash": "9e99563454ba3b6b1a8f96f57580241f2445df48bba5a547e0301d384eb8d500",
+            "order_creation_seq": 2,
+            "physical_sha256": "01dc9ce87c7c992adb3d2a293dc81348177ff210450f5bd334fabc45f7607a0a"
+          },
+          "original_order": {
+            "actionHash": "c60a1a855cd74a2f86cbac3ed9fb1a157ecf8463bccdf9ab6ae5dfc890808cce",
+            "clientId": "paper-sim-approval",
+            "id": "og_2d3f08020b9d0386",
+            "side": "buy",
+            "symbol": "SYN"
+          },
+          "paper_only": true,
+          "schema": "og.memory.l8-local-original-projection/1",
+          "source_provenance": {
+            "accepted_readback_dto_sha256": "cb990acaf06246e105c6d07e838016bedbeaaea9b63d801e7d00e7e4e1c354ac",
+            "basis": "trusted_local_verifier_returned_signed_original",
+            "fixture_enrollment_sha256": "e8f73de7fcec8c0bbde9464c5201b29d6ffd3785d2b8db1f84470c8438b9ad96"
+          },
+          "unsupported": [
+            "execution_correction",
+            "venue_ack",
+            "settlement",
+            "reserved_capacity_change"
+          ]
+        },
+        "projected_record_bytes": [
+          0,
+          1861
+        ],
+        "projected_record_sha256": "3d8eb7580a685fcb70ff714b334e04438a5c099257e4fedba5866bc34f226517",
+        "proofs": 2,
+        "status": "EVIDENCE_RESOLVED"
+      }
+    },
+    "held_before_approval": {
+      "earlier": {
+        "known_cut": 101,
+        "proofs": 0,
+        "status": "NOT_YET_KNOWN"
+      },
+      "later": {
+        "known_cut": 102,
+        "proofs": 0,
+        "status": "NOT_YET_KNOWN"
+      }
+    },
+    "late_original_arrival": {
+      "earlier": {
+        "known_cut": 103,
+        "proofs": 0,
+        "status": "NOT_YET_KNOWN"
+      },
+      "later": {
+        "known_cut": 107,
+        "native_signed_body_bytes": [
+          0,
+          855
+        ],
+        "native_signed_body_span_sha256": "ae13334e736b8b2c7a1f683171378f9d2791e8a659cb580c419c926549b5b7e4",
+        "projected_claim": {
+          "authorizes_action": false,
+          "claim_key": "l8-original/og_1ae68f0d0edacee6",
+          "memory_arrival_seq": 107,
+          "native_occurrence": {
+            "executed": {
+              "notionalUsdCents": 40000,
+              "priceUsdPerUnit": "10",
+              "unit": "instrument_units",
+              "units": 40
+            },
+            "id": "f20e4ffd8ada6f83cca6ac3bc1afd8da",
+            "publisher_public_key_spki_sha256": "169112d787a96d92acc2cad9646f2b2c756b49718504780bccea58dfc49dd40b",
+            "revision": 1,
+            "signature_verified": true,
+            "signed_body_sha256": "ae13334e736b8b2c7a1f683171378f9d2791e8a659cb580c419c926549b5b7e4",
+            "source_event_hash": "a50b390b0a061b7e4a28e904023aef8d350c29a842532f4bcd0b1a2bb216bfbb",
+            "source_event_seq": 1,
+            "source_event_type": "filled",
+            "source_reported_at_ms": 1896264000000
+          },
+          "native_scope": {
+            "bookId": "paper-book",
+            "ledgerId": "1df121f076fc362f144dfdad2500e1d2",
+            "mandateId": "849c53d10430723a",
+            "parentId": "849c53d10430723a",
+            "sourceKeySha256": "169112d787a96d92acc2cad9646f2b2c756b49718504780bccea58dfc49dd40b",
+            "tenantId": "isolated-tenant"
+          },
+          "native_source_cut": {
+            "native_head": {
+              "hash": "fd194eb76abf443ce154879cdc5f0e2d8c20df1cfb32f54431005187e33a7256",
+              "seq": 3
+            },
+            "order_creation_hash": "a50b390b0a061b7e4a28e904023aef8d350c29a842532f4bcd0b1a2bb216bfbb",
+            "order_creation_seq": 1,
+            "physical_sha256": "01dc9ce87c7c992adb3d2a293dc81348177ff210450f5bd334fabc45f7607a0a"
+          },
+          "original_order": {
+            "actionHash": "b62082c5324e708fbd6a6b2c191fce9dfb6b208eca888ff07bdc75896acfac20",
+            "clientId": "paper-sim-original",
+            "id": "og_1ae68f0d0edacee6",
+            "side": "buy",
+            "symbol": "SYN"
+          },
+          "paper_only": true,
+          "schema": "og.memory.l8-local-original-projection/1",
+          "source_provenance": {
+            "accepted_readback_dto_sha256": "cbeb59007f6826ca5e80757ad9f24e4aa507d12d67e9892019af4daa6990fa5a",
+            "basis": "trusted_local_verifier_returned_signed_original",
+            "fixture_enrollment_sha256": "e8f73de7fcec8c0bbde9464c5201b29d6ffd3785d2b8db1f84470c8438b9ad96"
+          },
+          "unsupported": [
+            "execution_correction",
+            "venue_ack",
+            "settlement",
+            "reserved_capacity_change"
+          ]
+        },
+        "projected_record_bytes": [
+          0,
+          1859
+        ],
+        "projected_record_sha256": "626d84b9b427d4e3f1b1513dab4d4ef3e6ca22ee24fa2d38597a528da587c3cb",
+        "proofs": 2,
+        "status": "EVIDENCE_RESOLVED"
+      }
+    },
+    "unsupported_correction": {
+      "earlier": {
+        "known_cut": 103,
+        "proofs": 0,
+        "status": "MISSING_EVIDENCE"
+      },
+      "later": {
+        "known_cut": 107,
+        "proofs": 0,
+        "status": "MISSING_EVIDENCE"
+      }
+    }
+  },
+  "schema": "og.synthetic-l8-memory-projection-witness/1",
+  "scope": "fictional/l8-original/88adac0c216a5c8b467ff69ee8665d83ec4de7e38f067e5168ec6ba7c944723a",
+  "status": "PASS"
+}

@@ -1,0 +1,7 @@
+# Independent shortened publication smoke
+
+Exact candidate `639ca6c2b1edce3d01d821595afffbf764a89ed1`, frozen design `252622e1aa2906d5f6035d264c8fe7afc9bce043`. Author witness SHA-256 `ac267c3bf765442c0d6bac93bc1698f6ed49729d5886137f42f58ac6b549b8f4`. Challenger independently ran the exact README smoke in a clean checkout; fresh report SHA-256 `58fb86517d0636e7f9d3d38550d9be75e589feafb1ee01ec70026fcbf3c62fc1`. Same frozen due plan `3b364fc2301a49fd29b86b5d296287214163fa1ed329a26cafdd902181051a8d`.
+
+Both arms completed 204 scheduled offers, 129 real WAL writes and 15 held A no-proof reads. From 27 scheduled A reads after release, fixed returned 2 exact corrected and aware 0, below the inherited gate of 3. Both caught up to exact A=110/B=23, passed all three final exact corrected A controls and B control, preserved the old archive, and withheld both foreign keys. B was exact 1/8 during A's confirmed hold in both. Fixed admitted 7/11 A/B builds while aware admitted 8/14 under the same rolling cap; fixed skipped 1/3 nominal A/B slots. Skipped ticks varied on rerun; no claim that a specific skip caused lost proof.
+
+**Exit 1, INCOMPLETE_KEEP_FIXED.** This is a failed shortened functional gate, not a measured winner or inability to recover. Zero measured pairs; fixed stays research baseline. No change to either policy, thresholds, product or defaults. Next: [one full-duration unscored functional pair](../w1_memory_publish_fit/DESIGN.md).

@@ -1,0 +1,89 @@
+{
+    "base": "1c86675c308822c23ee8a35fdd473715fea39e43",
+    "checked_out_head": "1c86675c308822c23ee8a35fdd473715fea39e43",
+    "final": {
+        "old_archive_record_unchanged": true,
+        "old_reopened_bytes_unchanged": true,
+        "old_sink_row_and_database_unchanged": true,
+        "owner_delivery": "NOT_OBSERVED",
+        "owner_reading": "NOT_OBSERVED",
+        "provider_delivery": "NOT_OBSERVED",
+        "sink_rows": 1
+    },
+    "r1": {
+        "actual_fault": {
+            "actual_signal": "SIGKILL",
+            "observer_row_count_at_barrier": 1,
+            "returncode": -9,
+            "stdout_ack_bytes": 0
+        },
+        "capture": {
+            "prepared_bytes": 531,
+            "prepared_sha256": "45658fb08f3a51018093c5528a7713bb3652098821e2a6881ef1207af72c72a1",
+            "report_id": "briefing/63d58c6dba48bfc7eb098664b3e1cefde159861e96feb8a6c03a1c66e8394a29",
+            "sampled_writer_frontier": {
+                "head_sha256": "1a880eb9db240e4ec834a7e140612d63b1f30226a027e22be3c75db8eb68e800",
+                "sequence": 2
+            },
+            "scope": "fictional/archive/north",
+            "status": "PREPARED_ONLY"
+        },
+        "fresh_local_lookup_before_retry": {
+            "body_base64": "RXZpZGVuY2UgcmVzb2x2ZWQgYXQgc2FtcGxlZCB3cml0ZXIgZnJvbnRpZXIKQ2xhaW06IHN0b3JlZF9jb3VudApFZmZlY3RpdmUgdGljazogMTIKU2NvcGU6IGZpY3Rpb25hbC9hcmNoaXZlL25vcnRoCldyaXRlciBzdHJlYW06IHdyaXRlci9ub3J0aApTYW1wbGVkIHdyaXRlciBmcm9udGllcjogMiAoU0hBLTI1NiAxYTg4MGViOWRiMjQwZTRlYzgzNGE3ZTE0MDYxMmQ2M2IxZjMwMjI2YTAyN2UyMmJlM2M3NWRiOGViNjhlODAwKQpTb3VyY2UgZGF0YSBvbmx5LiBOb3QgbGl2ZSB0cnV0aCBvciBhY3Rpb24gYXV0aG9yaXR5LiBTcGFuIG9mZnNldHMgcmVmZXIgdG8gb3JpZ2luYWwgVVRGLTggYnl0ZXMuCgpQcm9vZjogc3RvcmVkX2NvdW50IHJldmlzaW9uIHIxClNvdXJjZTogcjEgZmllbGQgYm9keSBieXRlcyBbMCwgMzApClNwYW4gU0hBLTI1NjogOTNhMzlmNGY2ODUwY2M4MDNmMjM1ZDY5ZGE5Y2E1MjcxZWJlMGQyZGE2ZTdlYjk1NzgyZGI2YTY3NjUyMWEwMApRdW90ZTogIuWMlyBhcmNoaXZlIGNvdW50ZWQgOCBjYXJ0b25zLiIK",
+            "receipt": {
+                "body_bytes": 531,
+                "body_sha256": "45658fb08f3a51018093c5528a7713bb3652098821e2a6881ef1207af72c72a1",
+                "message_id": "briefing/63d58c6dba48bfc7eb098664b3e1cefde159861e96feb8a6c03a1c66e8394a29",
+                "receipt_id": "acab3c144d99159bc7e161981941e9df541ce939ec1926894a1954fe47078a66",
+                "recipient": "fictional-local-stdin-sink",
+                "schema": "og.synthetic.local-sink-receipt/v1",
+                "scope": "fictional/archive/north",
+                "sender": "fictional-prepared-brief-operator"
+            },
+            "status": "COMMITTED_LOCAL_RECEIPT"
+        },
+        "host_admission_sha256": "e1b075672cb0bc03f159a677a6ca8d9afa65708e6648463585a9fa398d35bec9",
+        "raw_bytes_base64": "RXZpZGVuY2UgcmVzb2x2ZWQgYXQgc2FtcGxlZCB3cml0ZXIgZnJvbnRpZXIKQ2xhaW06IHN0b3JlZF9jb3VudApFZmZlY3RpdmUgdGljazogMTIKU2NvcGU6IGZpY3Rpb25hbC9hcmNoaXZlL25vcnRoCldyaXRlciBzdHJlYW06IHdyaXRlci9ub3J0aApTYW1wbGVkIHdyaXRlciBmcm9udGllcjogMiAoU0hBLTI1NiAxYTg4MGViOWRiMjQwZTRlYzgzNGE3ZTE0MDYxMmQ2M2IxZjMwMjI2YTAyN2UyMmJlM2M3NWRiOGViNjhlODAwKQpTb3VyY2UgZGF0YSBvbmx5LiBOb3QgbGl2ZSB0cnV0aCBvciBhY3Rpb24gYXV0aG9yaXR5LiBTcGFuIG9mZnNldHMgcmVmZXIgdG8gb3JpZ2luYWwgVVRGLTggYnl0ZXMuCgpQcm9vZjogc3RvcmVkX2NvdW50IHJldmlzaW9uIHIxClNvdXJjZTogcjEgZmllbGQgYm9keSBieXRlcyBbMCwgMzApClNwYW4gU0hBLTI1NjogOTNhMzlmNGY2ODUwY2M4MDNmMjM1ZDY5ZGE5Y2E1MjcxZWJlMGQyZGE2ZTdlYjk1NzgyZGI2YTY3NjUyMWEwMApRdW90ZTogIuWMlyBhcmNoaXZlIGNvdW50ZWQgOCBjYXJ0b25zLiIK",
+        "same_receipt_on_retry": true,
+        "sender_status_after_missing_ack": "UNKNOWN_BEFORE_EXACT_LOOKUP",
+        "sink_rows_after_prepare": 0,
+        "sink_rows_after_retry": 1
+    },
+    "r2": {
+        "automatic_delivery": false,
+        "capture": {
+            "prepared_bytes": 546,
+            "prepared_sha256": "dcaca9cfd004ee962c245000fbfd32d3746bb74baa178662d3b11857dae0cef7",
+            "report_id": "briefing/30026840d156bf19f6c0a5e8fd28c9380810a178b261432670df32fe0b0de68f",
+            "sampled_writer_frontier": {
+                "head_sha256": "fe8c045b40fe24af54c1f5806a9d7eaab940073757d7c37113b33fa8633790c0",
+                "sequence": 3
+            },
+            "scope": "fictional/archive/north",
+            "status": "PREPARED_ONLY"
+        },
+        "explicit_r2_using_r1_id": "REQUEST_NOT_ENROLLED",
+        "local_acceptance": "NOT_OBSERVED",
+        "r2_lookup": "REQUEST_NOT_ENROLLED",
+        "raw_bytes_base64": "RXZpZGVuY2UgcmVzb2x2ZWQgYXQgc2FtcGxlZCB3cml0ZXIgZnJvbnRpZXIKQ2xhaW06IHN0b3JlZF9jb3VudApFZmZlY3RpdmUgdGljazogMTIKU2NvcGU6IGZpY3Rpb25hbC9hcmNoaXZlL25vcnRoCldyaXRlciBzdHJlYW06IHdyaXRlci9ub3J0aApTYW1wbGVkIHdyaXRlciBmcm9udGllcjogMyAoU0hBLTI1NiBmZThjMDQ1YjQwZmUyNGFmNTRjMWY1ODA2YTlkN2VhYWI5NDAwNzM3NTdkN2MzNzExM2IzM2ZhODYzMzc5MGMwKQpTb3VyY2UgZGF0YSBvbmx5LiBOb3QgbGl2ZSB0cnV0aCBvciBhY3Rpb24gYXV0aG9yaXR5LiBTcGFuIG9mZnNldHMgcmVmZXIgdG8gb3JpZ2luYWwgVVRGLTggYnl0ZXMuCgpQcm9vZjogc3RvcmVkX2NvdW50IHJldmlzaW9uIHIyClNvdXJjZTogcjIgZmllbGQgYm9keSBieXRlcyBbMCwgNDUpClNwYW4gU0hBLTI1NjogMTI4NDZkYmJkMGU3ZDFhNmY5YmE1Y2ZjOTM1NzY5YmY3OGZhZjA4MjQ5OWIzYWEzODRkNTE0YWI1OTQ1NmNmYQpRdW90ZTogIuWMlyBhcmNoaXZlIGNvcnJlY3RlZCB0aGUgY291bnQgdG8gNyBjYXJ0b25zLiIK"
+    },
+    "schema": "og.synthetic.prepared-local-sink-join/v1",
+    "status": "PASS",
+    "tested_files_sha256": {
+        "python/orderguard_memory/BRIEFING_ARCHIVE.md": "2c5ed07d8183a7e805a5c8bc31f2f3bbb796c1ab7bfcb950401080aff2d99b30",
+        "python/orderguard_memory/briefing_archive.py": "3c9d2e0fab76e3d0dab0341bfe8713fda97c443f9af22c946ab162758173159d",
+        "python/orderguard_memory/evidence_briefing.py": "05dadcb346c6b461773fc94993edc2c7d25691ca811692da501cb0991ab923d3",
+        "python/tests/memory/test_briefing_archive.py": "944035fc48f39161ea2180dbb3faa6c3c3f65cf6f2306b47b5e7ebc6656a7737",
+        "python/tests/memory/test_mcp_current_evidence.py": "c3269a70336be850992a5d67768420f2abc562cb4bfc27185d2a764d00acf2b4",
+        "research/memory_architecture/w1_local_sink_ack/README.md": "2c6de0f66ebfbefcff32e005e114851f37e06b1c38f619c30ef8be60f8cb2d91",
+        "research/memory_architecture/w1_local_sink_ack/observed.json": "5ca97ad45d5f12e1ec0b3d2671592c644aa0a23b41ee98bac3f059903dfb3db1",
+        "research/memory_architecture/w1_local_sink_ack/probe.py": "f0c49ea71d56eb68bc3342df279bdc325b95fe4ad46c05a9a242c8d9b494b32e",
+        "research/memory_architecture/w1_local_sink_ack/sink.py": "b6bac812261217c824211201e48c64963413c7c9ff3d08fdf360d75c78f25817"
+    },
+    "writer_lag": {
+        "archive_and_sink_unchanged": true,
+        "new_prepared_stdout_bytes": 0,
+        "r1_historical_reopen_matches": true,
+        "status": "PUBLICATION_LAG"
+    }
+}

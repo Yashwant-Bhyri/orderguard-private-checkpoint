@@ -1,0 +1,40 @@
+{
+  "evidence_level": "actual_python_mcp_stdio_read_only_closed_fixture",
+  "result": "PASS",
+  "repo_head": "e528ae8dc7ea45c199105a94ea65f50d64ff245d",
+  "tested_product_tree_objects": {
+    "python/orderguard_mcp": "49a866a3c16343550a1575d1c38be1fd3f145b06",
+    "python/orderguard_memory": "af5d0b8fa1db9ef5785626c4e156811150de7e58"
+  },
+  "versions": {
+    "python": "3.12.16",
+    "sqlite": "3.53.1",
+    "mcp": "1.29.0"
+  },
+  "fixture_sha256": {
+    "story.json": "e8394cc3db38310de887384cc6f13331fb51e1db27b9a76fd9cf7b4d2429b915",
+    "expected.json": "eaffbead94d29cf92e62fbabee35cb0211b21974fb14d1af564ebbbe676babb2"
+  },
+  "oracle_rows": 14,
+  "matching_after_clean_restart": 14,
+  "scopes": [
+    "north",
+    "south"
+  ],
+  "unchanged_export_sha256": {
+    "north": "a887ef4c434c35fe92e567f679151d4758a8429f91ccad343ea4f5d7dc0cfaea",
+    "south": "0474d98d77d7ddc4c91b5a8d530b580cd2cd592bc829161a7150fce2bca18d3a"
+  },
+  "sidecars": false,
+  "verification": {
+    "scope_override_rejected": true,
+    "other_scope_only_claim": "MISSING_EVIDENCE",
+    "north_bad_export_pin": "SNAPSHOT_DIGEST_MISMATCH",
+    "south_bad_export_pin": "SNAPSHOT_DIGEST_MISMATCH"
+  },
+  "method": "Read requested knowledge K from later side of actual paired MCP call (K-1, K).",
+  "limits": "Closed pre-scoped exports, frozen synthetic oracle, one MCP transport tool, and a clean process restart only. Not a source publisher, real write/replay/compaction, historical model delivery, real tenant access control, semantic, throughput, RMS, or live-readiness result.",
+  "full_report_sha256": "a8cf7df547b7e0473d5b96bac851fb2aa780e9f73199a7a9b6ad354da6955e9a",
+  "exact_repeat_same_environment": true,
+  "independent_review": "A non-author repeated the original runner against the same product subtree and the independently frozen oracle; all 14 assertions and 14 clean restart rechecks passed."
+}

@@ -1,0 +1,56 @@
+{
+    "before_stdin": {
+        "actual_signal": "SIGKILL",
+        "lookup": "NO_MATCHING_COMMIT",
+        "observer_row_count_at_barrier": 0,
+        "returncode": -9,
+        "stdout_ack_bytes": 0
+    },
+    "checkout": "88fb5f5f3ae74830285bb579220ef4f80bf06d9f",
+    "commit_before_ack_exit": {
+        "actual_signal": "SIGKILL",
+        "observer_row_count_at_barrier": 1,
+        "returncode": -9,
+        "stdout_ack_bytes": 0
+    },
+    "controls": {
+        "fabricated_ack_without_commit": false,
+        "new_enrollment_existing_id": "COMMIT_MISMATCH",
+        "real_ack_wrong_bytes": false,
+        "wrong_content": "REQUEST_NOT_ENROLLED",
+        "wrong_scope": "REQUEST_NOT_ENROLLED",
+        "wrong_sender": "REQUEST_NOT_ENROLLED"
+    },
+    "fresh_read_before_retry": {
+        "body_base64": "SWxsdXN0cmF0aXZlIGxvY2FsIG1lbW8NCk5vcnRoIHdhcmVob3VzZQ0K5YyX44O75pyq6YWN5L+hDQo=",
+        "receipt": {
+            "body_bytes": 59,
+            "body_sha256": "a750b1f8f89cdecc0f8fa2d60e77d53067ad5bde7702dc0d5f8acff955a75dbb",
+            "message_id": "memo-north-001",
+            "receipt_id": "3bcd665381d56bfb89c39b17bc0ae071ac10872167a931e896b553333618aea0",
+            "recipient": "fictional-local-stdin-sink",
+            "schema": "og.synthetic.local-sink-receipt/v1",
+            "scope": "fictional/warehouse/north",
+            "sender": "fictional-fixture-writer"
+        },
+        "status": "COMMITTED_LOCAL_RECEIPT"
+    },
+    "limits": "Disposable local subprocess and SQLite only; host fixture metadata is not authenticated external sender identity. No owner transport, acknowledgement or reading.",
+    "owner_delivery": "NOT_OBSERVED",
+    "owner_reading": "NOT_OBSERVED",
+    "prepared": {
+        "bytes": 59,
+        "enrollment_sha256": "131e5825e399f7377bc7c967f881939825f08c250ce7c35feb5f771f2576418e",
+        "message_id": "memo-north-001",
+        "scope": "fictional/warehouse/north",
+        "sender": "fictional-fixture-writer",
+        "sha256": "a750b1f8f89cdecc0f8fa2d60e77d53067ad5bde7702dc0d5f8acff955a75dbb"
+    },
+    "retry": {
+        "committed_row_count": 1,
+        "receipt_unchanged": true,
+        "status": "ACK"
+    },
+    "schema": "og.synthetic.local-stdin-sink-ack-probe/v1",
+    "status": "PASS"
+}

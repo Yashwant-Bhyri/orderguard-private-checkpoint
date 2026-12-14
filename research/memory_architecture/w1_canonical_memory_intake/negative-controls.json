@@ -1,0 +1,56 @@
+[
+  {
+    "case": "published_observed_commit_inversion",
+    "record": "a/reference/p15",
+    "replace": {
+      "observed_at": "D050 12:05"
+    },
+    "must_fail_as": "CLOCK_ORDER"
+  },
+  {
+    "case": "observed_before_commit_cannot_advance_cut",
+    "query": "d050_observed_uncommitted",
+    "replace": {
+      "commit_cut": 8
+    },
+    "must_fail_as": "CUT_AHEAD_OF_COMMIT"
+  },
+  {
+    "case": "matching_text_cannot_cross_scoped_publisher",
+    "record": "a/cap/chat",
+    "replace": {
+      "scope": {
+        "tenant": "T00",
+        "book": "B"
+      }
+    },
+    "must_fail_as": "ROLE_SCOPE"
+  },
+  {
+    "case": "complete_coverage_cannot_be_forged_over_absent_source",
+    "record": "a/coverage/signoff",
+    "replace": {
+      "complete": true
+    },
+    "must_fail_as": "COVERAGE_UNBACKED"
+  },
+  {
+    "case": "planned_hook_cannot_be_promoted_to_runtime_observation",
+    "record": "fault/d180",
+    "replace": {
+      "runtime_observation": "claimed fabricated restart"
+    },
+    "must_fail_as": "UNSUPPORTED_RUNTIME_OBSERVATION"
+  },
+  {
+    "case": "utf8_mid_codepoint_is_not_a_source_span",
+    "record": "a/reference/p25",
+    "replace": {
+      "span": [
+        1,
+        14
+      ]
+    },
+    "must_fail_as": "UTF8_SPAN"
+  }
+]
