@@ -1,5 +1,12 @@
 # Resume: Path 1 Memory / Bud / Cycle 2
 
+## Current handoff: dispatch attempt reconciliation (Dec 14 UTC)
+
+- **Baseline:** `2f02fa432619bfb3af8ecde907672c2b0eced87b`. [Issue #1 work claim](https://github.com/Yashwant-Bhyri/orderguard-private-checkpoint/issues/1#issuecomment-7716883954). The planner no longer treats a merely busy role as confirmation of an active assignment. Exact role/task/full pin/attempt evidence can suppress the active reconciliation hint; unresolved and reserved work retain their role and write-domain holds. The planner still does not launch, release, or authorize anything.
+- **Decision:** Preserve legacy role strings and add exact attempt evidence; do not treat all busy roles as confirmed or reconcile every exact active match. Matching supplied observations does not authenticate them or distinguish reused attempt IDs. Lead must directly observe the current attempt and use a distinct saved ID for any separately approved retry.
+- **Evidence:** planner blob `e8f8459763c16242ae7fe0f647c08c83bbe7aeae`; `python -B -m unittest discover -s worker-notes/dispatch -p test_decide_attempt.py -v`: six CLI tests passed; non-author ran 18 independent cases against the exact files. Frozen queue output stayed byte-identical (four blocked, no dispatch/reconcile/waiting). Queue and frozen timing artifacts unchanged.
+- **Next:** Path 1 lead uses exact direct observations at the next authorized worker handoff; preserve unresolved reservations if no exact observation is available. P4 still owns the C4 acceptance-scope and publication decisions. Timing remains blocked until the Memory lead records **separate** scoped UTC-timestamped BUILD and FOUR-PAIR RUN decisions against `2f02fa432619bfb3af8ecde907672c2b0eced87b`, reviewed before any launch. This supersedes older combined shorthand below. Host, PREP, RUN, and defaults unchanged.
+
 ## Current handoff: independent timing design review complete (18:25 UTC)
 
 - **Last good design:** exact `56c4c0e9413674fdff9770e33ab3514fad3eec38`; [independent review](../research/memory_architecture/w1_identical_prefix_visibility/REVIEW.md), [builder protocol](../research/memory_architecture/w1_identical_prefix_visibility/PROTOCOL.md), [frozen fixture](../research/memory_architecture/w1_identical_prefix_visibility/FIXTURE.md) are the documentation-only follow-up. Retain fixed 500 ms research reference; prior equal-work fit remains closed, zero scored pairs. No implementation, experiment, default or product change.

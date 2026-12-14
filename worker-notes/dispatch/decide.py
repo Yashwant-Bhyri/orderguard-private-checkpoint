@@ -13,13 +13,40 @@ def overlap(left, right):
     return left == right or left.startswith(right + "/") or right.startswith(left + "/")
 
 
+def validate_observations(observed):
+    if not isinstance(observed, dict):
+        raise ValueError("observations must be keyed by role")
+    for value in observed.values():
+        if isinstance(value, str) and value in LIVE_STATES:
+            continue
+        if (
+            isinstance(value, dict)
+            and value.keys() == {"state", "task", "pin", "attempt"}
+            and value["state"] == "busy"
+            and isinstance(value["task"], str) and value["task"].strip()
+            and isinstance(value["pin"], str) and SHA.fullmatch(value["pin"])
+            and isinstance(value["attempt"], str) and value["attempt"].strip()
+        ):
+            continue
+        raise ValueError("invalid observed status or busy attempt identity")
+
+
+def matches_active_attempt(task, observation):
+    return (
+        task["state"] == "active"
+        and isinstance(observation, dict)
+        and observation["task"] == task["id"]
+        and observation["pin"] == task.get("pin")
+        and observation["attempt"] == task.get("attempt")
+    )
+
+
 def plan(queue, observed):
     tasks = queue["tasks"]
     by_id = {t["id"]: t for t in tasks}
     if len(by_id) != len(tasks):
         raise ValueError("duplicate task ID")
-    if any(v not in LIVE_STATES for v in observed.values()):
-        raise ValueError("invalid observed status")
+    validate_observations(observed)
     for t in tasks:
         if t["state"] not in TASK_STATES or any(d not in by_id or d == t["id"] for d in t["needs"]):
             raise ValueError("invalid task state or dependency")
@@ -47,7 +74,7 @@ def plan(queue, observed):
         raise ValueError("active work has conflicting reservations")
     results = {"dispatch": [], "reconcile": [], "waiting": {}, "blocked": {}}
     for t in active:
-        if t["state"] == "reserved" or observed.get(t["role"], "unknown") != "busy":
+        if not matches_active_attempt(t, observed.get(t["role"])):
             results["reconcile"].append(t["id"])
     for t in tasks:
         k = t["id"]
@@ -81,7 +108,11 @@ def main():
     parser.add_argument("queue", type=Path)
     parser.add_argument("observed", type=Path)
     args = parser.parse_args()
-    print(json.dumps(plan(json.loads(args.queue.read_text()), json.loads(args.observed.read_text())), indent=2))
+    try:
+        result = plan(json.loads(args.queue.read_text()), json.loads(args.observed.read_text()))
+    except ValueError as exc:
+        parser.error(str(exc))
+    print(json.dumps(result, indent=2))
 
 
 if __name__ == "__main__":
