@@ -44,6 +44,7 @@ export function issuedCallbackReceiver({ run, ticket, python, root, enrollment, 
   let spent = false;
   return prompt => {
     if (spent) return { state: 'INELIGIBLE' };
+    if (!Array.isArray(prompt)) return { state: 'UNVERIFIED' };
     const parts = [];
     for (const message of prompt) {
       if (message?.role !== 'tool') continue;

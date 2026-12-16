@@ -38,7 +38,7 @@ class Transport(unittest.TestCase):
             dict(options=options, controls=controls, available=current.decode(), unavailable=lag.decode()))],
             capture_output=True, cwd=root, timeout=40, check=False, text=True)
         self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
-        self.assertEqual(len(p.stdout.splitlines()), 7, p.stdout)
+        self.assertEqual(len(p.stdout.splitlines()), 8, p.stdout)
         print(p.stdout, end="")
         self.assertEqual({p.name: p.read_bytes() for p in fixture.tmp.iterdir()}, before)
 

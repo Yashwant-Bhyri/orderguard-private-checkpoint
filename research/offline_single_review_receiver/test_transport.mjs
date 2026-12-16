@@ -56,6 +56,18 @@ for (const badParts of [
 }
 console.log('five ambiguous/invalid matching callbacks: no child, no later rescue');
 
+// A malformed outer prompt carries no identifiable ticket; fail closed
+// without spending the fresh ticket. A subsequent matching call is still eligible.
+const shapeGuard = issuedCallbackReceiver({ ...options, ...controls.current });
+for (const bad of [null, {}, 'invalid', 1, undefined]) {
+  assert.deepEqual(shapeGuard(bad), {state:'UNVERIFIED'});
+}
+const afterShape = shapeGuard(prompt(part(output(available))));
+assert.equal(afterShape.state, 'OBSERVED');
+assert.equal(afterShape.view.status, 'VERIFIED_CURRENT');
+assert.deepEqual(shapeGuard(prompt(part(output(available)))), {state:'INELIGIBLE'});
+console.log('malformed outer prompts: typed no-proof; valid next ticket retained');
+
 // The leaf may reject a pin before reading stdin: do not report an ingress receipt.
 const early = issuedCallbackReceiver({ ...options, ...controls.current, observationPin:'0'.repeat(64) });
 const unread = early(prompt(part(output(available))));
